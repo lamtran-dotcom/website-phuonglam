@@ -154,3 +154,21 @@ test('category cards show the discount, old price and a sort toolbar', () => {
   // the second card has no old price, so it gets no badge
   assert.equal((html.match(/class="card-badge"/g) || []).length, 1);
 });
+
+test('product page has the trust row, sticky buy bar and a "Quy cách" label for pack-size options', () => {
+  const html = renderProductPage({
+    product: product({
+      optionGroups: [{ name: 'Số lượng', values: ['20 viên', '50 viên'] }],
+      variants: [
+        { id: 'v1', name: '20 viên', price: 38000, originalPrice: 60000, options: { 'Số lượng': '20 viên' } },
+        { id: 'v2', name: '50 viên', price: 80000, options: { 'Số lượng': '50 viên' } },
+      ],
+    }),
+    categoryName: 'Nến',
+  });
+  assert.match(html, /class="trust-row"/);
+  assert.match(html, /Đổi trả trong 7 ngày/);
+  assert.match(html, /data-sticky-buy hidden/);
+  assert.match(html, /<div class="variant-label">Quy cách<\/div>/);
+  assert.doesNotMatch(html, /<div class="variant-label">Số lượng<\/div>/);
+});

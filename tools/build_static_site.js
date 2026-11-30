@@ -696,6 +696,19 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .buy-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: stretch; }
 .buy-btn { border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 18px; min-height: 52px; background: var(--color-surface); color: var(--color-primary-strong); font: inherit; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
 .buy-icon { width: 24px; height: 24px; flex: 0 0 auto; stroke: currentColor; }
+.price-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 8px; margin-left: 10px; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; vertical-align: middle; }
+.trust-row { list-style: none; margin: 4px 0 0; padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; background: var(--color-background); border-radius: var(--radius-md); }
+.trust-row a { display: flex; align-items: center; gap: 8px; min-height: 40px; color: var(--color-text); font-size: 14px; text-decoration: none; }
+.trust-row a:hover { color: var(--color-primary-strong); text-decoration: underline; }
+.trust-row svg { width: 20px; height: 20px; flex-shrink: 0; color: var(--color-primary); }
+.sticky-buy { display: none; }
+@media (max-width: 767px) {
+  .trust-row { grid-template-columns: 1fr; }
+  .sticky-buy:not([hidden]) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: grid; grid-template-columns: auto 1fr 1fr; gap: 8px; align-items: center; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--color-surface); border-top: 1px solid var(--color-border); box-shadow: 0 -8px 24px rgba(31, 42, 31, .08); }
+  .sticky-buy .buy-btn, .sticky-buy .buy-now-btn { min-height: 48px; padding: 0 10px; font-size: 14px; }
+  .sticky-buy-price { font-size: 18px; font-weight: 800; color: var(--color-price); font-variant-numeric: tabular-nums; padding-right: 2px; }
+  body.has-sticky-buy { padding-bottom: 76px; }
+}
 .buy-now-btn { border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 18px; min-height: 52px; background: var(--color-primary); color: var(--color-on-primary); font: inherit; font-weight: 700; cursor: pointer; }
 .buy-btn, .buy-now-btn { transition: background-color .2s ease-out, border-color .2s ease-out, transform .15s ease-out; }
 .buy-btn:hover, .buy-now-btn:hover { transform: none; }
@@ -1227,12 +1240,36 @@ const bakeSettingsIntoApp = (settings) => {
   fs.writeFileSync(appPath, source);
 };
 
+// Some products name their pack-size option "Số lượng", which clashes with the quantity stepper label.
+const displayGroupName = (name) => (/^số lượng$/i.test(String(name || '').trim()) ? 'Quy cách' : name);
+
+// Shipping settings for the trust row, read once per build.
+let trustShippingCache = null;
+const trustShipping = () => {
+  if (!trustShippingCache) {
+    let raw = {};
+    try { raw = JSON.parse(fs.readFileSync(paths.settings, 'utf8')).shipping || {}; } catch { raw = {}; }
+    trustShippingCache = normalizeShippingSettings(raw);
+  }
+  return trustShippingCache;
+};
+
+const renderTrustRow = () => {
+  const s = trustShipping();
+  return `<ul class="trust-row" aria-label="Chính sách mua hàng">
+      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg><span>Freeship đơn từ ${formatDong(s.smallOrderThreshold)}</span></a></li>
+      <li><a href="/chinh-sach-doi-tra/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"></path><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"></path></svg><span>Đổi trả trong 7 ngày</span></a></li>
+      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg><span>Thanh toán khi nhận hàng</span></a></li>
+      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg><span>Hỏa tốc 1 giờ TP.HCM +${formatDong(s.expressFee)}</span></a></li>
+    </ul>`;
+};
+
 const renderStaticBuyBox = (product) => {
   const variants = normalizeProductVariants(product);
   const optionGroups = getStaticOptionGroups(product, variants);
   const optionFields = optionGroups.length ? `<div class="buy-options">
       ${optionGroups.map((group, index) => `<div class="variant-group${index > 0 ? ' variant-group-stacked' : ''}">
-        <div class="variant-label">${escapeHtml(group.name)}</div>
+        <div class="variant-label">${escapeHtml(displayGroupName(group.name))}</div>
         <div class="variant-options" data-option-pills data-option-index="${index}" data-option-name="${escapeHtml(group.name)}">
           ${group.values.map((value) => renderStaticVariantPill({
             value,
@@ -1280,7 +1317,13 @@ const renderStaticBuyBox = (product) => {
       </div>
     </div>
     <div class="buy-status" data-buy-status aria-live="polite"></div>
-  </form>`;
+    ${renderTrustRow()}
+  </form>
+  <div class="sticky-buy" data-sticky-buy hidden>
+    <span class="sticky-buy-price" data-sticky-price></span>
+    <button class="buy-btn" type="button" data-sticky-add>Thêm vào giỏ</button>
+    <button class="buy-now-btn" type="button" data-sticky-now>Mua ngay</button>
+  </div>`;
 };
 
 const renderStaticBuyScript = (product) => {
@@ -1481,6 +1524,14 @@ const renderStaticBuyScript = (product) => {
       originalEl.textContent = original ? money(original) : '';
       originalEl.hidden = !original;
     }
+    const badgeEl = document.querySelector('[data-buy-badge]');
+    if (badgeEl) {
+      const pct = original > price ? Math.round((1 - price / original) * 100) : 0;
+      badgeEl.textContent = pct ? '-' + pct + '%' : '';
+      badgeEl.hidden = !pct;
+    }
+    const stickyPrice = document.querySelector('[data-sticky-price]');
+    if (stickyPrice) stickyPrice.textContent = money(price);
     if (variant) updateMainImage(variant);
     if (purchasePanel) purchasePanel.hidden = !selectionComplete;
     if (statusEl) {
@@ -1547,6 +1598,21 @@ const renderStaticBuyScript = (product) => {
   buyNowButton?.addEventListener('click', () => {
     if (addSelectedToCart()) window.location.href = '/?checkout=open';
   });
+  // Mobile sticky buy bar: shown once the buy box scrolls away; reuses the real buttons.
+  const sticky = document.querySelector('[data-sticky-buy]');
+  if (sticky && 'IntersectionObserver' in window) {
+    const goToOptions = () => {
+      form.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+      form.querySelector('.variant-pill:not(.is-hidden)')?.focus({ preventScroll: true });
+    };
+    sticky.querySelector('[data-sticky-add]').addEventListener('click', () => (purchasePanel?.hidden ? goToOptions() : addCartButton?.click()));
+    sticky.querySelector('[data-sticky-now]').addEventListener('click', () => (purchasePanel?.hidden ? goToOptions() : buyNowButton?.click()));
+    new IntersectionObserver(([entry]) => {
+      const pastBox = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+      sticky.hidden = !pastBox;
+      document.body.classList.toggle('has-sticky-buy', pastBox);
+    }).observe(form);
+  }
 })();
 </script>`;
 };
@@ -1681,7 +1747,7 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
             <button class="thumb-arrow prev" type="button" data-thumb-scroll="-1" aria-label="Xem ảnh trước">‹</button>
             <div class="product-thumbs" data-thumbs-track aria-label="Ảnh sản phẩm">
             ${galleryImages.map((src, index) => `<button class="product-thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb-src="${escapeHtml(src)}" aria-label="Xem ảnh ${index + 1}">
-              <img src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 767px) 68px, 88px')} alt="" loading="${index < 5 ? 'eager' : 'lazy'}" />
+              <img src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 767px) 68px, 88px')} alt="" width="88" height="88" loading="${index < 5 ? 'eager' : 'lazy'}" />
             </button>`).join('\n            ')}
             </div>
             <button class="thumb-arrow next" type="button" data-thumb-scroll="1" aria-label="Xem ảnh tiếp theo">›</button>
@@ -1700,7 +1766,7 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
       <div>
         <p class="product-kicker">${escapeHtml(categoryName)}${product.code ? ` · Mã ${escapeHtml(product.code)}` : ''}</p>
         <h1>${escapeHtml(product.name)}</h1>
-        <div class="price" data-buy-price>${priceInfo.hasVariants ? '<span class="price-prefix">Giá từ </span>' : ''}<span class="price-current">${formatVnd(priceInfo.price)}</span>${priceInfo.originalPrice ? `<span class="original-price" data-buy-original>${formatVnd(priceInfo.originalPrice)}</span>` : '<span class="original-price" data-buy-original hidden></span>'}</div>
+        <div class="price" data-buy-price>${priceInfo.hasVariants ? '<span class="price-prefix">Giá từ </span>' : ''}<span class="price-current">${formatVnd(priceInfo.price)}</span>${priceInfo.originalPrice ? `<span class="original-price" data-buy-original>${formatVnd(priceInfo.originalPrice)}</span>` : '<span class="original-price" data-buy-original hidden></span>'}${priceInfo.originalPrice > priceInfo.price ? `<span class="price-badge" data-buy-badge>-${Math.round((1 - priceInfo.price / priceInfo.originalPrice) * 100)}%</span>` : '<span class="price-badge" data-buy-badge hidden></span>'}</div>
         ${summary ? `<p class="meta-list summary-box">${escapeHtml(summary)}</p>` : ''}
         ${renderStaticBuyBox(product)}
       </div>
