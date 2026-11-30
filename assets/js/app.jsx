@@ -791,7 +791,7 @@ const footerStyles = {
   socials: { display: 'flex', gap: 8 },
   social: { fontSize: 13, padding: '0 14px', minHeight: 44, display: 'inline-flex', alignItems: 'center', boxSizing: 'border-box', border: '1px solid #3a4e39', borderRadius: 20, cursor: 'pointer', color: '#9aad98', textDecoration: 'none', display: 'inline-flex', alignItems: 'center' },
   colTitle: { fontSize: 13, fontWeight: 700, color: '#fff', marginBottom: 14, letterSpacing: '0.06em', textTransform: 'uppercase' },
-  link: { display: 'block', fontSize: 14, color: '#9aad98', padding: '10px 0', marginBottom: 0, cursor: 'pointer', lineHeight: 1.6, textDecoration: 'none' },
+  link: { display: 'block', fontSize: 14, color: '#9aad98', padding: '11px 0', marginBottom: 0, cursor: 'pointer', lineHeight: 1.6, textDecoration: 'none' },
   contact: { fontSize: 13, color: '#9aad98', marginBottom: 8, lineHeight: 1.6 },
   bottom: { borderTop: '1px solid #2a3e29', textAlign: 'center', padding: '16px 24px', fontSize: 12, color: 'var(--color-on-footer-muted)' },
 };
