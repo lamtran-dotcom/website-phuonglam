@@ -1086,7 +1086,7 @@ const articleShellStyle = `<style id="phuonglam-article-shell-style">
     .article-breadcrumb {
       max-width: 820px;
       margin: 0 auto 24px;
-      color: #6e796b;
+      color: #5B6657;
       font-size: 13px;
       line-height: 1.6;
     }
@@ -1121,7 +1121,7 @@ const articleShellStyle = `<style id="phuonglam-article-shell-style">
     }
     .article-link-card span {
       display: block;
-      color: #6e796b;
+      color: #5B6657;
       font-size: 12px;
       font-weight: 700;
       margin-top: 4px;
@@ -1171,8 +1171,8 @@ const articleShellStyle = `<style id="phuonglam-article-shell-style">
       padding: 8px 10px 8px 0;
     }
     .article-related-meta {
-      color: #6e796b;
-      font-size: 11px;
+      color: #5B6657;
+      font-size: 12px;
       font-weight: 700;
       line-height: 1.3;
     }
