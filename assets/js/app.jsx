@@ -789,9 +789,9 @@ const footerStyles = {
   logoImg: { height: 240, width: 'auto', filter: 'brightness(0) invert(1)', display: 'block', transform: 'translateY(-70px)' },
   desc: { fontSize: 13, lineHeight: 1.7, color: '#9aad98', maxWidth: 240, margin: '0 0 16px' },
   socials: { display: 'flex', gap: 8 },
-  social: { fontSize: 12, padding: '5px 12px', border: '1px solid #3a4e39', borderRadius: 20, cursor: 'pointer', color: '#9aad98', textDecoration: 'none', display: 'inline-flex', alignItems: 'center' },
+  social: { fontSize: 13, padding: '0 14px', minHeight: 44, display: 'inline-flex', alignItems: 'center', boxSizing: 'border-box', border: '1px solid #3a4e39', borderRadius: 20, cursor: 'pointer', color: '#9aad98', textDecoration: 'none', display: 'inline-flex', alignItems: 'center' },
   colTitle: { fontSize: 13, fontWeight: 700, color: '#fff', marginBottom: 14, letterSpacing: '0.06em', textTransform: 'uppercase' },
-  link: { display: 'block', fontSize: 13, color: '#9aad98', marginBottom: 8, cursor: 'pointer', lineHeight: 1.6, textDecoration: 'none' },
+  link: { display: 'block', fontSize: 14, color: '#9aad98', padding: '10px 0', marginBottom: 0, cursor: 'pointer', lineHeight: 1.6, textDecoration: 'none' },
   contact: { fontSize: 13, color: '#9aad98', marginBottom: 8, lineHeight: 1.6 },
   bottom: { borderTop: '1px solid #2a3e29', textAlign: 'center', padding: '16px 24px', fontSize: 12, color: 'var(--color-on-footer-muted)' },
 };
@@ -1859,7 +1859,7 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
           {/* ACTIONS */}
           <div style={ppStyles.actions}>
             <button className="product-action-btn" style={{ ...ppStyles.addBtn, ...(addedMsg ? ppStyles.addBtnAdded : {}) }} onClick={handleAddToCart}>
-              {addedMsg ? '✓ Đã thêm vào giỏ!' : '🛒 Thêm vào giỏ hàng'}
+              {addedMsg ? 'Đã thêm vào giỏ' : 'Thêm vào giỏ hàng'}
             </button>
             <button className="product-action-btn" style={ppStyles.buyNowBtn} onClick={handleBuyNow}>
               Mua ngay
@@ -2050,7 +2050,7 @@ const cartStyles = {
   summaryRow: { display: 'flex', justifyContent: 'space-between', fontSize: 14, color: 'var(--color-text-muted)', marginBottom: 12 },
   perkBanner: { display: 'flex', alignItems: 'center', gap: 10, background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)', borderRadius: 10, padding: '10px 14px', marginBottom: 16, fontSize: 14, fontWeight: 600 },
   perkIcon: { width: 20, height: 20, borderRadius: '50%', background: 'var(--color-primary)', color: '#fff', fontSize: 12, fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
-  perkClose: { border: 0, background: 'none', color: 'var(--color-primary-strong)', fontSize: 22, lineHeight: 1, cursor: 'pointer', padding: '0 4px' },
+  perkClose: { border: 0, background: 'none', color: 'var(--color-primary-strong)', fontSize: 22, lineHeight: 1, cursor: 'pointer', width: 44, height: 44, margin: '-10px -10px -10px 0', padding: 0, flexShrink: 0 },
   oldPrice: { fontSize: 12, color: 'var(--color-price-old)', textDecoration: 'line-through', fontWeight: 500, marginTop: 2 },
   savedNote: { display: 'block', fontSize: 12, color: 'var(--color-text-muted)', fontStyle: 'italic', fontWeight: 400 },
   totalBox: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'var(--color-background)', borderRadius: 10, padding: '14px 14px', fontWeight: 700, fontSize: 16, marginBottom: 4 },
@@ -2372,8 +2372,8 @@ const calculateShipping = (cart, { city = '', deliveryMethod = 'standard' } = {}
 
 const CHECKOUT_AUTOCOMPLETE = { name: 'name', phone: 'tel', address: 'street-address', note: 'off' };
 
-const FieldError = ({ message }) => (message
-  ? <span style={coStyles.error} role="alert"><span style={coStyles.errorIcon} aria-hidden="true">!</span>{message}</span>
+const FieldError = ({ message, id }) => (message
+  ? <span id={id} style={coStyles.error} role="alert"><span style={coStyles.errorIcon} aria-hidden="true">!</span>{message}</span>
   : null);
 
 const CheckoutField = ({ id, label, placeholder, form, setForm, errors, setErrors, type = 'text', multiline = false, onCommit, validate, prefix = null }) => {
@@ -2400,6 +2400,8 @@ const CheckoutField = ({ id, label, placeholder, form, setForm, errors, setError
     ref,
     id: `checkout-${id}`,
     name: id,
+    'aria-invalid': errors[id] ? 'true' : undefined,
+    'aria-describedby': errors[id] ? `checkout-${id}-error` : undefined,
     placeholder,
     autoComplete: CHECKOUT_AUTOCOMPLETE[id] || 'off',
     defaultValue: form[id] || '',
@@ -2423,7 +2425,7 @@ const CheckoutField = ({ id, label, placeholder, form, setForm, errors, setError
             inputMode={type === 'tel' ? 'tel' : undefined}
           /></div>
       }
-      <FieldError message={errors[id]} />
+      <FieldError id={`checkout-${id}-error`} message={errors[id]} />
     </div>
   );
 };
@@ -2477,6 +2479,8 @@ const CheckoutSuggestField = ({ id, label, options, placeholder, form, setForm, 
       <input
         ref={ref}
         id={`checkout-${id}`}
+        aria-invalid={errors[id] ? 'true' : undefined}
+        aria-describedby={errors[id] ? `checkout-${id}-error` : undefined}
         name={id}
         style={{ ...coStyles.input, background: disabled ? 'var(--color-background)' : '#fff', borderColor: errors[id] ? 'var(--color-danger)' : 'var(--color-border-strong)', cursor: disabled ? 'not-allowed' : 'text' }}
         type="text"
@@ -2524,7 +2528,7 @@ const CheckoutSuggestField = ({ id, label, options, placeholder, form, setForm, 
           ))}
         </div>
       )}
-      <FieldError message={errors[id]} />
+      <FieldError id={`checkout-${id}-error`} message={errors[id]} />
     </div>
   );
 };
@@ -2583,6 +2587,8 @@ const CheckoutAddressField = ({ form, setForm, errors, setErrors }) => {
       <input
         ref={ref}
         id="checkout-address"
+        aria-invalid={errors.address ? 'true' : undefined}
+        aria-describedby={errors.address ? 'checkout-address-error' : undefined}
         name="address"
         type="text"
         defaultValue={form.address || ''}
@@ -2636,7 +2642,7 @@ const CheckoutAddressField = ({ form, setForm, errors, setErrors }) => {
       )}
       </div>
       <div style={coStyles.fieldHint}>Gõ số nhà + tên đường rồi chọn gợi ý, hoặc dán nguyên địa chỉ (có phường, quận, tỉnh) để tự điền.</div>
-      <FieldError message={errors.address} />
+      <FieldError id="checkout-address-error" message={errors.address} />
     </div>
   );
 };
@@ -2816,7 +2822,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
 
   if (!cart.length) return (
     <div style={{ maxWidth: 600, margin: '80px auto', textAlign: 'center', padding: '0 24px' }}>
-      <div style={{ fontSize: 64, marginBottom: 16 }}>🛒</div>
+      <div style={{ marginBottom: 16, color: 'var(--color-primary)', display: 'flex', justifyContent: 'center' }}><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
       <h2 style={{ fontSize: 22, fontWeight: 700, color: 'var(--color-text)', marginBottom: 12 }}>Giỏ hàng trống</h2>
       <p style={{ color: 'var(--color-text-muted)', marginBottom: 28 }}>Hãy thêm sản phẩm yêu thích vào giỏ nhé!</p>
       <a href="/" className="pl-btn-primary" style={cartStyles.ctaBtn}>Tiếp tục mua sắm</a>
@@ -2891,7 +2897,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
       <h2 id="checkout-cart-title" style={coStyles.bigTitle}>Giỏ hàng <span style={coStyles.countNote}>({itemCount})</span></h2>
       {showPerkBanner && (
         <div style={cartStyles.perkBanner} role="note">
-          <span style={cartStyles.perkIcon} aria-hidden="true">!</span>
+          <span style={cartStyles.perkIcon} aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
           <span style={{ flex: 1 }}>
             {freeshipGap > 0 ? `Mua thêm ${freeshipGap.toLocaleString('vi-VN')}đ để được freeship` : `Đơn của bạn được freeship`} · Đổi trả trong 7 ngày
           </span>
@@ -2924,7 +2930,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
                   <span style={cartStyles.qtyNum}>{item.qty}</span>
                   <button type="button" style={cartStyles.qtyBtn} onClick={() => updateQty(itemKey, +1)} aria-label="Tăng số lượng">+</button>
                 </div>
-                <button type="button" style={coStyles.removeLink} onClick={() => removeItem(itemKey)}>🗑 Xóa</button>
+                <button type="button" style={coStyles.removeLink} onClick={() => removeItem(itemKey)}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 6h18M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>Xóa</button>
               </div>
             </div>
           </div>
@@ -2973,10 +2979,10 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
             <div style={coStyles.orderBarError}>{orderError || 'Vui lòng kiểm tra lại thông tin giao hàng.'}</div>
           )}
           <div style={coStyles.orderBarTotal}>
-            <div style={{ fontSize: isMobile ? 20 : 24, fontWeight: 800, color: 'var(--color-primary)' }}>{total.toLocaleString('vi-VN')}đ</div>
+            <div style={{ fontSize: isMobile ? 22 : 24, fontWeight: 800, color: 'var(--color-price)', fontVariantNumeric: 'tabular-nums' }}>{total.toLocaleString('vi-VN')}đ</div>
             {savings.saved > 0 && <div style={{ fontSize: 12, color: 'var(--color-text-muted)' }}>Tiết kiệm {savings.saved.toLocaleString('vi-VN')}đ</div>}
           </div>
-          <button type="button" style={{ ...coStyles.orderBarBtn, opacity: orderSending ? 0.7 : 1, cursor: orderSending ? 'wait' : 'pointer' }} onClick={placeOrder} disabled={orderSending}>
+          <button type="button" style={{ ...coStyles.orderBarBtn, opacity: orderSending ? 0.7 : 1, cursor: orderSending ? 'wait' : 'pointer' }} onClick={placeOrder} disabled={orderSending} aria-busy={orderSending}>
             {orderSending ? 'ĐANG GỬI…' : 'ĐẶT HÀNG'}
           </button>
         </div>
@@ -3000,7 +3006,7 @@ const coStyles = {
   cartItemPrice: { fontSize: 15, fontWeight: 800, color: 'var(--color-text)', textAlign: 'right', whiteSpace: 'nowrap' },
   variantChip: { alignSelf: 'flex-start', background: '#f2f2ee', borderRadius: 999, padding: '5px 12px', fontSize: 13, color: 'var(--color-text-muted)', maxWidth: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' },
   cartItemActions: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 },
-  removeLink: { border: 0, background: 'none', color: 'var(--color-text-muted)', fontSize: 13, cursor: 'pointer', padding: 4 },
+  removeLink: { border: 0, background: 'none', color: 'var(--color-text-muted)', fontSize: 14, cursor: 'pointer', minHeight: 44, padding: '0 8px', display: 'inline-flex', alignItems: 'center', gap: 6, borderRadius: 'var(--radius-sm)' },
   orderBar: { position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 40, background: '#fff', borderTop: '1px solid #e8e8e4', boxShadow: '0 -8px 24px rgba(0,0,0,0.06)', paddingBottom: 'env(safe-area-inset-bottom)' },
   orderBarInner: { maxWidth: 1200, margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: 16, padding: '10px 16px', flexWrap: 'wrap' },
   orderBarTotal: { textAlign: 'right', marginLeft: 'auto' },
