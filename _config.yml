@@ -9,6 +9,8 @@ exclude:
   - admin-upload.html
   - data/
   - docs/
+  - design-system/
+  - UI-UPGRADE-PROPOSAL.md
   - tools/
   - scheduled-posts/
   - workers/
