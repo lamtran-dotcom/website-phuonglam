@@ -598,6 +598,24 @@ a { color: inherit; }
 .seo-nav a:hover { color: var(--seo-primary); }
 .seo-actions { display: flex; align-items: center; gap: 10px; }
 .seo-icon-link, .seo-cart { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border: 0; border-radius: 10px; color: #444; text-decoration: none; background: transparent; }
+.seo-cart-wrap { position: relative; display: inline-flex; }
+.seo-minicart { display: none; position: absolute; top: 100%; right: 0; padding-top: 8px; z-index: 120; }
+@media (hover: hover) and (min-width: 768px) {
+  .seo-cart-wrap:hover .seo-minicart, .seo-cart-wrap:focus-within .seo-minicart { display: block; }
+}
+.seo-minicart-panel { width: 340px; background: #fff; border: 1px solid #eef0ee; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.16); padding: 14px; text-align: left; }
+.seo-minicart-title { font-size: 15px; font-weight: 800; color: #1a1a1a; margin-bottom: 10px; }
+.seo-minicart-empty { font-size: 14px; color: #666; margin: 6px 0 12px; }
+.seo-minicart-list { max-height: 300px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+.seo-minicart-row { display: flex; gap: 10px; align-items: center; color: #2d2d2d; text-decoration: none; }
+.seo-minicart-row img { width: 52px; height: 52px; object-fit: cover; border-radius: 8px; background: #f0f5ef; flex-shrink: 0; }
+.seo-minicart-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.seo-minicart-name { font-size: 13.5px; font-weight: 700; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.seo-minicart-variant { font-size: 12px; color: #777; }
+.seo-minicart-price { font-size: 13px; font-weight: 700; color: var(--seo-primary); }
+.seo-minicart-total { display: flex; justify-content: space-between; border-top: 1px solid #f0f0f0; margin-top: 12px; padding-top: 10px; font-size: 14px; }
+.seo-minicart-total strong { color: var(--seo-primary); }
+.seo-minicart-btn { display: block; margin-top: 12px; padding: 11px 0; border-radius: 10px; background: var(--seo-primary); color: #fff; font-size: 14px; font-weight: 800; text-align: center; text-decoration: none; }
 .seo-cart-count { position: absolute; top: -7px; right: -7px; min-width: 20px; height: 20px; border-radius: 999px; background: var(--seo-primary); color: #fff; font-size: 11px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; padding: 0 5px; }
 .seo-footer { max-width: 1120px; margin: 50px auto 0; padding: 22px 20px; display: flex; gap: 18px; align-items: center; justify-content: space-between; border-top: 1px solid var(--seo-border); color: var(--seo-muted); font-size: 14px; }
 .static-toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 14px); z-index: 30; background: #15331a; color: #fff; border-radius: 999px; padding: 12px 18px; box-shadow: 0 14px 34px rgba(0,0,0,.18); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; font-weight: 800; font-size: 14px; }
@@ -823,12 +841,55 @@ const renderStaticRuntimeScript = () => `<script>
       return [];
     }
   };
+  const miniCartEl = document.querySelector('[data-static-minicart]');
+  const money = (value) => Number(value || 0).toLocaleString('vi-VN') + 'đ';
+  const el = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  };
+  // Hover preview under the header cart icon; built with textContent so cart data is never parsed as HTML.
+  const renderMiniCart = (cart) => {
+    if (!miniCartEl) return;
+    const count = cart.reduce((total, item) => total + Number(item.qty || 0), 0);
+    miniCartEl.replaceChildren(el('div', 'seo-minicart-title', 'Giỏ hàng (' + count + ')'));
+    if (!cart.length) {
+      miniCartEl.append(el('p', 'seo-minicart-empty', 'Chưa có sản phẩm nào trong giỏ.'));
+    } else {
+      const list = el('div', 'seo-minicart-list');
+      cart.forEach((item) => {
+        const row = el('a', 'seo-minicart-row');
+        row.href = item.slug ? '/san-pham/' + encodeURIComponent(item.slug) + '/' : '/?cart=open';
+        const imageSrc = item.selectedVariant?.image || (Array.isArray(item.images) ? item.images.find(Boolean) : item.images);
+        const img = el('img');
+        img.alt = '';
+        img.loading = 'lazy';
+        if (typeof imageSrc === 'string') img.src = imageSrc;
+        const info = el('span', 'seo-minicart-info');
+        info.append(el('span', 'seo-minicart-name', item.name || 'Sản phẩm'));
+        if (item.selectedVariant?.name) info.append(el('span', 'seo-minicart-variant', item.selectedVariant.name));
+        info.append(el('span', 'seo-minicart-price', Number(item.qty || 0) + ' × ' + money(item.price)));
+        row.append(img, info);
+        list.append(row);
+      });
+      const subtotal = cart.reduce((total, item) => total + Number(item.price || 0) * Number(item.qty || 0), 0);
+      const total = el('div', 'seo-minicart-total');
+      total.append(el('span', '', 'Tạm tính'), el('strong', '', money(subtotal)));
+      miniCartEl.append(list, total);
+    }
+    const button = el('a', 'seo-minicart-btn', 'Xem giỏ hàng');
+    button.href = '/?cart=open';
+    miniCartEl.append(button);
+  };
   const updateCartCount = () => {
-    const count = readCart().reduce((total, item) => total + Number(item.qty || 0), 0);
+    const cart = readCart();
+    const count = cart.reduce((total, item) => total + Number(item.qty || 0), 0);
     if (countEl) {
       countEl.textContent = String(count);
       countEl.hidden = count <= 0;
     }
+    renderMiniCart(cart);
     return count;
   };
   const showToast = (message) => {
@@ -904,12 +965,15 @@ const pageShell = ({ title, description, canonical, image, schema, body, scripts
           <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
       </a>
+      <span class="seo-cart-wrap">
       <a class="seo-cart" href="/?cart=open" aria-label="Xem giỏ hàng">
         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path>
         </svg>
         <span class="seo-cart-count" data-static-cart-count hidden>0</span>
       </a>
+      <div class="seo-minicart"><div class="seo-minicart-panel" data-static-minicart></div></div>
+      </span>
       <label class="seo-menu-btn" for="seo-menu-toggle" aria-label="Mở menu"><span class="seo-menu-icon"></span></label>
     </div>
     </div>

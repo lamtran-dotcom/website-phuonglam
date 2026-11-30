@@ -61,6 +61,9 @@ test('policy and contact pages carry only confirmed facts and are listed for the
   assert.match(html['chinh-sach-doi-tra'], /còn nguyên bao bì/);
   assert.match(html['chinh-sach-van-chuyen'], /hỏa tốc trong 1 giờ/);
   assert.match(html['chinh-sach-van-chuyen'], /1–3 ngày/);
+  // Header cart icon carries the hover mini-cart and the script that fills it.
+  assert.match(html['lien-he'], /data-static-minicart/);
+  assert.match(html['lien-he'], /renderMiniCart\(cart\)/);
   assert.match(html['lien-he'], /https:\/\/zalo\.me\/0773829593/);
   // Meta requires a public privacy policy and a data-deletion instruction for the Facebook app.
   assert.match(html['chinh-sach-bao-mat'], /<section id="xoa-du-lieu">/);

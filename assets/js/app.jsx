@@ -180,8 +180,9 @@ const shippingPromoStyles = {
   close: { position: 'absolute', zIndex: 2, top: 12, right: 12, width: 34, height: 34, border: '1px solid rgba(25, 71, 19, .12)', borderRadius: '50%', background: 'rgba(255,255,255,.85)', color: '#285d20', fontSize: 26, lineHeight: 1, cursor: 'pointer' },
 };
 
-const Header = ({ page, setPage, cartCount, setCartCount }) => {
+const Header = ({ page, setPage, cartCount, cart = [] }) => {
   const [menuOpen, setMenuOpen] = React.useState(false);
+  const [cartPreviewOpen, setCartPreviewOpen] = React.useState(false);
   const [hoveredNavLabel, setHoveredNavLabel] = React.useState(null);
   const isMobile = useIsMobile();
 
@@ -233,12 +234,21 @@ const Header = ({ page, setPage, cartCount, setCartCount }) => {
 
         {/* Actions */}
         <div style={headerStyles.actions}>
-          <button id="site-cart-button" style={headerStyles.cartBtn} onClick={() => setPage({ name: 'cart' })}>
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
-            </svg>
-            {cartCount > 0 && <span style={headerStyles.badge}>{cartCount}</span>}
-          </button>
+          <div style={headerStyles.cartWrap}
+            onMouseEnter={() => !isMobile && setCartPreviewOpen(true)}
+            onMouseLeave={() => setCartPreviewOpen(false)}>
+            <button id="site-cart-button" style={headerStyles.cartBtn} aria-label="Xem giỏ hàng"
+              onFocus={() => !isMobile && setCartPreviewOpen(true)}
+              onClick={() => { setCartPreviewOpen(false); setPage({ name: 'cart' }); }}>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+              </svg>
+              {cartCount > 0 && <span style={headerStyles.badge}>{cartCount}</span>}
+            </button>
+            {cartPreviewOpen && (
+              <CartPreview cart={cart} onOpenCart={() => { setCartPreviewOpen(false); setPage({ name: 'cart' }); }} />
+            )}
+          </div>
           {isMobile && (
             <button style={{ ...headerStyles.menuBtn, display: 'flex' }} onClick={() => setMenuOpen(!menuOpen)}>
               <span style={headerStyles.hamburger}></span>
@@ -267,7 +277,61 @@ const Header = ({ page, setPage, cartCount, setCartCount }) => {
   );
 };
 
+// Hover preview of the cart under the header cart button (desktop only).
+const CartPreview = ({ cart, onOpenCart }) => {
+  const count = cart.reduce((sum, item) => sum + item.qty, 0);
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  return (
+    <div style={cartPreviewStyles.outer}>
+      <div style={cartPreviewStyles.panel} role="dialog" aria-label="Sản phẩm trong giỏ hàng">
+        <div style={cartPreviewStyles.title}>Giỏ hàng ({count})</div>
+        {cart.length === 0 ? (
+          <p style={cartPreviewStyles.empty}>Chưa có sản phẩm nào trong giỏ.</p>
+        ) : (
+          <>
+            <div style={cartPreviewStyles.list}>
+              {cart.map(item => (
+                <a key={getCartItemKey(item)} href={productUrl(item)} style={cartPreviewStyles.row}>
+                  <ImgPlaceholder label={item.name} w={52} h={52} bg="#f0f5ef" style={{ borderRadius: 8, flexShrink: 0 }}
+                    src={item.selectedVariant?.image || getProductDisplayImage(item)} responsiveSizes="52px" />
+                  <span style={cartPreviewStyles.info}>
+                    <span style={cartPreviewStyles.name}>{item.name}</span>
+                    {item.selectedVariant?.name && <span style={cartPreviewStyles.variant}>{item.selectedVariant.name}</span>}
+                    <span style={cartPreviewStyles.price}>{item.qty} × {item.price.toLocaleString('vi-VN')}đ</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+            <div style={cartPreviewStyles.total}>
+              <span>Tạm tính</span>
+              <strong style={{ color: '#318223' }}>{subtotal.toLocaleString('vi-VN')}đ</strong>
+            </div>
+          </>
+        )}
+        <button type="button" style={cartPreviewStyles.button} onClick={onOpenCart}>Xem giỏ hàng</button>
+      </div>
+    </div>
+  );
+};
+
+const cartPreviewStyles = {
+  // Top padding bridges the gap under the button so the mouse can move into the panel.
+  outer: { position: 'absolute', top: '100%', right: 0, paddingTop: 8, zIndex: 120 },
+  panel: { width: 340, background: '#fff', borderRadius: 12, boxShadow: '0 12px 32px rgba(0,0,0,.16)', border: '1px solid #eef0ee', padding: 14, textAlign: 'left' },
+  title: { fontSize: 15, fontWeight: 800, color: '#1a1a1a', marginBottom: 10 },
+  empty: { fontSize: 14, color: '#666', margin: '6px 0 12px' },
+  list: { maxHeight: 300, overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 10 },
+  row: { display: 'flex', gap: 10, alignItems: 'center', textDecoration: 'none', color: '#2d2d2d' },
+  info: { display: 'flex', flexDirection: 'column', gap: 2, minWidth: 0 },
+  name: { fontSize: 13.5, fontWeight: 700, lineHeight: 1.3, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' },
+  variant: { fontSize: 12, color: '#777' },
+  price: { fontSize: 13, fontWeight: 700, color: '#318223' },
+  total: { display: 'flex', justifyContent: 'space-between', borderTop: '1px solid #f0f0f0', marginTop: 12, paddingTop: 10, fontSize: 14 },
+  button: { width: '100%', marginTop: 12, padding: '11px 0', border: 'none', borderRadius: 10, background: '#318223', color: '#fff', fontSize: 14, fontWeight: 800, cursor: 'pointer' },
+};
+
 const headerStyles = {
+  cartWrap: { position: 'relative' },
   wrap: { background: '#fff', borderBottom: '1px solid #f0f0f0', position: 'sticky', top: 0, zIndex: 100 },
   inner: { maxWidth: 1320, margin: '0 auto', padding: '0 28px', height: 128, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 24 },
   logo: { display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer', flexShrink: 0 },
@@ -3215,7 +3279,7 @@ const App = () => {
   return (
     <div>
       {page.name !== 'checkout' && <ShippingPromotion setPage={navigateTo} />}
-      <Header page={page} setPage={navigateTo} cartCount={cartCount} />
+      <Header page={page} setPage={navigateTo} cartCount={cartCount} cart={cart} />
       <main>{renderPage()}</main>
       <Footer setPage={navigateTo} />
     </div>
