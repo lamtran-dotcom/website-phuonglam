@@ -102,7 +102,7 @@ const ShippingPromotion = ({ setPage }) => {
   return (
     <>
       <div style={shippingPromoStyles.bar} role="status">
-        <span aria-hidden="true" style={shippingPromoStyles.barIcon}>🚚</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={shippingPromoStyles.barIcon}><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
         <span><strong>Ưu đãi phí giao toàn quốc</strong> <span style={shippingPromoStyles.barDivider}>·</span> Giá website tốt hơn giá sàn</span>
       </div>
       {isOpen && (
@@ -165,7 +165,7 @@ const ShippingPromotion = ({ setPage }) => {
 
 const shippingPromoStyles = {
   bar: { minHeight: 34, background: 'var(--color-primary-strong)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 7, padding: '6px 16px', textAlign: 'center', fontSize: 12, lineHeight: 1.4, position: 'relative', zIndex: 101 },
-  barIcon: { fontSize: 15 },
+  barIcon: { flexShrink: 0 },
   barDivider: { color: '#b9d6ae', padding: '0 5px' },
   overlay: { position: 'fixed', inset: 0, zIndex: 1000, background: 'rgba(18, 35, 15, .56)', backdropFilter: 'blur(5px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 18 },
   modal: { width: '100%', maxWidth: 700, overflow: 'hidden', position: 'relative', display: 'flex', alignItems: 'stretch', borderRadius: 24, background: '#fff9ef', boxShadow: '0 28px 80px rgba(0, 0, 0, .28)', animation: 'shippingPromoModal .34s cubic-bezier(.2,.8,.2,1) both' },
@@ -210,10 +210,10 @@ const Header = ({ page, setPage, cartCount, cart = [] }) => {
 
   return (
     <header style={headerStyles.wrap}>
-      <div style={headerStyles.inner}>
+      <div style={{ ...headerStyles.inner, height: isMobile ? 68 : 88, padding: isMobile ? '0 8px 0 12px' : '0 28px' }}>
         {/* Logo */}
         <div style={headerStyles.logo} onClick={handleLogoClick}>
-          <img src={LOGO_SRC} alt="Phương Lâm" style={headerStyles.logoImg} />
+          <img src={LOGO_SRC} alt="Phương Lâm" style={{ ...headerStyles.logoImg, height: isMobile ? 66 : 80, transform: isMobile ? 'translateY(-5px)' : 'translateY(-7px)' }} />
         </div>
 
         {/* Desktop Nav */}
@@ -261,7 +261,7 @@ const Header = ({ page, setPage, cartCount, cart = [] }) => {
             )}
           </div>
           {isMobile && (
-            <button style={{ ...headerStyles.menuBtn, display: 'flex' }} onClick={() => setMenuOpen(!menuOpen)}>
+            <button type="button" aria-label={menuOpen ? 'Đóng menu' : 'Mở menu'} aria-expanded={menuOpen} style={{ ...headerStyles.menuBtn, display: 'flex' }} onClick={() => setMenuOpen(!menuOpen)}>
               <span style={headerStyles.hamburger}></span>
               <span style={headerStyles.hamburger}></span>
               <span style={headerStyles.hamburger}></span>
@@ -354,9 +354,9 @@ const headerStyles = {
   navLinkHover: { transform: 'translateY(-1px)', background: 'var(--color-primary-tint)', boxShadow: '0 4px 10px rgba(49, 130, 35, .12)' },
   actions: { display: 'flex', alignItems: 'center', gap: 8, flexShrink: 0 },
   iconBtn: { background: 'none', border: 'none', cursor: 'pointer', padding: 8, borderRadius: 8, color: 'var(--color-text-muted)', display: 'flex', alignItems: 'center' },
-  cartBtn: { background: 'none', border: 'none', cursor: 'pointer', padding: 8, borderRadius: 8, color: 'var(--color-text-muted)', display: 'flex', alignItems: 'center', position: 'relative' },
+  cartBtn: { background: 'none', border: 'none', cursor: 'pointer', width: 44, height: 44, padding: 0, borderRadius: 10, color: 'var(--color-text)', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative' },
   badge: { position: 'absolute', top: 2, right: 2, background: 'var(--color-primary)', color: '#fff', fontSize: 10, fontWeight: 700, width: 16, height: 16, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center' },
-  menuBtn: { display: 'none', flexDirection: 'column', gap: 4, background: 'none', border: 'none', cursor: 'pointer', padding: 8 },
+  menuBtn: { display: 'none', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4, width: 44, height: 44, background: 'none', border: 'none', cursor: 'pointer', padding: 0 },
   hamburger: { display: 'block', width: 20, height: 2, background: '#333', borderRadius: 2 },
   mobileMenu: { padding: '12px 24px 16px', display: 'flex', flexDirection: 'column', gap: 4, borderTop: '1px solid var(--color-border)' },
   mobileLink: { padding: '10px 0', fontSize: 15, fontWeight: 700, cursor: 'pointer', borderBottom: '1px solid #f5f5f5', color: 'var(--color-text)', textDecoration: 'none' },
@@ -2032,7 +2032,7 @@ const cartStyles = {
   qtyNum: { width: 36, textAlign: 'center', fontSize: 14, fontWeight: 700 },
   removeBtn: { background: 'none', border: 'none', cursor: 'pointer', color: '#ccc', fontSize: 14, padding: 4, borderRadius: 6 },
   continueBtn: { display: 'inline-flex', background: 'none', border: 'none', color: 'var(--color-primary)', fontSize: 13, fontWeight: 600, cursor: 'pointer', padding: '8px 20px', textDecoration: 'none' },
-  summary: { background: '#fff', borderRadius: 14, border: '1px solid var(--color-border)', padding: '24px', position: 'sticky', top: 80 },
+  summary: { background: '#fff', borderRadius: 14, border: '1px solid var(--color-border)', padding: '24px', position: 'sticky', top: 104 },
   summaryTitle: { fontSize: 16, fontWeight: 700, color: 'var(--color-text)', marginBottom: 20 },
   summaryRow: { display: 'flex', justifyContent: 'space-between', fontSize: 14, color: 'var(--color-text-muted)', marginBottom: 12 },
   perkBanner: { display: 'flex', alignItems: 'center', gap: 10, background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)', borderRadius: 10, padding: '10px 14px', marginBottom: 16, fontSize: 14, fontWeight: 600 },
@@ -3035,7 +3035,7 @@ const coStyles = {
   confirmVal: { color: 'var(--color-text)', fontWeight: 600 },
   payMethod: { borderTop: '1px solid var(--color-border)', paddingTop: 20 },
   payOption: { display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: 'var(--color-text)', cursor: 'pointer' },
-  summary: { background: '#fff', border: '1px solid var(--color-border)', borderRadius: 14, padding: '24px', position: 'sticky', top: 80 },
+  summary: { background: '#fff', border: '1px solid var(--color-border)', borderRadius: 14, padding: '24px', position: 'sticky', top: 104 },
   candleDeliveryNote: { marginTop: 12, background: 'var(--color-primary-tint)', border: '1px solid #d8ead4', borderRadius: 12, padding: '12px 14px', color: 'var(--color-primary)', fontSize: 13, lineHeight: 1.6, fontWeight: 700 },
   summaryItem: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 },
   summaryItemLeft: {},
