@@ -983,6 +983,8 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
             </svg>
             <input
               ref={homeSearchInputRef}
+              type="search"
+              aria-label="Tìm sản phẩm"
               style={hpStyles.heroSearchInput}
               placeholder="Tìm sản phẩm... ví dụ: nến, combo, thảo mộc"
               value={homeSearch}
@@ -1020,6 +1022,17 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
                   <span style={hpStyles.heroSuggestMeta}>{CATEGORIES.find(c => c.id === product.categoryId)?.name || 'Sản phẩm'}</span>
                 </button>
               ))}
+            </div>
+          )}
+          {homeSearchOpen && normalizedHomeQuery && homeSearchSuggestions.length === 0 && (
+            <div style={{ ...hpStyles.heroSuggestBox, padding: 16 }} role="status">
+              <p style={{ margin: '0 0 10px', fontSize: 14, color: 'var(--color-text)' }}>Không tìm thấy sản phẩm cho “{homeSearch.trim()}”. Thử từ khoá khác:</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                {['nến tealight', 'thảo mộc', 'bếp xông', 'combo'].map(word => (
+                  <button key={word} type="button" className="pl-btn-secondary" style={{ ...ui.badge, ...ui.badgeBrand, minHeight: 36, padding: '0 12px', border: 'none', cursor: 'pointer', fontSize: 13 }}
+                    onMouseDown={(e) => e.preventDefault()} onClick={() => { setHomeSearch(word); homeSearchInputRef.current?.focus(); }}>{word}</button>
+                ))}
+              </div>
             </div>
           )}
         </div>

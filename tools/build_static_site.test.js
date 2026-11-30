@@ -140,3 +140,17 @@ test('settings keep a clean category list for menus and /danh-muc/ pages', () =>
   assert.equal('categories' in normalizeSettings({}), false);
   assert.deepEqual(normalizeSettings({ categories: [{ id: 'a', name: 'A' }] }).categories, [{ id: 'a', name: 'A', icon: '' }]);
 });
+
+test('category cards show the discount, old price and a sort toolbar', () => {
+  const { renderCategoryPage } = require('./build_static_site');
+  const html = renderCategoryPage({
+    categoryId: 'nen-thom', categoryName: 'Nến', categories: [{ id: 'nen-thom', name: 'Nến' }],
+    products: [product({ price: 38000, originalPrice: 60000 }), product({ id: 'p2', slug: 'b', price: 50000 })],
+  });
+  assert.match(html, /<span class="card-badge">-37%<\/span>/);
+  assert.match(html, /class="card-price-old">60\.000/);
+  assert.match(html, /data-price="38000" data-order="0"/);
+  assert.match(html, /data-category-sort/);
+  // the second card has no old price, so it gets no badge
+  assert.equal((html.match(/class="card-badge"/g) || []).length, 1);
+});

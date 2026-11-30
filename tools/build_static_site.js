@@ -710,17 +710,27 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .buy-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 16px; color: var(--color-primary-strong); background: var(--color-surface); text-decoration: none; font-weight: 700; }
 .buy-status { min-height: 22px; color: var(--color-primary-strong); font-weight: 700; font-size: 14px; }
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 24px; }
-.card { border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface); box-shadow: var(--shadow-md); text-decoration: none; display: block; }
+.card { border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface); box-shadow: var(--shadow-md); text-decoration: none; display: flex; flex-direction: column; }
 .category-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin-top: 0; }
 .category-grid .card { transition: transform .2s ease-out, box-shadow .2s ease-out; }
 .category-grid .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
 .category-grid .card-body { padding: 12px; }
 .category-grid .card-title { font-size: 15px; font-weight: 600; line-height: 1.35; }
 .category-grid .card-price { font-size: 18px; }
-.card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: var(--seo-bg); display: block; }
-.card-body { padding: 14px; }
-.card-title { font-weight: 600; line-height: 1.35; margin: 0 0 8px; font-size: 15px; color: var(--color-text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: var(--seo-bg); display: block; }
+.card-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card-title { font-weight: 600; line-height: 1.35; margin: 0; font-size: 15px; color: var(--color-text); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .card-price { color: var(--color-price); font-weight: 800; font-variant-numeric: tabular-nums; }
+.card-media { position: relative; }
+.card-badge { position: absolute; top: 8px; left: 8px; display: inline-flex; align-items: center; min-height: 22px; padding: 4px 8px; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 12px; font-weight: 700; line-height: 1; }
+.card-price-prefix { font-size: 13px; font-weight: 600; color: var(--color-text-muted); }
+.card-price-old { font-size: 14px; font-weight: 500; color: var(--color-price-old); text-decoration: line-through; white-space: nowrap; }
+.card-cta { margin-top: auto; display: flex; align-items: center; justify-content: center; min-height: 44px; border: 2px solid var(--color-primary); border-radius: var(--radius-md); color: var(--color-primary-strong); font-size: 14px; font-weight: 700; transition: background-color .2s ease-out; }
+.card:hover .card-cta { background: var(--color-primary-tint); }
+.category-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 16px; }
+.category-count { margin: 0; color: var(--color-text-muted); font-size: 14px; }
+.category-sort { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--color-text); }
+.category-sort select { min-height: 44px; padding: 0 12px; border: 1.5px solid var(--color-border-strong); border-radius: var(--radius-sm); background: #fff; font: inherit; font-weight: 500; color: var(--color-text); }
 .category-intro { max-width: 780px; color: var(--seo-muted); font-size: 17px; }
 .category-empty { grid-column: 1 / -1; color: var(--seo-muted); padding: 20px 0; }
 .info-page { max-width: 820px; margin: 0 auto; padding: 8px 0 20px; }
@@ -1767,11 +1777,18 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
     const imagePriority = index < 6
       ? ' loading="eager" fetchpriority="high"'
       : ' loading="lazy"';
-    return `<a class="card" href="/san-pham/${escapeHtml(product.slug)}/">
-      ${image ? `<img src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 767px) 50vw, 210px')} alt="${escapeHtml(product.name)}"${imagePriority} />` : ''}
+    const discount = priceInfo.originalPrice > priceInfo.price
+      ? Math.round((1 - priceInfo.price / priceInfo.originalPrice) * 100)
+      : 0;
+    return `<a class="card" href="/san-pham/${escapeHtml(product.slug)}/" data-price="${priceInfo.price}" data-order="${index}">
+      <div class="card-media">
+      ${image ? `<img src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 767px) 50vw, 210px')} alt="${escapeHtml(product.name)}" width="400" height="400"${imagePriority} />` : ''}
+      ${discount > 0 ? `<span class="card-badge">-${discount}%</span>` : ''}
+      </div>
       <div class="card-body">
         <p class="card-title">${escapeHtml(product.name)}</p>
-        <div class="card-price">${priceInfo.hasVariants ? 'Từ ' : ''}${formatVnd(priceInfo.price)}</div>
+        <div class="card-price">${priceInfo.hasVariants ? '<span class="card-price-prefix">Từ</span> ' : ''}${formatVnd(priceInfo.price)}${priceInfo.originalPrice > priceInfo.price ? ` <span class="card-price-old">${formatVnd(priceInfo.originalPrice)}</span>` : ''}</div>
+        <span class="card-cta">${priceInfo.hasVariants ? 'Chọn phân loại' : 'Xem và mua'}</span>
       </div>
     </a>`;
   }).join('\n');
@@ -1786,7 +1803,17 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
         ${categoryLinks}
       </aside>
       <section class="category-content">
-        <div class="grid category-grid" aria-label="Danh sách sản phẩm">${cards || '<p class="category-empty">Sản phẩm trong danh mục này đang được cập nhật.</p>'}</div>
+        ${products.length > 1 ? `<div class="category-toolbar">
+          <p class="category-count">${products.length} sản phẩm</p>
+          <label class="category-sort">Sắp xếp
+            <select data-category-sort>
+              <option value="order">Nổi bật</option>
+              <option value="price-asc">Giá thấp đến cao</option>
+              <option value="price-desc">Giá cao đến thấp</option>
+            </select>
+          </label>
+        </div>` : ''}
+        <div class="grid category-grid" aria-label="Danh sách sản phẩm" data-category-grid>${cards || '<p class="category-empty">Sản phẩm trong danh mục này đang được cập nhật.</p>'}</div>
       </section>
     </div>
 ${guide}
@@ -1800,6 +1827,24 @@ ${guide}
     image: firstImage(products[0] || {}),
     schema: categorySchema({ categoryName, categoryUrl }),
     body,
+    // Client-side sort only: every product stays in the HTML for crawlers; the URL does not change.
+    scripts: products.length > 1 ? `<script>
+(() => {
+  const select = document.querySelector('[data-category-sort]');
+  const grid = document.querySelector('[data-category-grid]');
+  if (!select || !grid) return;
+  select.addEventListener('change', () => {
+    const cards = [...grid.querySelectorAll('.card')];
+    const key = (card, name) => Number(card.dataset[name]) || 0;
+    const sorters = {
+      order: (a, b) => key(a, 'order') - key(b, 'order'),
+      'price-asc': (a, b) => key(a, 'price') - key(b, 'price') || key(a, 'order') - key(b, 'order'),
+      'price-desc': (a, b) => key(b, 'price') - key(a, 'price') || key(a, 'order') - key(b, 'order'),
+    };
+    cards.sort(sorters[select.value] || sorters.order).forEach((card) => grid.appendChild(card));
+  });
+})();
+</script>` : '',
   });
 };
 
@@ -2419,4 +2464,4 @@ if (require.main === module) {
   else main();
 }
 
-module.exports = { normalizeSettings, normalizeCategories, writeOrderPricing, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };
+module.exports = { normalizeSettings, normalizeCategories, writeOrderPricing, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };
