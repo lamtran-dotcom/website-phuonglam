@@ -2,6 +2,11 @@
 
 ## Decision Log
 
+### 2026-11-30 - UI uses design tokens from one file
+Decision: Colours, type, spacing, radius and shadows come from `assets/css/tokens.css` (source: `design-system/phuong-lam/MASTER.md`, style "Nature Distilled", logo green #318223, one font Be Vietnam Pro). React styles use `var(--color-…)`; static CSS gets the tokens inlined by the build.
+Reason: the React pages and static pages looked like two sites; several colours failed WCAG contrast.
+Impact: new UI code must use tokens, not hex values; change the palette in tokens.css only.
+
 ### 2026-11-12 - Free shipping needs an item total of 150.000đ
 Decision: Orders with an item total below `shipping.smallOrderThreshold` (150.000đ) pay `smallOrderFee` (20.000đ) on top of any weight fee; from the threshold standard shipping is free up to the weight limits. Express adds its fee in both cases.
 Reason: Seller choice (2026-11-12) to stop free shipping on very small orders.

@@ -1,6 +1,6 @@
 # Đề xuất nâng cấp giao diện — Phương Lâm
 
-**Trạng thái:** Giai đoạn 1 (phân tích & đề xuất). Chưa sửa mã nguồn của web. Chủ shop đã trả lời 4 câu hỏi (2026-11-30); còn chờ **DUYỆT**, **SỬA: …** hoặc **HUỶ**.
+**Trạng thái:** Đã DUYỆT. Giai đoạn 2 xong trên nhánh `ui-upgrade/2026-11-30`, chưa merge (xem cuối file).
 **Ngày:** 2026-11-30 · **Công cụ:** skill `ui-ux-pro-max` 2.15.0 (bản đã cài trong Claude Code).
 **File liên quan:** `design-system/phuong-lam/MASTER.md`, `design-system/phuong-lam/pages/*.md`, `design-system/phuong-lam/tokens.css`, `design-system/phuong-lam/preview.html`, `design-system/phuong-lam/skill-raw-output.md` (bản gốc skill sinh ra, giữ nguyên để đối chiếu).
 
@@ -153,7 +153,44 @@ Không đụng: trang admin (`admin-upload.html`, `workers/product-admin/`).
 
 ## Đã làm / Còn lại / Đề xuất tiếp theo
 
-- **Đã làm (Giai đoạn 1):** audit 4 trang chính ở 4 kích thước, tạo design system bằng skill, chọn lọc và ghi lại lý do, viết 5 file override, `tokens.css`, `preview.html`, file đề xuất này.
-- **Còn lại:** toàn bộ Giai đoạn 2 (7 batch). Chưa kiểm tra: trạng thái gửi đơn, tìm kiếm không có kết quả, Safari, trình đọc màn hình.
-- **Đề xuất tiếp theo:** sau khi DUYỆT, làm batch 1 + 2 trước và gửi ảnh chụp trước/sau để chủ shop xem cảm giác chung, rồi mới làm tiếp các batch sau.
+**Trạng thái (2026-11-30):** Giai đoạn 2 đã làm xong 7 batch trên nhánh `ui-upgrade/2026-11-30` (đã push, **chưa merge vào `main`, chưa lên web**).
+
+### Đã làm
+
+| Batch | Commit | Nội dung |
+|---|---|---|
+| 1. Tokens & theme | `fc2d582` | `assets/css/tokens.css`; trang tĩnh nạp Be Vietnam Pro; nền kem; 332 mã màu viết cứng chuyển sang token |
+| 2. Component nền | `4d5e8b4` | `ui.btn/primary/secondary/input/badge` (React), `.pl-btn-*` + `:focus-visible`; card giá 18px, badge 12px, nút 44–48px |
+| 3. Header/Nav | `05cfc61` | Header 88px (desktop) / 68px (mobile), icon 44px, menu có `aria-label`/`aria-expanded`, xe tải SVG |
+| 4. Card + danh mục | `b4a2f0f` | Badge −%, giá gạch, "Chọn phân loại", sắp xếp theo giá, ô tìm kiếm có nhãn + màn "Không tìm thấy" |
+| 5. Trang sản phẩm | `a666c01` | Nhãn "Quy cách", badge −% theo phân loại, hàng tin cậy (đọc từ settings), thanh mua dính đáy mobile, thumbnail có kích thước |
+| 6. Giỏ + thanh toán | `5709fce` | `aria-invalid`/`aria-describedby` cho ô lỗi, `aria-busy` nút đặt hàng, icon SVG (tích, thùng rác, túi), nút 44px |
+| 7. Trang còn lại | `1c4be57` | 26 bài blog + template admin: màu chú thích/badge/chữ 11px; chip trang blog; nút gọi ở `cam-on/` |
+| Hoàn thiện | `f1b7881` | Nâng nốt vùng chạm mobile lên 44px; link đang chọn dùng xanh đậm |
+
+### Checklist bàn giao
+
+- [x] Tương phản chữ ≥ 4.5:1 (đo tự động trên 7 trang × 4 kích thước: 0 lỗi; sao đánh giá là đồ hoạ, đạt 3:1). Giá và "Mua ngay"/"Thêm vào giỏ" nổi bật nhất trong khung mua.
+- [x] Focus hiện rõ (viền 2px `#225A1A`), bấm Tab đi qua được header, phân loại, nút mua, form thanh toán; `prefers-reduced-motion` tắt chuyển động (token + CSS sẵn có).
+- [x] Vùng chạm ≥ 44×44px ở 375px, trừ: breadcrumb 43px, mũi tên ảnh 32×44px (ảnh vẫn vuốt được), checkbox/radio trong form (bấm được cả nhãn), link chữ nằm trong đoạn văn. Không cuộn ngang ở 375/768/1024/1440px.
+- [~] Trạng thái: có giỏ trống, tìm kiếm không có kết quả, lỗi form, "Đang gửi…". **Không làm** trạng thái hết hàng (chủ shop chọn bỏ). Không thêm skeleton vì tìm kiếm chạy trên dữ liệu có sẵn, không phải chờ tải.
+- [x] Ảnh sản phẩm có tỉ lệ cố định và alt (card 1:1 + width/height, thumbnail 88×88).
+- [x] Form thanh toán: nhãn hiển thị, lỗi ngay dưới ô và được gắn bằng `aria-describedby`, tự chuyển tới ô lỗi đầu tiên, bàn phím `tel` cho số điện thoại.
+- [x] Build + 98 test qua (repo không có lint); không có lỗi console trên các trang đã thử.
+
+### Còn lại / rủi ro
+
+- **Chưa lên web.** Cần merge nhánh vào `main` (GitHub Actions sẽ tự build và deploy).
+- Chưa thử trên Safari/iPhone thật và trình đọc màn hình (VoiceOver).
+- Chưa gửi một đơn thật từ đầu đến cuối (để tránh tạo đơn giả); logic gửi đơn không bị đổi.
+- Logo trên mobile nhỏ vì file ảnh logo có nhiều khoảng trắng; nên cắt bớt khoảng trắng của file ảnh.
+- Biểu tượng emoji của danh mục (🕯️ 🎁 🌿…) lấy từ dữ liệu danh mục trong admin nên chưa đổi.
+- 26 bài blog có sửa màu trong phần style. Nếu trên máy còn bản sửa SEO chưa commit của các bài này, khi gộp có thể phải xử lý xung đột nhỏ.
+
+### Đề xuất tiếp theo
+
+1. Xem nhánh trên preview hoặc ảnh trước/sau, rồi merge vào `main`.
+2. Cắt khoảng trắng file logo để logo mobile to và rõ hơn.
+3. Thay emoji danh mục bằng icon SVG (cần thêm trường icon trong admin).
+
 - **Lưu ý:** skill bản 2.15.0 đã cài **không có** cờ `--tokens` và `--preview` như trong yêu cầu. Vì vậy `tokens.css` và `preview.html` được viết tay từ MASTER.md.
