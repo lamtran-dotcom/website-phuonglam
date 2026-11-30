@@ -37,7 +37,7 @@
     "otherFreeWeight": 3000,
     "firstKgFee": 16000,
     "extraKgFee": 4000,
-    "expressFee": 15000,
+    "expressFee": 25000,
     "defaultItemWeight": 500,
     "smallOrderThreshold": 150000,
     "smallOrderFee": 20000

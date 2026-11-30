@@ -129,7 +129,7 @@ Impact: Generated files are still committed (the build reads some of them as inp
 Status: Active
 
 ### 2026-10-13 - Shipping fees are settings, not code
-Decision: Weight-based shipping (free up to 5 kg TP.HCM / 3 kg elsewhere, then first started kg 16.000đ + 4.000đ per further started kg, express +15.000đ) is stored in `data/settings.json` and edited in the admin. Customers see only the final amount. Checkout keeps the pre-2025 63-province list by seller choice.
+Decision: Weight-based shipping (free up to 5 kg TP.HCM / 3 kg elsewhere, then first started kg 16.000đ + 4.000đ per further started kg, express +15.000đ, raised to +25.000đ on 2026-11-30) is stored in `data/settings.json` and edited in the admin. Customers see only the final amount. Checkout keeps the pre-2025 63-province list by seller choice.
 Reason: Seller wants to adjust rates without code changes and keep the fee display simple.
 Impact: The order Worker should eventually recompute fees from the same settings.
 Status: Active
