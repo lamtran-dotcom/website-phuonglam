@@ -653,8 +653,8 @@ a { color: inherit; }
 h1 { font-size: clamp(28px, 5vw, 52px); line-height: 1.08; margin: 0 0 16px; letter-spacing: 0; overflow-wrap: anywhere; }
 .product-layout h1 { font-size: clamp(16px, 1.8vw, 20px); line-height: 1.35; font-weight: 800; }
 h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; }
-.price { color: var(--color-price); font-size: 30px; font-weight: 800; margin: 18px 0; font-variant-numeric: tabular-nums; }
-.original-price { color: var(--color-price-old); text-decoration: line-through; font-size: 18px; margin-left: 10px; }
+.price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--color-price); font-size: 30px; font-weight: 800; margin: 18px 0; font-variant-numeric: tabular-nums; }
+.original-price { color: var(--color-price-old); text-decoration: line-through; font-size: 18px; }
 .summary, .content { color: var(--color-text); font-size: 17px; overflow-wrap: anywhere; }
 .summary-box { line-height: 1.6; }
 .content p { margin: 0 0 14px; }
@@ -696,13 +696,15 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .buy-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: stretch; }
 .buy-btn { border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 18px; min-height: 52px; background: var(--color-surface); color: var(--color-primary-strong); font: inherit; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
 .buy-icon { width: 24px; height: 24px; flex: 0 0 auto; stroke: currentColor; }
-.price-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 8px; margin-left: 10px; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; vertical-align: middle; }
+.price-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 8px; align-self: center; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; vertical-align: middle; }
 .trust-row { list-style: none; margin: 4px 0 0; padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; background: var(--color-background); border-radius: var(--radius-md); }
 .trust-row a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--color-text); font-size: 14px; text-decoration: none; }
 .trust-row a:hover { color: var(--color-primary-strong); text-decoration: underline; }
 .trust-row svg { width: 20px; height: 20px; flex-shrink: 0; color: var(--color-primary); }
 .sticky-buy { display: none; }
 @media (max-width: 767px) {
+  .price { font-size: 26px; gap: 4px 8px; }
+  .original-price { font-size: 16px; }
   .trust-row { grid-template-columns: 1fr; }
   .sticky-buy:not([hidden]) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; display: grid; grid-template-columns: auto 1fr 1fr; gap: 8px; align-items: center; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--color-surface); border-top: 1px solid var(--color-border); box-shadow: 0 -8px 24px rgba(31, 42, 31, .08); }
   .sticky-buy .buy-btn, .sticky-buy .buy-now-btn { min-height: 48px; padding: 0 10px; font-size: 14px; }
