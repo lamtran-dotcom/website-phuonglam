@@ -3204,7 +3204,9 @@ const App = () => {
       if (queryFlag('cart')) return { name: 'cart' };
       if (queryFlag('search')) return { name: 'home' };
       if (window.history.state?.page) return window.history.state.page;
-      return JSON.parse(localStorage.getItem('phuonglam-page')) || { name: 'home' };
+      // A new visit never reopens the cart/checkout left last time; that needs ?cart=open or ?checkout=open.
+      const saved = JSON.parse(localStorage.getItem('phuonglam-page'));
+      return saved && !['cart', 'checkout'].includes(saved.name) ? saved : { name: 'home' };
     } catch {
       return { name: 'home' };
     }
@@ -3308,7 +3310,7 @@ const App = () => {
 
   return (
     <div>
-      {page.name !== 'checkout' && <ShippingPromotion setPage={navigateTo} />}
+      {page.name !== 'checkout' && page.name !== 'cart' && <ShippingPromotion setPage={navigateTo} />}
       <Header page={page} setPage={navigateTo} cartCount={cartCount} cart={cart} />
       <main>{renderPage()}</main>
       <Footer setPage={navigateTo} />
