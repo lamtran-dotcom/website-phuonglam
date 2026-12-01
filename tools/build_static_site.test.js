@@ -140,3 +140,35 @@ test('settings keep a clean category list for menus and /danh-muc/ pages', () =>
   assert.equal('categories' in normalizeSettings({}), false);
   assert.deepEqual(normalizeSettings({ categories: [{ id: 'a', name: 'A' }] }).categories, [{ id: 'a', name: 'A', icon: '' }]);
 });
+
+test('category cards show the discount, old price and a sort toolbar', () => {
+  const { renderCategoryPage } = require('./build_static_site');
+  const html = renderCategoryPage({
+    categoryId: 'nen-thom', categoryName: 'Nến', categories: [{ id: 'nen-thom', name: 'Nến' }],
+    products: [product({ price: 38000, originalPrice: 60000 }), product({ id: 'p2', slug: 'b', price: 50000 })],
+  });
+  assert.match(html, /<span class="card-badge">-37%<\/span>/);
+  assert.match(html, /class="card-price-old">60\.000/);
+  assert.match(html, /data-price="38000" data-order="0"/);
+  assert.match(html, /data-category-sort/);
+  // the second card has no old price, so it gets no badge
+  assert.equal((html.match(/class="card-badge"/g) || []).length, 1);
+});
+
+test('product page has the trust row, sticky buy bar and a "Quy cách" label for pack-size options', () => {
+  const html = renderProductPage({
+    product: product({
+      optionGroups: [{ name: 'Số lượng', values: ['20 viên', '50 viên'] }],
+      variants: [
+        { id: 'v1', name: '20 viên', price: 38000, originalPrice: 60000, options: { 'Số lượng': '20 viên' } },
+        { id: 'v2', name: '50 viên', price: 80000, options: { 'Số lượng': '50 viên' } },
+      ],
+    }),
+    categoryName: 'Nến',
+  });
+  assert.match(html, /class="trust-row"/);
+  assert.match(html, /Đổi trả trong 7 ngày/);
+  assert.match(html, /data-sticky-buy hidden/);
+  assert.match(html, /<div class="variant-label">Quy cách<\/div>/);
+  assert.doesNotMatch(html, /<div class="variant-label">Số lượng<\/div>/);
+});

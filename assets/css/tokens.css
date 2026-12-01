@@ -1,0 +1,63 @@
+/* Phương Lâm design tokens (design-system/phuong-lam/MASTER.md).
+   Loaded by index.html (React pages) and inlined at the top of static-seo.css by tools/build_static_site.js. */
+:root {
+  /* Colour */
+  --color-primary: #318223;
+  --color-primary-strong: #225A1A;
+  --color-primary-tint: #EAF4E7;
+  --color-on-primary: #FFFFFF;
+  --color-price: #225A1A;
+  --color-price-old: #6B7468;
+  --color-sale: #A8482A;
+  --color-background: #FAF7F0;
+  --color-surface: #FFFFFF;
+  --color-text: #1F2A1F;
+  --color-text-muted: #5B6657;
+  --color-border: #E4DFD3;
+  --color-border-strong: #8A8F86;
+  --color-star: #B7791F;
+  --color-danger: #B42318;
+  --color-ring: #225A1A;
+  --color-footer: #1A2E19;
+  --color-on-footer-muted: #C9D6C6;
+
+  /* Type */
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-body); /* owner chose Be Vietnam Pro only */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+
+  /* Space */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(31, 42, 31, .06);
+  --shadow-md: 0 4px 12px rgba(31, 42, 31, .08);
+  --shadow-lg: 0 12px 32px rgba(31, 42, 31, .12);
+  --shadow-xl: 0 24px 48px rgba(31, 42, 31, .16);
+
+  /* Motion */
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --touch-min: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; }
+}

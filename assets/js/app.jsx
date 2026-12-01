@@ -43,6 +43,17 @@ const categoryUrl = (categoryId) => `/danh-muc/${categoryId}/`;
 const productUrl = (product) => product?.slug ? `/san-pham/${product.slug}/` : '#';
 const queryFlag = (key) => new URLSearchParams(window.location.search).get(key) === 'open';
 
+// Base component styles (design-system/phuong-lam/MASTER.md). Hover and focus live in site.css (.pl-btn-*, :focus-visible).
+const ui = {
+  btn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 48, borderRadius: 'var(--radius-md)', fontSize: 16, fontWeight: 700, fontFamily: 'inherit', cursor: 'pointer', textDecoration: 'none', boxSizing: 'border-box', transition: 'background-color .2s ease-out, box-shadow .2s ease-out, transform .15s ease-out' },
+  primary: { background: 'var(--color-primary)', color: 'var(--color-on-primary)', border: '2px solid var(--color-primary)' },
+  secondary: { background: 'var(--color-surface)', color: 'var(--color-primary-strong)', border: '2px solid var(--color-primary)' },
+  input: { width: '100%', minHeight: 48, padding: '12px 14px', border: '1.5px solid var(--color-border-strong)', borderRadius: 'var(--radius-sm)', fontSize: 16, fontFamily: 'inherit', color: 'var(--color-text)', background: '#fff', boxSizing: 'border-box' },
+  badge: { display: 'inline-flex', alignItems: 'center', minHeight: 22, padding: '4px 8px', borderRadius: 'var(--radius-pill)', fontSize: 12, fontWeight: 700, lineHeight: 1 },
+  badgeBrand: { background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)' },
+  badgeSale: { background: 'var(--color-sale)', color: '#fff' },
+};
+
 const SHIPPING_PROMO_DISMISS_KEY = 'phuonglam-shipping-promo-dismissed-at';
 const SHIPPING_PROMO_COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
 const SHIPPING_PROMO_IMAGE = '/assets/media/generated/shipping-promo-popup-v1.webp';
@@ -91,7 +102,7 @@ const ShippingPromotion = ({ setPage }) => {
   return (
     <>
       <div style={shippingPromoStyles.bar} role="status">
-        <span aria-hidden="true" style={shippingPromoStyles.barIcon}>🚚</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={shippingPromoStyles.barIcon}><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
         <span><strong>Ưu đãi phí giao toàn quốc</strong> <span style={shippingPromoStyles.barDivider}>·</span> Giá website tốt hơn giá sàn</span>
       </div>
       {isOpen && (
@@ -153,8 +164,8 @@ const ShippingPromotion = ({ setPage }) => {
 };
 
 const shippingPromoStyles = {
-  bar: { minHeight: 34, background: '#285d20', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 7, padding: '6px 16px', textAlign: 'center', fontSize: 12, lineHeight: 1.4, position: 'relative', zIndex: 101 },
-  barIcon: { fontSize: 15 },
+  bar: { minHeight: 34, background: 'var(--color-primary-strong)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 7, padding: '6px 16px', textAlign: 'center', fontSize: 12, lineHeight: 1.4, position: 'relative', zIndex: 101 },
+  barIcon: { flexShrink: 0 },
   barDivider: { color: '#b9d6ae', padding: '0 5px' },
   overlay: { position: 'fixed', inset: 0, zIndex: 1000, background: 'rgba(18, 35, 15, .56)', backdropFilter: 'blur(5px)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 18 },
   modal: { width: '100%', maxWidth: 700, overflow: 'hidden', position: 'relative', display: 'flex', alignItems: 'stretch', borderRadius: 24, background: '#fff9ef', boxShadow: '0 28px 80px rgba(0, 0, 0, .28)', animation: 'shippingPromoModal .34s cubic-bezier(.2,.8,.2,1) both' },
@@ -162,22 +173,22 @@ const shippingPromoStyles = {
   imageMobile: { objectPosition: 'right bottom', opacity: .19 },
   content: { position: 'relative', zIndex: 1, padding: '42px 34px 30px', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', background: 'linear-gradient(90deg, #fff9ef 0%, #fff9ef 64%, rgba(255,249,239,.78) 78%, rgba(255,249,239,0) 100%)' },
   contentMobile: { padding: '28px 22px 20px', background: 'rgba(255,249,239,.91)' },
-  eyebrow: { display: 'inline-block', background: '#e8f2e2', color: '#285d20', borderRadius: 999, padding: '6px 11px', fontSize: 11, lineHeight: 1, fontWeight: 900, letterSpacing: '.08em' },
+  eyebrow: { display: 'inline-block', background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)', borderRadius: 999, padding: '6px 11px', fontSize: 12, lineHeight: 1, fontWeight: 900, letterSpacing: '.08em' },
   title: { margin: '13px 0 14px', color: '#194713', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-.045em' },
-  highlight: { display: 'flex', flexDirection: 'column', gap: 3, padding: '10px 13px', borderRadius: 12, background: '#285d20', color: '#fff', boxShadow: '0 10px 22px rgba(40, 93, 32, .18)' },
+  highlight: { display: 'flex', flexDirection: 'column', gap: 3, padding: '10px 13px', borderRadius: 12, background: 'var(--color-primary-strong)', color: '#fff', boxShadow: '0 10px 22px rgba(40, 93, 32, .18)' },
   highlightLabel: { fontSize: 10, fontWeight: 900, letterSpacing: '.06em', color: '#d7f0cb' },
   priceCompare: { width: '100%', maxWidth: 330, margin: '13px 0 17px', padding: '10px 13px', borderRadius: 12, background: 'rgba(255,255,255,.72)', border: '1px solid #e7d9c2', boxSizing: 'border-box' },
   priceCompareMobile: { margin: '12px 0 15px', padding: '9px 11px' },
   priceRow: { display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, color: '#5a564e', fontSize: 13, lineHeight: 1.55 },
   marketPrice: { color: '#77736b', textDecoration: 'line-through', fontWeight: 700, whiteSpace: 'nowrap' },
-  websitePrice: { color: '#285d20', fontSize: 18, fontWeight: 900, whiteSpace: 'nowrap' },
-  saving: { marginTop: 6, color: '#d9682c', fontSize: 14, fontWeight: 900 },
-  cta: { border: 'none', borderRadius: 11, padding: '13px 17px', background: '#d9682c', color: '#fff', fontSize: 14, fontWeight: 900, cursor: 'pointer', boxShadow: '0 5px 0 #a9441d, 0 12px 22px rgba(217, 104, 44, .22)', textTransform: 'uppercase', transition: 'transform .18s ease, background .18s ease, box-shadow .18s ease' },
+  websitePrice: { color: 'var(--color-primary-strong)', fontSize: 18, fontWeight: 900, whiteSpace: 'nowrap' },
+  saving: { marginTop: 6, color: 'var(--color-sale)', fontSize: 14, fontWeight: 900 },
+  cta: { border: 'none', borderRadius: 11, padding: '13px 17px', background: 'var(--color-sale)', color: '#fff', fontSize: 14, fontWeight: 900, cursor: 'pointer', boxShadow: '0 5px 0 #a9441d, 0 12px 22px rgba(217, 104, 44, .22)', textTransform: 'uppercase', transition: 'transform .18s ease, background .18s ease, box-shadow .18s ease' },
   ctaMobile: { width: '100%', padding: '13px 12px', fontSize: 14, textAlign: 'center' },
-  ctaHover: { transform: 'translateY(-3px)', background: '#e97838', boxShadow: '0 8px 0 #a9441d, 0 17px 26px rgba(217, 104, 44, .34)' },
+  ctaHover: { transform: 'translateY(-3px)', background: 'var(--color-sale)', boxShadow: '0 8px 0 #a9441d, 0 17px 26px rgba(217, 104, 44, .34)' },
   note: { margin: '12px 0 0', color: '#77736b', fontSize: 10.5, lineHeight: 1.4 },
   noteMobile: { marginTop: 11, fontSize: 10 },
-  close: { position: 'absolute', zIndex: 2, top: 12, right: 12, width: 34, height: 34, border: '1px solid rgba(25, 71, 19, .12)', borderRadius: '50%', background: 'rgba(255,255,255,.85)', color: '#285d20', fontSize: 26, lineHeight: 1, cursor: 'pointer' },
+  close: { position: 'absolute', zIndex: 2, top: 12, right: 12, width: 34, height: 34, border: '1px solid rgba(25, 71, 19, .12)', borderRadius: '50%', background: 'rgba(255,255,255,.85)', color: 'var(--color-primary-strong)', fontSize: 26, lineHeight: 1, cursor: 'pointer' },
 };
 
 const Header = ({ page, setPage, cartCount, cart = [] }) => {
@@ -199,10 +210,10 @@ const Header = ({ page, setPage, cartCount, cart = [] }) => {
 
   return (
     <header style={headerStyles.wrap}>
-      <div style={headerStyles.inner}>
+      <div style={{ ...headerStyles.inner, height: isMobile ? 68 : 88, padding: isMobile ? '0 8px 0 12px' : '0 28px' }}>
         {/* Logo */}
         <div style={headerStyles.logo} onClick={handleLogoClick}>
-          <img src={LOGO_SRC} alt="Phương Lâm" style={headerStyles.logoImg} />
+          <img src={LOGO_SRC} alt="Phương Lâm" style={{ ...headerStyles.logoImg, height: isMobile ? 66 : 80, transform: isMobile ? 'translateY(-5px)' : 'translateY(-7px)' }} />
         </div>
 
         {/* Desktop Nav */}
@@ -213,7 +224,7 @@ const Header = ({ page, setPage, cartCount, cart = [] }) => {
               const isHovered = hoveredNavLabel === l.label;
               const style = {
                 ...headerStyles.navLink,
-                color: active || isHovered ? '#318223' : '#2d2d2d',
+                color: active || isHovered ? 'var(--color-primary)' : 'var(--color-text)',
                 fontWeight: active || isHovered ? '800' : '700',
                 ...(isHovered ? headerStyles.navLinkHover : {}),
               };
@@ -250,7 +261,7 @@ const Header = ({ page, setPage, cartCount, cart = [] }) => {
             )}
           </div>
           {isMobile && (
-            <button style={{ ...headerStyles.menuBtn, display: 'flex' }} onClick={() => setMenuOpen(!menuOpen)}>
+            <button type="button" aria-label={menuOpen ? 'Đóng menu' : 'Mở menu'} aria-expanded={menuOpen} style={{ ...headerStyles.menuBtn, display: 'flex' }} onClick={() => setMenuOpen(!menuOpen)}>
               <span style={headerStyles.hamburger}></span>
               <span style={headerStyles.hamburger}></span>
               <span style={headerStyles.hamburger}></span>
@@ -304,7 +315,7 @@ const CartPreview = ({ cart, onOpenCart }) => {
             </div>
             <div style={cartPreviewStyles.total}>
               <span>Tạm tính</span>
-              <strong style={{ color: '#318223' }}>{subtotal.toLocaleString('vi-VN')}đ</strong>
+              <strong style={{ color: 'var(--color-primary)' }}>{subtotal.toLocaleString('vi-VN')}đ</strong>
             </div>
           </>
         )}
@@ -317,38 +328,38 @@ const CartPreview = ({ cart, onOpenCart }) => {
 const cartPreviewStyles = {
   // Top padding bridges the gap under the button so the mouse can move into the panel.
   outer: { position: 'absolute', top: '100%', right: 0, paddingTop: 8, zIndex: 120 },
-  panel: { width: 340, background: '#fff', borderRadius: 12, boxShadow: '0 12px 32px rgba(0,0,0,.16)', border: '1px solid #eef0ee', padding: 14, textAlign: 'left' },
-  title: { fontSize: 15, fontWeight: 800, color: '#1a1a1a', marginBottom: 10 },
-  empty: { fontSize: 14, color: '#666', margin: '6px 0 12px' },
+  panel: { width: 340, background: '#fff', borderRadius: 12, boxShadow: '0 12px 32px rgba(0,0,0,.16)', border: '1px solid var(--color-border)', padding: 14, textAlign: 'left' },
+  title: { fontSize: 15, fontWeight: 800, color: 'var(--color-text)', marginBottom: 10 },
+  empty: { fontSize: 14, color: 'var(--color-text-muted)', margin: '6px 0 12px' },
   list: { maxHeight: 300, overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 10 },
-  row: { display: 'flex', gap: 10, alignItems: 'center', textDecoration: 'none', color: '#2d2d2d' },
+  row: { display: 'flex', gap: 10, alignItems: 'center', textDecoration: 'none', color: 'var(--color-text)' },
   info: { display: 'flex', flexDirection: 'column', gap: 2, minWidth: 0 },
   name: { fontSize: 13.5, fontWeight: 700, lineHeight: 1.3, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' },
-  variant: { fontSize: 12, color: '#777' },
-  price: { fontSize: 13, fontWeight: 700, color: '#318223' },
-  total: { display: 'flex', justifyContent: 'space-between', borderTop: '1px solid #f0f0f0', marginTop: 12, paddingTop: 10, fontSize: 14 },
-  button: { width: '100%', marginTop: 12, padding: '11px 0', border: 'none', borderRadius: 10, background: '#318223', color: '#fff', fontSize: 14, fontWeight: 800, cursor: 'pointer' },
+  variant: { fontSize: 12, color: 'var(--color-text-muted)' },
+  price: { fontSize: 13, fontWeight: 700, color: 'var(--color-primary)' },
+  total: { display: 'flex', justifyContent: 'space-between', borderTop: '1px solid var(--color-border)', marginTop: 12, paddingTop: 10, fontSize: 14 },
+  button: { width: '100%', marginTop: 12, padding: '11px 0', border: 'none', borderRadius: 10, background: 'var(--color-primary)', color: '#fff', fontSize: 14, fontWeight: 800, cursor: 'pointer' },
 };
 
 const headerStyles = {
   cartWrap: { position: 'relative' },
-  wrap: { background: '#fff', borderBottom: '1px solid #f0f0f0', position: 'sticky', top: 0, zIndex: 100 },
+  wrap: { background: '#fff', borderBottom: '1px solid var(--color-border)', position: 'sticky', top: 0, zIndex: 100 },
   inner: { maxWidth: 1320, margin: '0 auto', padding: '0 28px', height: 128, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 24 },
   logo: { display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer', flexShrink: 0 },
   logoImg: { height: 120, width: 'auto', display: 'block', transform: 'translateY(-10px)' },
-  logoMark: { color: '#318223', fontSize: 20 },
-  logoText: { fontSize: 22, fontWeight: 700, letterSpacing: '0.5px', color: '#318223', textTransform: 'uppercase' },
+  logoMark: { color: 'var(--color-primary)', fontSize: 20 },
+  logoText: { fontSize: 22, fontWeight: 700, letterSpacing: '0.5px', color: 'var(--color-primary)', textTransform: 'uppercase' },
   nav: { display: 'flex', gap: 16, flex: 1, justifyContent: 'center', flexWrap: 'nowrap' },
   navLink: { fontSize: 14.5, cursor: 'pointer', transition: 'transform .18s ease, color .18s ease, background .18s ease, box-shadow .18s ease', letterSpacing: '0em', whiteSpace: 'nowrap', textDecoration: 'none', padding: '7px 8px', borderRadius: 9, display: 'inline-block' },
-  navLinkHover: { transform: 'translateY(-1px)', background: '#eef7ea', boxShadow: '0 4px 10px rgba(49, 130, 35, .12)' },
+  navLinkHover: { transform: 'translateY(-1px)', background: 'var(--color-primary-tint)', boxShadow: '0 4px 10px rgba(49, 130, 35, .12)' },
   actions: { display: 'flex', alignItems: 'center', gap: 8, flexShrink: 0 },
-  iconBtn: { background: 'none', border: 'none', cursor: 'pointer', padding: 8, borderRadius: 8, color: '#444', display: 'flex', alignItems: 'center' },
-  cartBtn: { background: 'none', border: 'none', cursor: 'pointer', padding: 8, borderRadius: 8, color: '#444', display: 'flex', alignItems: 'center', position: 'relative' },
-  badge: { position: 'absolute', top: 2, right: 2, background: '#318223', color: '#fff', fontSize: 10, fontWeight: 700, width: 16, height: 16, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center' },
-  menuBtn: { display: 'none', flexDirection: 'column', gap: 4, background: 'none', border: 'none', cursor: 'pointer', padding: 8 },
+  iconBtn: { background: 'none', border: 'none', cursor: 'pointer', padding: 8, borderRadius: 8, color: 'var(--color-text-muted)', display: 'flex', alignItems: 'center' },
+  cartBtn: { background: 'none', border: 'none', cursor: 'pointer', width: 44, height: 44, padding: 0, borderRadius: 10, color: 'var(--color-text)', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative' },
+  badge: { position: 'absolute', top: 2, right: 2, background: 'var(--color-primary)', color: '#fff', fontSize: 10, fontWeight: 700, width: 16, height: 16, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center' },
+  menuBtn: { display: 'none', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4, width: 44, height: 44, background: 'none', border: 'none', cursor: 'pointer', padding: 0 },
   hamburger: { display: 'block', width: 20, height: 2, background: '#333', borderRadius: 2 },
-  mobileMenu: { padding: '12px 24px 16px', display: 'flex', flexDirection: 'column', gap: 4, borderTop: '1px solid #f0f0f0' },
-  mobileLink: { padding: '10px 0', fontSize: 15, fontWeight: 700, cursor: 'pointer', borderBottom: '1px solid #f5f5f5', color: '#333', textDecoration: 'none' },
+  mobileMenu: { padding: '12px 24px 16px', display: 'flex', flexDirection: 'column', gap: 4, borderTop: '1px solid var(--color-border)' },
+  mobileLink: { padding: '10px 0', fontSize: 15, fontWeight: 700, cursor: 'pointer', borderBottom: '1px solid #f5f5f5', color: 'var(--color-text)', textDecoration: 'none' },
 };
 
 
@@ -395,7 +406,7 @@ const ImgPlaceholder = ({ label, w = '100%', h = 220, bg = '#e8ede8', style = {}
       backgroundImage: 'repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(0,0,0,0.03) 8px, rgba(0,0,0,0.03) 16px)',
       ...style
     }}>
-      <span style={{ fontFamily: 'monospace', fontSize: 11, color: '#888', textAlign: 'center', padding: '0 12px' }}>{label}</span>
+      <span style={{ fontFamily: 'monospace', fontSize: 11, color: 'var(--color-text-muted)', textAlign: 'center', padding: '0 12px' }}>{label}</span>
     </div>
   );
 };
@@ -662,7 +673,7 @@ const ProductCard = ({ product, setPage, addToCart, productImages = {}, compact 
 
   return (
     <div
-      style={{ ...pcStyles.card, ...(compact ? pcStyles.cardCompact : {}), boxShadow: hover ? '0 8px 32px rgba(0,0,0,0.10)' : '0 2px 12px rgba(0,0,0,0.06)', transform: hover ? 'translateY(-3px)' : 'none' }}
+      style={{ ...pcStyles.card, ...(compact ? pcStyles.cardCompact : {}), boxShadow: hover ? 'var(--shadow-lg)' : 'var(--shadow-md)', transform: hover ? 'translateY(-2px)' : 'none' }}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
     >
@@ -671,10 +682,10 @@ const ProductCard = ({ product, setPage, addToCart, productImages = {}, compact 
           const responsiveAttrs = getResponsiveImageAttrs(displayImage, '(max-width: 767px) 50vw, (max-width: 1200px) 25vw, 220px');
           return displayImage
             ? <img src={displayImage} {...responsiveAttrs} alt={product.name} loading={imagePriority ? 'eager' : 'lazy'} fetchPriority="auto" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} onError={e => { e.target.style.display='none'; }} />
-            : <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', backgroundImage: 'repeating-linear-gradient(45deg,transparent,transparent 8px,rgba(0,0,0,0.03) 8px,rgba(0,0,0,0.03) 16px)' }}><span style={{ fontFamily: 'monospace', fontSize: 11, color: '#888', textAlign: 'center', padding: '0 12px' }}>{product.name}</span></div>;
+            : <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', backgroundImage: 'repeating-linear-gradient(45deg,transparent,transparent 8px,rgba(0,0,0,0.03) 8px,rgba(0,0,0,0.03) 16px)' }}><span style={{ fontFamily: 'monospace', fontSize: 11, color: 'var(--color-text-muted)', textAlign: 'center', padding: '0 12px' }}>{product.name}</span></div>;
         })()}
         {product.tag && (
-          <span style={{ ...pcStyles.tag, ...(compact ? pcStyles.tagCompact : {}), background: product.tag === 'Bán chạy' ? '#318223' : '#e07a24' }}>
+          <span style={{ ...pcStyles.tag, ...(compact ? pcStyles.tagCompact : {}) }}>
             {product.tag}
           </span>
         )}
@@ -683,13 +694,13 @@ const ProductCard = ({ product, setPage, addToCart, productImages = {}, compact 
       <div style={{ ...pcStyles.info, ...(compact ? pcStyles.infoCompact : {}) }}>
         <a href={href} title={product.name} style={{ ...pcStyles.name, ...(compact ? pcStyles.nameCompact : {}) }} onClick={handleProductLinkFallback}>{displayName}</a>
         <div style={{ ...pcStyles.priceRow, ...(compact ? pcStyles.priceRowCompact : {}) }}>
-          {priceInfo.hasVariants && <span style={{ fontSize: 12, fontWeight: 600, color: '#657263' }}>Từ </span>}
+          {priceInfo.hasVariants && <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--color-text-muted)' }}>Từ</span>}
           <span style={{ ...pcStyles.price, ...(compact ? pcStyles.priceCompact : {}) }}>{priceInfo.price.toLocaleString('vi-VN')}đ</span>
           {priceInfo.originalPrice && (
             <span style={{ ...pcStyles.origPrice, ...(compact ? pcStyles.origPriceCompact : {}) }}>{priceInfo.originalPrice.toLocaleString('vi-VN')}đ</span>
           )}
         </div>
-        <button style={{ ...pcStyles.addBtn, ...(compact ? pcStyles.addBtnCompact : {}), background: hover ? '#2a6e1e' : '#318223' }}
+        <button type="button" className="pl-btn-secondary" style={{ ...pcStyles.addBtn, ...(compact ? pcStyles.addBtnCompact : {}) }}
           onClick={(e) => { e.stopPropagation(); animateAddToCart(e.currentTarget, displayImage); addToCart(buildCartItem(product)); }}>
           + Thêm vào giỏ
         </button>
@@ -699,24 +710,24 @@ const ProductCard = ({ product, setPage, addToCart, productImages = {}, compact 
 };
 
 const pcStyles = {
-  card: { background: '#fff', borderRadius: 10, overflow: 'hidden', transition: 'all .25s', cursor: 'default', display: 'flex', flexDirection: 'column', height: '100%' },
-  cardCompact: { borderRadius: 10 },
-  tag: { position: 'absolute', top: 6, left: 6, color: '#fff', fontSize: 10, fontWeight: 700, padding: '3px 7px', borderRadius: 6, letterSpacing: '0.03em' },
-  tagCompact: { top: 6, left: 6, fontSize: 10, padding: '3px 7px', borderRadius: 6 },
-  discount: { position: 'absolute', top: 6, right: 6, background: '#e84848', color: '#fff', fontSize: 10, fontWeight: 700, padding: '3px 7px', borderRadius: 6 },
-  discountCompact: { top: 6, right: 6, fontSize: 10, padding: '3px 7px', borderRadius: 6 },
-  info: { padding: '8px 9px 10px', display: 'flex', flexDirection: 'column', flex: 1 },
-  infoCompact: { padding: '8px 9px 10px' },
-  name: { fontSize: 16.5, fontWeight: 600, color: '#1a1a1a', marginBottom: 5, cursor: 'pointer', lineHeight: 1.35, textDecoration: 'none' },
-  nameCompact: { fontSize: 16.5, marginBottom: 5, lineHeight: 1.35 },
-  priceRow: { display: 'flex', alignItems: 'center', gap: 4, marginBottom: 8, flexWrap: 'wrap' },
-  priceRowCompact: { gap: 4, marginBottom: 8, flexWrap: 'wrap' },
-  price: { fontSize: 12, fontWeight: 700, color: '#318223' },
-  priceCompact: { fontSize: 12 },
-  origPrice: { fontSize: 10, color: '#aaa', textDecoration: 'line-through' },
-  origPriceCompact: { fontSize: 10 },
-  addBtn: { width: '100%', border: 'none', color: '#fff', fontSize: 10, fontWeight: 600, padding: '6px 0', borderRadius: 6, cursor: 'pointer', transition: 'background .2s', letterSpacing: '0.02em', marginTop: 'auto' },
-  addBtnCompact: { fontSize: 10, padding: '6px 0', borderRadius: 6 },
+  card: { background: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)', overflow: 'hidden', transition: 'box-shadow .2s ease-out, transform .2s ease-out', cursor: 'default', display: 'flex', flexDirection: 'column', height: '100%' },
+  cardCompact: {},
+  tag: { ...ui.badge, ...ui.badgeBrand, position: 'absolute', top: 8, left: 8 },
+  tagCompact: {},
+  discount: { ...ui.badge, ...ui.badgeSale, position: 'absolute', top: 8, right: 8 },
+  discountCompact: {},
+  info: { padding: 12, display: 'flex', flexDirection: 'column', gap: 6, flex: 1 },
+  infoCompact: { padding: 10 },
+  name: { fontSize: 15, fontWeight: 600, color: 'var(--color-text)', cursor: 'pointer', lineHeight: 1.35, textDecoration: 'none', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' },
+  nameCompact: { fontSize: 14 },
+  priceRow: { display: 'flex', alignItems: 'baseline', gap: 6, marginBottom: 6, flexWrap: 'wrap' },
+  priceRowCompact: {},
+  price: { fontSize: 18, fontWeight: 800, color: 'var(--color-price)', fontVariantNumeric: 'tabular-nums' },
+  priceCompact: { fontSize: 16 },
+  origPrice: { fontSize: 14, fontWeight: 500, color: 'var(--color-price-old)', textDecoration: 'line-through' },
+  origPriceCompact: { fontSize: 13 },
+  addBtn: { ...ui.btn, ...ui.secondary, minHeight: 44, fontSize: 14, padding: '0 8px', width: '100%', marginTop: 'auto', whiteSpace: 'nowrap' },
+  addBtnCompact: { fontSize: 13 },
 };
 
 const Footer = ({ setPage }) => {
@@ -778,11 +789,11 @@ const footerStyles = {
   logoImg: { height: 240, width: 'auto', filter: 'brightness(0) invert(1)', display: 'block', transform: 'translateY(-70px)' },
   desc: { fontSize: 13, lineHeight: 1.7, color: '#9aad98', maxWidth: 240, margin: '0 0 16px' },
   socials: { display: 'flex', gap: 8 },
-  social: { fontSize: 12, padding: '5px 12px', border: '1px solid #3a4e39', borderRadius: 20, cursor: 'pointer', color: '#9aad98', textDecoration: 'none', display: 'inline-flex', alignItems: 'center' },
+  social: { fontSize: 13, padding: '0 14px', minHeight: 44, display: 'inline-flex', alignItems: 'center', boxSizing: 'border-box', border: '1px solid #3a4e39', borderRadius: 20, cursor: 'pointer', color: '#9aad98', textDecoration: 'none', display: 'inline-flex', alignItems: 'center' },
   colTitle: { fontSize: 13, fontWeight: 700, color: '#fff', marginBottom: 14, letterSpacing: '0.06em', textTransform: 'uppercase' },
-  link: { display: 'block', fontSize: 13, color: '#9aad98', marginBottom: 8, cursor: 'pointer', lineHeight: 1.6, textDecoration: 'none' },
+  link: { display: 'block', fontSize: 14, color: '#9aad98', padding: '11px 0', marginBottom: 0, cursor: 'pointer', lineHeight: 1.6, textDecoration: 'none' },
   contact: { fontSize: 13, color: '#9aad98', marginBottom: 8, lineHeight: 1.6 },
-  bottom: { borderTop: '1px solid #2a3e29', textAlign: 'center', padding: '16px 24px', fontSize: 12, color: '#6a7d69' },
+  bottom: { borderTop: '1px solid #2a3e29', textAlign: 'center', padding: '16px 24px', fontSize: 12, color: 'var(--color-on-footer-muted)' },
 };
 
 
@@ -849,7 +860,7 @@ const BestsellerCarousel = ({ isMobile, children }) => {
 
   const arrowStyle = (side) => ({
     position: 'absolute', top: '38%', [side]: -18, width: 36, height: 36, borderRadius: '50%',
-    border: '1px solid #dfe8dc', background: '#fff', color: '#318223', fontSize: 18, fontWeight: 700,
+    border: '1px solid var(--color-border)', background: '#fff', color: 'var(--color-primary)', fontSize: 18, fontWeight: 700,
     cursor: 'pointer', boxShadow: '0 2px 10px rgba(0,0,0,0.12)', zIndex: 2, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 0,
   });
 
@@ -972,6 +983,8 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
             </svg>
             <input
               ref={homeSearchInputRef}
+              type="search"
+              aria-label="Tìm sản phẩm"
               style={hpStyles.heroSearchInput}
               placeholder="Tìm sản phẩm... ví dụ: nến, combo, thảo mộc"
               value={homeSearch}
@@ -1011,20 +1024,31 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
               ))}
             </div>
           )}
+          {homeSearchOpen && normalizedHomeQuery && homeSearchSuggestions.length === 0 && (
+            <div style={{ ...hpStyles.heroSuggestBox, padding: 16 }} role="status">
+              <p style={{ margin: '0 0 10px', fontSize: 14, color: 'var(--color-text)' }}>Không tìm thấy sản phẩm cho “{homeSearch.trim()}”. Thử từ khoá khác:</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                {['nến tealight', 'thảo mộc', 'bếp xông', 'combo'].map(word => (
+                  <button key={word} type="button" className="pl-btn-secondary" style={{ ...ui.badge, ...ui.badgeBrand, minHeight: 36, padding: '0 12px', border: 'none', cursor: 'pointer', fontSize: 13 }}
+                    onMouseDown={(e) => e.preventDefault()} onClick={() => { setHomeSearch(word); homeSearchInputRef.current?.focus(); }}>{word}</button>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
       {/* HERO */}
-      <section style={{ ...hpStyles.hero, gridTemplateColumns: isMobile ? '1fr' : 'minmax(0, 1fr) minmax(280px, .9fr)', padding: isMobile ? '24px 18px 18px' : '44px', gap: isMobile ? 18 : 36, background: '#fbf8f0', borderRadius: isMobile ? 20 : 28, boxSizing: 'border-box', overflow: 'hidden' }}>
+      <section style={{ ...hpStyles.hero, gridTemplateColumns: isMobile ? '1fr' : 'minmax(0, 1fr) minmax(280px, .9fr)', padding: isMobile ? '24px 18px 18px' : '44px', gap: isMobile ? 18 : 36, background: 'var(--color-background)', borderRadius: isMobile ? 20 : 28, boxSizing: 'border-box', overflow: 'hidden' }}>
         <div style={{ ...hpStyles.heroContent, maxWidth: isMobile ? '100%' : 620, width: '100%' }}>
           <div style={{ ...hpStyles.heroBadge, fontSize: isMobile ? 11 : 13, padding: isMobile ? '6px 11px' : '7px 14px', marginBottom: isMobile ? 14 : 18 }}>Nến &amp; thảo mộc Phương Lâm</div>
           <h1 style={{ ...hpStyles.heroTitle, fontSize: isMobile ? 30 : 52, lineHeight: 1.12, marginBottom: isMobile ? 14 : 18, maxWidth: isMobile ? '100%' : 600, letterSpacing: '-1.5px' }}>
-            Thắp chút ấm áp.<br /><span style={{ color: '#318223' }}>Ươm hương an yên.</span>
+            Thắp chút ấm áp.<br /><span style={{ color: 'var(--color-primary)' }}>Ươm hương an yên.</span>
           </h1>
           <p style={{ ...hpStyles.heroSub, fontSize: isMobile ? 15 : 17, marginBottom: isMobile ? 18 : 24, maxWidth: isMobile ? '100%' : 540 }}>Từ ánh nến dịu ấm đến hương thảo mộc mộc mạc — cùng Phương Lâm chăm chút từng góc nhà. Khám phá nến tealight, nến ly, thảo mộc và bộ xông phù hợp với bạn.</p>
           <div style={{ ...hpStyles.heroBtns, flexDirection: isMobile ? 'column' : 'row' }}>
-            <a href="#danh-muc-san-pham" style={{ ...hpStyles.heroCta, width: isMobile ? '100%' : 'auto', padding: isMobile ? '13px 18px' : '13px 24px', fontSize: 14 }}>Khám phá sản phẩm</a>
-            <a href={categoryUrl('combo')} style={{ ...hpStyles.heroSecondary, width: isMobile ? '100%' : 'auto', padding: isMobile ? '13px 18px' : '13px 24px', fontSize: 14 }}>Xem bộ xông</a>
+            <a href="#danh-muc-san-pham" className="pl-btn-primary" style={{ ...hpStyles.heroCta, width: isMobile ? '100%' : 'auto', padding: isMobile ? '13px 18px' : '13px 24px', fontSize: 14 }}>Khám phá sản phẩm</a>
+            <a href={categoryUrl('combo')} className="pl-btn-secondary" style={{ ...hpStyles.heroSecondary, width: isMobile ? '100%' : 'auto', padding: isMobile ? '13px 18px' : '13px 24px', fontSize: 14 }}>Xem bộ xông</a>
           </div>
         </div>
         <div style={{ ...hpStyles.heroImageFrame, width: '100%', maxWidth: 560, justifySelf: 'end', boxSizing: 'border-box', padding: isMobile ? 8 : 12, order: isMobile ? 2 : 0 }}>
@@ -1038,7 +1062,7 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
           {activeHeroImages.length > 1 && (
             <div role="tablist" aria-label="Chọn ảnh header" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 8, marginTop: 12 }}>
               {activeHeroImages.map((_, i) => (
-                <button key={i} type="button" role="tab" aria-selected={i === slideIdx} aria-label={`Ảnh ${i + 1}`} onClick={() => setSlideIdx(i)} style={{ width: i === slideIdx ? 26 : 9, height: 9, borderRadius: 5, border: 'none', padding: 0, background: i === slideIdx ? '#318223' : '#c9d6c5', cursor: 'pointer', transition: 'all 0.3s' }} />
+                <button key={i} type="button" role="tab" aria-selected={i === slideIdx} aria-label={`Ảnh ${i + 1}`} onClick={() => setSlideIdx(i)} style={{ width: i === slideIdx ? 26 : 9, height: 9, borderRadius: 5, border: 'none', padding: 0, background: i === slideIdx ? 'var(--color-primary)' : '#c9d6c5', cursor: 'pointer', transition: 'all 0.3s' }} />
               ))}
             </div>
           )}
@@ -1079,7 +1103,7 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
       </div>
 
       {/* CATEGORIES */}
-      <section id="danh-muc-san-pham" style={{ ...hpStyles.section, background: '#f7faf6', padding: isMobile ? '40px 16px' : '56px 24px', scrollMarginTop: 90 }}>
+      <section id="danh-muc-san-pham" style={{ ...hpStyles.section, background: 'var(--color-background)', padding: isMobile ? '40px 16px' : '56px 24px', scrollMarginTop: 90 }}>
         <div style={hpStyles.sectionHead}>
           <h2 style={{ ...hpStyles.sectionTitle, fontSize: isMobile ? 24 : 32 }}>Danh mục sản phẩm</h2>
           <p style={hpStyles.sectionSub}>Nến, bếp xông, thảo mộc và phụ kiện theo nhu cầu</p>
@@ -1110,13 +1134,13 @@ const HomePage = ({ setPage, addToCart, productImages = {}, featuredIds = null, 
             <div style={{ ...hpStyles.heroBadge, marginBottom: 14 }}>Bộ xông nhà</div>
             <h2 style={{ ...hpStyles.sectionTitle, fontSize: isMobile ? 25 : 34, marginBottom: 12 }}>Bắt đầu với một bộ xông</h2>
             <p style={{ ...hpStyles.heroSub, fontSize: 15, maxWidth: 540, marginBottom: 20 }}>Khám phá các bộ xông và lựa chọn phân loại trên từng sản phẩm. Bạn có thể xem thông tin và giá hiện hành trước khi chọn.</p>
-            <a href={categoryUrl('combo')} style={{ ...hpStyles.heroCta, padding: '12px 20px', fontSize: 14 }}>Khám phá các bộ xông</a>
+            <a href={categoryUrl('combo')} className="pl-btn-primary" style={{ ...hpStyles.heroCta, padding: '12px 20px', fontSize: 14 }}>Khám phá các bộ xông</a>
           </div>
         </div>
       </section>
 
       {/* BLOG */}
-      <section style={{ ...hpStyles.section, background: '#f7faf6', padding: isMobile ? '40px 0' : '64px 0' }}>
+      <section style={{ ...hpStyles.section, background: 'var(--color-background)', padding: isMobile ? '40px 0' : '64px 0' }}>
         <div style={{ maxWidth: 1320, margin: '0 auto', padding: isMobile ? '0 16px' : '0 24px' }}>
           <div style={hpStyles.sectionHead}>
             <h2 style={{ ...hpStyles.sectionTitle, fontSize: isMobile ? 24 : 32 }}>Bài viết mới nhất</h2>
@@ -1160,52 +1184,52 @@ const hpStyles = {
   heroSearchBox: { position: 'relative', width: '100%', maxWidth: 525 },
   heroSearchInner: { display: 'flex', alignItems: 'center', gap: 10, background: '#fff', border: '2px solid #d7ddd4', borderRadius: 999, padding: '13px 18px', boxShadow: 'none', transition: 'border-color .2s ease, box-shadow .2s ease, transform .2s ease' },
   heroSearchInnerHover: { display: 'flex', alignItems: 'center', gap: 10, background: '#fff', border: '2px solid #bfc8bb', borderRadius: 999, padding: '13px 18px', boxShadow: '0 14px 30px rgba(0,0,0,0.10)', transform: 'translateY(-1px)', transition: 'border-color .2s ease, box-shadow .2s ease, transform .2s ease' },
-  heroSearchInput: { flex: 1, minWidth: 0, border: 'none', outline: 'none', background: 'none', fontSize: 15, color: '#2f382c' },
-  heroSuggestBox: { position: 'absolute', top: 'calc(100% + 8px)', left: 0, right: 0, zIndex: 5, background: '#fff', border: '1px solid #dfe8dc', borderRadius: 18, boxShadow: '0 16px 36px rgba(0,0,0,0.12)', overflow: 'hidden' },
+  heroSearchInput: { flex: 1, minWidth: 0, border: 'none', background: 'none', fontSize: 15, color: 'var(--color-text)' },
+  heroSuggestBox: { position: 'absolute', top: 'calc(100% + 8px)', left: 0, right: 0, zIndex: 5, background: '#fff', border: '1px solid var(--color-border)', borderRadius: 18, boxShadow: '0 16px 36px rgba(0,0,0,0.12)', overflow: 'hidden' },
   heroSuggestItem: { width: '100%', border: 'none', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16, textAlign: 'left', padding: '14px 18px', cursor: 'pointer', fontFamily: 'inherit' },
   heroSuggestLeft: { display: 'flex', alignItems: 'center', gap: 12, minWidth: 0 },
   heroSuggestThumb: { width: 34, minWidth: 34, borderRadius: 8, overflow: 'hidden', flexShrink: 0 },
-  heroSuggestName: { fontSize: 14, fontWeight: 600, color: '#1e261c' },
-  heroSuggestMeta: { fontSize: 12, color: '#7c8b76', whiteSpace: 'nowrap' },
+  heroSuggestName: { fontSize: 14, fontWeight: 600, color: 'var(--color-text)' },
+  heroSuggestMeta: { fontSize: 12, color: 'var(--color-text-muted)', whiteSpace: 'nowrap' },
   heroContent: {},
-  heroBadge: { display: 'inline-flex', alignItems: 'center', gap: 6, background: '#eaf4e9', color: '#318223', fontSize: 12, fontWeight: 600, padding: '6px 14px', borderRadius: 20, marginBottom: 20, letterSpacing: '0.02em' },
-  heroTitle: { fontSize: 44, fontWeight: 800, lineHeight: 1.2, color: '#1a1a1a', margin: '0 0 20px', letterSpacing: '-1px' },
-  heroSub: { fontSize: 16, color: '#666', lineHeight: 1.7, margin: '0 0 32px', maxWidth: 420 },
+  heroBadge: { display: 'inline-flex', alignItems: 'center', gap: 6, background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)', fontSize: 12, fontWeight: 600, padding: '6px 14px', borderRadius: 20, marginBottom: 20, letterSpacing: '0.02em' },
+  heroTitle: { fontSize: 44, fontWeight: 800, lineHeight: 1.2, color: 'var(--color-text)', margin: '0 0 20px', letterSpacing: '-1px' },
+  heroSub: { fontSize: 16, color: 'var(--color-text-muted)', lineHeight: 1.7, margin: '0 0 32px', maxWidth: 420 },
   heroBtns: { display: 'flex', gap: 12, flexWrap: 'wrap' },
-  heroCta: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: '#318223', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: 10, fontSize: 15, fontWeight: 700, cursor: 'pointer', letterSpacing: '0.02em', textDecoration: 'none', boxSizing: 'border-box' },
-  heroSecondary: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: '#fff', color: '#318223', border: '1.5px solid #318223', padding: '14px 28px', borderRadius: 10, fontSize: 15, fontWeight: 600, cursor: 'pointer', textDecoration: 'none', boxSizing: 'border-box' },
+  heroCta: { ...ui.btn, ...ui.primary, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', padding: '14px 28px', letterSpacing: '0.02em', textDecoration: 'none', boxSizing: 'border-box' },
+  heroSecondary: { ...ui.btn, ...ui.secondary, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', padding: '14px 28px', textDecoration: 'none', boxSizing: 'border-box' },
   heroImageFrame: { background: '#efe7d8', borderRadius: 24, padding: 12, boxShadow: '0 16px 38px rgba(70, 56, 35, 0.08)' },
   heroImage: { background: '#fff8ec' },
-  comboFeature: { maxWidth: 1272, margin: '0 auto', display: 'grid', alignItems: 'center', background: '#fbf8f0', borderRadius: 24, boxSizing: 'border-box' },
-  trustBar: { background: '#f7faf6', borderTop: '1px solid #eef3ed', borderBottom: '1px solid #eef3ed', padding: '20px 24px', display: 'flex', justifyContent: 'center', gap: 48, flexWrap: 'wrap' },
+  comboFeature: { maxWidth: 1272, margin: '0 auto', display: 'grid', alignItems: 'center', background: 'var(--color-background)', borderRadius: 24, boxSizing: 'border-box' },
+  trustBar: { background: 'var(--color-background)', borderTop: '1px solid #eef3ed', borderBottom: '1px solid #eef3ed', padding: '20px 24px', display: 'flex', justifyContent: 'center', gap: 48, flexWrap: 'wrap' },
   trustItem: { display: 'flex', alignItems: 'center', gap: 10 },
   trustIcon: { fontSize: 20 },
-  trustText: { fontSize: 13, fontWeight: 600, color: '#444' },
+  trustText: { fontSize: 13, fontWeight: 600, color: 'var(--color-text-muted)' },
   section: { maxWidth: 1320, margin: '0 auto', padding: '64px 24px' },
   sectionHead: { textAlign: 'center', marginBottom: 40 },
-  sectionTitle: { fontSize: 32, fontWeight: 800, color: '#1a1a1a', margin: '0 0 10px', letterSpacing: '-0.5px' },
-  sectionSub: { fontSize: 15, color: '#777', margin: 0 },
+  sectionTitle: { fontSize: 32, fontWeight: 800, color: 'var(--color-text)', margin: '0 0 10px', letterSpacing: '-0.5px' },
+  sectionSub: { fontSize: 15, color: 'var(--color-text-muted)', margin: 0 },
   catGrid: { display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16 },
-  catCard: { display: 'block', background: '#fff', border: '1px solid #f0f0f0', borderRadius: 12, overflow: 'hidden', cursor: 'pointer', transition: 'all .25s', boxShadow: '0 2px 12px rgba(0,0,0,0.06)', color: 'inherit', textDecoration: 'none' },
+  catCard: { display: 'block', background: '#fff', border: '1px solid var(--color-border)', borderRadius: 12, overflow: 'hidden', cursor: 'pointer', transition: 'all .25s', boxShadow: '0 2px 12px rgba(0,0,0,0.06)', color: 'inherit', textDecoration: 'none' },
   catImgWrap: { padding: '12px 12px 0' },
   catInfo: { padding: '12px 16px 16px' },
-  catName: { fontSize: 21, fontWeight: 700, color: '#1a1a1a', marginBottom: 4 },
-  catFrom: { fontSize: 12, color: '#318223', fontWeight: 600 },
+  catName: { fontSize: 21, fontWeight: 700, color: 'var(--color-text)', marginBottom: 4 },
+  catFrom: { fontSize: 12, color: 'var(--color-primary)', fontWeight: 600 },
   productGrid: { display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 20 },
   bestsellerGrid: { display: 'grid', alignItems: 'stretch' },
-  viewAllBtn: { background: 'none', border: '1.5px solid #318223', color: '#318223', padding: '12px 28px', borderRadius: 10, fontSize: 14, fontWeight: 600, cursor: 'pointer', textDecoration: 'none' },
+  viewAllBtn: { background: 'none', border: '1.5px solid var(--color-primary)', color: 'var(--color-primary)', padding: '12px 28px', borderRadius: 10, fontSize: 14, fontWeight: 600, cursor: 'pointer', textDecoration: 'none' },
   benefitGrid: { display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 24 },
-  benefitCard: { background: '#fff', border: '1px solid #f0f0f0', borderRadius: 14, padding: '28px 24px', boxShadow: '0 2px 10px rgba(0,0,0,0.04)', transition: 'transform .25s ease, box-shadow .25s ease, border-color .25s ease', cursor: 'default' },
+  benefitCard: { background: '#fff', border: '1px solid var(--color-border)', borderRadius: 14, padding: '28px 24px', boxShadow: '0 2px 10px rgba(0,0,0,0.04)', transition: 'transform .25s ease, box-shadow .25s ease, border-color .25s ease', cursor: 'default' },
   benefitIcon: { fontSize: 32, marginBottom: 14 },
-  benefitTitle: { fontSize: 15, fontWeight: 700, color: '#1a1a1a', marginBottom: 8 },
-  benefitDesc: { fontSize: 13, color: '#777', lineHeight: 1.7 },
+  benefitTitle: { fontSize: 15, fontWeight: 700, color: 'var(--color-text)', marginBottom: 8 },
+  benefitDesc: { fontSize: 13, color: 'var(--color-text-muted)', lineHeight: 1.7 },
   blogGrid: { display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 24 },
   blogCard: { background: '#fff', borderRadius: 12, overflow: 'hidden', boxShadow: '0 2px 12px rgba(0,0,0,0.06)', transition: 'box-shadow .25s, transform .25s', cursor: 'pointer' },
   blogInfo: { padding: '18px 20px 22px' },
-  blogMeta: { fontSize: 12, color: '#318223', fontWeight: 600, marginBottom: 8 },
-  blogTitle: { fontSize: 15, fontWeight: 700, color: '#1a1a1a', marginBottom: 8, lineHeight: 1.5 },
-  blogExcerpt: { fontSize: 13, color: '#777', lineHeight: 1.7, marginBottom: 14 },
-  blogReadMore: { fontSize: 13, color: '#318223', fontWeight: 600 },
+  blogMeta: { fontSize: 12, color: 'var(--color-primary)', fontWeight: 600, marginBottom: 8 },
+  blogTitle: { fontSize: 15, fontWeight: 700, color: 'var(--color-text)', marginBottom: 8, lineHeight: 1.5 },
+  blogExcerpt: { fontSize: 13, color: 'var(--color-text-muted)', lineHeight: 1.7, marginBottom: 14 },
+  blogReadMore: { fontSize: 13, color: 'var(--color-primary)', fontWeight: 600 },
 };
 
 
@@ -1243,7 +1267,7 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
       {isMobile && (
         <button
           onClick={() => setShowFilters(!showFilters)}
-          style={{ display: 'flex', alignItems: 'center', gap: 6, background: showFilters ? '#eaf4e9' : '#fff', border: '1px solid #e0e0e0', borderRadius: 10, padding: '9px 16px', fontSize: 13, fontWeight: 600, color: '#318223', cursor: 'pointer', marginBottom: 16 }}
+          style={{ display: 'flex', alignItems: 'center', gap: 6, background: showFilters ? 'var(--color-primary-tint)' : '#fff', border: '1px solid var(--color-border)', borderRadius: 10, padding: '9px 16px', fontSize: 13, fontWeight: 600, color: 'var(--color-primary)', cursor: 'pointer', marginBottom: 16 }}
         >
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
             <line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/>
@@ -1260,7 +1284,7 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
             {CATEGORIES.map(c => (
               <a key={c.id}
                 href={categoryUrl(c.id)}
-                style={{ ...cpStyles.sideLink, color: activeCat === c.id ? '#318223' : '#444', fontWeight: activeCat === c.id ? 700 : 400, background: activeCat === c.id ? '#eaf4e9' : 'none' }}
+                style={{ ...cpStyles.sideLink, color: activeCat === c.id ? 'var(--color-primary)' : 'var(--color-text-muted)', fontWeight: activeCat === c.id ? 700 : 400, background: activeCat === c.id ? 'var(--color-primary-tint)' : 'none' }}
               >
                 {c.name}
               </a>
@@ -1277,7 +1301,7 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
                 onChange={e => setPriceRange([+e.target.value, priceRange[1]])}
                 placeholder="Từ"
               />
-              <span style={{ color: '#aaa', fontSize: 12 }}>—</span>
+              <span style={{ color: 'var(--color-price-old)', fontSize: 12 }}>—</span>
               <input
                 style={cpStyles.priceInput}
                 type="number"
@@ -1292,7 +1316,7 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
               onChange={e => setPriceRange([priceRange[0], +e.target.value])}
               style={{ width: '100%', accentColor: '#318223', marginTop: 8 }}
             />
-            <div style={{ fontSize: 12, color: '#318223', fontWeight: 600, marginTop: 4 }}>
+            <div style={{ fontSize: 12, color: 'var(--color-primary)', fontWeight: 600, marginTop: 4 }}>
               Đến: {priceRange[1].toLocaleString('vi-VN')}đ
             </div>
           </div>
@@ -1312,7 +1336,7 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
           <div style={cpStyles.mainHead}>
             <h1 style={cpStyles.catTitle}>{catInfo.name}</h1>
             <div style={cpStyles.sortRow}>
-              <span style={{ fontSize: 13, color: '#888' }}>{products.length} sản phẩm</span>
+              <span style={{ fontSize: 13, color: 'var(--color-text-muted)' }}>{products.length} sản phẩm</span>
               <select style={cpStyles.sortSelect} value={sortBy} onChange={e => setSortBy(e.target.value)}>
                 <option value="default">Mặc định</option>
                 <option value="price-asc">Giá: thấp → cao</option>
@@ -1324,7 +1348,7 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
           {products.length === 0 ? (
             <div style={cpStyles.empty}>
               <div style={{ fontSize: 40, marginBottom: 12 }}>🔍</div>
-              <div style={{ fontSize: 15, color: '#888' }}>Không có sản phẩm nào phù hợp</div>
+              <div style={{ fontSize: 15, color: 'var(--color-text-muted)' }}>Không có sản phẩm nào phù hợp</div>
             </div>
           ) : (
             <div style={{ ...cpStyles.grid, gridTemplateColumns: isMobile ? 'repeat(2, 1fr)' : 'repeat(6, 1fr)', gap: isMobile ? 12 : 12 }}>
@@ -1339,23 +1363,23 @@ const CategoryPage = ({ cat, setPage, addToCart, productImages = {} }) => {
 
 const cpStyles = {
   breadcrumb: { display: 'flex', alignItems: 'center', gap: 8, marginBottom: 28, fontSize: 13 },
-  breadLink: { color: '#318223', cursor: 'pointer', fontWeight: 500, textDecoration: 'none' },
+  breadLink: { color: 'var(--color-primary)', cursor: 'pointer', fontWeight: 500, textDecoration: 'none' },
   breadSep: { color: '#ccc' },
-  breadCurrent: { color: '#666' },
+  breadCurrent: { color: 'var(--color-text-muted)' },
   layout: { display: 'grid', gridTemplateColumns: '230px 1fr', gap: 36 },
   sidebar: { flexShrink: 0 },
-  sideSection: { marginBottom: 28, paddingBottom: 24, borderBottom: '1px solid #f0f0f0' },
-  sideTitle: { fontSize: 13, fontWeight: 700, color: '#1a1a1a', marginBottom: 12, letterSpacing: '0.05em', textTransform: 'uppercase' },
+  sideSection: { marginBottom: 28, paddingBottom: 24, borderBottom: '1px solid var(--color-border)' },
+  sideTitle: { fontSize: 13, fontWeight: 700, color: 'var(--color-text)', marginBottom: 12, letterSpacing: '0.05em', textTransform: 'uppercase' },
   sideLink: { display: 'block', padding: '8px 10px', borderRadius: 8, cursor: 'pointer', fontSize: 13, marginBottom: 2, transition: 'all .15s', textDecoration: 'none' },
   priceInputs: { display: 'flex', gap: 8, alignItems: 'center', marginBottom: 4 },
-  priceInput: { flex: 1, border: '1px solid #e8e8e8', borderRadius: 8, padding: '7px 10px', fontSize: 12, outline: 'none', width: 0 },
+  priceInput: { flex: 1, border: '1px solid var(--color-border)', borderRadius: 8, padding: '7px 10px', fontSize: 12, width: 0 },
   tagWrap: { display: 'flex', flexWrap: 'wrap', gap: 6 },
-  tagChip: { fontSize: 11, padding: '4px 10px', border: '1px solid #dde8dc', borderRadius: 20, color: '#555', cursor: 'pointer' },
+  tagChip: { fontSize: 11, padding: '4px 10px', border: '1px solid var(--color-border)', borderRadius: 20, color: 'var(--color-text-muted)', cursor: 'pointer' },
   main: {},
   mainHead: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 24 },
-  catTitle: { fontSize: 26, fontWeight: 800, color: '#1a1a1a', margin: 0, letterSpacing: '-0.5px' },
+  catTitle: { fontSize: 26, fontWeight: 800, color: 'var(--color-text)', margin: 0, letterSpacing: '-0.5px' },
   sortRow: { display: 'flex', alignItems: 'center', gap: 12 },
-  sortSelect: { border: '1px solid #e8e8e8', borderRadius: 8, padding: '7px 12px', fontSize: 13, color: '#444', outline: 'none', cursor: 'pointer' },
+  sortSelect: { border: '1px solid var(--color-border)', borderRadius: 8, padding: '7px 12px', fontSize: 13, color: 'var(--color-text-muted)', cursor: 'pointer' },
   grid: { display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 20 },
   empty: { textAlign: 'center', padding: '80px 0' },
 };
@@ -1457,7 +1481,7 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
     if (key.includes('trang') || key.includes('white')) return { background: '#fff', border: '#cfd8cf' };
     if (key.includes('huong lai') || key.includes('lai')) return { background: '#f5c84c', border: '#d5a91f' };
     if (key.includes('vang') || key.includes('yellow')) return { background: '#f5c84c', border: '#d5a91f' };
-    if (key.includes('do') || key.includes('red')) return { background: '#d93636', border: '#b72525' };
+    if (key.includes('do') || key.includes('red')) return { background: '#d93636', border: 'var(--color-danger)' };
     return { background: '#dfe6dc', border: '#bac8b8' };
   };
   const getOptionImage = (groupName, value) => product.optionImages?.[groupName]?.[value] || '';
@@ -1654,7 +1678,7 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
                 ))}
               </div>
             </div>
-            {product.tag && <span style={{ ...ppStyles.tag, background: product.tag === 'Bán chạy' ? '#318223' : '#e07a24' }}>{product.tag}</span>}
+            {product.tag && <span style={{ ...ppStyles.tag, background: product.tag === 'Bán chạy' ? 'var(--color-primary)' : 'var(--color-sale)' }}>{product.tag}</span>}
           </div>
           {galleryImgs.length > 0 && (
             <div style={ppStyles.thumbRail}>
@@ -1675,7 +1699,7 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
                         ...ppStyles.thumb,
                         width: isMobile ? 72 : 84,
                         minWidth: isMobile ? 72 : 84,
-                        border: activeImg === i ? '2px solid #318223' : '2px solid transparent'
+                        border: activeImg === i ? '2px solid var(--color-primary)' : '2px solid transparent'
                       }}
                       onClick={() => setActiveImg(i)}
                     >
@@ -1700,8 +1724,8 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
 
           {reviews.length > 0 && (
             <div style={ppStyles.ratingRow}>
-              <span style={{ color: '#f5a623', fontSize: 16 }}>{'★'.repeat(reviewStars)}{'☆'.repeat(5 - reviewStars)}</span>
-              <span style={{ fontSize: 13, color: '#888', marginLeft: 8 }}>{String(reviewAverage).replace('.', ',')} · {reviews.length} đánh giá</span>
+              <span style={{ color: 'var(--color-star)', fontSize: 16 }}>{'★'.repeat(reviewStars)}{'☆'.repeat(5 - reviewStars)}</span>
+              <span style={{ fontSize: 13, color: 'var(--color-text-muted)', marginLeft: 8 }}>{String(reviewAverage).replace('.', ',')} · {reviews.length} đánh giá</span>
             </div>
           )}
 
@@ -1783,8 +1807,8 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
                 </div>
               ))}
               {selectedVariant && (
-                <div style={{ fontSize: 13, color: '#5f6f5c', marginTop: 4 }}>
-                  Đang chọn: <strong style={{ color: '#318223' }}>{selectedVariant.name}</strong>
+                <div style={{ fontSize: 13, color: 'var(--color-text-muted)', marginTop: 4 }}>
+                  Đang chọn: <strong style={{ color: 'var(--color-primary)' }}>{selectedVariant.name}</strong>
                 </div>
               )}
             </div>
@@ -1835,7 +1859,7 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
           {/* ACTIONS */}
           <div style={ppStyles.actions}>
             <button className="product-action-btn" style={{ ...ppStyles.addBtn, ...(addedMsg ? ppStyles.addBtnAdded : {}) }} onClick={handleAddToCart}>
-              {addedMsg ? '✓ Đã thêm vào giỏ!' : '🛒 Thêm vào giỏ hàng'}
+              {addedMsg ? 'Đã thêm vào giỏ' : 'Thêm vào giỏ hàng'}
             </button>
             <button className="product-action-btn" style={ppStyles.buyNowBtn} onClick={handleBuyNow}>
               Mua ngay
@@ -1864,7 +1888,7 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
         <div style={ppStyles.tabBar}>
           {[['desc', 'Mô tả chi tiết'], ['usage', 'Hướng dẫn sử dụng'], ['reviews', `Đánh giá (${reviews.length})`]].map(([key, label]) => (
             <button key={key}
-              style={{ ...ppStyles.tabBtn, color: activeTab === key ? '#318223' : '#666', borderBottom: activeTab === key ? '2px solid #318223' : '2px solid transparent', fontWeight: activeTab === key ? 700 : 400 }}
+              style={{ ...ppStyles.tabBtn, color: activeTab === key ? 'var(--color-primary)' : 'var(--color-text-muted)', borderBottom: activeTab === key ? '2px solid var(--color-primary)' : '2px solid transparent', fontWeight: activeTab === key ? 700 : 400 }}
               onClick={() => setActiveTab(key)}>
               {label}
             </button>
@@ -1876,13 +1900,13 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
           {activeTab === 'reviews' && (
             <div>
               {reviews.length === 0 ? (
-                <p style={{ color: '#aaa', fontSize: 14 }}>Chưa có đánh giá nào.</p>
+                <p style={{ color: 'var(--color-price-old)', fontSize: 14 }}>Chưa có đánh giá nào.</p>
               ) : reviews.map((r, i) => (
                 <div key={i} style={ppStyles.review}>
                   <div style={ppStyles.reviewHeader}>
                     <span style={ppStyles.reviewName}>{r.name}</span>
-                    <span style={{ color: '#f5a623', fontSize: 13 }}>{'★'.repeat(r.rating)}</span>
-                    <span style={{ fontSize: 12, color: '#999' }}>{[r.date ? r.date.split('-').reverse().join('/') : '', `Nguồn: ${r.source}`].filter(Boolean).join(' · ')}</span>
+                    <span style={{ color: 'var(--color-star)', fontSize: 13 }}>{'★'.repeat(r.rating)}</span>
+                    <span style={{ fontSize: 12, color: 'var(--color-text-muted)' }}>{[r.date ? r.date.split('-').reverse().join('/') : '', `Nguồn: ${r.source}`].filter(Boolean).join(' · ')}</span>
                   </div>
                   <p style={ppStyles.reviewText}>{r.comment}</p>
                 </div>
@@ -1904,8 +1928,8 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
       {isMobile && (
         <div style={ppStyles.mobileBuyDock}>
           <div style={{ minWidth: 0 }}>
-            <div style={{ fontSize: 11, color: '#687564', lineHeight: 1.3 }}>Giá hiện tại</div>
-            <strong style={{ color: '#318223', fontSize: 16, whiteSpace: 'nowrap' }}>{currentPrice.toLocaleString('vi-VN')}đ</strong>
+            <div style={{ fontSize: 11, color: 'var(--color-text-muted)', lineHeight: 1.3 }}>Giá hiện tại</div>
+            <strong style={{ color: 'var(--color-primary)', fontSize: 16, whiteSpace: 'nowrap' }}>{currentPrice.toLocaleString('vi-VN')}đ</strong>
           </div>
           <button className="product-action-btn" style={{ ...ppStyles.buyNowBtn, flex: '1 1 auto', padding: '12px 16px', margin: 0 }} onClick={handleBuyNow}>
             Mua ngay
@@ -1917,11 +1941,11 @@ const ProductPage = ({ productId, setPage, goBack, addToCart, productImages = {}
 };
 
 const ppStyles = {
-  backBtn: { display: 'inline-flex', alignItems: 'center', gap: 6, background: '#fff', border: '1px solid #dfe7dc', borderRadius: 999, padding: '10px 16px', fontSize: 13, fontWeight: 700, color: '#2f6e24', cursor: 'pointer', marginBottom: 18 },
+  backBtn: { display: 'inline-flex', alignItems: 'center', gap: 6, background: '#fff', border: '1px solid var(--color-border)', borderRadius: 999, padding: '10px 16px', fontSize: 13, fontWeight: 700, color: 'var(--color-primary-strong)', cursor: 'pointer', marginBottom: 18 },
   breadcrumb: { display: 'flex', alignItems: 'center', gap: 8, marginBottom: 28, fontSize: 13, flexWrap: 'wrap' },
-  breadLink: { color: '#318223', cursor: 'pointer', fontWeight: 500, textDecoration: 'none' },
+  breadLink: { color: 'var(--color-primary)', cursor: 'pointer', fontWeight: 500, textDecoration: 'none' },
   breadSep: { color: '#ccc' },
-  breadCurrent: { color: '#666' },
+  breadCurrent: { color: 'var(--color-text-muted)' },
   layout: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56, marginBottom: 56, minWidth: 0 },
   gallery: { minWidth: 0 },
   mainImg: { position: 'relative', marginBottom: 12 },
@@ -1936,65 +1960,65 @@ const ppStyles = {
   thumbArrow: { position: 'absolute', top: '50%', transform: 'translateY(-50%)', zIndex: 2, width: 34, height: 34, borderRadius: 999, border: 'none', background: 'rgba(255,255,255,0.92)', color: '#7d8f78', fontSize: 30, fontWeight: 400, lineHeight: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', boxShadow: '0 4px 14px rgba(0,0,0,0.12)' },
   thumb: { borderRadius: 10, overflow: 'hidden', cursor: 'pointer', transition: 'border-color .2s', flexShrink: 0 },
   info: { minWidth: 0, maxWidth: '100%' },
-  catBadge: { display: 'inline-block', fontSize: 12, fontWeight: 600, color: '#318223', background: '#eaf4e9', padding: '4px 12px', borderRadius: 20, marginBottom: 14, cursor: 'pointer', textDecoration: 'none' },
-  name: { fontSize: 20, fontWeight: 800, color: '#1a1a1a', margin: '0 0 12px', lineHeight: 1.35, letterSpacing: '0em', overflowWrap: 'anywhere' },
+  catBadge: { display: 'inline-block', fontSize: 12, fontWeight: 600, color: 'var(--color-primary)', background: 'var(--color-primary-tint)', padding: '4px 12px', borderRadius: 20, marginBottom: 14, cursor: 'pointer', textDecoration: 'none' },
+  name: { fontSize: 20, fontWeight: 800, color: 'var(--color-text)', margin: '0 0 12px', lineHeight: 1.35, letterSpacing: '0em', overflowWrap: 'anywhere' },
   nameMobile: { fontSize: 18, lineHeight: 1.36 },
   ratingRow: { display: 'flex', alignItems: 'center', marginBottom: 16 },
   priceRow: { display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 },
-  price: { fontSize: 28, fontWeight: 800, color: '#318223' },
-  origPrice: { fontSize: 16, color: '#aaa', textDecoration: 'line-through' },
-  discountBadge: { background: '#fee', color: '#e84848', fontSize: 13, fontWeight: 700, padding: '3px 8px', borderRadius: 6 },
-  shortDesc: { fontSize: 14, color: '#666', lineHeight: 1.8, margin: '0 0 20px' },
-  divider: { borderTop: '1px solid #f0f0f0', margin: '20px 0' },
+  price: { fontSize: 28, fontWeight: 800, color: 'var(--color-primary)' },
+  origPrice: { fontSize: 16, color: 'var(--color-price-old)', textDecoration: 'line-through' },
+  discountBadge: { background: '#fee', color: 'var(--color-sale)', fontSize: 13, fontWeight: 700, padding: '3px 8px', borderRadius: 6 },
+  shortDesc: { fontSize: 14, color: 'var(--color-text-muted)', lineHeight: 1.8, margin: '0 0 20px' },
+  divider: { borderTop: '1px solid var(--color-border)', margin: '20px 0' },
   variantWrap: { marginBottom: 20 },
   variantGrid: { display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 10 },
   variantGridMobile: { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 10, marginTop: 10 },
-  variantBtn: { minWidth: 140, maxWidth: '100%', background: '#fff', border: '1.5px solid #e1e8df', borderRadius: 10, padding: '10px 12px', color: '#333', cursor: 'pointer', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 10, textAlign: 'left', transition: 'all .2s', overflow: 'hidden', boxSizing: 'border-box' },
+  variantBtn: { minWidth: 140, maxWidth: '100%', background: '#fff', border: '1.5px solid var(--color-border)', borderRadius: 10, padding: '10px 12px', color: 'var(--color-text)', cursor: 'pointer', display: 'flex', flexDirection: 'row', alignItems: 'center', gap: 10, textAlign: 'left', transition: 'all .2s', overflow: 'hidden', boxSizing: 'border-box' },
   variantBtnMobile: { width: '100%', minWidth: 0, flex: 'none', padding: '9px 10px', gap: 8 },
-  variantThumb: { width: 44, height: 44, borderRadius: 8, objectFit: 'cover', flexShrink: 0, border: '1px solid #e6eee3', background: '#f7faf6' },
+  variantThumb: { width: 44, height: 44, borderRadius: 8, objectFit: 'cover', flexShrink: 0, border: '1px solid #e6eee3', background: 'var(--color-background)' },
   variantThumbMobile: { width: 34, height: 34, borderRadius: 7 },
   variantText: { display: 'flex', flexDirection: 'column', gap: 4, minWidth: 0, overflow: 'hidden', overflowWrap: 'anywhere', lineHeight: 1.35 },
-  variantPrice: { fontSize: 12, fontWeight: 800, color: '#318223' },
-  variantBtnActive: { borderColor: '#318223', background: '#f0f8ef', color: '#318223', boxShadow: '0 8px 20px rgba(49,130,35,0.12)' },
+  variantPrice: { fontSize: 12, fontWeight: 800, color: 'var(--color-primary)' },
+  variantBtnActive: { borderColor: 'var(--color-primary)', background: 'var(--color-primary-tint)', color: 'var(--color-primary)', boxShadow: '0 8px 20px rgba(49,130,35,0.12)' },
   colorGrid: { display: 'flex', flexWrap: 'wrap', gap: 12, marginTop: 10 },
-  colorBtn: { width: 42, height: 42, borderRadius: '50%', padding: 3, background: '#fff', border: '2px solid #e1e8df', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', transition: 'all .2s' },
-  colorBtnActive: { borderColor: '#318223', boxShadow: '0 0 0 4px rgba(49,130,35,0.12)' },
+  colorBtn: { width: 42, height: 42, borderRadius: '50%', padding: 3, background: '#fff', border: '2px solid var(--color-border)', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', transition: 'all .2s' },
+  colorBtnActive: { borderColor: 'var(--color-primary)', boxShadow: '0 0 0 4px rgba(49,130,35,0.12)' },
   colorDot: { display: 'block', width: 28, height: 28, borderRadius: '50%', border: '1.5px solid #cfd8cf' },
   qtyRow: { display: 'flex', alignItems: 'center', gap: 20, marginBottom: 20 },
-  label: { fontSize: 14, fontWeight: 600, color: '#555' },
-  qtyControl: { display: 'flex', alignItems: 'center', gap: 0, border: '1px solid #e0e0e0', borderRadius: 10, overflow: 'hidden' },
-  qtyBtn: { width: 40, height: 40, background: '#f7f7f5', border: 'none', fontSize: 18, cursor: 'pointer', color: '#333', fontWeight: 500 },
+  label: { fontSize: 14, fontWeight: 600, color: 'var(--color-text-muted)' },
+  qtyControl: { display: 'flex', alignItems: 'center', gap: 0, border: '1px solid var(--color-border)', borderRadius: 10, overflow: 'hidden' },
+  qtyBtn: { width: 44, height: 44, background: 'var(--color-background)', border: 'none', fontSize: 18, cursor: 'pointer', color: 'var(--color-text)', fontWeight: 500 },
   qtyNum: { width: 44, textAlign: 'center', fontSize: 15, fontWeight: 700 },
   actions: { display: 'flex', gap: 12, marginBottom: 20 },
   mobileBuyDock: { position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 99, display: 'flex', alignItems: 'center', gap: 14, padding: '10px 16px calc(10px + env(safe-area-inset-bottom, 0px))', borderTop: '1px solid #e8eee5', background: 'rgba(255,255,255,.97)', boxShadow: '0 -8px 24px rgba(20,45,18,.12)', boxSizing: 'border-box' },
-  addBtn: { flex: 1, background: '#fff', color: '#318223', border: '2px solid #318223', padding: '14px 20px', borderRadius: 10, fontSize: 15, fontWeight: 700, cursor: 'pointer', transition: 'transform .2s, box-shadow .2s, background .2s, color .2s' },
-  addBtnAdded: { background: '#eaf4e9', color: '#2a6e1e' },
-  buyNowBtn: { flex: 1, background: '#318223', color: '#fff', border: '2px solid #318223', padding: '14px 20px', borderRadius: 10, fontSize: 15, fontWeight: 700, cursor: 'pointer', transition: 'transform .2s, box-shadow .2s, background .2s' },
-  perks: { display: 'flex', flexDirection: 'column', gap: 18, alignItems: 'stretch', background: '#f7faf6', borderRadius: 12, padding: '16px 18px' },
+  addBtn: { ...ui.btn, ...ui.secondary, flex: 1 },
+  addBtnAdded: { background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)' },
+  buyNowBtn: { flex: 1, background: 'var(--color-primary)', color: '#fff', border: '2px solid var(--color-primary)', padding: '14px 20px', borderRadius: 10, fontSize: 15, fontWeight: 700, cursor: 'pointer', transition: 'transform .2s, box-shadow .2s, background .2s' },
+  perks: { display: 'flex', flexDirection: 'column', gap: 18, alignItems: 'stretch', background: 'var(--color-background)', borderRadius: 12, padding: '16px 18px' },
   perkList: { display: 'flex', flexDirection: 'column', gap: 8 },
-  perk: { fontSize: 13, color: '#555', whiteSpace: 'normal', overflowWrap: 'anywhere' },
+  perk: { fontSize: 13, color: 'var(--color-text-muted)', whiteSpace: 'normal', overflowWrap: 'anywhere' },
   supportWrap: { width: '100%', display: 'flex', justifyContent: 'center' },
-  supportCard: { display: 'flex', flexDirection: 'column', gap: 4, alignItems: 'center', justifyContent: 'center', width: '100%', maxWidth: 360, padding: '14px 16px', borderRadius: 12, background: '#fff', border: '1px solid #dfe8dc', textDecoration: 'none', textAlign: 'center' },
+  supportCard: { display: 'flex', flexDirection: 'column', gap: 4, alignItems: 'center', justifyContent: 'center', width: '100%', maxWidth: 360, padding: '14px 16px', borderRadius: 12, background: '#fff', border: '1px solid var(--color-border)', textDecoration: 'none', textAlign: 'center' },
   supportLabel: { fontSize: 12, fontWeight: 600, color: '#6f7f6a', textTransform: 'uppercase', letterSpacing: '0.04em' },
-  supportPhone: { fontSize: 20, fontWeight: 800, color: '#318223', lineHeight: 1.2 },
+  supportPhone: { fontSize: 20, fontWeight: 800, color: 'var(--color-primary)', lineHeight: 1.2 },
   tabsWrap: { marginBottom: 48 },
-  tabBar: { display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', borderBottom: '1px solid #f0f0f0', marginBottom: 24, maxWidth: 720 },
+  tabBar: { display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', borderBottom: '1px solid var(--color-border)', marginBottom: 24, maxWidth: 720 },
   tabBtn: { width: '100%', minHeight: 52, background: 'none', border: 'none', borderBottom: '2px solid transparent', padding: '12px 10px', fontSize: 14, cursor: 'pointer', transition: 'all .2s', textAlign: 'center', whiteSpace: 'nowrap' },
   tabContent: { padding: '0 4px' },
-  tabText: { fontSize: 14, color: '#555', lineHeight: 1.9, maxWidth: 720 },
-  structuredText: { maxWidth: 900, color: '#555', fontSize: 15, lineHeight: 1.85 },
-  structuredHeading: { fontSize: 18, fontWeight: 800, color: '#222', margin: '22px 0 10px', lineHeight: 1.45, letterSpacing: '0.01em' },
-  structuredParagraph: { fontSize: 15, color: '#5f5f5f', lineHeight: 1.9, margin: '0 0 14px' },
-  structuredList: { margin: '0 0 18px 20px', padding: 0, color: '#555', lineHeight: 1.85 },
+  tabText: { fontSize: 14, color: 'var(--color-text-muted)', lineHeight: 1.9, maxWidth: 720 },
+  structuredText: { maxWidth: 900, color: 'var(--color-text-muted)', fontSize: 15, lineHeight: 1.85 },
+  structuredHeading: { fontSize: 18, fontWeight: 800, color: 'var(--color-text)', margin: '22px 0 10px', lineHeight: 1.45, letterSpacing: '0.01em' },
+  structuredParagraph: { fontSize: 15, color: 'var(--color-text-muted)', lineHeight: 1.9, margin: '0 0 14px' },
+  structuredList: { margin: '0 0 18px 20px', padding: 0, color: 'var(--color-text-muted)', lineHeight: 1.85 },
   structuredListItem: { marginBottom: 8, paddingLeft: 4 },
-  structuredQuote: { margin: '12px 0 18px', padding: '12px 16px', borderLeft: '3px solid #8ab77e', background: '#f7faf6', color: '#4c6248', borderRadius: '0 8px 8px 0' },
+  structuredQuote: { margin: '12px 0 18px', padding: '12px 16px', borderLeft: '3px solid #8ab77e', background: 'var(--color-background)', color: 'var(--color-text-muted)', borderRadius: '0 8px 8px 0' },
   structuredSpace: { height: 10 },
   review: { borderBottom: '1px solid #f5f5f5', paddingBottom: 16, marginBottom: 16 },
   reviewHeader: { display: 'flex', gap: 12, alignItems: 'center', marginBottom: 6 },
-  reviewName: { fontSize: 14, fontWeight: 700, color: '#1a1a1a' },
-  reviewText: { fontSize: 13, color: '#666', lineHeight: 1.7, margin: 0 },
+  reviewName: { fontSize: 14, fontWeight: 700, color: 'var(--color-text)' },
+  reviewText: { fontSize: 13, color: 'var(--color-text-muted)', lineHeight: 1.7, margin: 0 },
   related: {},
-  relatedTitle: { fontSize: 22, fontWeight: 800, color: '#1a1a1a', marginBottom: 20, letterSpacing: '-0.3px' },
+  relatedTitle: { fontSize: 22, fontWeight: 800, color: 'var(--color-text)', marginBottom: 20, letterSpacing: '-0.3px' },
 };
 
 
@@ -2004,37 +2028,37 @@ const ppStyles = {
 const CartPage = (props) => <CheckoutPage {...props} />;
 
 const cartStyles = {
-  title: { fontSize: 28, fontWeight: 800, color: '#1a1a1a', marginBottom: 28, letterSpacing: '-0.5px' },
+  title: { fontSize: 28, fontWeight: 800, color: 'var(--color-text)', marginBottom: 28, letterSpacing: '-0.5px' },
   layout: { display: 'grid', gridTemplateColumns: '1fr 340px', gap: 32, alignItems: 'start' },
-  items: { background: '#fff', borderRadius: 14, border: '1px solid #f0f0f0', overflow: 'hidden' },
-  itemsHead: { display: 'grid', gridTemplateColumns: 'minmax(0, 2.4fr) 1fr 1fr 1fr 32px', gap: 16, padding: '14px 16px', background: '#f7faf6', borderBottom: '1px solid #eef3ed' },
-  colLabel: { fontSize: 12, fontWeight: 700, color: '#888', letterSpacing: '0.05em', textTransform: 'uppercase' },
+  items: { background: '#fff', borderRadius: 14, border: '1px solid var(--color-border)', overflow: 'hidden' },
+  itemsHead: { display: 'grid', gridTemplateColumns: 'minmax(0, 2.4fr) 1fr 1fr 1fr 32px', gap: 16, padding: '14px 16px', background: 'var(--color-background)', borderBottom: '1px solid #eef3ed' },
+  colLabel: { fontSize: 12, fontWeight: 700, color: 'var(--color-text-muted)', letterSpacing: '0.05em', textTransform: 'uppercase' },
   row: { display: 'grid', gridTemplateColumns: 'minmax(0, 2.4fr) 1fr 1fr 1fr 32px', gap: 16, padding: '18px 16px', borderBottom: '1px solid #f5f5f5', alignItems: 'center' },
   productCol: { display: 'flex', alignItems: 'center', gap: 16, minWidth: 0 },
-  itemName: { display: 'block', fontSize: 14, fontWeight: 600, color: '#1a1a1a', marginBottom: 4, cursor: 'pointer', lineHeight: 1.4, textDecoration: 'none' },
-  itemCat: { fontSize: 12, color: '#aaa' },
-  itemVariant: { fontSize: 12, color: '#318223', fontWeight: 600, marginTop: 3, marginBottom: 6 },
-  priceCol: { fontSize: 14, color: '#444' },
+  itemName: { display: 'block', fontSize: 14, fontWeight: 600, color: 'var(--color-text)', marginBottom: 4, cursor: 'pointer', lineHeight: 1.4, textDecoration: 'none' },
+  itemCat: { fontSize: 12, color: 'var(--color-price-old)' },
+  itemVariant: { fontSize: 12, color: 'var(--color-primary)', fontWeight: 600, marginTop: 3, marginBottom: 6 },
+  priceCol: { fontSize: 14, color: 'var(--color-text-muted)' },
   qtyCol: { display: 'flex', justifyContent: 'center' },
-  qtyControl: { display: 'inline-flex', alignItems: 'center', border: '1px solid #e0e0e0', borderRadius: 8, overflow: 'hidden' },
-  qtyBtn: { width: 32, height: 32, background: '#f7f7f5', border: 'none', fontSize: 16, cursor: 'pointer', color: '#333' },
+  qtyControl: { display: 'inline-flex', alignItems: 'center', border: '1px solid var(--color-border)', borderRadius: 8, overflow: 'hidden' },
+  qtyBtn: { width: 44, height: 44, background: 'var(--color-background)', border: 'none', fontSize: 16, cursor: 'pointer', color: 'var(--color-text)' },
   qtyNum: { width: 36, textAlign: 'center', fontSize: 14, fontWeight: 700 },
   removeBtn: { background: 'none', border: 'none', cursor: 'pointer', color: '#ccc', fontSize: 14, padding: 4, borderRadius: 6 },
-  continueBtn: { display: 'inline-flex', background: 'none', border: 'none', color: '#318223', fontSize: 13, fontWeight: 600, cursor: 'pointer', padding: '8px 20px', textDecoration: 'none' },
-  summary: { background: '#fff', borderRadius: 14, border: '1px solid #f0f0f0', padding: '24px', position: 'sticky', top: 80 },
-  summaryTitle: { fontSize: 16, fontWeight: 700, color: '#1a1a1a', marginBottom: 20 },
-  summaryRow: { display: 'flex', justifyContent: 'space-between', fontSize: 14, color: '#555', marginBottom: 12 },
-  perkBanner: { display: 'flex', alignItems: 'center', gap: 10, background: '#eaf4e9', color: '#25651b', borderRadius: 10, padding: '10px 14px', marginBottom: 16, fontSize: 14, fontWeight: 600 },
-  perkIcon: { width: 20, height: 20, borderRadius: '50%', background: '#318223', color: '#fff', fontSize: 12, fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
-  perkClose: { border: 0, background: 'none', color: '#25651b', fontSize: 22, lineHeight: 1, cursor: 'pointer', padding: '0 4px' },
-  oldPrice: { fontSize: 12, color: '#aaa', textDecoration: 'line-through', fontWeight: 500, marginTop: 2 },
-  savedNote: { display: 'block', fontSize: 12, color: '#888', fontStyle: 'italic', fontWeight: 400 },
-  totalBox: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#f5f8f3', borderRadius: 10, padding: '14px 14px', fontWeight: 700, fontSize: 16, marginBottom: 4 },
-  percentNote: { display: 'block', fontSize: 12, color: '#d9534f', fontWeight: 500, marginTop: 2 },
-  freeShipNote: { fontSize: 12, color: '#318223', background: '#eaf4e9', padding: '8px 12px', borderRadius: 8, marginBottom: 12 },
-  divider: { borderTop: '1px solid #f0f0f0', margin: '16px 0' },
-  ctaBtn: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '100%', background: '#318223', color: '#fff', border: 'none', padding: '14px 0', borderRadius: 10, fontSize: 15, fontWeight: 700, cursor: 'pointer', marginTop: 16, textDecoration: 'none' },
-  secureBadge: { textAlign: 'center', fontSize: 12, color: '#aaa', marginTop: 12 },
+  continueBtn: { display: 'inline-flex', background: 'none', border: 'none', color: 'var(--color-primary)', fontSize: 13, fontWeight: 600, cursor: 'pointer', padding: '8px 20px', textDecoration: 'none' },
+  summary: { background: '#fff', borderRadius: 14, border: '1px solid var(--color-border)', padding: '24px', position: 'sticky', top: 104 },
+  summaryTitle: { fontSize: 16, fontWeight: 700, color: 'var(--color-text)', marginBottom: 20 },
+  summaryRow: { display: 'flex', justifyContent: 'space-between', fontSize: 14, color: 'var(--color-text-muted)', marginBottom: 12 },
+  perkBanner: { display: 'flex', alignItems: 'center', gap: 10, background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)', borderRadius: 10, padding: '10px 14px', marginBottom: 16, fontSize: 14, fontWeight: 600 },
+  perkIcon: { width: 20, height: 20, borderRadius: '50%', background: 'var(--color-primary)', color: '#fff', fontSize: 12, fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
+  perkClose: { border: 0, background: 'none', color: 'var(--color-primary-strong)', fontSize: 22, lineHeight: 1, cursor: 'pointer', width: 44, height: 44, margin: '-10px -10px -10px 0', padding: 0, flexShrink: 0 },
+  oldPrice: { fontSize: 12, color: 'var(--color-price-old)', textDecoration: 'line-through', fontWeight: 500, marginTop: 2 },
+  savedNote: { display: 'block', fontSize: 12, color: 'var(--color-text-muted)', fontStyle: 'italic', fontWeight: 400 },
+  totalBox: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'var(--color-background)', borderRadius: 10, padding: '14px 14px', fontWeight: 700, fontSize: 16, marginBottom: 4 },
+  percentNote: { display: 'block', fontSize: 12, color: 'var(--color-sale)', fontWeight: 500, marginTop: 2 },
+  freeShipNote: { fontSize: 12, color: 'var(--color-primary)', background: 'var(--color-primary-tint)', padding: '8px 12px', borderRadius: 8, marginBottom: 12 },
+  divider: { borderTop: '1px solid var(--color-border)', margin: '16px 0' },
+  ctaBtn: { ...ui.btn, ...ui.primary, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '100%', padding: '14px 0', marginTop: 16, textDecoration: 'none' },
+  secureBadge: { textAlign: 'center', fontSize: 12, color: 'var(--color-price-old)', marginTop: 12 },
 };
 
 const PROVINCE_OPTIONS = [
@@ -2276,7 +2300,7 @@ const getStandardDeliveryNote = (city) => {
 };
 
 // Fee settings come from data/settings.json (`shipping`, edited in the admin); the build bakes them here.
-const BAKED_SHIPPING = /*BAKED_SHIPPING*/{"hcmFreeWeight":5000,"otherFreeWeight":3000,"firstKgFee":16000,"extraKgFee":4000,"expressFee":15000,"defaultItemWeight":500,"smallOrderThreshold":150000,"smallOrderFee":20000}/*END_BAKED_SHIPPING*/;
+const BAKED_SHIPPING = /*BAKED_SHIPPING*/{"hcmFreeWeight":5000,"otherFreeWeight":3000,"firstKgFee":16000,"extraKgFee":4000,"expressFee":25000,"defaultItemWeight":500,"smallOrderThreshold":150000,"smallOrderFee":20000}/*END_BAKED_SHIPPING*/;
 const SHIPPING_RULES = {
   hcmFreeWeight: 5000,
   otherFreeWeight: 3000,
@@ -2348,8 +2372,8 @@ const calculateShipping = (cart, { city = '', deliveryMethod = 'standard' } = {}
 
 const CHECKOUT_AUTOCOMPLETE = { name: 'name', phone: 'tel', address: 'street-address', note: 'off' };
 
-const FieldError = ({ message }) => (message
-  ? <span style={coStyles.error} role="alert"><span style={coStyles.errorIcon} aria-hidden="true">!</span>{message}</span>
+const FieldError = ({ message, id }) => (message
+  ? <span id={id} style={coStyles.error} role="alert"><span style={coStyles.errorIcon} aria-hidden="true">!</span>{message}</span>
   : null);
 
 const CheckoutField = ({ id, label, placeholder, form, setForm, errors, setErrors, type = 'text', multiline = false, onCommit, validate, prefix = null }) => {
@@ -2376,6 +2400,8 @@ const CheckoutField = ({ id, label, placeholder, form, setForm, errors, setError
     ref,
     id: `checkout-${id}`,
     name: id,
+    'aria-invalid': errors[id] ? 'true' : undefined,
+    'aria-describedby': errors[id] ? `checkout-${id}-error` : undefined,
     placeholder,
     autoComplete: CHECKOUT_AUTOCOMPLETE[id] || 'off',
     defaultValue: form[id] || '',
@@ -2390,16 +2416,16 @@ const CheckoutField = ({ id, label, placeholder, form, setForm, errors, setError
         ? <textarea
             {...inputProps}
             rows={2}
-            style={{ ...coStyles.input, minHeight: 64, resize: 'vertical', borderColor: errors[id] ? '#e84848' : '#e8e8e8' }}
+            style={{ ...coStyles.input, minHeight: 64, resize: 'vertical', borderColor: errors[id] ? 'var(--color-danger)' : 'var(--color-border-strong)' }}
           />
         : <div style={prefix ? coStyles.prefixRow : undefined}>{prefix}<input
             {...inputProps}
-            style={{ ...coStyles.input, borderColor: errors[id] ? '#e84848' : '#e8e8e8' }}
+            style={{ ...coStyles.input, borderColor: errors[id] ? 'var(--color-danger)' : 'var(--color-border-strong)' }}
             type={type}
             inputMode={type === 'tel' ? 'tel' : undefined}
           /></div>
       }
-      <FieldError message={errors[id]} />
+      <FieldError id={`checkout-${id}-error`} message={errors[id]} />
     </div>
   );
 };
@@ -2453,8 +2479,10 @@ const CheckoutSuggestField = ({ id, label, options, placeholder, form, setForm, 
       <input
         ref={ref}
         id={`checkout-${id}`}
+        aria-invalid={errors[id] ? 'true' : undefined}
+        aria-describedby={errors[id] ? `checkout-${id}-error` : undefined}
         name={id}
-        style={{ ...coStyles.input, background: disabled ? '#f7f7f5' : '#fff', borderColor: errors[id] ? '#e84848' : '#e8e8e8', cursor: disabled ? 'not-allowed' : 'text' }}
+        style={{ ...coStyles.input, background: disabled ? 'var(--color-background)' : '#fff', borderColor: errors[id] ? 'var(--color-danger)' : 'var(--color-border-strong)', cursor: disabled ? 'not-allowed' : 'text' }}
         type="text"
         defaultValue={form[id] || ''}
         disabled={disabled}
@@ -2500,7 +2528,7 @@ const CheckoutSuggestField = ({ id, label, options, placeholder, form, setForm, 
           ))}
         </div>
       )}
-      <FieldError message={errors[id]} />
+      <FieldError id={`checkout-${id}-error`} message={errors[id]} />
     </div>
   );
 };
@@ -2559,13 +2587,15 @@ const CheckoutAddressField = ({ form, setForm, errors, setErrors }) => {
       <input
         ref={ref}
         id="checkout-address"
+        aria-invalid={errors.address ? 'true' : undefined}
+        aria-describedby={errors.address ? 'checkout-address-error' : undefined}
         name="address"
         type="text"
         defaultValue={form.address || ''}
         placeholder="Ví dụ: 173/5/19 Khuông Việt"
         autoComplete="street-address"
         enterKeyHint="next"
-        style={{ ...coStyles.input, borderColor: errors.address ? '#e84848' : '#e8e8e8' }}
+        style={{ ...coStyles.input, borderColor: errors.address ? 'var(--color-danger)' : 'var(--color-border)' }}
         onFocus={() => {
           setOpen(true);
           loadHcmStreets().then(setStreets);
@@ -2592,7 +2622,7 @@ const CheckoutAddressField = ({ form, setForm, errors, setErrors }) => {
       />
       {open && text.trim().length >= 2 && suggestions.length > 0 && (
         <div style={coStyles.suggestBox} role="listbox">
-          <button type="button" style={{ ...coStyles.suggestItem, color: '#666' }} onMouseDown={e => { e.preventDefault(); setOpen(false); }}>
+          <button type="button" style={{ ...coStyles.suggestItem, color: 'var(--color-text-muted)' }} onMouseDown={e => { e.preventDefault(); setOpen(false); }}>
             ✓ {text.trim()}
           </button>
           {suggestions.map((item, index) => (
@@ -2601,7 +2631,7 @@ const CheckoutAddressField = ({ form, setForm, errors, setErrors }) => {
               type="button"
               role="option"
               aria-selected={index === active}
-              style={{ ...coStyles.suggestItem, background: index === active ? '#f0f8ed' : '#fff' }}
+              style={{ ...coStyles.suggestItem, background: index === active ? 'var(--color-primary-tint)' : '#fff' }}
               onMouseDown={e => { e.preventDefault(); apply(item); }}
             >
               {item.label}
@@ -2612,7 +2642,7 @@ const CheckoutAddressField = ({ form, setForm, errors, setErrors }) => {
       )}
       </div>
       <div style={coStyles.fieldHint}>Gõ số nhà + tên đường rồi chọn gợi ý, hoặc dán nguyên địa chỉ (có phường, quận, tỉnh) để tự điền.</div>
-      <FieldError message={errors.address} />
+      <FieldError id="checkout-address-error" message={errors.address} />
     </div>
   );
 };
@@ -2761,41 +2791,41 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
   if (placed) return (
     <div style={{ maxWidth: 540, margin: '80px auto', textAlign: 'center', padding: '0 24px' }}>
       <div style={coStyles.successIcon}>✓</div>
-      <h2 style={{ fontSize: 26, fontWeight: 800, color: '#1a1a1a', marginBottom: 12 }}>Đặt hàng thành công!</h2>
-      <p style={{ color: '#666', lineHeight: 1.7, marginBottom: 8 }}>
+      <h2 style={{ fontSize: 26, fontWeight: 800, color: 'var(--color-text)', marginBottom: 12 }}>Đặt hàng thành công!</h2>
+      <p style={{ color: 'var(--color-text-muted)', lineHeight: 1.7, marginBottom: 8 }}>
         Cảm ơn <strong>{[form.salutation, form.name].filter(Boolean).join(' ')}</strong>! Đơn hàng của bạn đã được tiếp nhận.
       </p>
-      <p style={{ color: '#888', fontSize: 13, marginBottom: 32 }}>
+      <p style={{ color: 'var(--color-text-muted)', fontSize: 13, marginBottom: 32 }}>
         Chúng tôi sẽ liên hệ xác nhận qua số <strong>{form.phone}</strong> trong vòng 30 phút.
       </p>
       {orderReceipt && (
-        <div style={{ textAlign: 'left', background: '#f7faf6', borderRadius: 12, padding: '16px 18px', marginBottom: 24 }}>
-          {orderReceipt.reference && <div style={{ fontWeight: 700, color: '#318223', marginBottom: 12 }}>Mã đơn: {orderReceipt.reference}</div>}
+        <div style={{ textAlign: 'left', background: 'var(--color-background)', borderRadius: 12, padding: '16px 18px', marginBottom: 24 }}>
+          {orderReceipt.reference && <div style={{ fontWeight: 700, color: 'var(--color-primary)', marginBottom: 12 }}>Mã đơn: {orderReceipt.reference}</div>}
           {orderReceipt.items.map(item => (
             <div key={getCartItemKey(item)} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, marginBottom: 8, fontSize: 13 }}>
               <span>{item.name}{item.selectedVariant?.name ? ` · ${item.selectedVariant.name}` : ''} × {item.qty}</span>
               <strong>{(item.price * item.qty).toLocaleString('vi-VN')}đ</strong>
             </div>
           ))}
-          <div style={{ borderTop: '1px solid #e4ebe1', marginTop: 12, paddingTop: 12, fontWeight: 700 }}>
+          <div style={{ borderTop: '1px solid var(--color-border)', marginTop: 12, paddingTop: 12, fontWeight: 700 }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 6 }}><span>Tạm tính</span><span>{orderReceipt.subtotal.toLocaleString('vi-VN')}đ</span></div>
             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 6 }}><span>Vận chuyển</span><span>{orderReceipt.shipping === 0 ? 'Miễn phí' : `${orderReceipt.shipping.toLocaleString('vi-VN')}đ`}</span></div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', color: '#318223' }}><span>Tổng cộng</span><span>{orderReceipt.total.toLocaleString('vi-VN')}đ</span></div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', color: 'var(--color-primary)' }}><span>Tổng cộng</span><span>{orderReceipt.total.toLocaleString('vi-VN')}đ</span></div>
           </div>
         </div>
       )}
       <div style={coStyles.successActions}>
-        <button style={coStyles.primaryBtn} onClick={() => setPage({ name: 'home' })}>Tiếp tục mua sắm</button>
+        <button type="button" className="pl-btn-primary" style={coStyles.primaryBtn} onClick={() => setPage({ name: 'home' })}>Tiếp tục mua sắm</button>
       </div>
     </div>
   );
 
   if (!cart.length) return (
     <div style={{ maxWidth: 600, margin: '80px auto', textAlign: 'center', padding: '0 24px' }}>
-      <div style={{ fontSize: 64, marginBottom: 16 }}>🛒</div>
-      <h2 style={{ fontSize: 22, fontWeight: 700, color: '#1a1a1a', marginBottom: 12 }}>Giỏ hàng trống</h2>
-      <p style={{ color: '#888', marginBottom: 28 }}>Hãy thêm sản phẩm yêu thích vào giỏ nhé!</p>
-      <a href="/" style={cartStyles.ctaBtn}>Tiếp tục mua sắm</a>
+      <div style={{ marginBottom: 16, color: 'var(--color-primary)', display: 'flex', justifyContent: 'center' }}><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+      <h2 style={{ fontSize: 22, fontWeight: 700, color: 'var(--color-text)', marginBottom: 12 }}>Giỏ hàng trống</h2>
+      <p style={{ color: 'var(--color-text-muted)', marginBottom: 28 }}>Hãy thêm sản phẩm yêu thích vào giỏ nhé!</p>
+      <a href="/" className="pl-btn-primary" style={cartStyles.ctaBtn}>Tiếp tục mua sắm</a>
     </div>
   );
 
@@ -2857,7 +2887,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
       <label style={{ ...coStyles.payChoice, ...coStyles.payChoiceActive }}>
         <input type="radio" name="pay" checked readOnly style={{ accentColor: '#318223', width: 18, height: 18 }} />
         <span style={coStyles.payIcon} aria-hidden="true">💵</span>
-        <span><strong>Thanh toán khi nhận hàng (COD)</strong><br /><span style={{ fontSize: 13, color: '#777' }}>Kiểm tra hàng rồi mới trả tiền</span></span>
+        <span><strong>Thanh toán khi nhận hàng (COD)</strong><br /><span style={{ fontSize: 13, color: 'var(--color-text-muted)' }}>Kiểm tra hàng rồi mới trả tiền</span></span>
       </label>
     </section>
   );
@@ -2867,7 +2897,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
       <h2 id="checkout-cart-title" style={coStyles.bigTitle}>Giỏ hàng <span style={coStyles.countNote}>({itemCount})</span></h2>
       {showPerkBanner && (
         <div style={cartStyles.perkBanner} role="note">
-          <span style={cartStyles.perkIcon} aria-hidden="true">!</span>
+          <span style={cartStyles.perkIcon} aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
           <span style={{ flex: 1 }}>
             {freeshipGap > 0 ? `Mua thêm ${freeshipGap.toLocaleString('vi-VN')}đ để được freeship` : `Đơn của bạn được freeship`} · Đổi trả trong 7 ngày
           </span>
@@ -2900,7 +2930,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
                   <span style={cartStyles.qtyNum}>{item.qty}</span>
                   <button type="button" style={cartStyles.qtyBtn} onClick={() => updateQty(itemKey, +1)} aria-label="Tăng số lượng">+</button>
                 </div>
-                <button type="button" style={coStyles.removeLink} onClick={() => removeItem(itemKey)}>🗑 Xóa</button>
+                <button type="button" style={coStyles.removeLink} onClick={() => removeItem(itemKey)}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 6h18M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>Xóa</button>
               </div>
             </div>
           </div>
@@ -2919,13 +2949,13 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
       </div>
       <div style={coStyles.summaryRow}>
         <span>Phí giao hàng</span>
-        <span style={{ color: shipping === 0 ? '#318223' : 'inherit' }}>{shipping === 0 ? 'Miễn phí' : `${shipping.toLocaleString('vi-VN')}đ`}</span>
+        <span style={{ color: shipping === 0 ? 'var(--color-primary)' : 'inherit' }}>{shipping === 0 ? 'Miễn phí' : `${shipping.toLocaleString('vi-VN')}đ`}</span>
       </div>
       <div style={{ ...coStyles.fieldHint, marginBottom: 12 }}>{deliveryMethodLabel} · {deliveryNote}</div>
       <div style={cartStyles.totalBox}>
         <span>Tổng cộng</span>
         <span style={{ textAlign: 'right' }}>
-          <span style={{ color: '#318223', fontSize: 19 }}>{total.toLocaleString('vi-VN')}đ</span>
+          <span style={{ color: 'var(--color-primary)', fontSize: 19 }}>{total.toLocaleString('vi-VN')}đ</span>
           {savings.percent > 0 && <span style={cartStyles.percentNote}>(Giảm {savings.percent}% so với giá gốc)</span>}
         </span>
       </div>
@@ -2949,10 +2979,10 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
             <div style={coStyles.orderBarError}>{orderError || 'Vui lòng kiểm tra lại thông tin giao hàng.'}</div>
           )}
           <div style={coStyles.orderBarTotal}>
-            <div style={{ fontSize: isMobile ? 20 : 24, fontWeight: 800, color: '#318223' }}>{total.toLocaleString('vi-VN')}đ</div>
-            {savings.saved > 0 && <div style={{ fontSize: 12, color: '#777' }}>Tiết kiệm {savings.saved.toLocaleString('vi-VN')}đ</div>}
+            <div style={{ fontSize: isMobile ? 22 : 24, fontWeight: 800, color: 'var(--color-price)', fontVariantNumeric: 'tabular-nums' }}>{total.toLocaleString('vi-VN')}đ</div>
+            {savings.saved > 0 && <div style={{ fontSize: 12, color: 'var(--color-text-muted)' }}>Tiết kiệm {savings.saved.toLocaleString('vi-VN')}đ</div>}
           </div>
-          <button type="button" style={{ ...coStyles.orderBarBtn, opacity: orderSending ? 0.7 : 1, cursor: orderSending ? 'wait' : 'pointer' }} onClick={placeOrder} disabled={orderSending}>
+          <button type="button" style={{ ...coStyles.orderBarBtn, opacity: orderSending ? 0.7 : 1, cursor: orderSending ? 'wait' : 'pointer' }} onClick={placeOrder} disabled={orderSending} aria-busy={orderSending}>
             {orderSending ? 'ĐANG GỬI…' : 'ĐẶT HÀNG'}
           </button>
         </div>
@@ -2963,25 +2993,25 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
 
 const coStyles = {
   onePage: { display: 'grid', gridTemplateColumns: 'minmax(0, 1.05fr) minmax(0, 1fr)', gap: 24, alignItems: 'start' },
-  bigTitle: { fontSize: 22, fontWeight: 800, color: '#1a1a1a', margin: '0 0 18px' },
-  countNote: { fontSize: 15, color: '#888', fontWeight: 600 },
+  bigTitle: { fontSize: 22, fontWeight: 800, color: 'var(--color-text)', margin: '0 0 18px' },
+  countNote: { fontSize: 15, color: 'var(--color-text-muted)', fontWeight: 600 },
   fieldTriple: { display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 12 },
-  payChoice: { display: 'flex', alignItems: 'center', gap: 12, border: '1.5px solid #e8e8e8', borderRadius: 12, padding: '14px 16px', cursor: 'pointer' },
-  payChoiceActive: { borderColor: '#318223', background: '#f5faf3' },
+  payChoice: { display: 'flex', alignItems: 'center', gap: 12, border: '1.5px solid var(--color-border)', borderRadius: 12, padding: '14px 16px', cursor: 'pointer' },
+  payChoiceActive: { borderColor: 'var(--color-primary)', background: 'var(--color-background)' },
   payIcon: { fontSize: 24 },
   cartItem: { display: 'flex', gap: 14, padding: '14px 0', borderBottom: '1px solid #f0f0ec' },
   cartItemBody: { flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: 8 },
   cartItemTop: { display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'flex-start' },
-  cartItemName: { fontSize: 15, fontWeight: 600, color: '#1a1a1a', textDecoration: 'none', lineHeight: 1.35 },
-  cartItemPrice: { fontSize: 15, fontWeight: 800, color: '#1a1a1a', textAlign: 'right', whiteSpace: 'nowrap' },
-  variantChip: { alignSelf: 'flex-start', background: '#f2f2ee', borderRadius: 999, padding: '5px 12px', fontSize: 13, color: '#444', maxWidth: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' },
+  cartItemName: { fontSize: 15, fontWeight: 600, color: 'var(--color-text)', textDecoration: 'none', lineHeight: 1.35 },
+  cartItemPrice: { fontSize: 15, fontWeight: 800, color: 'var(--color-text)', textAlign: 'right', whiteSpace: 'nowrap' },
+  variantChip: { alignSelf: 'flex-start', background: '#f2f2ee', borderRadius: 999, padding: '5px 12px', fontSize: 13, color: 'var(--color-text-muted)', maxWidth: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' },
   cartItemActions: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 },
-  removeLink: { border: 0, background: 'none', color: '#888', fontSize: 13, cursor: 'pointer', padding: 4 },
+  removeLink: { border: 0, background: 'none', color: 'var(--color-text-muted)', fontSize: 14, cursor: 'pointer', minHeight: 44, padding: '0 8px', display: 'inline-flex', alignItems: 'center', gap: 6, borderRadius: 'var(--radius-sm)' },
   orderBar: { position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 40, background: '#fff', borderTop: '1px solid #e8e8e4', boxShadow: '0 -8px 24px rgba(0,0,0,0.06)', paddingBottom: 'env(safe-area-inset-bottom)' },
   orderBarInner: { maxWidth: 1200, margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'flex-end', gap: 16, padding: '10px 16px', flexWrap: 'wrap' },
   orderBarTotal: { textAlign: 'right', marginLeft: 'auto' },
-  orderBarBtn: { border: 0, borderRadius: 12, background: '#318223', color: '#fff', fontWeight: 800, fontSize: 16, letterSpacing: 0.5, padding: '15px 36px', minWidth: 170, fontFamily: 'inherit' },
-  orderBarError: { flexBasis: '100%', color: '#e84848', fontSize: 13, textAlign: 'right' },
+  orderBarBtn: { border: 0, borderRadius: 12, background: 'var(--color-primary)', color: '#fff', fontWeight: 800, fontSize: 16, letterSpacing: 0.5, padding: '15px 36px', minWidth: 170, fontFamily: 'inherit' },
+  orderBarError: { flexBasis: '100%', color: 'var(--color-sale)', fontSize: 13, textAlign: 'right' },
   steps: { display: 'flex', alignItems: 'center', gap: 0, marginBottom: 36, justifyContent: 'center', width: '100%', boxSizing: 'border-box' },
   stepsMobile: { justifyContent: 'space-between', gap: 2, marginBottom: 24, overflow: 'hidden' },
   stepDot: { width: 28, height: 28, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 13, fontWeight: 700 },
@@ -2989,51 +3019,51 @@ const coStyles = {
   stepLine: { width: 60, height: 1, background: '#e0e0e0', margin: '0 8px' },
   stepLineMobile: { width: 16, minWidth: 16, margin: '0 2px' },
   layout: { display: 'grid', gridTemplateColumns: '1fr 360px', gap: 28, alignItems: 'start' },
-  formCard: { background: '#fff', border: '1px solid #f0f0f0', borderRadius: 14, padding: '28px 28px 24px' },
-  cardTitle: { fontSize: 16, fontWeight: 700, color: '#1a1a1a', marginBottom: 20 },
-  formHint: { marginTop: -8, marginBottom: 18, fontSize: 15, color: '#318223', fontWeight: 700 },
+  formCard: { background: '#fff', border: '1px solid var(--color-border)', borderRadius: 14, padding: '28px 28px 24px' },
+  cardTitle: { fontSize: 16, fontWeight: 700, color: 'var(--color-text)', marginBottom: 20 },
+  formHint: { marginTop: -8, marginBottom: 18, fontSize: 15, color: 'var(--color-primary)', fontWeight: 700 },
   field: { marginBottom: 18, position: 'relative', minWidth: 0 },
   fieldPair: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14 },
-  rememberRow: { display: 'flex', alignItems: 'center', gap: 8, margin: '-4px 0 16px', fontSize: 13, color: '#555', cursor: 'pointer' },
-  label: { display: 'block', fontSize: 13, fontWeight: 600, color: '#444', marginBottom: 6 },
-  input: { width: '100%', border: '1.5px solid #e8e8e8', borderRadius: 10, padding: '11px 14px', fontSize: 16, outline: 'none', boxSizing: 'border-box', color: '#1a1a1a', fontFamily: 'inherit', transition: 'border-color .2s' },
-  suggestBox: { position: 'absolute', left: 0, right: 0, top: '100%', zIndex: 50, marginTop: 6, background: '#fff', border: '1px solid #dfe7dc', borderRadius: 12, boxShadow: '0 14px 35px rgba(0,0,0,0.12)', overflow: 'hidden' },
-  suggestItem: { display: 'block', width: '100%', border: 'none', background: '#fff', textAlign: 'left', padding: '11px 14px', fontSize: 14, color: '#1a1a1a', cursor: 'pointer', fontFamily: 'inherit' },
+  rememberRow: { display: 'flex', alignItems: 'center', gap: 8, margin: '-4px 0 16px', fontSize: 13, color: 'var(--color-text-muted)', cursor: 'pointer' },
+  label: { display: 'block', fontSize: 13, fontWeight: 600, color: 'var(--color-text-muted)', marginBottom: 6 },
+  input: { ...ui.input, transition: 'border-color .2s' },
+  suggestBox: { position: 'absolute', left: 0, right: 0, top: '100%', zIndex: 50, marginTop: 6, background: '#fff', border: '1px solid var(--color-border)', borderRadius: 12, boxShadow: '0 14px 35px rgba(0,0,0,0.12)', overflow: 'hidden' },
+  suggestItem: { display: 'block', width: '100%', border: 'none', background: '#fff', textAlign: 'left', padding: '11px 14px', fontSize: 14, color: 'var(--color-text)', cursor: 'pointer', fontFamily: 'inherit' },
   shippingOptions: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 10 },
-  shippingOption: { border: '1.5px solid #e8e8e8', background: '#fff', borderRadius: 12, padding: '12px 14px', textAlign: 'left', cursor: 'pointer', fontFamily: 'inherit' },
-  shippingOptionActive: { borderColor: '#318223', background: '#f2faf0', boxShadow: '0 8px 22px rgba(49,130,35,0.10)' },
-  shippingTitle: { display: 'block', color: '#1a1a1a', fontSize: 14, fontWeight: 800, marginBottom: 4 },
-  shippingDesc: { display: 'block', color: '#777', fontSize: 12, lineHeight: 1.45 },
+  shippingOption: { border: '1.5px solid var(--color-border)', background: '#fff', borderRadius: 12, padding: '12px 14px', textAlign: 'left', cursor: 'pointer', fontFamily: 'inherit' },
+  shippingOptionActive: { borderColor: 'var(--color-primary)', background: 'var(--color-primary-tint)', boxShadow: '0 8px 22px rgba(49,130,35,0.10)' },
+  shippingTitle: { display: 'block', color: 'var(--color-text)', fontSize: 14, fontWeight: 800, marginBottom: 4 },
+  shippingDesc: { display: 'block', color: 'var(--color-text-muted)', fontSize: 12, lineHeight: 1.45 },
   shippingUnavailable: { marginTop: 8, color: '#9a6a1f', background: '#fff8e8', borderRadius: 8, padding: '8px 10px', fontSize: 12, lineHeight: 1.5 },
-  shippingNote: { marginTop: 8, color: '#318223', fontSize: 13, lineHeight: 1.5, fontWeight: 700 },
-  error: { fontSize: 12.5, color: '#e84848', marginTop: 6, display: 'flex', alignItems: 'center', gap: 6 },
-  errorIcon: { width: 16, height: 16, borderRadius: '50%', background: '#e84848', color: '#fff', fontSize: 11, fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
-  fieldHint: { fontSize: 12, color: '#888', marginTop: 6, lineHeight: 1.4 },
-  suggestCredit: { fontSize: 11, color: '#aaa', padding: '6px 14px', textAlign: 'right' },
+  shippingNote: { marginTop: 8, color: 'var(--color-primary)', fontSize: 13, lineHeight: 1.5, fontWeight: 700 },
+  error: { fontSize: 12.5, color: 'var(--color-sale)', marginTop: 6, display: 'flex', alignItems: 'center', gap: 6 },
+  errorIcon: { width: 16, height: 16, borderRadius: '50%', background: 'var(--color-sale)', color: '#fff', fontSize: 11, fontWeight: 800, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
+  fieldHint: { fontSize: 12, color: 'var(--color-text-muted)', marginTop: 6, lineHeight: 1.4 },
+  suggestCredit: { fontSize: 11, color: 'var(--color-price-old)', padding: '6px 14px', textAlign: 'right' },
   prefixRow: { display: 'flex', gap: 8 },
-  salutation: { flex: '0 0 96px', border: '1.5px solid #e8e8e8', borderRadius: 10, padding: '0 8px', fontSize: 15, background: '#fff', color: '#1a1a1a', fontFamily: 'inherit' },
-  primaryBtn: { width: '100%', background: '#318223', color: '#fff', border: 'none', padding: '14px', borderRadius: 10, fontSize: 15, fontWeight: 700, cursor: 'pointer', marginTop: 8 },
-  secondaryBtn: { background: '#fff', color: '#318223', border: '1.5px solid #318223', padding: '13px 20px', borderRadius: 10, fontSize: 14, fontWeight: 600, cursor: 'pointer' },
+  salutation: { flex: '0 0 96px', border: '1.5px solid var(--color-border)', borderRadius: 10, padding: '0 8px', fontSize: 15, background: '#fff', color: 'var(--color-text)', fontFamily: 'inherit' },
+  primaryBtn: { ...ui.btn, ...ui.primary, width: '100%', padding: '14px', marginTop: 8 },
+  secondaryBtn: { background: '#fff', color: 'var(--color-primary)', border: '1.5px solid var(--color-primary)', padding: '13px 20px', borderRadius: 10, fontSize: 14, fontWeight: 600, cursor: 'pointer' },
   confirmActions: { display: 'flex', gap: 12, marginTop: 24, justifyContent: 'center', flexWrap: 'wrap' },
   orderError: { width: '100%', background: '#fff4e8', border: '1px solid #f2c799', borderRadius: 10, padding: '10px 12px', color: '#8a4a10', fontSize: 13, lineHeight: 1.5, fontWeight: 700, textAlign: 'center' },
-  primaryBtnSmall: { background: '#318223', color: '#fff', border: 'none', width: '40%', minWidth: 220, padding: '11px 16px', borderRadius: 10, fontSize: 13, fontWeight: 700, cursor: 'pointer' },
-  secondaryBtnSmall: { background: '#fff', color: '#318223', border: '1.5px solid #318223', width: '40%', minWidth: 220, padding: '10px 16px', borderRadius: 10, fontSize: 13, fontWeight: 600, cursor: 'pointer' },
-  confirmInfo: { background: '#f7faf6', borderRadius: 10, padding: '16px 18px', marginBottom: 20 },
+  primaryBtnSmall: { background: 'var(--color-primary)', color: '#fff', border: 'none', width: '40%', minWidth: 220, padding: '11px 16px', borderRadius: 10, fontSize: 13, fontWeight: 700, cursor: 'pointer' },
+  secondaryBtnSmall: { background: '#fff', color: 'var(--color-primary)', border: '1.5px solid var(--color-primary)', width: '40%', minWidth: 220, padding: '10px 16px', borderRadius: 10, fontSize: 13, fontWeight: 600, cursor: 'pointer' },
+  confirmInfo: { background: 'var(--color-background)', borderRadius: 10, padding: '16px 18px', marginBottom: 20 },
   confirmRow: { display: 'flex', gap: 12, marginBottom: 10, fontSize: 14 },
-  confirmLabel: { color: '#888', minWidth: 120 },
-  confirmVal: { color: '#1a1a1a', fontWeight: 600 },
-  payMethod: { borderTop: '1px solid #f0f0f0', paddingTop: 20 },
-  payOption: { display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: '#333', cursor: 'pointer' },
-  summary: { background: '#fff', border: '1px solid #f0f0f0', borderRadius: 14, padding: '24px', position: 'sticky', top: 80 },
-  candleDeliveryNote: { marginTop: 12, background: '#f2faf0', border: '1px solid #d8ead4', borderRadius: 12, padding: '12px 14px', color: '#318223', fontSize: 13, lineHeight: 1.6, fontWeight: 700 },
+  confirmLabel: { color: 'var(--color-text-muted)', minWidth: 120 },
+  confirmVal: { color: 'var(--color-text)', fontWeight: 600 },
+  payMethod: { borderTop: '1px solid var(--color-border)', paddingTop: 20 },
+  payOption: { display: 'flex', alignItems: 'center', gap: 10, fontSize: 14, color: 'var(--color-text)', cursor: 'pointer' },
+  summary: { background: '#fff', border: '1px solid var(--color-border)', borderRadius: 14, padding: '24px', position: 'sticky', top: 104 },
+  candleDeliveryNote: { marginTop: 12, background: 'var(--color-primary-tint)', border: '1px solid #d8ead4', borderRadius: 12, padding: '12px 14px', color: 'var(--color-primary)', fontSize: 13, lineHeight: 1.6, fontWeight: 700 },
   summaryItem: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 },
   summaryItemLeft: {},
-  summaryName: { fontSize: 13, fontWeight: 600, color: '#1a1a1a', lineHeight: 1.4, maxWidth: 200 },
-  summaryItemPrice: { fontSize: 13, fontWeight: 600, color: '#444', flexShrink: 0 },
-  summaryDivider: { borderTop: '1px solid #f0f0f0', margin: '14px 0' },
-  summaryRow: { display: 'flex', justifyContent: 'space-between', fontSize: 14, color: '#555', marginBottom: 10 },
-  summaryDelivery: { marginTop: -2, marginBottom: 12, color: '#777', background: '#f7faf6', borderRadius: 8, padding: '8px 10px', fontSize: 12, lineHeight: 1.5 },
-  successIcon: { width: 72, height: 72, background: '#eaf4e9', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 30, color: '#318223', margin: '0 auto 24px', fontWeight: 700 },
+  summaryName: { fontSize: 13, fontWeight: 600, color: 'var(--color-text)', lineHeight: 1.4, maxWidth: 200 },
+  summaryItemPrice: { fontSize: 13, fontWeight: 600, color: 'var(--color-text-muted)', flexShrink: 0 },
+  summaryDivider: { borderTop: '1px solid var(--color-border)', margin: '14px 0' },
+  summaryRow: { display: 'flex', justifyContent: 'space-between', fontSize: 14, color: 'var(--color-text-muted)', marginBottom: 10 },
+  summaryDelivery: { marginTop: -2, marginBottom: 12, color: 'var(--color-text-muted)', background: 'var(--color-background)', borderRadius: 8, padding: '8px 10px', fontSize: 12, lineHeight: 1.5 },
+  successIcon: { width: 72, height: 72, background: 'var(--color-primary-tint)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 30, color: 'var(--color-primary)', margin: '0 auto 24px', fontWeight: 700 },
   successActions: { display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' },
 };
 
@@ -3070,7 +3100,7 @@ const BlogPage = ({ setPage }) => {
   const pageBtnStyle = (active, disabled) => ({
     minWidth: 40, height: 40, padding: '0 12px', borderRadius: 10, border: '1.5px solid', fontSize: 14, fontWeight: 700,
     cursor: disabled ? 'default' : 'pointer', opacity: disabled ? 0.4 : 1,
-    background: active ? '#2e7d32' : '#fff', color: active ? '#fff' : '#555', borderColor: active ? '#2e7d32' : '#ddd',
+    background: active ? 'var(--color-primary-strong)' : '#fff', color: active ? '#fff' : 'var(--color-text-muted)', borderColor: active ? 'var(--color-primary-strong)' : '#ddd',
   });
 
   const tagColor = (tag) => {
@@ -3079,9 +3109,9 @@ const BlogPage = ({ setPage }) => {
   };
 
   return (
-    <div style={{ background: '#f8faf7', minHeight: '80vh', paddingBottom: 60 }}>
+    <div style={{ background: 'var(--color-background)', minHeight: '80vh', paddingBottom: 60 }}>
       {/* Hero */}
-      <div style={{ background: 'linear-gradient(135deg,#2e7d32 0%,#43a047 100%)', color: '#fff', textAlign: 'center', padding: isMobile ? '40px 20px 32px' : '60px 24px 48px' }}>
+      <div style={{ background: 'linear-gradient(135deg,var(--color-primary-strong) 0%,#43a047 100%)', color: '#fff', textAlign: 'center', padding: isMobile ? '40px 20px 32px' : '60px 24px 48px' }}>
         <h1 style={{ fontSize: isMobile ? 26 : 36, fontWeight: 900, margin: '0 0 12px', letterSpacing: '-0.5px' }}>Hướng Dẫn &amp; Kiến Thức</h1>
         <p style={{ fontSize: isMobile ? 14 : 16, opacity: 0.88, margin: 0, maxWidth: 560, marginLeft: 'auto', marginRight: 'auto', lineHeight: 1.6 }}>Khám phá cách xông thảo mộc đúng cách, lợi ích sức khỏe và những bí quyết từ thiên nhiên</p>
       </div>
@@ -3092,9 +3122,9 @@ const BlogPage = ({ setPage }) => {
           {tags.map(tag => (
             <button key={tag} onClick={() => selectTag(tag)} style={{
               padding: '8px 18px', borderRadius: 999, border: '1.5px solid', cursor: 'pointer', fontSize: 13, fontWeight: 600, transition: 'all .2s',
-              background: activeTag === tag ? '#2e7d32' : '#fff',
-              color: activeTag === tag ? '#fff' : '#555',
-              borderColor: activeTag === tag ? '#2e7d32' : '#ddd',
+              background: activeTag === tag ? 'var(--color-primary-strong)' : '#fff',
+              color: activeTag === tag ? '#fff' : 'var(--color-text-muted)',
+              borderColor: activeTag === tag ? 'var(--color-primary-strong)' : '#ddd',
             }}>{tag}</button>
           ))}
         </div>
@@ -3118,9 +3148,9 @@ const BlogPage = ({ setPage }) => {
                 <div style={{ marginBottom: 10 }}>
                   <span style={{ background: tagColor(post.tag) + '18', color: tagColor(post.tag), fontSize: 11, fontWeight: 700, padding: '3px 10px', borderRadius: 999, letterSpacing: '0.04em', textTransform: 'uppercase' }}>{post.tag}</span>
                 </div>
-                <h2 style={{ fontSize: 15, fontWeight: 700, color: '#1a1a1a', margin: '0 0 10px', lineHeight: 1.45 }}>{post.title}</h2>
-                <p style={{ fontSize: 13, color: '#777', lineHeight: 1.6, margin: '0 0 16px' }}>{post.excerpt}</p>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 12, color: '#aaa' }}>
+                <h2 style={{ fontSize: 15, fontWeight: 700, color: 'var(--color-text)', margin: '0 0 10px', lineHeight: 1.45 }}>{post.title}</h2>
+                <p style={{ fontSize: 13, color: 'var(--color-text-muted)', lineHeight: 1.6, margin: '0 0 16px' }}>{post.excerpt}</p>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 12, color: 'var(--color-price-old)' }}>
                   <span>📅 {post.date}</span>
                   <span>⏱ {post.readTime}</span>
                 </div>
@@ -3130,7 +3160,7 @@ const BlogPage = ({ setPage }) => {
         </div>
 
         {filtered.length === 0 && (
-          <div style={{ textAlign: 'center', padding: '60px 0', color: '#aaa', fontSize: 15 }}>Không có bài viết nào trong danh mục này</div>
+          <div style={{ textAlign: 'center', padding: '60px 0', color: 'var(--color-price-old)', fontSize: 15 }}>Không có bài viết nào trong danh mục này</div>
         )}
 
         {/* Pagination */}
@@ -3145,11 +3175,11 @@ const BlogPage = ({ setPage }) => {
         )}
 
         {/* CTA */}
-        <div style={{ marginTop: 48, background: 'linear-gradient(135deg,#f1f8e9,#e8f5e9)', borderRadius: 20, padding: isMobile ? '28px 20px' : '36px 40px', textAlign: 'center' }}>
+        <div style={{ marginTop: 48, background: 'linear-gradient(135deg,var(--color-primary-tint),var(--color-primary-tint))', borderRadius: 20, padding: isMobile ? '28px 20px' : '36px 40px', textAlign: 'center' }}>
           <div style={{ fontSize: 32, marginBottom: 12 }}>🌿</div>
-          <h3 style={{ fontSize: isMobile ? 18 : 22, fontWeight: 800, color: '#2e7d32', margin: '0 0 10px' }}>Muốn thử ngay hôm nay?</h3>
-          <p style={{ fontSize: 14, color: '#555', margin: '0 0 20px', lineHeight: 1.6 }}>Khám phá bộ sản phẩm xông thảo mộc tự nhiên, được tuyển chọn kỹ lưỡng từ thiên nhiên Việt Nam</p>
-          <button onClick={() => setPage({ name: 'home' })} style={{ background: '#2e7d32', color: '#fff', border: 'none', padding: '13px 32px', borderRadius: 12, fontSize: 15, fontWeight: 700, cursor: 'pointer' }}>
+          <h3 style={{ fontSize: isMobile ? 18 : 22, fontWeight: 800, color: 'var(--color-primary-strong)', margin: '0 0 10px' }}>Muốn thử ngay hôm nay?</h3>
+          <p style={{ fontSize: 14, color: 'var(--color-text-muted)', margin: '0 0 20px', lineHeight: 1.6 }}>Khám phá bộ sản phẩm xông thảo mộc tự nhiên, được tuyển chọn kỹ lưỡng từ thiên nhiên Việt Nam</p>
+          <button onClick={() => setPage({ name: 'home' })} style={{ background: 'var(--color-primary-strong)', color: '#fff', border: 'none', padding: '13px 32px', borderRadius: 12, fontSize: 15, fontWeight: 700, cursor: 'pointer' }}>
             Xem Sản Phẩm →
           </button>
         </div>

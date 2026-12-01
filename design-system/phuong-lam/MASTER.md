@@ -3,7 +3,7 @@
 > **LOGIC:** When building a specific page, first check `design-system/phuong-lam/pages/[page-name].md`.
 > If that file exists, its rules **override** this Master file. If not, follow the rules below.
 
-**Status:** PROPOSAL — waiting for owner approval ("DUYỆT"). Not applied to the site yet.
+**Status:** Approved 2026-11-30 and applied on branch `ui-upgrade/2026-11-30` (tokens live in `assets/css/tokens.css`).
 **Owner answers (2026-11-30):** no stock field (keep "Còn hàng"); **Be Vietnam Pro only, no Lora**; header shrink approved; proposal files committed, `design-system/` kept off the public site.
 **Generated:** 2026-11-30 with `ui-ux-pro-max` 2.15.0 (`--design-system -p "Phuong Lam" --variance 3 --motion 3 --density 5`), then curated.
 **Category:** E-commerce — natural home fragrance (tealight candles, herbal smoke blends, clay burners, aromatic wood).

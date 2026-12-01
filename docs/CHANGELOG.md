@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 — UI upgrade (branch `ui-upgrade/2026-11-30`, not merged yet)
+- Design tokens in `assets/css/tokens.css` (from `design-system/phuong-lam/MASTER.md`): linked by `index.html`, inlined at the top of `static-seo.css` by the build. Static pages load Be Vietnam Pro; cream page background; hard-coded colours replaced by tokens.
+- Shared button/input/badge styles (React `ui` object, `.pl-btn-*`, `:focus-visible`), product card with 18 px price and 12 px badges, 44 px tap targets, header 88/68 px.
+- Category pages: −% badge, old price, "Chọn phân loại", client-side price sort. Home search: label + no-results state.
+- Product page: "Quy cách" label for pack-size groups named "Số lượng", −% badge, trust row from settings, mobile sticky buy bar.
+- Checkout: aria-invalid / aria-describedby on fields, aria-busy on ĐẶT HÀNG, SVG icons instead of emoji.
+- Blog posts + admin post template: caption/meta colours and 12 px minimum. Full list and checklist: `UI-UPGRADE-PROPOSAL.md`.
+
 ## 2026-11-18 (privacy policy page)
 - Added `/chinh-sach-bao-mat/` (data collected at checkout, use, sharing with the shipping carrier, Facebook app note, deletion request section `#xoa-du-lieu`). Footer link on all static pages, link on the contact page, sitemap entry. `INFO_PAGES` sections accept an optional `id`. Test updated.
 
