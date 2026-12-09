@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-09 (order receipt photos)
+- Order success receipt shows each item's photo with a ×qty badge instead of a text-only line.
+
 ## 2026-11-30 — UI upgrade (branch `ui-upgrade/2026-11-30`, not merged yet)
 - Design tokens in `assets/css/tokens.css` (from `design-system/phuong-lam/MASTER.md`): linked by `index.html`, inlined at the top of `static-seo.css` by the build. Static pages load Be Vietnam Pro; cream page background; hard-coded colours replaced by tokens.
 - Shared button/input/badge styles (React `ui` object, `.pl-btn-*`, `:focus-visible`), product card with 18 px price and 12 px badges, 44 px tap targets, header 88/68 px.

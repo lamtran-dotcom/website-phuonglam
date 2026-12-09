@@ -2802,9 +2802,16 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
         <div style={{ textAlign: 'left', background: 'var(--color-background)', borderRadius: 12, padding: '16px 18px', marginBottom: 24 }}>
           {orderReceipt.reference && <div style={{ fontWeight: 700, color: 'var(--color-primary)', marginBottom: 12 }}>Mã đơn: {orderReceipt.reference}</div>}
           {orderReceipt.items.map(item => (
-            <div key={getCartItemKey(item)} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, marginBottom: 8, fontSize: 13 }}>
-              <span>{item.name}{item.selectedVariant?.name ? ` · ${item.selectedVariant.name}` : ''} × {item.qty}</span>
-              <strong>{(item.price * item.qty).toLocaleString('vi-VN')}đ</strong>
+            <div key={getCartItemKey(item)} style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 10 }}>
+              <div style={{ position: 'relative', flexShrink: 0 }}>
+                <ImgPlaceholder label={item.name} w={64} h={64} bg="#f0f5ef" style={{ borderRadius: 10 }} src={item.selectedVariant?.image || getProductDisplayImage(item, productImages)} responsiveSizes="64px" />
+                <span aria-label={`Số lượng ${item.qty}`} style={{ position: 'absolute', top: -6, right: -6, minWidth: 22, height: 22, padding: '0 6px', borderRadius: 11, background: '#318223', color: '#fff', fontSize: 12, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', boxSizing: 'border-box' }}>×{item.qty}</span>
+              </div>
+              <div style={{ flex: 1, minWidth: 0, fontSize: 13, lineHeight: 1.4 }}>
+                <div style={{ fontWeight: 600, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{item.name}</div>
+                {item.selectedVariant?.name && <div style={{ color: '#777', fontSize: 12, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{item.selectedVariant.name}</div>}
+              </div>
+              <strong style={{ fontSize: 13, flexShrink: 0 }}>{(item.price * item.qty).toLocaleString('vi-VN')}đ</strong>
             </div>
           ))}
           <div style={{ borderTop: '1px solid var(--color-border)', marginTop: 12, paddingTop: 12, fontWeight: 700 }}>
