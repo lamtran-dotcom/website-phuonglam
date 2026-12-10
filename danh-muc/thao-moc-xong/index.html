@@ -10,7 +10,10 @@
   <meta property="og:title" content="Thảo Mộc Xông Phương Lâm | Sản phẩm tự nhiên" />
   <meta property="og:description" content="Thảo Mộc Xông Phương Lâm: sản phẩm chọn lọc, phù hợp cho thư giãn, xông hương và chăm sóc không gian sống tự nhiên." />
   <meta property="og:image" content="https://phuonglam.com/assets/products/mirrored/0ac9444b.webp" />
-  <link rel="stylesheet" href="/assets/css/static-seo.css?v=c7ace0ae86" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="/assets/css/static-seo.css?v=c8900f4134" />
   <link rel="stylesheet" href="/assets/css/noel.css?v=609ce073d6" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -62,12 +65,15 @@
           <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
       </a>
+      <span class="seo-cart-wrap">
       <a class="seo-cart" href="/?cart=open" aria-label="Xem giỏ hàng">
         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path>
         </svg>
         <span class="seo-cart-count" data-static-cart-count hidden>0</span>
       </a>
+      <div class="seo-minicart"><div class="seo-minicart-panel" data-static-minicart></div></div>
+      </span>
       <label class="seo-menu-btn" for="seo-menu-toggle" aria-label="Mở menu"><span class="seo-menu-icon"></span></label>
     </div>
     </div>
@@ -91,74 +97,124 @@
         <a class="category-side-link" href="/danh-muc/nen-ly/">Nến Ly</a>
       </aside>
       <section class="category-content">
-        <div class="grid category-grid" aria-label="Danh sách sản phẩm"><a class="card" href="/san-pham/que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien/">
-      <img src="/assets/products/mirrored/0ac9444b.webp" srcset="/assets/products/responsive/0ac9444b-480.webp 480w, /assets/products/responsive/0ac9444b-720.webp 720w, /assets/products/mirrored/0ac9444b.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Quế thanh Yên Bái dùng nấu ăn và pha trà" loading="eager" fetchpriority="high" />
+        <div class="category-toolbar">
+          <p class="category-count">10 sản phẩm</p>
+          <label class="category-sort">Sắp xếp
+            <select data-category-sort>
+              <option value="order">Nổi bật</option>
+              <option value="price-asc">Giá thấp đến cao</option>
+              <option value="price-desc">Giá cao đến thấp</option>
+            </select>
+          </label>
+        </div>
+        <div class="grid category-grid" aria-label="Danh sách sản phẩm" data-category-grid><a class="card" href="/san-pham/que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien/" data-price="26000" data-order="0">
+      <div class="card-media">
+      <img src="/assets/products/mirrored/0ac9444b.webp" srcset="/assets/products/responsive/0ac9444b-480.webp 480w, /assets/products/responsive/0ac9444b-720.webp 720w, /assets/products/mirrored/0ac9444b.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Quế thanh Yên Bái dùng nấu ăn và pha trà" width="400" height="400" loading="eager" fetchpriority="high" />
+      <span class="card-badge">-59%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Quế thanh Yên Bái dùng nấu ăn và pha trà</p>
-        <div class="card-price">Từ 26.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 26.000 ₫ <span class="card-price-old">63.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/">
-      <img src="/assets/products/uploads/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026.webp" srcset="/assets/products/responsive/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026-480.webp 480w, /assets/products/responsive/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026-720.webp 720w, /assets/products/uploads/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Thảo mộc khô xông nhà nhiều loại tự chọn" loading="eager" fetchpriority="high" />
+<a class="card" href="/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/" data-price="23000" data-order="1">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026.webp" srcset="/assets/products/responsive/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026-480.webp 480w, /assets/products/responsive/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026-720.webp 720w, /assets/products/uploads/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Thảo mộc khô xông nhà nhiều loại tự chọn" width="400" height="400" loading="eager" fetchpriority="high" />
+      <span class="card-badge">-18%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Thảo mộc khô xông nhà nhiều loại tự chọn</p>
-        <div class="card-price">Từ 23.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 23.000 ₫ <span class="card-price-old">28.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/bo-ket-kho-goi-dau-xong-nha-khu-mui-thom-tu-nhien/">
-      <img src="/assets/products/uploads/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026.webp" srcset="/assets/products/responsive/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026-480.webp 480w, /assets/products/responsive/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026-720.webp 720w, /assets/products/uploads/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Bồ kết khô gội đầu và xông nhà" loading="eager" fetchpriority="high" />
+<a class="card" href="/san-pham/bo-ket-kho-goi-dau-xong-nha-khu-mui-thom-tu-nhien/" data-price="33000" data-order="2">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026.webp" srcset="/assets/products/responsive/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026-480.webp 480w, /assets/products/responsive/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026-720.webp 720w, /assets/products/uploads/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Bồ kết khô gội đầu và xông nhà" width="400" height="400" loading="eager" fetchpriority="high" />
+      <span class="card-badge">-18%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Bồ kết khô gội đầu và xông nhà</p>
-        <div class="card-price">Từ 33.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 33.000 ₫ <span class="card-price-old">40.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung/">
-      <img src="/assets/products/uploads/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026.webp" srcset="/assets/products/responsive/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026-480.webp 480w, /assets/products/responsive/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026-720.webp 720w, /assets/products/uploads/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Combo thảo mộc khô xông nhà Phương Lâm" loading="eager" fetchpriority="high" />
+<a class="card" href="/san-pham/combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung/" data-price="47000" data-order="3">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026.webp" srcset="/assets/products/responsive/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026-480.webp 480w, /assets/products/responsive/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026-720.webp 720w, /assets/products/uploads/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Combo thảo mộc khô xông nhà Phương Lâm" width="400" height="400" loading="eager" fetchpriority="high" />
+      <span class="card-badge">-42%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Combo thảo mộc khô xông nhà Phương Lâm</p>
-        <div class="card-price">Từ 47.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 47.000 ₫ <span class="card-price-old">81.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang-ban-sao/">
-      <img src="/assets/products/mirrored/a9132335caa7.webp" srcset="/assets/products/responsive/a9132335caa7-480.webp 480w, /assets/products/responsive/a9132335caa7-720.webp 720w, /assets/products/mirrored/a9132335caa7.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Túi Thơm Treo Xe, Treo Phòng, Tủ Quần Áo PHUONGLAM – Ngọc Am, Xá Xị Đỏ, Hoa Đại Hồi, Cà Phê Rang - bản sao" loading="eager" fetchpriority="high" />
+<a class="card" href="/san-pham/tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang-ban-sao/" data-price="32000" data-order="4">
+      <div class="card-media">
+      <img src="/assets/products/mirrored/a9132335caa7.webp" srcset="/assets/products/responsive/a9132335caa7-480.webp 480w, /assets/products/responsive/a9132335caa7-720.webp 720w, /assets/products/mirrored/a9132335caa7.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Túi Thơm Treo Xe, Treo Phòng, Tủ Quần Áo PHUONGLAM – Ngọc Am, Xá Xị Đỏ, Hoa Đại Hồi, Cà Phê Rang - bản sao" width="400" height="400" loading="eager" fetchpriority="high" />
+      
+      </div>
       <div class="card-body">
         <p class="card-title">Túi Thơm Treo Xe, Treo Phòng, Tủ Quần Áo PHUONGLAM – Ngọc Am, Xá Xị Đỏ, Hoa Đại Hồi, Cà Phê Rang - bản sao</p>
-        <div class="card-price">Từ 32.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 32.000 ₫</div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/la-dua-kho-tu-nhien-100g-phuong-lam/">
-      <img src="/assets/products/uploads/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900.webp" srcset="/assets/products/responsive/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900-480.webp 480w, /assets/products/responsive/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900-720.webp 720w, /assets/products/uploads/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lá dứa khô tự nhiên 100g – Phương Lâm" loading="eager" fetchpriority="high" />
+<a class="card" href="/san-pham/la-dua-kho-tu-nhien-100g-phuong-lam/" data-price="41000" data-order="5">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900.webp" srcset="/assets/products/responsive/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900-480.webp 480w, /assets/products/responsive/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900-720.webp 720w, /assets/products/uploads/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lá dứa khô tự nhiên 100g – Phương Lâm" width="400" height="400" loading="eager" fetchpriority="high" />
+      <span class="card-badge">-35%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Lá dứa khô tự nhiên 100g – Phương Lâm</p>
-        <div class="card-price">41.000 ₫</div>
+        <div class="card-price">41.000 ₫ <span class="card-price-old">63.000 ₫</span></div>
+        <span class="card-cta">Xem và mua</span>
       </div>
     </a>
-<a class="card" href="/san-pham/la-khuynh-diep-kho-xong-nha-phuong-lam/">
-      <img src="/assets/products/uploads/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39.webp" srcset="/assets/products/responsive/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39-480.webp 480w, /assets/products/responsive/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39-720.webp 720w, /assets/products/uploads/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lá khuynh diệp khô xông nhà – Phương Lâm" loading="lazy" />
+<a class="card" href="/san-pham/la-khuynh-diep-kho-xong-nha-phuong-lam/" data-price="27200" data-order="6">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39.webp" srcset="/assets/products/responsive/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39-480.webp 480w, /assets/products/responsive/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39-720.webp 720w, /assets/products/uploads/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lá khuynh diệp khô xông nhà – Phương Lâm" width="400" height="400" loading="lazy" />
+      <span class="card-badge">-26%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Lá khuynh diệp khô xông nhà – Phương Lâm</p>
-        <div class="card-price">Từ 27.200 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 27.200 ₫ <span class="card-price-old">37.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/hoa-dai-hoi-kho-xong-nha-nau-an-phuong-lam/">
-      <img src="/assets/products/uploads/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b.webp" srcset="/assets/products/responsive/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b-480.webp 480w, /assets/products/responsive/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b-720.webp 720w, /assets/products/uploads/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Hoa đại hồi khô xông nhà, nấu ăn – Phương Lâm" loading="lazy" />
+<a class="card" href="/san-pham/hoa-dai-hoi-kho-xong-nha-nau-an-phuong-lam/" data-price="23000" data-order="7">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b.webp" srcset="/assets/products/responsive/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b-480.webp 480w, /assets/products/responsive/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b-720.webp 720w, /assets/products/uploads/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Hoa đại hồi khô xông nhà, nấu ăn – Phương Lâm" width="400" height="400" loading="lazy" />
+      <span class="card-badge">-21%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Hoa đại hồi khô xông nhà, nấu ăn – Phương Lâm</p>
-        <div class="card-price">Từ 23.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 23.000 ₫ <span class="card-price-old">29.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/lat-cam-vang-say-kho-xong-nha-pha-tra-phuong-lam/">
-      <img src="/assets/products/uploads/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7.webp" srcset="/assets/products/responsive/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7-480.webp 480w, /assets/products/responsive/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7-720.webp 720w, /assets/products/uploads/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lát cam vàng sấy khô xông nhà, pha trà – Phương Lâm" loading="lazy" />
+<a class="card" href="/san-pham/lat-cam-vang-say-kho-xong-nha-pha-tra-phuong-lam/" data-price="23000" data-order="8">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7.webp" srcset="/assets/products/responsive/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7-480.webp 480w, /assets/products/responsive/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7-720.webp 720w, /assets/products/uploads/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lát cam vàng sấy khô xông nhà, pha trà – Phương Lâm" width="400" height="400" loading="lazy" />
+      <span class="card-badge">-21%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Lát cam vàng sấy khô xông nhà, pha trà – Phương Lâm</p>
-        <div class="card-price">Từ 23.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 23.000 ₫ <span class="card-price-old">29.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a>
-<a class="card" href="/san-pham/la-nguyet-que-kho-xong-nha-lam-gia-vi-phuong-lam/">
-      <img src="/assets/products/uploads/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130.webp" srcset="/assets/products/responsive/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130-480.webp 480w, /assets/products/responsive/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130-720.webp 720w, /assets/products/uploads/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lá nguyệt quế khô xông nhà, làm gia vị – Phương Lâm" loading="lazy" />
+<a class="card" href="/san-pham/la-nguyet-que-kho-xong-nha-lam-gia-vi-phuong-lam/" data-price="47000" data-order="9">
+      <div class="card-media">
+      <img src="/assets/products/uploads/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130.webp" srcset="/assets/products/responsive/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130-480.webp 480w, /assets/products/responsive/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130-720.webp 720w, /assets/products/uploads/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Lá nguyệt quế khô xông nhà, làm gia vị – Phương Lâm" width="400" height="400" loading="lazy" />
+      <span class="card-badge">-37%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Lá nguyệt quế khô xông nhà, làm gia vị – Phương Lâm</p>
-        <div class="card-price">Từ 47.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 47.000 ₫ <span class="card-price-old">75.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a></div>
       </section>
@@ -190,12 +246,55 @@
       return [];
     }
   };
+  const miniCartEl = document.querySelector('[data-static-minicart]');
+  const money = (value) => Number(value || 0).toLocaleString('vi-VN') + 'đ';
+  const el = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  };
+  // Hover preview under the header cart icon; built with textContent so cart data is never parsed as HTML.
+  const renderMiniCart = (cart) => {
+    if (!miniCartEl) return;
+    const count = cart.reduce((total, item) => total + Number(item.qty || 0), 0);
+    miniCartEl.replaceChildren(el('div', 'seo-minicart-title', 'Giỏ hàng (' + count + ')'));
+    if (!cart.length) {
+      miniCartEl.append(el('p', 'seo-minicart-empty', 'Chưa có sản phẩm nào trong giỏ.'));
+    } else {
+      const list = el('div', 'seo-minicart-list');
+      cart.forEach((item) => {
+        const row = el('a', 'seo-minicart-row');
+        row.href = item.slug ? '/san-pham/' + encodeURIComponent(item.slug) + '/' : '/?cart=open';
+        const imageSrc = item.selectedVariant?.image || (Array.isArray(item.images) ? item.images.find(Boolean) : item.images);
+        const img = el('img');
+        img.alt = '';
+        img.loading = 'lazy';
+        if (typeof imageSrc === 'string') img.src = imageSrc;
+        const info = el('span', 'seo-minicart-info');
+        info.append(el('span', 'seo-minicart-name', item.name || 'Sản phẩm'));
+        if (item.selectedVariant?.name) info.append(el('span', 'seo-minicart-variant', item.selectedVariant.name));
+        info.append(el('span', 'seo-minicart-price', Number(item.qty || 0) + ' × ' + money(item.price)));
+        row.append(img, info);
+        list.append(row);
+      });
+      const subtotal = cart.reduce((total, item) => total + Number(item.price || 0) * Number(item.qty || 0), 0);
+      const total = el('div', 'seo-minicart-total');
+      total.append(el('span', '', 'Tạm tính'), el('strong', '', money(subtotal)));
+      miniCartEl.append(list, total);
+    }
+    const button = el('a', 'seo-minicart-btn', 'Xem giỏ hàng');
+    button.href = '/?cart=open';
+    miniCartEl.append(button);
+  };
   const updateCartCount = () => {
-    const count = readCart().reduce((total, item) => total + Number(item.qty || 0), 0);
+    const cart = readCart();
+    const count = cart.reduce((total, item) => total + Number(item.qty || 0), 0);
     if (countEl) {
       countEl.textContent = String(count);
       countEl.hidden = count <= 0;
     }
+    renderMiniCart(cart);
     return count;
   };
   const showToast = (message) => {
@@ -214,6 +313,23 @@
   });
   window.PhuongLamStaticCart = { updateCartCount, showToast };
   updateCartCount();
+})();
+</script>
+  <script>
+(() => {
+  const select = document.querySelector('[data-category-sort]');
+  const grid = document.querySelector('[data-category-grid]');
+  if (!select || !grid) return;
+  select.addEventListener('change', () => {
+    const cards = [...grid.querySelectorAll('.card')];
+    const key = (card, name) => Number(card.dataset[name]) || 0;
+    const sorters = {
+      order: (a, b) => key(a, 'order') - key(b, 'order'),
+      'price-asc': (a, b) => key(a, 'price') - key(b, 'price') || key(a, 'order') - key(b, 'order'),
+      'price-desc': (a, b) => key(b, 'price') - key(a, 'price') || key(a, 'order') - key(b, 'order'),
+    };
+    cards.sort(sorters[select.value] || sorters.order).forEach((card) => grid.appendChild(card));
+  });
 })();
 </script>
 </body>

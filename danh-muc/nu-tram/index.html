@@ -10,7 +10,10 @@
   <meta property="og:title" content="Nụ Trầm Phương Lâm | Sản phẩm tự nhiên" />
   <meta property="og:description" content="Nụ Trầm Phương Lâm: sản phẩm chọn lọc, phù hợp cho thư giãn, xông hương và chăm sóc không gian sống tự nhiên." />
   <meta property="og:image" content="https://phuonglam.com/assets/products/mirrored/bf9f8e4c.webp" />
-  <link rel="stylesheet" href="/assets/css/static-seo.css?v=c7ace0ae86" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="/assets/css/static-seo.css?v=c8900f4134" />
   <link rel="stylesheet" href="/assets/css/noel.css?v=609ce073d6" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -62,12 +65,15 @@
           <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
       </a>
+      <span class="seo-cart-wrap">
       <a class="seo-cart" href="/?cart=open" aria-label="Xem giỏ hàng">
         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path>
         </svg>
         <span class="seo-cart-count" data-static-cart-count hidden>0</span>
       </a>
+      <div class="seo-minicart"><div class="seo-minicart-panel" data-static-minicart></div></div>
+      </span>
       <label class="seo-menu-btn" for="seo-menu-toggle" aria-label="Mở menu"><span class="seo-menu-icon"></span></label>
     </div>
     </div>
@@ -91,11 +97,16 @@
         <a class="category-side-link" href="/danh-muc/nen-ly/">Nến Ly</a>
       </aside>
       <section class="category-content">
-        <div class="grid category-grid" aria-label="Danh sách sản phẩm"><a class="card" href="/san-pham/nu-tram-huong-tu-nhien-xong-nha-thien-dinh-thom-diu/">
-      <img src="/assets/products/mirrored/bf9f8e4c.webp" srcset="/assets/products/responsive/bf9f8e4c-480.webp 480w, /assets/products/responsive/bf9f8e4c-720.webp 720w, /assets/products/mirrored/bf9f8e4c.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Nụ trầm hương dùng với lư xông hoặc thác khói" loading="eager" fetchpriority="high" />
+        
+        <div class="grid category-grid" aria-label="Danh sách sản phẩm" data-category-grid><a class="card" href="/san-pham/nu-tram-huong-tu-nhien-xong-nha-thien-dinh-thom-diu/" data-price="168000" data-order="0">
+      <div class="card-media">
+      <img src="/assets/products/mirrored/bf9f8e4c.webp" srcset="/assets/products/responsive/bf9f8e4c-480.webp 480w, /assets/products/responsive/bf9f8e4c-720.webp 720w, /assets/products/mirrored/bf9f8e4c.webp 900w" sizes="(max-width: 767px) 50vw, 210px" alt="Nụ trầm hương dùng với lư xông hoặc thác khói" width="400" height="400" loading="eager" fetchpriority="high" />
+      <span class="card-badge">-52%</span>
+      </div>
       <div class="card-body">
         <p class="card-title">Nụ trầm hương dùng với lư xông hoặc thác khói</p>
-        <div class="card-price">Từ 168.000 ₫</div>
+        <div class="card-price"><span class="card-price-prefix">Từ</span> 168.000 ₫ <span class="card-price-old">350.000 ₫</span></div>
+        <span class="card-cta">Chọn phân loại</span>
       </div>
     </a></div>
       </section>
@@ -127,12 +138,55 @@
       return [];
     }
   };
+  const miniCartEl = document.querySelector('[data-static-minicart]');
+  const money = (value) => Number(value || 0).toLocaleString('vi-VN') + 'đ';
+  const el = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  };
+  // Hover preview under the header cart icon; built with textContent so cart data is never parsed as HTML.
+  const renderMiniCart = (cart) => {
+    if (!miniCartEl) return;
+    const count = cart.reduce((total, item) => total + Number(item.qty || 0), 0);
+    miniCartEl.replaceChildren(el('div', 'seo-minicart-title', 'Giỏ hàng (' + count + ')'));
+    if (!cart.length) {
+      miniCartEl.append(el('p', 'seo-minicart-empty', 'Chưa có sản phẩm nào trong giỏ.'));
+    } else {
+      const list = el('div', 'seo-minicart-list');
+      cart.forEach((item) => {
+        const row = el('a', 'seo-minicart-row');
+        row.href = item.slug ? '/san-pham/' + encodeURIComponent(item.slug) + '/' : '/?cart=open';
+        const imageSrc = item.selectedVariant?.image || (Array.isArray(item.images) ? item.images.find(Boolean) : item.images);
+        const img = el('img');
+        img.alt = '';
+        img.loading = 'lazy';
+        if (typeof imageSrc === 'string') img.src = imageSrc;
+        const info = el('span', 'seo-minicart-info');
+        info.append(el('span', 'seo-minicart-name', item.name || 'Sản phẩm'));
+        if (item.selectedVariant?.name) info.append(el('span', 'seo-minicart-variant', item.selectedVariant.name));
+        info.append(el('span', 'seo-minicart-price', Number(item.qty || 0) + ' × ' + money(item.price)));
+        row.append(img, info);
+        list.append(row);
+      });
+      const subtotal = cart.reduce((total, item) => total + Number(item.price || 0) * Number(item.qty || 0), 0);
+      const total = el('div', 'seo-minicart-total');
+      total.append(el('span', '', 'Tạm tính'), el('strong', '', money(subtotal)));
+      miniCartEl.append(list, total);
+    }
+    const button = el('a', 'seo-minicart-btn', 'Xem giỏ hàng');
+    button.href = '/?cart=open';
+    miniCartEl.append(button);
+  };
   const updateCartCount = () => {
-    const count = readCart().reduce((total, item) => total + Number(item.qty || 0), 0);
+    const cart = readCart();
+    const count = cart.reduce((total, item) => total + Number(item.qty || 0), 0);
     if (countEl) {
       countEl.textContent = String(count);
       countEl.hidden = count <= 0;
     }
+    renderMiniCart(cart);
     return count;
   };
   const showToast = (message) => {
