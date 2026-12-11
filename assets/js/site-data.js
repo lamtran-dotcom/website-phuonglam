@@ -273,7 +273,7 @@ const PRODUCTS = [
       }
     ],
     "slug": "bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du",
-    "seoTitle": "Bộ bếp xông thảo mộc cao cấp 5 món | Phương Lâm",
+    "seoTitle": "Bộ bếp xông nhà thảo mộc cao cấp 5 món | Phương Lâm",
     "seoDescription": "Bộ xông nhà cao cấp 5 món: bếp niêu đất nung, dĩa lót, đế nến có tay cầm, 10 nến tealight 4 giờ và thảo mộc. Bếp 13 cm hoặc 16 cm, dùng được ngay.",
     "code": "S10"
   },
