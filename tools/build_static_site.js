@@ -1831,6 +1831,59 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
 
 // Keep existing category URLs; tailor content to the products and search intent.
 const categorySeoContent = {
+  "combo": {
+    title: "Bộ xông nhà thảo mộc: bếp niêu, nến, thảo mộc | Phương Lâm",
+    heading: "Bộ xông nhà thảo mộc dùng bếp niêu đất nung và nến tealight",
+    description: "Bộ xông nhà thảo mộc Phương Lâm: bộ trải nghiệm, bộ đầy đủ, bộ cao cấp 5 món, bộ mini 10 cm và bếp niêu lẻ 13 cm hoặc 16 cm. So sánh món đi kèm.",
+    sections: [
+      ["Bộ xông nhà gồm những gì?", "Mỗi bộ dùng chung một cách xông: bếp niêu đất nung, nến tealight đặt trong lòng bếp và thảo mộc khô rải trên nắp. Bộ trải nghiệm có 1 bếp, 30 g thảo mộc (hoa hồi, vỏ bưởi, vỏ quế, bồ kết, gừng) và 1 nến tealight 4 giờ. Bộ xông nhà thảo mộc có bếp, nến, đế đựng nến và gói thảo mộc theo phân loại. Bộ cao cấp có 5 món: bếp, dĩa lót, đế nến có tay cầm, 10 nến tealight 4 giờ và gói thảo mộc phối sẵn."],
+      ["Chọn bộ nào?", "Lần đầu dùng thử: chọn bộ trải nghiệm. Muốn xông thường xuyên và đủ dụng cụ: chọn bộ cao cấp, lượng nến và thảo mộc trong bộ dùng được khoảng 8–10 lần. Phòng ngủ, căn hộ nhỏ, góc làm việc: xem bộ mini với bếp 10 cm. Đã có sẵn nến và thảo mộc: mua bếp niêu lẻ."],
+      ["Bếp 13 cm hay 16 cm?", "Hai cỡ dùng cùng một loại nến tealight. Bếp 13 cm gọn, hợp phòng ngủ và bàn làm việc; bếp 16 cm có mặt nắp rộng hơn, rải được nhiều thảo mộc hơn cho phòng khách. Nếu chưa chắc, bắt đầu với lượng thảo mộc nhỏ rồi tăng dần."],
+      ["Gói thảo mộc theo phân loại", "Tên gói như nhà mới, thư giãn, khử mùi, xua muỗi hay 12 vị là cách shop phối mùi theo dịp, không phải cam kết công dụng. Thành phần ghi trên từng gói; khi dùng hết có thể mua thảo mộc lẻ để tự phối."],
+      ["Lưu ý an toàn khi xông", "Đặt bếp trên mặt phẳng chịu nhiệt, xa rèm, giấy và vật dễ cháy; luôn có người trông khi nến cháy. Mở hé cửa để không khí lưu thông. Chờ bếp nguội hẳn rồi mới đổ thảo mộc và lau bếp. Cẩn thận hơn khi nhà có trẻ nhỏ, người hen suyễn hoặc thú cưng."],
+    ],
+    links: [
+      ["/blog/huong-dan-xong/bo-xong-thao-moc-bao-gom-nhung-gi/", "Bộ xông thảo mộc bao gồm những gì"],
+      ["/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/", "Cách xông nhà bằng thảo mộc"],
+      ["/blog/huong-dan-xong/cho-bao-nhieu-thao-moc-vao-bep-nieu/", "Cho bao nhiêu thảo mộc vào bếp niêu"],
+      ["/danh-muc/thao-moc-xong/", "Thảo mộc xông nhà bán lẻ"],
+    ],
+  },
+  "thao-moc-xong": {
+    title: "Thảo mộc xông nhà khô: bán lẻ và phối sẵn | Phương Lâm",
+    heading: "Thảo mộc xông nhà khô: bồ kết, quế, hoa hồi, khuynh diệp, lá dứa",
+    description: "Thảo mộc khô xông nhà Phương Lâm: bán lẻ từng loại để tự phối hoặc combo phối sẵn. Bồ kết, quế, hoa đại hồi, lá khuynh diệp, lá dứa, nguyệt quế, cam lát.",
+    sections: [
+      ["Mua lẻ hay mua combo phối sẵn?", "Combo thảo mộc phối sẵn hợp người mới: mở gói là dùng, thành phần ghi trên bao bì. Thảo mộc lẻ hợp khi bạn đã biết mùi mình thích và muốn tự phối. Gói thảo mộc nhiều loại tự chọn có lá nguyệt quế, quế, vỏ quế, bồ kết, lá khuynh diệp, vỏ bưởi, hương thảo, hoa đại hồi, sả khô, hương nhu, bạc hà, oải hương, lát cam, gừng lát, hạt cà phê rang và lá dứa."],
+      ["Mỗi loại cho mùi thế nào?", "Bồ kết có mùi rang đặc trưng; quế, hoa hồi, gừng cho mùi ấm; vỏ bưởi, lát cam cho mùi tươi; lá khuynh diệp, bạc hà cho mùi mát; lá dứa, sả dịu nhẹ. Lần đầu nên dùng một hai loại, ít lượng, rồi mới phối thêm."],
+      ["Cách dùng với bếp xông", "Rải một lượng nhỏ thảo mộc lên mặt nắp bếp niêu, đặt 1 viên nến tealight trong lòng bếp; với lá khuynh diệp, hoa hồi có thể dùng 1–3 viên tùy cỡ bếp và phòng. Lá dứa có thể đun với nước 5–10 phút thay cho bếp. Xông xong, mở cửa cho thoáng."],
+      ["Thảo mộc dùng được cho việc khác không?", "Quế thanh Yên Bái, hoa đại hồi, lá nguyệt quế dùng nấu ăn; quế và lát cam sấy pha trà được; bồ kết dùng gội đầu. Riêng gói dùng để xông nên để riêng, không dùng lại để ăn uống."],
+      ["Bảo quản thảo mộc khô", "Đóng kín túi zip sau khi dùng, để nơi khô ráo, tránh nắng và ẩm. Thảo mộc ẩm dễ mốc và đổi mùi; nếu thấy mốc thì bỏ, không xông. Thảo mộc là sản phẩm tự nhiên nên màu và độ đậm mùi có thể khác nhau giữa các đợt."],
+    ],
+    links: [
+      ["/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/", "Cách xông nhà bằng thảo mộc"],
+      ["/blog/huong-dan-xong/cho-bao-nhieu-thao-moc-vao-bep-nieu/", "Cho bao nhiêu thảo mộc vào bếp niêu"],
+      ["/blog/huong-dan-xong/vo-buoi-kho-xong-nha-phuong-lam-202605031028/", "Vỏ bưởi khô xông nhà"],
+      ["/danh-muc/combo/", "Bộ xông nhà có sẵn bếp và nến"],
+    ],
+  },
+  "nen-ly": {
+    title: "Nến ly thờ cúng cháy 3–5 ngày, ít khói | Phương Lâm",
+    heading: "Nến ly thờ cúng cháy lâu cho bàn thờ gia đình",
+    description: "Nến ly thờ cúng Phương Lâm: nến ly nơ lớn cháy khoảng 3–4 ngày và nến ly nơ đại khoảng 120 giờ. Không mùi, hộp 6 ly, màu vàng, đỏ, trắng.",
+    sections: [
+      ["Nến ly nơ lớn hay nơ đại 120 giờ?", "Nến ly nơ lớn cao 14 cm, rộng 6 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Nến ly nơ đại cao 22 cm, rộng 7 cm, cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Cả hai bán theo hộp 6 ly; loại nơ đại là 3 cặp."],
+      ["Chọn theo dịp", "Thắp ngày rằm, mùng 1 hoặc giỗ trong vài ngày: nến ly nơ lớn là đủ. Cần thắp liên tục lâu hơn, như dịp Tết từ cuối năm đến rằm tháng Giêng: chọn loại 120 giờ để ít phải thay. Bàn thờ nhỏ, thấp nên chọn loại nơ lớn cho cân đối."],
+      ["Màu nến", "Có màu vàng, đỏ và trắng. Chọn theo nếp nhà và màu bàn thờ; nhiều gia đình thắp một cặp cùng màu hai bên."],
+      ["Thắp nến ly an toàn", "Đặt ly trên mặt phẳng vững, cách xa hoa giấy, rèm, giấy tiền vàng mã và vật dễ cháy. Không để nến cháy gần quạt hoặc nơi gió lùa. Khi cả nhà đi vắng lâu, nên tắt nến. Chờ ly nguội rồi mới di chuyển."],
+      ["Bảo quản", "Cất nến nơi thoáng mát, tránh nắng và gần bếp để sáp không mềm, biến dạng. Thời gian cháy thực tế có thể thay đổi theo nhiệt độ phòng và gió."],
+    ],
+    links: [
+      ["/blog/kien-thuc/nen-ban-tho-boc-chay/", "Nến bàn thờ bốc cháy: nguyên nhân và cách phòng"],
+      ["/danh-muc/nen-tru/", "Nến trụ trắng cháy lâu"],
+      ["/danh-muc/nen-thom/", "Nến tealight 2h, 4h, 8h"],
+    ],
+  },
   'nen-thom': {
     title: 'Nến xông tealight 2h, 4h, 8h: chọn đúng loại | Phương Lâm',
     heading: 'Nến xông tealight cho bếp xông thảo mộc, đèn tinh dầu và trang trí',
@@ -1839,6 +1892,9 @@ const categorySeoContent = {
       ['Chọn nến xông theo nhu cầu', 'Khi dùng đèn xông tinh dầu hoặc bếp xông thảo mộc, bạn có thể chọn nến không mùi để tránh trộn thêm hương nến. Nếu muốn có hương từ nến, hãy xem phân loại hương lài. Kiểm tra kích thước nến và hướng dẫn của dụng cụ xông trước khi chọn.'],
       ['Nến tealight 2h, 4h hay 8h?', 'Danh mục có các loại nến mang quy cách 2 giờ, 4 giờ và 8 giờ. Chọn theo thời gian sử dụng dự kiến, số viên và loại vỏ ghi trên trang sản phẩm. Thời gian cháy thực tế còn phụ thuộc điều kiện sử dụng; không cần đốt hết một viên trong một lần.'],
       ['Kiểm tra phân loại trước khi đặt', 'Giá và số viên thay đổi theo phân loại. Mở sản phẩm, chọn loại nến và quy cách đóng gói để xem giá tương ứng. Đặt nến trên bề mặt chịu nhiệt, tránh vật dễ cháy và không để nến đang cháy mà không có người trông coi.'],
+      ["Nến dùng cho bếp xông và đèn xông", "Bếp niêu đất nung và đèn xông tinh dầu bằng gốm của shop đều dùng nến tealight cỡ thường, đường kính khoảng 3,8 cm. Nến 4 giờ loại Mai và loại Trơn không khói, không mùi, hợp để xông vì không lẫn mùi với thảo mộc hay tinh dầu. Muốn xông lâu, chọn nến 8 giờ vỏ nhôm."],
+      ["Vỏ nhôm hay vỏ mica?", "Vỏ nhôm hợp để đặt trong bếp xông, đèn xông. Nến 8 giờ vỏ mica trong suốt đẹp để trang trí bàn tiệc, nhưng không khuyến khích dùng xông thảo mộc hoặc tinh dầu liên tục."],
+      ["Mua bao nhiêu viên?", "Nến có các gói 20, 50, 100 viên; loại 8 giờ có thêm gói 5 và 10 viên; vỉ 10 viên hợp để dùng thử. Chọn gói theo tần suất xông; không cần đốt hết một viên trong một lần."],
     ],
     links: [
       ['/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/', 'Phân biệt nến tealight 2h, 4h và 8h'],
@@ -1854,6 +1910,9 @@ const categorySeoContent = {
       ['Chọn dụng cụ theo nguyên liệu xông', 'Đèn xông tinh dầu và bếp xông thảo mộc có cách dùng khác nhau. Hãy xem mô tả từng sản phẩm để xác định dụng cụ phù hợp với tinh dầu hay thảo mộc khô. Không cho nguyên liệu vào bếp chỉ dựa trên hình dáng bên ngoài.'],
       ['Mua đèn riêng hay bộ xông nhà?', 'Nếu đã có nến và nguyên liệu, bạn có thể chọn dụng cụ riêng phù hợp. Nếu mới bắt đầu, xem danh mục combo xông nhà và kiểm tra danh sách món đi kèm của từng phân loại trước khi mua. Nến, thảo mộc và phụ kiện không mặc nhiên đi kèm mọi mẫu đèn.'],
       ['Xem hướng dẫn trước khi sử dụng', 'Tham khảo hướng dẫn dùng bếp xông và hướng dẫn riêng của sản phẩm. Đặt dụng cụ chắc chắn trên bề mặt chịu nhiệt, giữ khoảng cách với vật dễ cháy và đợi bếp nguội trước khi di chuyển hoặc vệ sinh.'],
+      ["Cách dùng đèn xông tinh dầu bằng nến", "Đặt nến tealight vào khoang đốt, đổ nước ấm vào chén phía trên, nhỏ vài giọt tinh dầu, rồi châm nến. Thêm nước khi gần cạn, không để chén khô. Đèn gốm có mẫu hoa trắng nhỏ, hoa trắng to, búp sen và đài sen, không cần điện."],
+      ["Đế gốm đựng nến dùng làm gì?", "Đế gốm có cán dài để đưa nến vào và lấy nến ra khỏi lòng bếp hoặc đèn mà không chạm tay vào phần nóng; có màu trắng hoặc đen."],
+      ["Tinh dầu thơm phòng 12 mùi", "Chai thủy tinh 10 ml với 12 mùi như sả, trà trắng, oải hương, gỗ đàn hương, hoa lê. Nhỏ 3–5 giọt vào đèn xông đã có nước. Dùng nơi thông thoáng; với trẻ nhỏ, phụ nữ mang thai, người hen suyễn và thú cưng nên dùng ít và hỏi ý kiến bác sĩ khi cần."],
     ],
     links: [
       ['/blog/huong-dan-xong/huong-dan-dung-bep-xong-thao-moc/', 'Hướng dẫn dùng bếp xông thảo mộc'],
