@@ -1801,9 +1801,9 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
 // Keep existing category URLs; tailor content to the products and search intent.
 const categorySeoContent = {
   'nen-thom': {
-    title: 'Nến tealight 2h, 4h, 8h dùng xông & trang trí | Phương Lâm',
-    heading: 'Nến tealight dùng xông tinh dầu, thảo mộc và trang trí',
-    description: 'Chọn nến tealight 2h, 4h, 8h tại Phương Lâm: loại không mùi hoặc hương lài, nhiều quy cách đóng gói. Xem giá từng phân loại và cách chọn nến xông.',
+    title: 'Nến xông tealight 2h, 4h, 8h: chọn đúng loại | Phương Lâm',
+    heading: 'Nến xông tealight cho bếp xông thảo mộc, đèn tinh dầu và trang trí',
+    description: 'Nến xông tealight 2h, 4h, 8h tại Phương Lâm: loại không mùi hoặc hương lài, nhiều quy cách đóng gói. Xem giá từng loại và cách chọn nến cho bếp xông.',
     sections: [
       ['Chọn nến xông theo nhu cầu', 'Khi dùng đèn xông tinh dầu hoặc bếp xông thảo mộc, bạn có thể chọn nến không mùi để tránh trộn thêm hương nến. Nếu muốn có hương từ nến, hãy xem phân loại hương lài. Kiểm tra kích thước nến và hướng dẫn của dụng cụ xông trước khi chọn.'],
       ['Nến tealight 2h, 4h hay 8h?', 'Danh mục có các loại nến mang quy cách 2 giờ, 4 giờ và 8 giờ. Chọn theo thời gian sử dụng dự kiến, số viên và loại vỏ ghi trên trang sản phẩm. Thời gian cháy thực tế còn phụ thuộc điều kiện sử dụng; không cần đốt hết một viên trong một lần.'],
