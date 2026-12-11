@@ -3643,7 +3643,7 @@
     "seoDescription": "",
     "tag": "Bán chạy",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "PHÂN LOẠI",

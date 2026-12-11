@@ -212,13 +212,44 @@ const replaceDataUrlsInObject = (value, extractor) => {
   return value;
 };
 
+// Retired URLs (owner approved 2026-12-11). Each becomes an instant redirect page (canonical + meta refresh,
+// which Google treats as a permanent redirect), so old links and search results land on the right page.
+const legacyRedirects = {
+  '/san-pham/hot-quet-gas-thap-nen-dau-dai-an-co-the-thu-gon-tien-loi-i-phuong-lam/': '/danh-muc/phu-kien/',
+  '/san-pham/tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang-ban-sao/': '/san-pham/tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang/',
+  '/blog/huong-dan-xong/cach-chon-nen-tealight-4-gio-khong-khoi/': '/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/',
+  '/blog/huong-dan-xong/bo-xong-nha-cho-nguoi-moi-dung-bep-nieu/': '/blog/huong-dan-xong/bo-xong-thao-moc-bao-gom-nhung-gi/',
+};
+const isRedirectedUrl = (url) => Object.hasOwn(legacyRedirects, String(url || '').replace(siteUrl, '').replace(/\/?$/, '/'));
+
+const renderRedirectPage = (target) => `<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Đã chuyển trang | Phương Lâm</title>
+  <link rel="canonical" href="${siteUrl}${target}" />
+  <meta http-equiv="refresh" content="0; url=${target}" />
+  <script>location.replace(${JSON.stringify(target)} + location.search + location.hash);</script>
+</head>
+<body><p>Trang đã chuyển. <a href="${target}">Mở trang mới</a>.</p></body>
+</html>
+`;
+
+const writeRedirectPages = () => {
+  for (const [from, to] of Object.entries(legacyRedirects)) {
+    const dir = path.join(root, ...from.split('/').filter(Boolean));
+    ensureDir(dir);
+    fs.writeFileSync(path.join(dir, 'index.html'), renderRedirectPage(to));
+  }
+};
+
 const extractInitialData = (dataScript) => {
   const context = { window: {} };
   vm.createContext(context);
   vm.runInContext(dataScript, context);
   return {
     categories: context.window.CATEGORIES || [],
-    blogPosts: context.window.BLOG_POSTS || [],
+    blogPosts: (context.window.BLOG_POSTS || []).filter((post) => !isRedirectedUrl(post.url)),
   };
 };
 
@@ -2166,6 +2197,7 @@ const writeSitemapAndRobots = ({ products, categories = [], blogPosts = [] }) =>
     if (fs.existsSync(path.join(root, file))) urls.add(`${siteUrl}/${file}`);
   }
 
+  for (const url of [...urls]) if (isRedirectedUrl(url)) urls.delete(url);
   const today = new Date().toISOString().slice(0, 10);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -2494,6 +2526,7 @@ const main = () => {
   optimizeIndexRuntime(settings);
   bustIndexCache();
   writeSeoPages({ products, categories: initialData.categories, blogPosts: initialData.blogPosts });
+  writeRedirectPages();
   writeSitemapAndRobots({ products, categories: initialData.categories, blogPosts: initialData.blogPosts });
   console.log(`Optimized index, extracted assets, and generated ${products.length} product pages.`);
 };
