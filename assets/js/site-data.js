@@ -2688,7 +2688,7 @@ const PRODUCTS = [
     "seoDescription": "",
     "tag": "Bán chạy",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "PHÂN LOẠI",
@@ -4287,6 +4287,18 @@ const PRODUCTS = [
 ];
 
 const BLOG_POSTS = [
+  {
+    "id": 36,
+    "title": "Gỗ xá xị đỏ là gỗ gì? Mùi hương và cách dùng an toàn",
+    "excerpt": "Gỗ xá xị có mùi thế nào, thơm bao lâu và dùng sao cho an toàn? Tìm hiểu cách chọn thanh gỗ hoặc dăm bào phù hợp với không gian của bạn.",
+    "date": "11 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "go-xa-xi-la-go-gi",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/go-xa-xi-la-go-gi/",
+    "image": "/assets/blog/go-xa-xi-la-go-gi-1796877005256-1-thanh-go-xa-xi-va-dam-bao-chua-dot-dat-tren-ban-phong-khach.webp",
+    "coverImage": "/assets/blog/go-xa-xi-la-go-gi-1796877005256-1-thanh-go-xa-xi-va-dam-bao-chua-dot-dat-tren-ban-phong-khach.webp"
+  },
   {
     "id": 35,
     "title": "Gỗ ngọc am là gỗ gì? Mùi hương, cách dùng và giữ thơm",
