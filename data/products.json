@@ -709,7 +709,7 @@
     "price": 100000,
     "originalPrice": null,
     "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm nến và thảo mộc. Chọn cỡ 13 cm hoặc 16 cm.",
-    "description": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có hai cỡ 13 cm và 16 cm.\n\nĐiểm nổi bật:\n- Bán lẻ bếp và nắp, phù hợp khi đã có sẵn nến và thảo mộc.\n- Hai cỡ 13 cm và 16 cm.\n- Chất liệu đất nung.\n\nThông số:\n- Bộ gồm: bếp và nắp (không kèm nến, thảo mộc)\n- Kích thước: khoảng 13 cm hoặc 16 cm\n- Chất liệu: đất nung\n\nCách dùng:\n1. Đặt bếp trên mặt phẳng, chịu nhiệt.\n2. Đặt nến tealight vào chỗ giữ nến rồi châm lửa.\n3. Cho lượng thảo mộc vừa phải lên mặt nắp.\n4. Giữ phòng thông thoáng trong lúc xông.\n\nLưu ý & bảo quản:\n- Theo dõi bếp suốt thời gian nến cháy, đặt xa vật dễ cháy.\n- Không chạm, di chuyển hoặc lau bếp khi còn nóng.\n- Để nơi khô ráo, tránh va đập vì đất nung có thể sứt hoặc vỡ.",
+    "description": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có hai cỡ 13 cm và 16 cm. Bếp xông thảo mộc đất nung (bếp niêu) dùng nhiệt của nến tealight để thảo mộc khô như vỏ bưởi, vỏ quế, hoa hồi, bồ kết hay gừng tỏa mùi nhẹ trong phòng, không cần điện.\n\nĐiểm nổi bật:\n- Bán lẻ bếp và nắp, phù hợp khi đã có sẵn nến và thảo mộc.\n- Hai cỡ 13 cm và 16 cm.\n- Chất liệu đất nung.\n- Không dùng điện: chỉ cần một viên nến tealight đặt trong bếp.\n- Hợp xông nhà dịp cuối năm hoặc tạo mùi thơm nhẹ cho phòng khi tiếp khách.\n\nThông số:\n- Bộ gồm: bếp và nắp (không kèm nến, thảo mộc)\n- Kích thước: khoảng 13 cm hoặc 16 cm\n- Chất liệu: đất nung\n\nCách dùng:\n1. Đặt bếp trên mặt phẳng, chịu nhiệt.\n2. Đặt nến tealight vào chỗ giữ nến rồi châm lửa.\n3. Cho lượng thảo mộc vừa phải lên mặt nắp.\n4. Giữ phòng thông thoáng trong lúc xông.\n5. Xông xong, tắt nến và đợi bếp nguội hẳn rồi mới đổ thảo mộc đã dùng.\n\nLưu ý & bảo quản:\n- Theo dõi bếp suốt thời gian nến cháy, đặt xa vật dễ cháy.\n- Không chạm, di chuyển hoặc lau bếp khi còn nóng.\n- Để nơi khô ráo, tránh va đập vì đất nung có thể sứt hoặc vỡ.",
     "usage": "",
     "tag": "Nổi bật",
     "weight": 1300,
@@ -749,11 +749,13 @@
     "seoTitle": "Bếp xông thảo mộc đất nung bán lẻ | Phương Lâm",
     "seoDescription": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, cỡ 13 cm hoặc 16 cm. Dùng với nến tealight để làm nóng thảo mộc khô khi xông nhà.",
     "content": {
-      "intro": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có hai cỡ 13 cm và 16 cm.",
+      "intro": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có hai cỡ 13 cm và 16 cm. Bếp xông thảo mộc đất nung (bếp niêu) dùng nhiệt của nến tealight để thảo mộc khô như vỏ bưởi, vỏ quế, hoa hồi, bồ kết hay gừng tỏa mùi nhẹ trong phòng, không cần điện.",
       "highlights": [
         "Bán lẻ bếp và nắp, phù hợp khi đã có sẵn nến và thảo mộc.",
         "Hai cỡ 13 cm và 16 cm.",
-        "Chất liệu đất nung."
+        "Chất liệu đất nung.",
+        "Không dùng điện: chỉ cần một viên nến tealight đặt trong bếp.",
+        "Hợp xông nhà dịp cuối năm hoặc tạo mùi thơm nhẹ cho phòng khi tiếp khách."
       ],
       "specs": [
         {
@@ -773,7 +775,8 @@
         "Đặt bếp trên mặt phẳng, chịu nhiệt.",
         "Đặt nến tealight vào chỗ giữ nến rồi châm lửa.",
         "Cho lượng thảo mộc vừa phải lên mặt nắp.",
-        "Giữ phòng thông thoáng trong lúc xông."
+        "Giữ phòng thông thoáng trong lúc xông.",
+        "Xông xong, tắt nến và đợi bếp nguội hẳn rồi mới đổ thảo mộc đã dùng."
       ],
       "care": [
         "Theo dõi bếp suốt thời gian nến cháy, đặt xa vật dễ cháy.",
