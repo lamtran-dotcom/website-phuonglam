@@ -1749,7 +1749,7 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
             <button class="thumb-arrow prev" type="button" data-thumb-scroll="-1" aria-label="Xem ảnh trước">‹</button>
             <div class="product-thumbs" data-thumbs-track aria-label="Ảnh sản phẩm">
             ${galleryImages.map((src, index) => `<button class="product-thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb-src="${escapeHtml(src)}" aria-label="Xem ảnh ${index + 1}">
-              <img src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 767px) 68px, 88px')} alt="" width="88" height="88" loading="${index < 5 ? 'eager' : 'lazy'}" />
+              <img src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 767px) 68px, 88px')} alt="${escapeHtml(`${product.name} – ảnh ${index + 1}`)}" width="88" height="88" loading="${index < 5 ? 'eager' : 'lazy'}" />
             </button>`).join('\n            ')}
             </div>
             <button class="thumb-arrow next" type="button" data-thumb-scroll="1" aria-label="Xem ảnh tiếp theo">›</button>
@@ -1987,7 +1987,7 @@ const INFO_PAGES = [
     path: 'chinh-sach-van-chuyen',
     title: 'Chính sách vận chuyển | Phương Lâm',
     breadcrumb: 'Chính sách vận chuyển',
-    description: 'Phương Lâm giao hỏa tốc trong 1 giờ tại nội thành TP.HCM, giao 1–3 ngày với ngoại thành và các tỉnh khác tùy khu vực. Phí vận chuyển hiển thị khi thanh toán.',
+    description: 'Phương Lâm giao hỏa tốc 1 giờ nội thành TP.HCM, giao 1–3 ngày ngoại thành và các tỉnh tùy khu vực. Phí vận chuyển hiển thị khi thanh toán.',
     h1: 'Chính sách vận chuyển',
     lead: 'Phương Lâm giao hàng nhanh tại TP.HCM và hỗ trợ giao hàng toàn quốc.',
     sections: [
@@ -2001,7 +2001,7 @@ const INFO_PAGES = [
     path: 'chinh-sach-bao-mat',
     title: 'Chính sách bảo mật | Phương Lâm',
     breadcrumb: 'Chính sách bảo mật',
-    description: 'Phương Lâm thu thập tên, số điện thoại, địa chỉ khi bạn đặt hàng để giao hàng và hỗ trợ. Cách chúng tôi dùng, bảo vệ thông tin và cách bạn yêu cầu xem, sửa, xóa dữ liệu.',
+    description: 'Phương Lâm thu thập tên, số điện thoại, địa chỉ khi bạn đặt hàng để giao hàng. Cách chúng tôi dùng, bảo vệ thông tin và cách yêu cầu xem, sửa, xóa dữ liệu.',
     h1: 'Chính sách bảo mật',
     lead: 'Phương Lâm chỉ dùng thông tin của bạn để giao hàng và hỗ trợ đơn hàng. Trang này giải thích chúng tôi thu thập gì, dùng vào việc gì và bạn có những quyền nào.',
     sections: [
