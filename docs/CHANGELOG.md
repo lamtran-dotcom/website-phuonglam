@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-12 (order bot quick copy)
+- Telegram order message: one-tap "Copy nhanh" line with name, phone, address (comma-separated) for the shipping tool.
+
 ## 2026-12-09 (order receipt photos)
 - Order success receipt shows each item's photo with a ×qty badge instead of a text-only line.
 
