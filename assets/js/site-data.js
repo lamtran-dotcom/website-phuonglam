@@ -4288,6 +4288,30 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 29,
+    "title": "Xông nhà cuối năm: làm ngày nào, dùng gì? | Phương Lâm",
+    "excerpt": "Xông nhà cuối năm nên làm ngày nào, dùng gì và thực hiện ra sao? Xem checklist, 2 cách xông cùng lưu ý an toàn để chuẩn bị nhà cửa đón Tết.",
+    "date": "9 tháng 11, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "xong-nha-cuoi-nam",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/xong-nha-cuoi-nam/",
+    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373883-1-xong-nha-cuoi-nam-voi-bep-nieu-dat-nung-nen-tealight-va-thao.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373883-1-xong-nha-cuoi-nam-voi-bep-nieu-dat-nung-nen-tealight-va-thao.webp"
+  },
+  {
+    "id": 11,
+    "title": "Bếp xông thảo mộc đất nung: cách dùng an toàn | Phương Lâm",
+    "excerpt": "Bếp xông thảo mộc đất nung dùng thế nào? Cách chọn nến tealight, chọn thảo mộc hợp mùi và những lưu ý an toàn khi xông trong nhà.",
+    "date": "26 tháng 4, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "huong-dan-dung-bep-xong-thao-moc",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/huong-dan-dung-bep-xong-thao-moc/",
+    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp"
+  },
+  {
     "id": 36,
     "title": "Gỗ xá xị đỏ là gỗ gì? Mùi hương và cách dùng an toàn",
     "excerpt": "Gỗ xá xị có mùi thế nào, thơm bao lâu và dùng sao cho an toàn? Tìm hiểu cách chọn thanh gỗ hoặc dăm bào phù hợp với không gian của bạn.",
@@ -4372,18 +4396,6 @@ const BLOG_POSTS = [
     "coverImage": "/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp"
   },
   {
-    "id": 29,
-    "title": "Xông nhà cuối năm: làm ngày nào, dùng gì? | Phương Lâm",
-    "excerpt": "Xông nhà cuối năm nên làm ngày nào, dùng gì và thực hiện ra sao? Xem checklist, 2 cách xông cùng lưu ý an toàn để chuẩn bị nhà cửa đón Tết.",
-    "date": "9 tháng 11, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "xong-nha-cuoi-nam",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/xong-nha-cuoi-nam/",
-    "image": "/assets/blog/xong-nha-cuoi-nam-1794218373883-1-xong-nha-cuoi-nam-voi-bep-nieu-dat-nung-nen-tealight-va-thao.webp",
-    "coverImage": "/assets/blog/xong-nha-cuoi-nam-1794218373883-1-xong-nha-cuoi-nam-voi-bep-nieu-dat-nung-nen-tealight-va-thao.webp"
-  },
-  {
     "id": 28,
     "title": "Nến tealight mua ở đâu? Giá và cách chọn | Phương Lâm",
     "excerpt": "Nến tealight mua ở đâu để đúng nhu cầu? Tham khảo giá, cách chọn thời gian cháy, số lượng và đặt nến phù hợp tại Phương Lâm.",
@@ -4394,18 +4406,6 @@ const BLOG_POSTS = [
     "url": "/blog/kien-thuc/nen-tealight-mua-o-dau/",
     "image": "/assets/blog/nen-tealight-mua-o-dau-1794217823542-1-nen-tealight-mua-o-dau-de-dung-cung-bep-xong-dat-nung.webp",
     "coverImage": "/assets/blog/nen-tealight-mua-o-dau-1794217823542-1-nen-tealight-mua-o-dau-de-dung-cung-bep-xong-dat-nung.webp"
-  },
-  {
-    "id": 11,
-    "title": "Cách dùng bếp xông thảo mộc đúng, an toàn | Phương Lâm",
-    "excerpt": "Cách dùng bếp xông thảo mộc đúng và an toàn: chọn bếp, chọn nến tealight, thảo mộc phù hợp, các bước xông và lưu ý khi xông trong nhà.",
-    "date": "26 tháng 4, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "huong-dan-dung-bep-xong-thao-moc",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/huong-dan-dung-bep-xong-thao-moc/",
-    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp"
   },
   {
     "id": 23,
