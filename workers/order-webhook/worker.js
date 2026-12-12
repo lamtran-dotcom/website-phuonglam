@@ -30,6 +30,9 @@ export default {
       const delivery = [
         `🛒 <b>ĐƠN MỚI #${orderId}</b>`,
         "",
+        // One tap copies name, phone, address for the shipping tool's quick-paste box.
+        `📋 Copy nhanh: <code>${html([order.customerName, order.phone, order.address].map(v => String(v || "").trim()).filter(Boolean).join(", "))}</code>`,
+        "",
         `Tên: ${order.salutation === "Anh" || order.salutation === "Chị" ? `${order.salutation} ` : ""}<code>${html(order.customerName)}</code>`,
         "",
         `SĐT: <code>${html(order.phone)}</code>`,
