@@ -4288,6 +4288,30 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 32,
+    "title": "Xông nhà tẩy uế: khi nào, xông bằng gì, cách làm tại nhà",
+    "excerpt": "Xông nhà tẩy uế khi nào, dùng thảo mộc gì và làm ra sao tại nhà? Đọc hướng dẫn thực tế, an toàn và chọn bộ xông phù hợp.",
+    "date": "13 tháng 11, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "xong-nha-tay-ue",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/xong-nha-tay-ue/",
+    "image": "https://phuonglam.com/assets/blog/xong-nha-tay-ue-1794454072141-1-bep-dat-nung-xong-nha-tay-ue-voi-thao-moc-kho-trong-khong-gi.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-tay-ue-1794454072141-1-bep-dat-nung-xong-nha-tay-ue-voi-thao-moc-kho-trong-khong-gi.webp"
+  },
+  {
+    "id": 30,
+    "title": "Xông nhà đầu năm mới: hiểu tục Tết và tự xông thảo mộc",
+    "excerpt": "Xông nhà đầu năm đúng cách: phân biệt tục xông đất và xông thảo mộc, chọn ngày, phối mùi Tết và dùng bếp niêu an toàn. Đọc ngay.",
+    "date": "11 tháng 11, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "xong-nha-dau-nam",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/xong-nha-dau-nam/",
+    "image": "https://phuonglam.com/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp"
+  },
+  {
     "id": 29,
     "title": "Xông nhà cuối năm: làm ngày nào, dùng gì? | Phương Lâm",
     "excerpt": "Xông nhà cuối năm nên làm ngày nào, dùng gì và thực hiện ra sao? Xem checklist, 2 cách xông cùng lưu ý an toàn để chuẩn bị nhà cửa đón Tết.",
@@ -4360,18 +4384,6 @@ const BLOG_POSTS = [
     "coverImage": "/assets/blog/nen-ban-tho-boc-chay-1795439205841-1-nen-tho-dang-chay-tren-ban-tho-gon-gang-xa-do-trang-tri.webp"
   },
   {
-    "id": 32,
-    "title": "Xông nhà tẩy uế: khi nào nên xông, xông bằng gì và cách làm tại nhà",
-    "excerpt": "Xông nhà tẩy uế khi nào, dùng thảo mộc gì và làm ra sao tại nhà? Đọc hướng dẫn thực tế, an toàn và chọn bộ xông phù hợp.",
-    "date": "13 tháng 11, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "xong-nha-tay-ue",
-    "tag": "Kiến thức",
-    "url": "/blog/kien-thuc/xong-nha-tay-ue/",
-    "image": "/assets/blog/xong-nha-tay-ue-1794454072141-1-bep-dat-nung-xong-nha-tay-ue-voi-thao-moc-kho-trong-khong-gi.webp",
-    "coverImage": "/assets/blog/xong-nha-tay-ue-1794454072141-1-bep-dat-nung-xong-nha-tay-ue-voi-thao-moc-kho-trong-khong-gi.webp"
-  },
-  {
     "id": 31,
     "title": "Cách xông nhà mới trước khi về ở: chuẩn bị và thực hiện",
     "excerpt": "Cách xông nhà mới trước khi về ở với checklist đồ cần mua, thứ tự từng phòng và lưu ý riêng cho chung cư, nhà thuê. Xem hướng dẫn ngay.",
@@ -4382,18 +4394,6 @@ const BLOG_POSTS = [
     "url": "/blog/huong-dan-xong/cach-xong-nha-moi/",
     "image": "/assets/blog/cach-xong-nha-moi-1794369032175-1-cach-xong-nha-moi-bang-bep-nieu-dat-nung-va-thao-moc-kho.webp",
     "coverImage": "/assets/blog/cach-xong-nha-moi-1794369032175-1-cach-xong-nha-moi-bang-bep-nieu-dat-nung-va-thao-moc-kho.webp"
-  },
-  {
-    "id": 30,
-    "title": "Xông nhà đầu năm mới: hiểu tục Tết và tự xông thảo mộc",
-    "excerpt": "Xông nhà đầu năm đúng cách: phân biệt tục xông đất và xông thảo mộc, chọn ngày, phối mùi Tết và dùng bếp niêu an toàn. Đọc ngay.",
-    "date": "11 tháng 11, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "xong-nha-dau-nam",
-    "tag": "Kiến thức",
-    "url": "/blog/kien-thuc/xong-nha-dau-nam/",
-    "image": "/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp",
-    "coverImage": "/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp"
   },
   {
     "id": 28,
