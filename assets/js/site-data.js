@@ -4288,6 +4288,30 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 18,
+    "title": "Cách xông nhà bằng thảo mộc đơn giản | Phương Lâm",
+    "excerpt": "Cách xông nhà bằng thảo mộc đơn giản, an toàn với bếp xông và nến tealight. Xem cách chuẩn bị, thao tác và lưu ý cho không gian dễ chịu.",
+    "date": "15 tháng 7, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "cach-xong-nha-bang-thao-moc",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/",
+    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp"
+  },
+  {
+    "id": 21,
+    "title": "Cách dùng nến tealight an toàn: 8 lưu ý | Phương Lâm",
+    "excerpt": "Cách dùng nến tealight an toàn với 8 lưu ý thực hành: đặt nến, thông gió, cách tắt và dùng nến trong đèn xông đúng cách tại nhà.",
+    "date": "17 tháng 7, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "cach-dung-nen-tealight-an-toan",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/cach-dung-nen-tealight-an-toan/",
+    "image": "https://phuonglam.com/assets/blog/cach-dung-nen-tealight-an-toan-1784287708404-1-chatgpt-image-18-21-45-17-thg-7-2026.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-dung-nen-tealight-an-toan-1784287708404-1-chatgpt-image-18-21-45-17-thg-7-2026.webp"
+  },
+  {
     "id": 32,
     "title": "Xông nhà tẩy uế: khi nào, xông bằng gì, cách làm tại nhà",
     "excerpt": "Xông nhà tẩy uế khi nào, dùng thảo mộc gì và làm ra sao tại nhà? Đọc hướng dẫn thực tế, an toàn và chọn bộ xông phù hợp.",
@@ -4420,18 +4444,6 @@ const BLOG_POSTS = [
     "coverImage": "https://phuonglam.com/assets/blog/cho-bao-nhieu-thao-moc-vao-bep-nieu-1786331158307-1-chatgpt-image-10-02-57-10-thg-8-2026.webp"
   },
   {
-    "id": 18,
-    "title": "Cách xông nhà bằng thảo mộc đơn giản | Phương Lâm",
-    "excerpt": "Cách xông nhà bằng thảo mộc đơn giản, an toàn với bếp xông và nến tealight. Xem cách chuẩn bị, thao tác và lưu ý cho không gian dễ chịu.",
-    "date": "15 tháng 7, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "cach-xong-nha-bang-thao-moc",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/",
-    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp"
-  },
-  {
     "id": 17,
     "title": "Bộ Xông Thảo Mộc Bao Gồm Những Gì? | Phương Lâm",
     "excerpt": "Bộ xông thảo mộc bao gồm những gì? Tìm hiểu từng món trong combo xông nhà, cách chọn và dùng an toàn cùng Nến Phương Lâm.",
@@ -4490,18 +4502,6 @@ const BLOG_POSTS = [
     "url": "/blog/huong-dan-xong/cach-bao-quan-nen-tealight/",
     "image": "/assets/blog/cach-bao-quan-nen-tealight-1785121248772-1-chatgpt-image-09-57-34-27-thg-7-2026.webp",
     "coverImage": "/assets/blog/cach-bao-quan-nen-tealight-1785121248772-1-chatgpt-image-09-57-34-27-thg-7-2026.webp"
-  },
-  {
-    "id": 21,
-    "title": "Cách dùng nến tealight an toàn: 8 lưu ý | Phương Lâm",
-    "excerpt": "Cách dùng nến tealight an toàn với 8 lưu ý thực hành: đặt nến, thông gió, cách tắt và dùng nến trong đèn xông đúng cách tại nhà.",
-    "date": "17 tháng 7, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "cach-dung-nen-tealight-an-toan",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/cach-dung-nen-tealight-an-toan/",
-    "image": "/assets/blog/cach-dung-nen-tealight-an-toan-1784287708404-1-chatgpt-image-18-21-45-17-thg-7-2026.webp",
-    "coverImage": "/assets/blog/cach-dung-nen-tealight-an-toan-1784287708404-1-chatgpt-image-18-21-45-17-thg-7-2026.webp"
   },
   {
     "id": 20,

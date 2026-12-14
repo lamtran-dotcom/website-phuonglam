@@ -1,5 +1,27 @@
 [
   {
+    "id": "huong-dan-xong/cach-xong-nha-bang-thao-moc",
+    "category": "huong-dan-xong",
+    "slug": "cach-xong-nha-bang-thao-moc",
+    "title": "Cách xông nhà bằng thảo mộc đơn giản | Phương Lâm",
+    "url": "/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/",
+    "publishAt": "2026-12-14T01:21:00.000Z",
+    "createdAt": "2026-12-11T04:04:30.405Z",
+    "publishedAt": "2026-12-14T01:43:57.579Z",
+    "status": "published"
+  },
+  {
+    "id": "huong-dan-xong/cach-dung-nen-tealight-an-toan",
+    "category": "huong-dan-xong",
+    "slug": "cach-dung-nen-tealight-an-toan",
+    "title": "Cách dùng nến tealight an toàn: 8 lưu ý | Phương Lâm",
+    "url": "/blog/huong-dan-xong/cach-dung-nen-tealight-an-toan/",
+    "publishAt": "2026-12-14T01:42:00.000Z",
+    "createdAt": "2026-12-11T04:04:53.149Z",
+    "publishedAt": "2026-12-14T01:43:57.579Z",
+    "status": "published"
+  },
+  {
     "id": "kien-thuc/xong-nha-tay-ue",
     "category": "kien-thuc",
     "slug": "xong-nha-tay-ue",
@@ -117,17 +139,6 @@
     "url": "/blog/huong-dan-xong/cho-bao-nhieu-thao-moc-vao-bep-nieu/",
     "publishAt": "2026-10-13T14:55:00.000Z",
     "createdAt": "2026-10-13T14:03:44.480Z",
-    "publishedAt": "2026-10-13T15:18:48.653Z",
-    "status": "published"
-  },
-  {
-    "id": "huong-dan-xong/cach-xong-nha-bang-thao-moc",
-    "category": "huong-dan-xong",
-    "slug": "cach-xong-nha-bang-thao-moc",
-    "title": "Cách xông nhà bằng thảo mộc để khử mùi, tạo cảm giác dễ chịu",
-    "url": "/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/",
-    "publishAt": "2026-10-13T15:11:00.000Z",
-    "createdAt": "2026-10-13T14:03:53.230Z",
     "publishedAt": "2026-10-13T15:18:48.653Z",
     "status": "published"
   },
