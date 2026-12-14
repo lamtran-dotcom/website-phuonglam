@@ -4288,6 +4288,18 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 13,
+    "title": "Bồ kết xông nhà: tác dụng và cách dùng đúng | Phương Lâm",
+    "excerpt": "Bồ kết xông nhà dùng thế nào cho đúng? Cách xông bằng bếp xông và nến tealight, lượng bồ kết theo diện tích phòng và lưu ý an toàn cho cả nhà.",
+    "date": "28 tháng 4, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "bo-ket-xong-nha-phuong-lam-202604280416",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/bo-ket-xong-nha-phuong-lam-202604280416/",
+    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp"
+  },
+  {
     "id": 18,
     "title": "Cách xông nhà bằng thảo mộc đơn giản | Phương Lâm",
     "excerpt": "Cách xông nhà bằng thảo mộc đơn giản, an toàn với bếp xông và nến tealight. Xem cách chuẩn bị, thao tác và lưu ý cho không gian dễ chịu.",
@@ -4561,18 +4573,6 @@ const BLOG_POSTS = [
     "url": "/blog/huong-dan-xong/nen-tealight-khong-khoi-xong-tinh-dau-202604280600/",
     "image": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp",
     "coverImage": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp"
-  },
-  {
-    "id": 13,
-    "title": "Bồ kết xông nhà: tác dụng và cách dùng đúng | Phương Lâm",
-    "excerpt": "Bồ kết xông nhà dùng thế nào cho đúng? Cách xông bằng bếp xông và nến tealight, lượng bồ kết theo diện tích phòng và lưu ý an toàn cho cả nhà.",
-    "date": "28 tháng 4, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "bo-ket-xong-nha-phuong-lam-202604280416",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/bo-ket-xong-nha-phuong-lam-202604280416/",
-    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp"
   },
   {
     "id": 12,
