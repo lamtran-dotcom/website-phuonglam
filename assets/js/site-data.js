@@ -4288,6 +4288,54 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 38,
+    "title": "Nến tealight 2h, 4h, 8h khác nhau thế nào? | Phương Lâm",
+    "excerpt": "Nến tealight 2h, 4h, 8h khác nhau thế nào? Cách chọn theo mục đích: xông tinh dầu, bếp xông thảo mộc hay thờ cúng, kèm lưu ý dùng nến an toàn.",
+    "date": "15 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "phan-biet-nen-tealight-2h-4h-8h",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/",
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp"
+  },
+  {
+    "id": 12,
+    "title": "Đèn xông tinh dầu bằng nến: cách dùng đúng | Phương Lâm",
+    "excerpt": "Cách dùng đèn xông tinh dầu bằng nến đúng cách: chọn nến tealight phù hợp, cách dùng tinh dầu từng bước và những lưu ý an toàn khi xông trong phòng.",
+    "date": "27 tháng 4, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "den-xong-tinh-dau-bang-nen-cach-dung-dung",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/den-xong-tinh-dau-bang-nen-cach-dung-dung/",
+    "image": "https://phuonglam.com/assets/blog/featured-den-xong-tinh-dau-phuong-lam.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/featured-den-xong-tinh-dau-phuong-lam.webp"
+  },
+  {
+    "id": 37,
+    "title": "Bếp xông thảo mộc bằng điện hay đốt nến: chọn loại nào?",
+    "excerpt": "Bếp xông thảo mộc bằng điện hay đốt nến hợp với nhà bạn? So sánh nhiệt, mùi, chi phí và cách dùng an toàn trước khi chọn mua.",
+    "date": "15 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "bep-xong-dien-hay-dot-nen",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/bep-xong-dien-hay-dot-nen/",
+    "image": "/assets/blog/bep-xong-dien-hay-dot-nen-1796955284653-1-bep-xong-thao-moc-dat-nung-va-vi-nen-chua-dot-dat-tren-ban-p.webp",
+    "coverImage": "/assets/blog/bep-xong-dien-hay-dot-nen-1796955284653-1-bep-xong-thao-moc-dat-nung-va-vi-nen-chua-dot-dat-tren-ban-p.webp"
+  },
+  {
+    "id": 14,
+    "title": "Nến tealight không khói: chọn 2h, 4h hay 8h? | Phương Lâm",
+    "excerpt": "Nến tealight không khói nên chọn loại 2h, 4h hay 8h? Phân biệt thời gian cháy, vỏ nhôm và vỏ nhựa, cách nhận biết nến tốt để xông tinh dầu.",
+    "date": "28 tháng 4, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "nen-tealight-khong-khoi-xong-tinh-dau-202604280600",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/nen-tealight-khong-khoi-xong-tinh-dau-202604280600/",
+    "image": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp"
+  },
+  {
     "id": 13,
     "title": "Bồ kết xông nhà: tác dụng và cách dùng đúng | Phương Lâm",
     "excerpt": "Bồ kết xông nhà dùng thế nào cho đúng? Cách xông bằng bếp xông và nến tealight, lượng bồ kết theo diện tích phòng và lưu ý an toàn cho cả nhà.",
@@ -4561,29 +4609,6 @@ const BLOG_POSTS = [
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/phu-kien-thap-nen-quet-gas-202604291546/",
     "image": "/assets/blog/phu-kien-thap-nen-quet-gas-202604291546-1777479141258-b1cszjhhnbl-chatgpt-image-23-11-47-29-thg-4-2026.webp"
-  },
-  {
-    "id": 14,
-    "title": "Nến tealight không khói: chọn 2h, 4h hay 8h? | Phương Lâm",
-    "excerpt": "Nến tealight không khói nên chọn loại 2h, 4h hay 8h? Phân biệt thời gian cháy, vỏ nhôm và vỏ nhựa, cách nhận biết nến tốt để xông tinh dầu.",
-    "date": "28 tháng 4, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "nen-tealight-khong-khoi-xong-tinh-dau-202604280600",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/nen-tealight-khong-khoi-xong-tinh-dau-202604280600/",
-    "image": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp"
-  },
-  {
-    "id": 12,
-    "title": "Đèn xông tinh dầu bằng nến: cách dùng đúng | Phương Lâm",
-    "excerpt": "Cách dùng đèn xông tinh dầu bằng nến đúng cách: chọn nến tealight phù hợp, cách dùng tinh dầu từng bước và những lưu ý an toàn khi xông trong phòng.",
-    "date": "27 tháng 4, 2026",
-    "readTime": "5 phút đọc",
-    "slug": "den-xong-tinh-dau-bang-nen-cach-dung-dung",
-    "tag": "Hướng dẫn",
-    "url": "/blog/kien-thuc/den-xong-tinh-dau-bang-nen-cach-dung-dung/",
-    "image": "/assets/blog/featured-den-xong-tinh-dau-phuong-lam.webp"
   },
   {
     "id": 10,
