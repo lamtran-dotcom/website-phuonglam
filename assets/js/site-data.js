@@ -4288,6 +4288,42 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 20,
+    "title": "Nến tealight vỏ nhôm hay vỏ mica? | Phương Lâm",
+    "excerpt": "Nến tealight vỏ nhôm hay vỏ mica phù hợp để xông tinh dầu, xông thảo mộc hay trang trí tiệc? Xem cách chọn theo từng nhu cầu sử dụng.",
+    "date": "17 tháng 7, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "nen-tealight-vo-nhom-hay-vo-mica",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/nen-tealight-vo-nhom-hay-vo-mica/",
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-1784276908830-1-chatgpt-image-15-26-23-17-thg-7-2026.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-1784276908830-1-chatgpt-image-15-26-23-17-thg-7-2026.webp"
+  },
+  {
+    "id": 27,
+    "title": "Trang trí bàn tiệc bằng nến tealight | Phương Lâm",
+    "excerpt": "Trang trí bàn tiệc bằng nến tealight đẹp, đủ sáng và gọn gàng với cách tính số lượng nến cho bàn ăn, bàn gallery, lối đi và lưu ý an toàn.",
+    "date": "17 tháng 7, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "trang-tri-ban-tiec-bang-nen-tealight",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/trang-tri-ban-tiec-bang-nen-tealight/",
+    "image": "https://phuonglam.com/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-1784299350220-1-chatgpt-image-21-38-21-17-thg-7-2026.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-1784299350220-1-chatgpt-image-21-38-21-17-thg-7-2026.webp"
+  },
+  {
+    "id": 19,
+    "title": "Nến tealight không mùi dùng cho không gian nào? | Phương Lâm",
+    "excerpt": "Nến tealight không mùi dùng cho không gian nào? Xem cách chọn nến khi xông tinh dầu, thảo mộc hoặc cần ánh sáng nền ấm áp, dễ chịu.",
+    "date": "16 tháng 7, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "nen-tealight-khong-mui-dung-cho-khong-gian-nao",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/nen-tealight-khong-mui-dung-cho-khong-gian-nao/",
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-1784208721785-1-chatgpt-image-11-00-19-18-thg-5-2026.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-1784208721785-1-chatgpt-image-11-00-19-18-thg-5-2026.webp"
+  },
+  {
     "id": 38,
     "title": "Nến tealight 2h, 4h, 8h khác nhau thế nào? | Phương Lâm",
     "excerpt": "Nến tealight 2h, 4h, 8h khác nhau thế nào? Cách chọn theo mục đích: xông tinh dầu, bếp xông thảo mộc hay thờ cúng, kèm lưu ý dùng nến an toàn.",
@@ -4564,30 +4600,6 @@ const BLOG_POSTS = [
     "coverImage": "/assets/blog/cach-bao-quan-nen-tealight-1785121248772-1-chatgpt-image-09-57-34-27-thg-7-2026.webp"
   },
   {
-    "id": 20,
-    "title": "Nến tealight vỏ nhôm hay vỏ mica? | Phương Lâm",
-    "excerpt": "Nến tealight vỏ nhôm hay vỏ mica phù hợp để xông tinh dầu, xông thảo mộc hay trang trí tiệc? Xem cách chọn theo từng nhu cầu sử dụng.",
-    "date": "17 tháng 7, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "nen-tealight-vo-nhom-hay-vo-mica",
-    "tag": "Kiến thức",
-    "url": "/blog/kien-thuc/nen-tealight-vo-nhom-hay-vo-mica/",
-    "image": "/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-1784276908830-1-chatgpt-image-15-26-23-17-thg-7-2026.webp",
-    "coverImage": "/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-1784276908830-1-chatgpt-image-15-26-23-17-thg-7-2026.webp"
-  },
-  {
-    "id": 19,
-    "title": "Nến tealight không mùi dùng cho không gian nào? | Phương Lâm",
-    "excerpt": "Nến tealight không mùi dùng cho không gian nào? Xem cách chọn nến khi xông tinh dầu, thảo mộc hoặc cần ánh sáng nền ấm áp, dễ chịu.",
-    "date": "16 tháng 7, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "nen-tealight-khong-mui-dung-cho-khong-gian-nao",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/nen-tealight-khong-mui-dung-cho-khong-gian-nao/",
-    "image": "/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-1784208721785-1-chatgpt-image-11-00-19-18-thg-5-2026.webp",
-    "coverImage": "/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-1784208721785-1-chatgpt-image-11-00-19-18-thg-5-2026.webp"
-  },
-  {
     "id": 16,
     "title": "Vỏ bưởi khô xông nhà: tác dụng và cách làm | Phương Lâm",
     "excerpt": "Vỏ bưởi khô xông nhà làm thế nào? Cách tự phơi vỏ bưởi, xông khô bằng bếp xông đất nung, xông ướt bằng nồi nước và mẹo kết hợp thảo mộc khác.",
@@ -4621,18 +4633,6 @@ const BLOG_POSTS = [
     "url": "/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/",
     "image": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp",
     "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp"
-  },
-  {
-    "id": 27,
-    "title": "Trang trí bàn tiệc bằng nến tealight | Phương Lâm",
-    "excerpt": "Trang trí bàn tiệc bằng nến tealight đẹp, đủ sáng và gọn gàng với cách tính số lượng nến cho bàn ăn, bàn gallery, lối đi và lưu ý an toàn.",
-    "date": "17 tháng 7, 2026",
-    "readTime": "3 phút đọc",
-    "slug": "trang-tri-ban-tiec-bang-nen-tealight",
-    "tag": "Hướng dẫn",
-    "url": "/blog/huong-dan-xong/trang-tri-ban-tiec-bang-nen-tealight/",
-    "image": "/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-1784299350220-1-chatgpt-image-21-38-21-17-thg-7-2026.webp",
-    "coverImage": "/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-1784299350220-1-chatgpt-image-21-38-21-17-thg-7-2026.webp"
   }
 ];
 
