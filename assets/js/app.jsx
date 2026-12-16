@@ -462,53 +462,8 @@ const normalizeProductVariants = (product) => {
     .filter(variant => variant.name && variant.price > 0);
 };
 
-const sp196OptionValues = [
-  '2 hộp / 20V - Trơn',
-  'Hộp 10V - Trơn',
-  'Hộp 10V - Trắng',
-  '2 hộp / 20V - Đỏ',
-  '2 hộp / 20V - Vàng',
-  '2 hộp / 20V - Trắng',
-  'Hộp 10V - Lài',
-  '2 hộp / 20V - Lài',
-  'Hộp 10V - 8h',
-];
-
-const sp196OptionByVariantId = {
-  shopee_variant_181860225801: '2 hộp / 20V - Trơn',
-  shopee_variant_281265692611: 'Hộp 10V - Trơn',
-  shopee_variant_281265692609: 'Hộp 10V - Trắng',
-  shopee_variant_240485670556: '2 hộp / 20V - Đỏ',
-  shopee_variant_220387704322: '2 hộp / 20V - Vàng',
-  shopee_variant_281265692610: 'Hộp 10V - Trắng',
-  shopee_variant_220387704321: '2 hộp / 20V - Trắng',
-  shopee_variant_291432885081: 'Hộp 10V - Lài',
-  shopee_variant_272429767579: '2 hộp / 20V - Lài',
-  shopee_variant_240485670557: '2 hộp / 20V - Trắng',
-  shopee_variant_240485670559: '2 hộp / 20V - Vàng',
-  shopee_variant_240485670558: '2 hộp / 20V - Đỏ',
-};
-
-const normalizeSp196Options = (product) => {
-  if (product?.sku !== 'SP-19636361517') return product;
-  return {
-    ...product,
-    optionGroups: [
-      { name: 'Loại', values: ['4 Giờ Mai', '4 Giờ Trơn', '4 Giờ Lài', '2h Giờ', '8 Giờ'] },
-      { name: 'Số lượng', values: sp196OptionValues },
-    ],
-    variants: (product.variants || []).map(variant => ({
-      ...variant,
-      options: {
-        ...(variant.options || {}),
-        'Số lượng': sp196OptionByVariantId[variant.id] || variant.options?.['Số lượng'] || variant.name,
-      },
-    })),
-  };
-};
-
 const isProductHidden = (product) => product?.hidden === true || product?.hidden === 'true';
-const getVisibleProducts = (products = []) => products.map(product => normalizeSp196Options(product)).filter(product => !isProductHidden(product));
+const getVisibleProducts = (products = []) => products.filter(product => !isProductHidden(product));
 
 const getProductPriceInfo = (product) => {
   const variants = normalizeProductVariants(product);

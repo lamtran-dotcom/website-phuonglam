@@ -39,51 +39,6 @@ const categoryAliases = {
 };
 
 const normalizeCategoryId = (value) => categoryAliases[String(value || '')] || String(value || 'nen-thom');
-const sp196OptionValues = [
-  '2 hộp / 20V - Trơn',
-  'Hộp 10V - Trơn',
-  'Hộp 10V - Trắng',
-  '2 hộp / 20V - Đỏ',
-  '2 hộp / 20V - Vàng',
-  '2 hộp / 20V - Trắng',
-  'Hộp 10V - Lài',
-  '2 hộp / 20V - Lài',
-  'Hộp 10V - 8h',
-];
-
-const sp196OptionByVariantId = {
-  shopee_variant_181860225801: '2 hộp / 20V - Trơn',
-  shopee_variant_281265692611: 'Hộp 10V - Trơn',
-  shopee_variant_281265692609: 'Hộp 10V - Trắng',
-  shopee_variant_240485670556: '2 hộp / 20V - Đỏ',
-  shopee_variant_220387704322: '2 hộp / 20V - Vàng',
-  shopee_variant_281265692610: 'Hộp 10V - Trắng',
-  shopee_variant_220387704321: '2 hộp / 20V - Trắng',
-  shopee_variant_291432885081: 'Hộp 10V - Lài',
-  shopee_variant_272429767579: '2 hộp / 20V - Lài',
-  shopee_variant_240485670557: '2 hộp / 20V - Trắng',
-  shopee_variant_240485670559: '2 hộp / 20V - Vàng',
-  shopee_variant_240485670558: '2 hộp / 20V - Đỏ',
-};
-
-const normalizeSp196Product = (product) => {
-  if (product?.sku !== 'SP-19636361517') return product;
-  return {
-    ...product,
-    optionGroups: [
-      { name: 'Loại', values: ['4 Giờ Mai', '4 Giờ Trơn', '4 Giờ Lài', '2h Giờ', '8 Giờ'] },
-      { name: 'Số lượng', values: sp196OptionValues },
-    ],
-    variants: (product.variants || []).map((variant) => ({
-      ...variant,
-      options: {
-        ...(variant.options || {}),
-        'Số lượng': sp196OptionByVariantId[variant.id] || variant.options?.['Số lượng'] || variant.name,
-      },
-    })),
-  };
-};
-
 const ensureDir = (dir) => fs.mkdirSync(dir, { recursive: true });
 
 const resetDir = (dir) => {
@@ -2493,7 +2448,7 @@ const updateProductsJson = () => {
     prefix: 'product',
   });
   const original = JSON.parse(fs.readFileSync(paths.products, 'utf8'));
-  const products = makeUniqueSlugs(replaceDataUrlsInObject(original, extractor).map((product) => normalizeSp196Product({
+  const products = makeUniqueSlugs(replaceDataUrlsInObject(original, extractor).map((product) => ({
     ...product,
     categoryId: normalizeCategoryId(product.categoryId),
   })));

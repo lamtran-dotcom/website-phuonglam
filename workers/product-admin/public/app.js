@@ -302,6 +302,7 @@ const renderList = () => {
       <button class="primary" data-action="bulk-apply">Áp dụng</button>
       <button data-action="bulk-hide">Ẩn</button>
       <button data-action="bulk-show">Hiện</button>
+      <button class="danger" data-action="bulk-delete">Xoá</button>
       <button data-action="bulk-clear">Bỏ chọn</button>
       <div class="hint" style="width:100%">Áp cho cả giá từng phân loại. Kết quả làm tròn đến 1.000đ.</div>
     </div>` : ''}
@@ -1108,6 +1109,17 @@ document.addEventListener('click', async (event) => {
       saveDraft();
       render();
       break;
+    case 'bulk-delete': {
+      const targets = [...state.selected].map(findProduct).filter(Boolean);
+      const live = targets.filter((p) => originalOf(p) && !originalOf(p).hidden).length;
+      const names = targets.slice(0, 10).map((p) => `• ${p.name}`).join('\n') + (targets.length > 10 ? `\n… và ${targets.length - 10} sản phẩm khác` : '');
+      if (!targets.length || !confirm(`Xoá ${targets.length} sản phẩm?\n\n${names}${live ? `\n\n${live} trang đang hiện trên web sẽ thành lỗi 404. Nếu chỉ tạm ngừng bán, nên bấm "Ẩn".` : ''}`)) return;
+      state.products = state.products.filter((p) => !targets.includes(p));
+      state.selected.clear();
+      saveDraft();
+      render();
+      break;
+    }
     case 'bulk-clear':
       state.selected.clear();
       renderList();

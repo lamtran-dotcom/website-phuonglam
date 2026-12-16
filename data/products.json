@@ -3771,14 +3771,10 @@
       {
         "name": "Kiểu dáng",
         "values": [
-          "BÚP SEN + ĐẾ TRẮNG",
-          "ĐÈN TO + ĐẾ TRẮNG",
-          "ĐÈN NHỎ + ĐẾ TRẮNG",
-          "ĐÀI SEN + ĐẾ TRẮNG",
-          "HOA TRẮNG NHỎ",
-          "BÚP SEN",
-          "ĐÀI SEN",
-          "HOA TRẮNG TO"
+          "Hoa trắng nhỏ",
+          "Hoa trắng to",
+          "Búp sen",
+          "Đài sen"
         ]
       }
     ],
@@ -3803,7 +3799,7 @@
         "image": "/assets/products/uploads/pl-v-den-bupsende.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "BÚP SEN + ĐẾ TRẮNG"
+          "Kiểu dáng": "Búp sen"
         }
       },
       {
@@ -3816,7 +3812,7 @@
         "image": "/assets/products/uploads/pl-v-den-hoanho.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "HOA TRẮNG NHỎ"
+          "Kiểu dáng": "Hoa trắng nhỏ"
         }
       },
       {
@@ -3829,7 +3825,7 @@
         "image": "/assets/products/uploads/pl-v-den-tode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "ĐÈN TO + ĐẾ TRẮNG"
+          "Kiểu dáng": "Hoa trắng to"
         }
       },
       {
@@ -3842,7 +3838,7 @@
         "image": "/assets/products/uploads/pl-v-den-bupsen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "BÚP SEN"
+          "Kiểu dáng": "Búp sen"
         }
       },
       {
@@ -3855,7 +3851,7 @@
         "image": "/assets/products/uploads/pl-v-den-daisen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "ĐÀI SEN"
+          "Kiểu dáng": "Đài sen"
         }
       },
       {
@@ -3868,7 +3864,7 @@
         "image": "/assets/products/uploads/pl-v-den-nhode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "ĐÈN NHỎ + ĐẾ TRẮNG"
+          "Kiểu dáng": "Hoa trắng nhỏ"
         }
       },
       {
@@ -3881,7 +3877,7 @@
         "image": "/assets/products/uploads/pl-v-den-daisende.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "ĐÀI SEN + ĐẾ TRẮNG"
+          "Kiểu dáng": "Đài sen"
         }
       },
       {
@@ -3894,7 +3890,7 @@
         "image": "/assets/products/uploads/pl-v-den-hoato.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "HOA TRẮNG TO"
+          "Kiểu dáng": "Hoa trắng to"
         }
       }
     ],
@@ -3967,15 +3963,8 @@
       {
         "name": "Số lượng",
         "values": [
-          "2 hộp / 20V - Trơn",
-          "Hộp 10V - Trơn",
-          "Hộp 10V - Trắng",
-          "2 hộp / 20V - Đỏ",
-          "2 hộp / 20V - Vàng",
-          "2 hộp / 20V - Trắng",
-          "Hộp 10V - Lài",
-          "2 hộp / 20V - Lài",
-          "Hộp 10V - 8h"
+          "Hộp 10V",
+          "2 hộp / 20V"
         ]
       }
     ],
@@ -3996,7 +3985,7 @@
         "image": "/assets/products/uploads/nen-20v-tron.webp",
         "options": {
           "Loại": "4 Giờ Trơn",
-          "Số lượng": "2 hộp / 20V - Trơn"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
@@ -4009,7 +3998,7 @@
         "image": "/assets/products/uploads/nen-10v-tron.webp",
         "options": {
           "Loại": "4 Giờ Trơn",
-          "Số lượng": "Hộp 10V - Trơn"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
@@ -4022,7 +4011,7 @@
         "image": "/assets/products/uploads/nen-10v-trang.webp",
         "options": {
           "Loại": "4 Giờ Mai",
-          "Số lượng": "Hộp 10V - Trắng"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
@@ -4035,7 +4024,7 @@
         "image": "/assets/products/uploads/nen-10v-trang.webp",
         "options": {
           "Loại": "2h Giờ",
-          "Số lượng": "Hộp 10V - Trắng"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
@@ -4048,7 +4037,7 @@
         "image": "/assets/products/uploads/nen-20v-trang.webp",
         "options": {
           "Loại": "4 Giờ Mai",
-          "Số lượng": "2 hộp / 20V - Trắng"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
@@ -4061,7 +4050,7 @@
         "image": "/assets/products/uploads/nen-10v-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
-          "Số lượng": "Hộp 10V - Lài"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
@@ -4074,7 +4063,7 @@
         "image": "/assets/products/uploads/nen-20v-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
-          "Số lượng": "2 hộp / 20V - Lài"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
@@ -4087,7 +4076,7 @@
         "image": "/assets/products/uploads/nen-20v-trang.webp",
         "options": {
           "Loại": "2h Giờ",
-          "Số lượng": "2 hộp / 20V - Trắng"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
@@ -4100,7 +4089,7 @@
         "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
         "options": {
           "Loại": "8 Giờ",
-          "Số lượng": "Hộp 10V - 8h"
+          "Số lượng": "Hộp 10V"
         }
       }
     ],

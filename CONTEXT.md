@@ -159,3 +159,4 @@ Christmas 2026 — 2026-11-19: `assets/css/noel.css` (light snowfall overlay + r
 - Túi lưới cà phê (p_tui_luoi_ca_phe) and xá xị (p_tui_luoi_xa_xi) are built but hidden, price 0: owner gives listed prices later, then web = 70% and unhide.
 - Ly đựng nến đất nung (shopee_48452789252) removed (hidden + redirect) by owner; still a variant in the all-in phụ kiện link.
 - Admin v2: image blobs upload 5 at a time, publish waits 5 min (fixes 2-minute publish timeout); deployed 2026-12-16.
+- 2026-12-16: vỉ 10 and đèn second option group simplified (removed sp196 overrides); admin bulk bar gets Xoá button.
