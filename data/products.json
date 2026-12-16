@@ -1333,7 +1333,7 @@
         "price": 38000,
         "originalPrice": 60000,
         "weight": 200,
-        "image": "/assets/products/uploads/1777346963502-12.webp",
+        "image": "/assets/products/uploads/1797433608401-hop-nen-tealight-apollo-trueliving-2.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "2 Vỉ 4h = 20 viên"
@@ -1359,7 +1359,7 @@
         "price": 140000,
         "originalPrice": 180000,
         "weight": 1300,
-        "image": "/assets/products/generated/product-002.jpg",
+        "image": "/assets/products/uploads/1797433625816-hop-nen-tea-lights-phuonglam.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "Hộp 100 Viên 4h"
@@ -1372,7 +1372,7 @@
         "price": 38000,
         "originalPrice": 60000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791376296007-vi-4h-vang.webp",
+        "image": "/assets/products/uploads/1797433798651-hop-nen-tealight-xanh-apollo-imex.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "2 Vỉ 4h = 20 viên"
@@ -1398,7 +1398,7 @@
         "price": 140000,
         "originalPrice": 180000,
         "weight": 1300,
-        "image": "/assets/products/generated/product-001.jpg",
+        "image": "/assets/products/uploads/1797433729163-hop-100-nen-tealight-vang-tuoi.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "Hộp 100 Viên 4h"
@@ -1411,7 +1411,7 @@
         "price": 38000,
         "originalPrice": 60000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791376307634-vi-4h-do.webp",
+        "image": "/assets/products/uploads/1797433788947-hop-nen-tealight-do-apollo-imex.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "2 Vỉ 4h = 20 viên"
@@ -1437,7 +1437,7 @@
         "price": 140000,
         "originalPrice": 180000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791376327010-15.webp",
+        "image": "/assets/products/uploads/1797433755709-quang-cao-nen-do-phuong-lam.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "Hộp 100 Viên 4h"
@@ -6913,7 +6913,7 @@
     "categoryId": "tui-thom",
     "name": "Túi lưới cà phê treo xe, tủ quần áo",
     "slug": "tui-luoi-ca-phe-treo-xe-tu-quan-ao",
-    "price": 0,
+    "price": 50000,
     "originalPrice": null,
     "shortDesc": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
     "description": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.\n\nĐiểm nổi bật:\n- Treo xe ô tô, tủ quần áo, tủ giày.\n- Túi lưới dây rút, nhìn thấy nguyên liệu bên trong.\n\nThông số:\n- Nguyên liệu: hạt cà phê rang\n- Cỡ: 7×9 cm, 9×12 cm\n- Túi: vải lưới dây rút",
@@ -6947,7 +6947,7 @@
         "id": "p_tui_luoi_ca_phe__1",
         "name": "Nhỏ 7×9 cm",
         "sku": "",
-        "price": 0,
+        "price": 50000,
         "originalPrice": null,
         "weight": 50,
         "image": "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp",
@@ -6959,7 +6959,7 @@
         "id": "p_tui_luoi_ca_phe__2",
         "name": "Lớn 9×12 cm",
         "sku": "",
-        "price": 0,
+        "price": 60000,
         "originalPrice": null,
         "weight": 50,
         "image": "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp",
@@ -7005,7 +7005,7 @@
     "categoryId": "tui-thom",
     "name": "Túi lưới xá xị treo xe, tủ quần áo",
     "slug": "tui-luoi-xa-xi-treo-xe-tu-quan-ao",
-    "price": 0,
+    "price": 50000,
     "originalPrice": null,
     "shortDesc": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
     "description": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.\n\nĐiểm nổi bật:\n- Treo xe ô tô, tủ quần áo, tủ giày.\n- Túi lưới dây rút, nhìn thấy nguyên liệu bên trong.\n\nThông số:\n- Nguyên liệu: gỗ xá xị\n- Cỡ: 9×12 cm\n- Túi: vải lưới dây rút",
@@ -7036,7 +7036,7 @@
         "id": "p_tui_luoi_xa_xi__1",
         "name": "9×12 cm",
         "sku": "",
-        "price": 0,
+        "price": 50000,
         "originalPrice": null,
         "weight": 50,
         "image": "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp",
