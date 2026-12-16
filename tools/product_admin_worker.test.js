@@ -331,3 +331,25 @@ test('publish accepts a gzip-compressed body', async () => {
   assert.equal(status, 200, JSON.stringify(body));
   assert.equal(state.blobs[0].content, `${JSON.stringify(products, null, 2)}\n`);
 });
+
+test('publish uploads images in small parallel batches and keeps their order', async () => {
+  const { state, fetchImpl } = await fakeGitHub();
+  let open = 0;
+  let peak = 0;
+  const slow = async (input, init) => {
+    const upload = String(input).endsWith('/git/blobs');
+    if (upload) peak = Math.max(peak, ++open);
+    await new Promise((resolve) => setTimeout(resolve, 5));
+    if (upload) open -= 1;
+    return fetchImpl(input, init);
+  };
+  const paths = Array.from({ length: 12 }, (_, i) => `assets/products/uploads/p-${i}.webp`);
+  const { status, body } = await call(slow, '/api/publish', {
+    method: 'POST',
+    token: await signToken(),
+    body: { baseSha: sha('1'), productsSha: sha('b'), products: [product('a', { price: 1000 })], images: paths.map((path) => ({ path, data: webp() })) },
+  });
+  assert.equal(status, 200, JSON.stringify(body));
+  assert.equal(peak, 5);
+  assert.deepEqual(state.tree.tree.slice(1).map((entry) => entry.path), paths);
+});

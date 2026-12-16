@@ -17,6 +17,7 @@ const SETTINGS_PATH = 'data/settings.json';
 const DEPLOY_WORKFLOW = 'deploy-pages.yml';
 const MAX_IMAGE_BYTES = 3 * 1024 * 1024;
 const MAX_IMAGES_PER_PUBLISH = 60;
+const PARALLEL_UPLOADS = 5; // under the Workers limit of 6 open connections
 const IMAGE_PATH = /^assets\/products\/(?:uploads\/[a-z0-9][a-z0-9-]{0,150}\.webp|responsive\/[a-z0-9][a-z0-9-]{0,150}-(?:480|720)\.webp)$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -337,9 +338,12 @@ const publish = async (gh, cfg, body, email) => {
     tree.push({ path: SETTINGS_PATH, mode: '100644', type: 'blob', sha: blob.sha });
     result.settingsSha = blob.sha;
   }
-  for (const file of files) {
-    const blob = await gh('POST', `/repos/${cfg.repo}/git/blobs`, { content: file.base64, encoding: 'base64' });
-    tree.push({ path: file.path, mode: '100644', type: 'blob', sha: blob.sha });
+  // In batches: one upload at a time overran the admin's wait when a publish had many images.
+  for (let i = 0; i < files.length; i += PARALLEL_UPLOADS) {
+    tree.push(...await Promise.all(files.slice(i, i + PARALLEL_UPLOADS).map(async (file) => {
+      const blob = await gh('POST', `/repos/${cfg.repo}/git/blobs`, { content: file.base64, encoding: 'base64' });
+      return { path: file.path, mode: '100644', type: 'blob', sha: blob.sha };
+    })));
   }
 
   const headCommit = await gh('GET', `/repos/${cfg.repo}/git/commits/${head}`);

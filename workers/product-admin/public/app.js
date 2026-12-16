@@ -106,13 +106,16 @@ export const composeDescription = (content) => {
 // ---------- API ----------
 
 const API_TIMEOUT_MS = 120000;
+// Publishing uploads every new image, which is slow on a weak uplink.
+const PUBLISH_TIMEOUT_MS = 300000;
 const gzip = (text) => new Response(new Blob([text]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
 const api = async (path, options = {}) => {
+  const timeout = options.timeout || API_TIMEOUT_MS;
   let res;
   try {
-    res = await fetch(path, { ...options, signal: AbortSignal.timeout(API_TIMEOUT_MS), redirect: 'manual', headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...options.headers } });
+    res = await fetch(path, { ...options, signal: AbortSignal.timeout(timeout), redirect: 'manual', headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...options.headers } });
   } catch (error) {
-    if (error?.name === 'TimeoutError' || error?.name === 'AbortError') throw new Error('Máy chủ không trả lời sau 2 phút. Bản nháp vẫn còn: tải lại trang rồi bấm Xuất bản lại.');
+    if (error?.name === 'TimeoutError' || error?.name === 'AbortError') throw new Error(`Máy chủ không trả lời sau ${timeout / 60000} phút. Bản nháp vẫn còn: tải lại trang rồi bấm Xuất bản lại.`);
     throw new Error('Mất kết nối hoặc phiên đăng nhập đã hết hạn. Tải lại trang.');
   }
   if (res.type === 'opaqueredirect' || res.status === 401) throw Object.assign(new Error('Phiên đăng nhập đã hết hạn. Tải lại trang để đăng nhập lại.'), { status: 401 });
@@ -933,6 +936,7 @@ const publish = async () => {
   try {
     const result = await api('/api/publish', {
       method: 'POST',
+      timeout: PUBLISH_TIMEOUT_MS,
       // Gzip: the catalog JSON shrinks ~10x, which matters on slow uplinks.
       headers: { 'X-Body-Encoding': 'gzip' },
       body: await gzip(JSON.stringify({
