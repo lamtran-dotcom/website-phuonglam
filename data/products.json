@@ -2106,69 +2106,6 @@
     "code": "S07"
   },
   {
-    "id": "shopee_48452789252",
-    "sku": "470514_mod470514",
-    "categoryId": "phu-kien",
-    "name": "Ly đựng nến đất nung có tay cầm",
-    "price": 20000,
-    "originalPrice": 29000,
-    "shortDesc": "Ly đất nung có tay cầm để đựng nến tealight trong bếp xông. Bán lẻ 1 ly, không kèm bếp và nến.",
-    "description": "Ly đựng nến đất nung có tay cầm dùng để đặt nến tealight vào lòng bếp xông thảo mộc, bếp xông bồ kết hoặc đèn xông, rồi lấy ra dễ dàng.\n\nĐiểm nổi bật:\n- Tay cầm giúp đưa nến vào, lấy nến ra mà không chạm tay vào lòng bếp nóng.\n- Hứng sáp tan chảy, giữ lòng bếp sạch.\n- Đất nung nâu đỏ, đồng bộ với bếp xông.\n\nThông số:\n- Chất liệu: đất nung\n- Màu: nâu đỏ\n- Dùng với: nến tealight\n- Bộ gồm: 1 ly đựng nến (không kèm bếp, nến, thảo mộc)\n\nCách dùng:\n1. Cho 1 viên nến tealight vào ly.\n2. Châm nến, cầm tay cầm đưa ly vào lòng bếp.\n3. Khi cần thay nến, chờ nguội rồi dùng tay cầm lấy ly ra.\n\nLưu ý & bảo quản:\n- Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.\n- Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.\n- Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung.",
-    "usage": "",
-    "tag": "Sale",
-    "weight": 200,
-    "hidden": true,
-    "optionGroups": [],
-    "optionImages": {},
-    "images": [
-      "/assets/products/uploads/phu-kien-ly-1.webp",
-      "/assets/products/uploads/phu-kien-ly-2.webp",
-      "/assets/products/uploads/phu-kien-ly-3.webp",
-      "/assets/products/uploads/phu-kien-ly-4.webp"
-    ],
-    "variants": [],
-    "slug": "ly-dung-nen-dat-nung-dung-bep-xong-an-toan-tien-cam",
-    "seoTitle": "Ly đựng nến đất nung có tay cầm | Phương Lâm",
-    "seoDescription": "Ly đất nung có tay cầm để đặt nến tealight vào bếp xông thảo mộc, bếp bồ kết, đèn xông và lấy ra dễ dàng, hứng sáp giữ bếp sạch. Bán lẻ 1 ly.",
-    "content": {
-      "intro": "Ly đựng nến đất nung có tay cầm dùng để đặt nến tealight vào lòng bếp xông thảo mộc, bếp xông bồ kết hoặc đèn xông, rồi lấy ra dễ dàng.",
-      "highlights": [
-        "Tay cầm giúp đưa nến vào, lấy nến ra mà không chạm tay vào lòng bếp nóng.",
-        "Hứng sáp tan chảy, giữ lòng bếp sạch.",
-        "Đất nung nâu đỏ, đồng bộ với bếp xông."
-      ],
-      "specs": [
-        {
-          "label": "Chất liệu",
-          "value": "đất nung"
-        },
-        {
-          "label": "Màu",
-          "value": "nâu đỏ"
-        },
-        {
-          "label": "Dùng với",
-          "value": "nến tealight"
-        },
-        {
-          "label": "Bộ gồm",
-          "value": "1 ly đựng nến (không kèm bếp, nến, thảo mộc)"
-        }
-      ],
-      "steps": [
-        "Cho 1 viên nến tealight vào ly.",
-        "Châm nến, cầm tay cầm đưa ly vào lòng bếp.",
-        "Khi cần thay nến, chờ nguội rồi dùng tay cầm lấy ly ra."
-      ],
-      "care": [
-        "Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.",
-        "Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.",
-        "Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung."
-      ]
-    },
-    "code": "S53"
-  },
-  {
     "id": "shopee_41330081336",
     "sku": "SP-41330081336",
     "categoryId": "phu-kien",
@@ -4667,6 +4604,7 @@
       }
     },
     "images": [
+      "/assets/products/uploads/1797435717736-go-xa-xi.webp",
       "/assets/products/uploads/1791518812525-shopee-vn-11134207-81ztc-msvevl9zsbggff.webp",
       "/assets/products/uploads/1791518813463-shopee-vn-11134207-81ztc-msy53b7j8nih7e.webp",
       "/assets/products/uploads/1791518814365-shopee-vn-11134207-81ztc-msve8k188jd2ff.webp",
@@ -4969,13 +4907,12 @@
       }
     },
     "images": [
-      "/assets/products/uploads/1791518851172-shopee-vn-11134207-81ztc-msy3ijquaxvud9.webp",
+      "/assets/products/uploads/1797435734804-go-ngoc-am.webp",
       "/assets/products/uploads/1791518851997-shopee-vn-11134207-81ztc-msw6rayfpwjr24.webp",
       "/assets/products/uploads/1791518852950-shopee-vn-11134207-81ztc-msw6q43cm7lt2e.webp",
       "/assets/products/uploads/1791518853801-shopee-vn-11134207-81ztc-msw6pzvdrh1m01.webp",
       "/assets/products/uploads/1791518854675-shopee-vn-11134207-81ztc-msw6q6b67htsc8.webp",
-      "/assets/products/uploads/1791518855514-shopee-vn-11134207-81ztc-msw6q9c1lzi918.webp",
-      "/assets/products/uploads/1791518856421-shopee-vn-11134207-81ztc-msy3jevtbmko11.webp"
+      "/assets/products/uploads/1791518855514-shopee-vn-11134207-81ztc-msw6q9c1lzi918.webp"
     ],
     "variants": [
       {
