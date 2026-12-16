@@ -1825,7 +1825,7 @@
     "usage": "",
     "tag": "",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -2110,18 +2110,21 @@
     "sku": "470514_mod470514",
     "categoryId": "phu-kien",
     "name": "Ly đựng nến đất nung có tay cầm",
-    "price": 25000,
-    "originalPrice": 35000,
+    "price": 20000,
+    "originalPrice": 29000,
     "shortDesc": "Ly đất nung có tay cầm để đựng nến tealight trong bếp xông. Bán lẻ 1 ly, không kèm bếp và nến.",
     "description": "Ly đựng nến đất nung có tay cầm dùng để đặt nến tealight vào lòng bếp xông thảo mộc, bếp xông bồ kết hoặc đèn xông, rồi lấy ra dễ dàng.\n\nĐiểm nổi bật:\n- Tay cầm giúp đưa nến vào, lấy nến ra mà không chạm tay vào lòng bếp nóng.\n- Hứng sáp tan chảy, giữ lòng bếp sạch.\n- Đất nung nâu đỏ, đồng bộ với bếp xông.\n\nThông số:\n- Chất liệu: đất nung\n- Màu: nâu đỏ\n- Dùng với: nến tealight\n- Bộ gồm: 1 ly đựng nến (không kèm bếp, nến, thảo mộc)\n\nCách dùng:\n1. Cho 1 viên nến tealight vào ly.\n2. Châm nến, cầm tay cầm đưa ly vào lòng bếp.\n3. Khi cần thay nến, chờ nguội rồi dùng tay cầm lấy ly ra.\n\nLưu ý & bảo quản:\n- Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.\n- Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.\n- Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung.",
     "usage": "",
     "tag": "Sale",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791516822646-chatgpt-image-18-20-21-10-thg-8-2026.webp"
+      "/assets/products/uploads/phu-kien-ly-1.webp",
+      "/assets/products/uploads/phu-kien-ly-2.webp",
+      "/assets/products/uploads/phu-kien-ly-3.webp",
+      "/assets/products/uploads/phu-kien-ly-4.webp"
     ],
     "variants": [],
     "slug": "ly-dung-nen-dat-nung-dung-bep-xong-an-toan-tien-cam",
@@ -2169,96 +2172,220 @@
     "id": "shopee_41330081336",
     "sku": "SP-41330081336",
     "categoryId": "phu-kien",
-    "name": "Bộ phụ kiện xông nhà đất nung",
-    "price": 40000,
-    "originalPrice": null,
-    "shortDesc": "Phụ kiện thay thế cho bếp xông niêu: nắp đất nung cỡ 13 cm hoặc 16 cm, đế nến và rế lót. Bán lẻ từng món.",
-    "description": "Phụ kiện dùng thay thế hoặc bổ sung cho bếp xông niêu: nắp lẻ cỡ 13 cm hoặc 16 cm, đế đựng nến và rế lót. Chọn từng món theo phân loại.\n\nĐiểm nổi bật:\n- Bán lẻ từng món, thay khi bị vỡ hoặc cần thêm.\n- Nắp và đế nến bằng đất nung, đồng bộ với bếp niêu.\n- Nắp có hai cỡ 13 cm và 16 cm.\n\nThông số:\n- Các món: nắp cỡ 13 cm, nắp cỡ 16 cm, đế nến, rế lót\n- Chất liệu nắp và đế nến: đất nung\n\nCách dùng:\n1. Chọn nắp đúng cỡ miệng bếp (13 cm hoặc 16 cm).\n2. Đặt nến vào đế, đưa vào lòng bếp rồi châm lửa.\n3. Đặt bếp lên rế lót trên mặt phẳng, chịu nhiệt.\n\nLưu ý & bảo quản:\n- Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.\n- Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.\n- Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung.",
+    "name": "Phụ kiện xông nhà Phương Lâm – đủ món",
+    "price": 18000,
+    "originalPrice": 25000,
+    "shortDesc": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
+    "description": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.\n\nĐiểm nổi bật:\n- Bán lẻ từng món, thay khi vỡ hoặc cần thêm.\n- Nắp bếp 13 cm và 15 cm; rế lót 10-13 cm và 16 cm.\n- Đế nến đất nung, gốm hoặc nhôm.\n- Khay đốt gỗ gốm 2 màu.\n\nThông số:\n- Các món: nắp bếp, rế lót, đế nến, khay đốt gỗ\n- Chất liệu: đất nung, gốm, nhôm, sợi tự nhiên\n\nCách dùng:\n1. Chọn món theo phân loại.\n2. Chọn đúng cỡ nắp và rế theo bếp đang dùng.\n\nLưu ý & bảo quản:\n- Chờ nguội hẳn rồi mới chạm vào hoặc lau chùi.\n- Không đặt rế trực tiếp lên lửa hoặc nến.\n- Đất nung, gốm dễ vỡ, tránh va đập.",
     "usage": "",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Phân loại",
+        "values": [
+          "Nắp bếp 13cm",
+          "Nắp bếp 15cm",
+          "Rế lót 10-13cm",
+          "Rế lót 16cm",
+          "Đế nến đất nung",
+          "Đế gốm trắng",
+          "Đế gốm đen",
+          "Đế nhôm trắng",
+          "Đế nhôm đen",
+          "Khay đốt gỗ trắng",
+          "Khay đốt gỗ trắng đốm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Phân loại": {
+        "Nắp bếp 13cm": "/assets/products/uploads/pl-v-nap.webp",
+        "Nắp bếp 15cm": "/assets/products/uploads/pl-v-nap.webp",
+        "Rế lót 10-13cm": "/assets/products/uploads/pl-v-re.webp",
+        "Rế lót 16cm": "/assets/products/uploads/pl-v-re.webp",
+        "Đế nến đất nung": "/assets/products/uploads/pl-v-de-nieu.webp",
+        "Đế gốm trắng": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "Đế gốm đen": "/assets/products/uploads/pl-v-gom-den.webp",
+        "Đế nhôm trắng": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "Đế nhôm đen": "/assets/products/uploads/pl-v-nhom-den.webp",
+        "Khay đốt gỗ trắng": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "Khay đốt gỗ trắng đốm": "/assets/products/uploads/pl-v-khay-nau.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791516212794-chatgpt-image-18-29-21-10-thg-8-2026.webp",
-      "/assets/products/uploads/1784261051269-image.webp",
-      "/assets/products/mirrored/3f070c64.webp",
-      "/assets/products/uploads/1791516216549-chatgpt-image-18-32-00-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791516220559-chatgpt-image-18-32-04-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791516233992-chatgpt-image-18-20-21-10-thg-8-2026.webp"
+      "/assets/products/uploads/phu-kien-bo-2.webp",
+      "/assets/products/uploads/phu-kien-bo-3.webp",
+      "/assets/products/uploads/phu-kien-bo-4.webp",
+      "/assets/products/uploads/phu-kien-bo-1.webp",
+      "/assets/products/uploads/phu-kien-bo-5.webp",
+      "/assets/products/uploads/phu-kien-bo-6.webp",
+      "/assets/products/uploads/phu-kien-bo-7.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_335787476785",
-        "name": "Nắp lẻ sz 16",
+        "id": "shopee_variant_335787476784",
+        "name": "Nắp bếp 13cm",
         "sku": "",
-        "price": 22000,
-        "originalPrice": 30000,
+        "price": 18000,
+        "originalPrice": 25000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791516204058-chatgpt-image-18-32-04-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Phân loại": "Nắp bếp 13cm"
+        }
       },
       {
-        "id": "shopee_variant_335787476782",
-        "name": "Đế Nến",
+        "id": "shopee_variant_335787476785",
+        "name": "Nắp bếp 15cm",
         "sku": "",
-        "price": 25000,
-        "originalPrice": 35000,
+        "price": 21000,
+        "originalPrice": 30000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791516229285-chatgpt-image-18-20-21-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Phân loại": "Nắp bếp 15cm"
+        }
       },
       {
         "id": "shopee_variant_335787476783",
-        "name": "Rế lót",
-        "sku": "",
-        "price": 25000,
-        "originalPrice": 30000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791516195397-chatgpt-image-18-32-00-10-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_335787476784",
-        "name": "Nắp lẻ sz 13",
+        "name": "Rế lót 10-13cm",
         "sku": "",
         "price": 20000,
-        "originalPrice": 34000,
+        "originalPrice": 28000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791516206627-chatgpt-image-18-32-04-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-re.webp",
+        "options": {
+          "Phân loại": "Rế lót 10-13cm"
+        }
+      },
+      {
+        "id": "shopee_41330081336__4",
+        "name": "Rế lót 16cm",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 31500,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-re.webp",
+        "options": {
+          "Phân loại": "Rế lót 16cm"
+        }
+      },
+      {
+        "id": "shopee_variant_335787476782",
+        "name": "Đế nến đất nung",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 29000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-de-nieu.webp",
+        "options": {
+          "Phân loại": "Đế nến đất nung"
+        }
+      },
+      {
+        "id": "shopee_41330081336__6",
+        "name": "Đế gốm trắng",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 28000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "options": {
+          "Phân loại": "Đế gốm trắng"
+        }
+      },
+      {
+        "id": "shopee_41330081336__7",
+        "name": "Đế gốm đen",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 28000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-gom-den.webp",
+        "options": {
+          "Phân loại": "Đế gốm đen"
+        }
+      },
+      {
+        "id": "shopee_41330081336__8",
+        "name": "Đế nhôm trắng",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "options": {
+          "Phân loại": "Đế nhôm trắng"
+        }
+      },
+      {
+        "id": "shopee_41330081336__9",
+        "name": "Đế nhôm đen",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-den.webp",
+        "options": {
+          "Phân loại": "Đế nhôm đen"
+        }
+      },
+      {
+        "id": "shopee_41330081336__10",
+        "name": "Khay đốt gỗ trắng",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "options": {
+          "Phân loại": "Khay đốt gỗ trắng"
+        }
+      },
+      {
+        "id": "shopee_41330081336__11",
+        "name": "Khay đốt gỗ trắng đốm",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-nau.webp",
+        "options": {
+          "Phân loại": "Khay đốt gỗ trắng đốm"
+        }
       }
     ],
     "slug": "bo-phu-kien-xong-nha-dat-nung-dung-bep-nieu-tien-loi",
-    "seoTitle": "Phụ kiện bếp xông: nắp, đế nến, rế lót | Phương Lâm",
-    "seoDescription": "Phụ kiện thay thế cho bếp xông niêu: nắp đất nung cỡ 13 cm, 16 cm, đế đựng nến và rế lót. Bán lẻ từng món theo phân loại.",
+    "seoTitle": "Phụ kiện xông nhà: nắp, rế, đế nến, khay | Phương Lâm",
+    "seoDescription": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
     "content": {
-      "intro": "Phụ kiện dùng thay thế hoặc bổ sung cho bếp xông niêu: nắp lẻ cỡ 13 cm hoặc 16 cm, đế đựng nến và rế lót. Chọn từng món theo phân loại.",
+      "intro": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
       "highlights": [
-        "Bán lẻ từng món, thay khi bị vỡ hoặc cần thêm.",
-        "Nắp và đế nến bằng đất nung, đồng bộ với bếp niêu.",
-        "Nắp có hai cỡ 13 cm và 16 cm."
+        "Bán lẻ từng món, thay khi vỡ hoặc cần thêm.",
+        "Nắp bếp 13 cm và 15 cm; rế lót 10-13 cm và 16 cm.",
+        "Đế nến đất nung, gốm hoặc nhôm.",
+        "Khay đốt gỗ gốm 2 màu."
       ],
       "specs": [
         {
           "label": "Các món",
-          "value": "nắp cỡ 13 cm, nắp cỡ 16 cm, đế nến, rế lót"
+          "value": "nắp bếp, rế lót, đế nến, khay đốt gỗ"
         },
         {
-          "label": "Chất liệu nắp và đế nến",
-          "value": "đất nung"
+          "label": "Chất liệu",
+          "value": "đất nung, gốm, nhôm, sợi tự nhiên"
         }
       ],
       "steps": [
-        "Chọn nắp đúng cỡ miệng bếp (13 cm hoặc 16 cm).",
-        "Đặt nến vào đế, đưa vào lòng bếp rồi châm lửa.",
-        "Đặt bếp lên rế lót trên mặt phẳng, chịu nhiệt."
+        "Chọn món theo phân loại.",
+        "Chọn đúng cỡ nắp và rế theo bếp đang dùng."
       ],
       "care": [
-        "Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.",
-        "Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.",
-        "Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung."
+        "Chờ nguội hẳn rồi mới chạm vào hoặc lau chùi.",
+        "Không đặt rế trực tiếp lên lửa hoặc nến.",
+        "Đất nung, gốm dễ vỡ, tránh va đập."
       ]
     },
     "code": "S38"
@@ -2477,39 +2604,56 @@
     "sku": "SP-28422178672",
     "categoryId": "phu-kien",
     "name": "Nắp đất nung cho bếp niêu xông thảo mộc",
-    "price": 25000,
-    "originalPrice": null,
+    "price": 18000,
+    "originalPrice": 25000,
     "shortDesc": "Nắp đất nung thay thế cho bếp niêu xông thảo mộc, đường kính 13 cm hoặc 15 cm.",
     "description": "Nắp đất nung thay thế cho bếp niêu xông thảo mộc, có hai cỡ đường kính 13 cm và 15 cm. Thảo mộc đặt trên mặt nắp, nhiệt từ nến bên dưới giúp hương tỏa ra.\n\nĐiểm nổi bật:\n- Làm từ đất sét nung.\n- Thay khi nắp cũ bị vỡ hoặc mẻ.\n- Hai cỡ 13 cm và 15 cm.\n\nThông số:\n- Chất liệu: 100% đất sét nung\n- Đường kính: 13 cm hoặc 15 cm\n\nCách dùng:\n1. Chọn nắp đúng cỡ miệng bếp.\n2. Đặt thảo mộc lên mặt nắp.\n3. Cho 1 viên nến vào miệng bếp và châm lửa.\n\nLưu ý & bảo quản:\n- Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.\n- Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.\n- Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung.",
     "usage": "",
     "tag": "Sale",
     "weight": 300,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Kích cỡ",
+        "values": [
+          "Nắp Size 13cm",
+          "Nắp Size 15cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Kích cỡ": {
+        "Nắp Size 13cm": "/assets/products/uploads/pl-v-nap.webp",
+        "Nắp Size 15cm": "/assets/products/uploads/pl-v-nap.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791516880954-chatgpt-image-18-32-04-10-thg-8-2026.webp"
+      "/assets/products/uploads/phu-kien-nap-1.webp"
     ],
     "variants": [
-      {
-        "id": "shopee_variant_247374495675",
-        "name": "Nắp Size 15cm",
-        "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
-        "weight": 300,
-        "image": "",
-        "options": {}
-      },
       {
         "id": "shopee_variant_247374495674",
         "name": "Nắp Size 13cm",
         "sku": "",
-        "price": 25000,
+        "price": 18000,
+        "originalPrice": 25000,
+        "weight": 300,
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Kích cỡ": "Nắp Size 13cm"
+        }
+      },
+      {
+        "id": "shopee_variant_247374495675",
+        "name": "Nắp Size 15cm",
+        "sku": "",
+        "price": 21000,
         "originalPrice": 30000,
         "weight": 300,
-        "image": "",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Kích cỡ": "Nắp Size 15cm"
+        }
       }
     ],
     "slug": "nap-bep-nieu-xong-thao-moc-dat-nung-chiunhiet",
@@ -2806,185 +2950,444 @@
     "sku": "SP-26007254880",
     "categoryId": "thao-moc-xong",
     "name": "Thảo mộc khô xông nhà nhiều loại tự chọn",
-    "price": 33000,
-    "originalPrice": null,
-    "shortDesc": "Thảo mộc khô xông nhà bán lẻ từng loại để tự phối: quế, bồ kết, vỏ bưởi, sả, bạc hà, oải hương, lát cam, gừng và nhiều loại khác.",
-    "description": "Thảo mộc khô xông nhà bán lẻ từng loại để bạn tự phối theo mùi hương yêu thích, dùng với bếp xông thảo mộc.\n\nĐiểm nổi bật:\n- Hơn 15 loại, mua lẻ từng loại.\n- Tự phối theo mùi hương yêu thích.\n- Khối lượng từng gói ghi ở tên phân loại.\n\nThông số:\n- Các loại: lá nguyệt quế, quế, vỏ quế, bồ kết, lá khuynh diệp, vỏ bưởi, hương thảo, hoa đại hồi, sả khô, hương nhu, bạc hà, oải hương, lát cam, gừng lát, hạt cà phê rang, lá dứa\n- Quy cách: 30 g, 50 g hoặc 100 g tùy loại\n\nCách dùng:\n1. Cho lượng nhỏ thảo mộc lên khay chịu nhiệt của bếp xông.\n2. Đốt nến bên dưới theo hướng dẫn của bếp.\n3. Có thể phối nhiều loại; dùng ở nơi thông thoáng.\n\nLưu ý & bảo quản:\n- Dùng ở nơi thông thoáng, tránh hít khói trực tiếp.\n- Không để bếp xông đang cháy khi không có người trông; để xa trẻ nhỏ và vật nuôi.\n- Đóng kín túi sau khi mở, để nơi khô ráo; không dùng khi có dấu hiệu ẩm mốc.\n- Không dùng thảo mộc thay cho thuốc.",
+    "price": 15000,
+    "originalPrice": 21000,
+    "shortDesc": "Thảo mộc khô xông nhà bán lẻ từng loại để tự phối: 15 loại, gói 50g hoặc 100g.",
+    "description": "Thảo mộc khô xông nhà bán lẻ từng loại để bạn tự phối theo mùi hương yêu thích, dùng với bếp xông thảo mộc.\n\nĐiểm nổi bật:\n- 15 loại, mua lẻ từng loại.\n- Tự phối theo mùi hương yêu thích.\n- Khối lượng từng gói ghi ở tên phân loại.\n\nThông số:\n- Các loại: quế, quế cao cấp, bồ kết, vỏ bưởi, sả, gừng, lá khuynh diệp, lá nguyệt quế, hoa đại hồi, lát cam, bạc hà, hương nhu, lá dứa, hương thảo, oải hương\n- Quy cách: 50 g hoặc 100 g\n\nCách dùng:\n1. Cho lượng nhỏ thảo mộc lên khay chịu nhiệt của bếp xông.\n2. Đốt nến bên dưới theo hướng dẫn của bếp.\n3. Có thể phối nhiều loại; dùng ở nơi thông thoáng.\n\nLưu ý & bảo quản:\n- Dùng ở nơi thông thoáng, tránh hít khói trực tiếp.\n- Không để bếp xông đang cháy khi không có người trông; để xa trẻ nhỏ và vật nuôi.\n- Đóng kín túi sau khi mở, để nơi khô ráo; không dùng khi có dấu hiệu ẩm mốc.\n- Không dùng thảo mộc thay cho thuốc.",
     "usage": "",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
-    "optionGroups": [],
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "50g",
+          "100g"
+        ]
+      },
+      {
+        "name": "Loại thảo mộc",
+        "values": [
+          "Quế",
+          "Quế cao cấp",
+          "Bồ kết",
+          "Vỏ bưởi",
+          "Sả",
+          "Gừng",
+          "Lá khuynh diệp",
+          "Lá nguyệt quế",
+          "Hoa đại hồi",
+          "Lát cam",
+          "Bạc hà",
+          "Hương nhu",
+          "Lá dứa",
+          "Hương thảo",
+          "Oải hương"
+        ]
+      }
+    ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791429201367-chatgpt-image-18-45-16-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791429204596-chatgpt-image-19-23-34-12-thg-8-2026.webp",
-      "/assets/products/uploads/1791429208130-chatgpt-image-18-56-22-12-thg-8-2026.webp",
-      "/assets/products/uploads/1791429216246-chatgpt-image-10-38-44-13-thg-8-2026.webp",
-      "/assets/products/uploads/1791429218633-chatgpt-image-10-31-41-13-thg-8-2026.webp",
-      "/assets/products/uploads/1791429224067-chatgpt-image-19-14-43-12-thg-8-2026.webp"
+      "/assets/products/uploads/thao-moc-le-bia-1.webp",
+      "/assets/products/uploads/thao-moc-le-bia-2.webp",
+      "/assets/products/uploads/thao-moc-le-bia-3.webp",
+      "/assets/products/uploads/thao-moc-le-bia-4.webp",
+      "/assets/products/uploads/thao-moc-le-bia-5.webp",
+      "/assets/products/uploads/thao-moc-le-bia-6.webp",
+      "/assets/products/uploads/thao-moc-le-bia-7.webp",
+      "/assets/products/uploads/thao-moc-le-bia-8.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_236618207002",
-        "name": "50g Lá Nguyệt Quế",
+        "id": "tm_que_50",
+        "name": "50g Quế",
         "sku": "",
-        "price": 43000,
-        "originalPrice": 63000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429259061-chatgpt-image-19-35-57-12-thg-8-2026.webp",
-        "options": {}
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-que.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Quế"
+        }
       },
       {
         "id": "shopee_variant_236618207000",
         "name": "100g Quế",
         "sku": "",
-        "price": 33000,
+        "price": 25000,
         "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429265462-chatgpt-image-19-07-44-12-thg-8-2026.webp",
-        "options": {}
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-que.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Quế"
+        }
       },
       {
-        "id": "shopee_variant_236618206998",
-        "name": "100g Bồ Kết",
+        "id": "tm_que-cao-cap_50",
+        "name": "50g Quế cao cấp",
         "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429269025-chatgpt-image-18-46-49-10-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207004",
-        "name": "100g Lá Khuynh Diệp",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429274029-chatgpt-image-19-23-34-12-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207001",
-        "name": "100g Bưởi",
-        "sku": "",
-        "price": 23000,
-        "originalPrice": 28000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429282193-chatgpt-image-10-27-03-13-thg-8-2026-2.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_139440748579",
-        "name": "30g Hương Thảo",
-        "sku": "",
-        "price": 43000,
-        "originalPrice": 52000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429290080-chatgpt-image-10-33-52-13-thg-8-2026-2.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207006",
-        "name": "50g Hoa Đại Hồi",
-        "sku": "",
-        "price": 43000,
-        "originalPrice": 46000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429299592-chatgpt-image-19-21-58-12-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207005",
-        "name": "100g Sả Khô",
-        "sku": "",
-        "price": 23000,
-        "originalPrice": 29000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429310418-chatgpt-image-10-30-08-13-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_139440748580",
-        "name": "50g Hương Nhu",
-        "sku": "",
-        "price": 23000,
-        "originalPrice": 29000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429318094-chatgpt-image-10-31-41-13-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618206999",
-        "name": "100g Bạc Hà",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 40000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429324560-chatgpt-image-18-56-22-12-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_128408384523",
-        "name": "30g Oải Hương",
-        "sku": "",
-        "price": 43000,
-        "originalPrice": 63000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429331755-chatgpt-image-10-36-39-13-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207003",
-        "name": "50g Lát Cam Khô",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429336067-chatgpt-image-10-23-15-13-thg-8-2026-3.webp",
-        "options": {}
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-que-cao-cap.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Quế cao cấp"
+        }
       },
       {
         "id": "shopee_variant_272257427124",
-        "name": "100gVỏ Quế Cao Cấp🔥",
+        "name": "100g Quế cao cấp",
         "sku": "",
-        "price": 38000,
-        "originalPrice": 40000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429343922-chatgpt-image-19-14-43-12-thg-8-2026.webp",
-        "options": {}
+        "price": 53000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-que-cao-cap.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Quế cao cấp"
+        }
+      },
+      {
+        "id": "tm_bo-ket_50",
+        "name": "50g Bồ kết",
+        "sku": "",
+        "price": 18000,
+        "originalPrice": 25000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-bo-ket.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Bồ kết"
+        }
+      },
+      {
+        "id": "shopee_variant_236618206998",
+        "name": "100g Bồ kết",
+        "sku": "",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-bo-ket.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Bồ kết"
+        }
+      },
+      {
+        "id": "tm_buoi_50",
+        "name": "50g Vỏ bưởi",
+        "sku": "",
+        "price": 19000,
+        "originalPrice": 27000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-buoi.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Vỏ bưởi"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207001",
+        "name": "100g Vỏ bưởi",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-buoi.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Vỏ bưởi"
+        }
+      },
+      {
+        "id": "tm_sa_50",
+        "name": "50g Sả",
+        "sku": "",
+        "price": 15000,
+        "originalPrice": 21000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-sa.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Sả"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207005",
+        "name": "100g Sả",
+        "sku": "",
+        "price": 25000,
+        "originalPrice": 35000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-sa.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Sả"
+        }
+      },
+      {
+        "id": "tm_gung_50",
+        "name": "50g Gừng",
+        "sku": "",
+        "price": 23000,
+        "originalPrice": 33000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-gung.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Gừng"
+        }
       },
       {
         "id": "shopee_variant_236618207007",
-        "name": "100g Gừng Lát Sấy",
+        "name": "100g Gừng",
         "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429351554-chatgpt-image-19-14-43-12-thg-8-2026.webp",
-        "options": {}
+        "price": 39000,
+        "originalPrice": 55000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-gung.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Gừng"
+        }
       },
       {
-        "id": "shopee_variant_128408384522",
-        "name": "50g Hạt Cà Phê Rang",
+        "id": "tm_khuynh-diep_50",
+        "name": "50g Lá khuynh diệp",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-khuynh-diep.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lá khuynh diệp"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207004",
+        "name": "100g Lá khuynh diệp",
         "sku": "",
         "price": 28000,
-        "originalPrice": 29000,
-        "weight": 200,
-        "image": "",
-        "options": {}
+        "originalPrice": 40000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-khuynh-diep.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lá khuynh diệp"
+        }
       },
       {
-        "id": "p_1777469278759_8nd7g",
-        "name": "50g Lá Dứa",
+        "id": "shopee_variant_236618207002",
+        "name": "50g Lá nguyệt quế",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-nguyet-que.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lá nguyệt quế"
+        }
+      },
+      {
+        "id": "tm_nguyet-que_100",
+        "name": "100g Lá nguyệt quế",
+        "sku": "",
+        "price": 63000,
+        "originalPrice": 90000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-nguyet-que.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lá nguyệt quế"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207006",
+        "name": "50g Hoa đại hồi",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-hoa-hoi.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Hoa đại hồi"
+        }
+      },
+      {
+        "id": "tm_hoa-hoi_100",
+        "name": "100g Hoa đại hồi",
+        "sku": "",
+        "price": 53000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-hoa-hoi.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Hoa đại hồi"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207003",
+        "name": "50g Lát cam",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-cam.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lát cam"
+        }
+      },
+      {
+        "id": "tm_cam_100",
+        "name": "100g Lát cam",
+        "sku": "",
+        "price": 53000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-cam.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lát cam"
+        }
+      },
+      {
+        "id": "tm_bac-ha_50",
+        "name": "50g Bạc hà",
         "sku": "",
         "price": 23000,
-        "originalPrice": 26000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429408809-chatgpt-image-10-47-56-13-thg-8-2026.webp",
-        "options": {}
+        "originalPrice": 33000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-bac-ha.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Bạc hà"
+        }
+      },
+      {
+        "id": "shopee_variant_236618206999",
+        "name": "100g Bạc hà",
+        "sku": "",
+        "price": 39000,
+        "originalPrice": 55000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-bac-ha.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Bạc hà"
+        }
+      },
+      {
+        "id": "shopee_variant_139440748580",
+        "name": "50g Hương nhu",
+        "sku": "",
+        "price": 26000,
+        "originalPrice": 37000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-huong-nhu.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Hương nhu"
+        }
+      },
+      {
+        "id": "tm_huong-nhu_100",
+        "name": "100g Hương nhu",
+        "sku": "",
+        "price": 43000,
+        "originalPrice": 62000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-huong-nhu.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Hương nhu"
+        }
+      },
+      {
+        "id": "tm_la-dua_50",
+        "name": "50g Lá dứa",
+        "sku": "",
+        "price": 19000,
+        "originalPrice": 27000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-la-dua.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lá dứa"
+        }
+      },
+      {
+        "id": "tm_la-dua_100",
+        "name": "100g Lá dứa",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-la-dua.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lá dứa"
+        }
+      },
+      {
+        "id": "tm_huong-thao_50",
+        "name": "50g Hương thảo",
+        "sku": "",
+        "price": 25000,
+        "originalPrice": 35000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-huong-thao.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Hương thảo"
+        }
+      },
+      {
+        "id": "tm_huong-thao_100",
+        "name": "100g Hương thảo",
+        "sku": "",
+        "price": 41000,
+        "originalPrice": 58000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-huong-thao.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Hương thảo"
+        }
+      },
+      {
+        "id": "tm_oai-huong_50",
+        "name": "50g Oải hương",
+        "sku": "",
+        "price": 36000,
+        "originalPrice": 51000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-oai-huong.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Oải hương"
+        }
+      },
+      {
+        "id": "tm_oai-huong_100",
+        "name": "100g Oải hương",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": 85000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-oai-huong.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Oải hương"
+        }
       }
     ],
     "slug": "thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon",
@@ -2993,18 +3396,18 @@
     "content": {
       "intro": "Thảo mộc khô xông nhà bán lẻ từng loại để bạn tự phối theo mùi hương yêu thích, dùng với bếp xông thảo mộc.",
       "highlights": [
-        "Hơn 15 loại, mua lẻ từng loại.",
+        "15 loại, mua lẻ từng loại.",
         "Tự phối theo mùi hương yêu thích.",
         "Khối lượng từng gói ghi ở tên phân loại."
       ],
       "specs": [
         {
           "label": "Các loại",
-          "value": "lá nguyệt quế, quế, vỏ quế, bồ kết, lá khuynh diệp, vỏ bưởi, hương thảo, hoa đại hồi, sả khô, hương nhu, bạc hà, oải hương, lát cam, gừng lát, hạt cà phê rang, lá dứa"
+          "value": "quế, quế cao cấp, bồ kết, vỏ bưởi, sả, gừng, lá khuynh diệp, lá nguyệt quế, hoa đại hồi, lát cam, bạc hà, hương nhu, lá dứa, hương thảo, oải hương"
         },
         {
           "label": "Quy cách",
-          "value": "30 g, 50 g hoặc 100 g tùy loại"
+          "value": "50 g hoặc 100 g"
         }
       ],
       "steps": [
@@ -3024,97 +3427,95 @@
   {
     "id": "shopee_23752423694",
     "sku": "SP-23752423694",
-    "categoryId": "bep-xong",
+    "categoryId": "phu-kien",
     "name": "Đế gốm đựng nến tealight",
-    "price": 30000,
-    "originalPrice": null,
-    "shortDesc": "Đế gốm có cán dài để đựng nến tealight cho đèn xông và bếp xông. Màu trắng, đen hoặc ly đựng nến niêu đất.",
-    "description": "Đế gốm có cán dài để đựng nến tealight khi dùng đèn xông tinh dầu hoặc bếp xông, giúp đặt và thay nến mà không chạm tay vào chỗ nóng.\n\nĐiểm nổi bật:\n- Cán dài, cầm chắc khi đưa nến vào hoặc lấy ra.\n- Đế gốm sứ màu trắng hoặc đen; có thêm lựa chọn ly đựng nến niêu đất.\n- Gọn, đẹp khi đặt trong phòng.\n\nThông số:\n- Kích thước: 8,3 x 4,1 x 1,6 cm\n- Chất liệu: gốm sứ\n- Màu: trắng, đen\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Cho nến tealight vào đế.\n2. Cầm cán dài và châm nến.\n3. Đưa đế vào bếp xông hoặc khoang đốt của đèn xông.\n\nLưu ý & bảo quản:\n- Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.\n- Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.\n- Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung.",
+    "price": 20000,
+    "originalPrice": 28000,
+    "shortDesc": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "description": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.\n\nĐiểm nổi bật:\n- Tay cầm giúp đưa nến vào, lấy ra gọn.\n- Hứng sáp, giữ lòng bếp sạch.\n\nThông số:\n- Chất liệu: gốm\n- Màu: trắng, đen\n- Kích thước: lòng 4,1 cm; dài 8,3 cm; cao 1,6 cm\n\nCách dùng:\n1. Đặt nến tealight vào đế.\n2. Châm nến rồi đưa vào đèn hoặc bếp.\n\nLưu ý & bảo quản:\n- Chờ nguội rồi mới chạm vào.\n- Tránh va đập.",
     "usage": "",
     "tag": "Sale",
     "weight": 50,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Đế gốm trắng",
+          "Đế gốm đen"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Đế gốm trắng": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "Đế gốm đen": "/assets/products/uploads/pl-v-gom-den.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791517083602-chatgpt-image-18-17-03-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791517088991-chatgpt-image-18-19-13-10-thg-8-2026.webp",
-      "/assets/products/mirrored/12a70968.webp",
-      "/assets/products/mirrored/dd1d28f0.webp",
-      "/assets/products/mirrored/5109856e.webp",
-      "/assets/products/mirrored/4a022e45.webp",
-      "/assets/products/mirrored/47339075.webp",
-      "/assets/products/mirrored/0ed3b822.webp"
+      "/assets/products/uploads/phu-kien-gom-1.webp",
+      "/assets/products/uploads/phu-kien-gom-2.webp",
+      "/assets/products/uploads/phu-kien-gom-3.webp",
+      "/assets/products/uploads/phu-kien-gom-4.webp",
+      "/assets/products/uploads/phu-kien-gom-5.webp",
+      "/assets/products/uploads/phu-kien-gom-6.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_221952128688",
-        "name": "Đế Trắng - gốm",
+        "name": "Đế gốm trắng",
         "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 50,
-        "image": "/assets/products/mirrored/130a52de.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_320267970308",
-        "name": "Ly đựng Nến niêu đất",
-        "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
-        "weight": 50,
-        "image": "/assets/products/uploads/1791517097288-chatgpt-image-18-20-21-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "options": {
+          "Màu": "Đế gốm trắng"
+        }
       },
       {
         "id": "shopee_variant_221952128687",
-        "name": "Đế Đen - gốm",
+        "name": "Đế gốm đen",
         "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 50,
-        "image": "/assets/products/mirrored/5623155a.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-gom-den.webp",
+        "options": {
+          "Màu": "Đế gốm đen"
+        }
       }
     ],
     "slug": "de-dung-nen-tealight-dung-xong-tinh-dau-thao-moc",
     "seoTitle": "Đế gốm đựng nến tealight có cán dài | Phương Lâm",
-    "seoDescription": "Đế gốm sứ trắng hoặc đen có cán dài, đựng nến tealight cho đèn xông tinh dầu và bếp xông, đặt và thay nến không chạm tay vào chỗ nóng. Dài 8,3 cm.",
+    "seoDescription": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
     "content": {
-      "intro": "Đế gốm có cán dài để đựng nến tealight khi dùng đèn xông tinh dầu hoặc bếp xông, giúp đặt và thay nến mà không chạm tay vào chỗ nóng.",
+      "intro": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
       "highlights": [
-        "Cán dài, cầm chắc khi đưa nến vào hoặc lấy ra.",
-        "Đế gốm sứ màu trắng hoặc đen; có thêm lựa chọn ly đựng nến niêu đất.",
-        "Gọn, đẹp khi đặt trong phòng."
+        "Tay cầm giúp đưa nến vào, lấy ra gọn.",
+        "Hứng sáp, giữ lòng bếp sạch."
       ],
       "specs": [
         {
-          "label": "Kích thước",
-          "value": "8,3 x 4,1 x 1,6 cm"
-        },
-        {
           "label": "Chất liệu",
-          "value": "gốm sứ"
+          "value": "gốm"
         },
         {
           "label": "Màu",
           "value": "trắng, đen"
         },
         {
-          "label": "Xuất xứ",
-          "value": "Việt Nam"
+          "label": "Kích thước",
+          "value": "lòng 4,1 cm; dài 8,3 cm; cao 1,6 cm"
         }
       ],
       "steps": [
-        "Cho nến tealight vào đế.",
-        "Cầm cán dài và châm nến.",
-        "Đưa đế vào bếp xông hoặc khoang đốt của đèn xông."
+        "Đặt nến tealight vào đế.",
+        "Châm nến rồi đưa vào đèn hoặc bếp."
       ],
       "care": [
-        "Chờ sản phẩm nguội hẳn rồi mới chạm vào phần nóng hoặc lau chùi.",
-        "Tránh rơi, va đập mạnh vì đất nung, gốm có thể sứt hoặc vỡ.",
-        "Hàng làm thủ công nên màu có thể đậm nhạt khác nhau theo mẻ nung."
+        "Chờ nguội rồi mới chạm vào.",
+        "Tránh va đập."
       ]
     },
     "code": "S15"
@@ -3131,7 +3532,7 @@
     "usage": "",
     "tag": "Bán chạy",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -3209,8 +3610,8 @@
     "sku": "SP-22353875434",
     "categoryId": "thao-moc-xong",
     "name": "Combo thảo mộc khô xông nhà Phương Lâm",
-    "price": 58000,
-    "originalPrice": null,
+    "price": 46000,
+    "originalPrice": 65000,
     "shortDesc": "Combo thảo mộc khô phối sẵn theo gói, dùng với bếp xông. Thành phần ghi trên bao bì từng gói.",
     "description": "Combo thảo mộc khô phối sẵn theo từng gói, dùng với bếp xông để xông nhà. Có các gói như thư giãn, nhà mới, khử mùi và gói combo 12 loại.\n\nĐiểm nổi bật:\n- Thảo mộc phối sẵn, dùng ngay với bếp xông.\n- Nhiều gói để chọn theo dịp sử dụng.\n- Thành phần từng gói ghi trên bao bì.\n- Tên gói là cách shop phân loại, không phải cam kết về hiệu quả sức khỏe.\n\nThông số:\n- Các gói: thanh lọc không khí, xua muỗi, nhà mới, thư giãn, khử mùi, giải cảm, tẩy uế, combo 12 loại\n- Thành phần: theo bao bì từng gói\n\nCách dùng:\n1. Đọc thành phần trên bao bì gói đã chọn.\n2. Đặt lượng nhỏ thảo mộc lên khay chịu nhiệt của bếp xông.\n3. Đốt nến bên dưới, mở cửa cho thông thoáng.\n\nLưu ý & bảo quản:\n- Dùng ở nơi thông thoáng, tránh hít khói trực tiếp.\n- Không để bếp xông đang cháy khi không có người trông; để xa trẻ nhỏ và vật nuôi.\n- Đóng kín túi sau khi mở, để nơi khô ráo; không dùng khi có dấu hiệu ẩm mốc.\n- Không uống hoặc dùng trên da nếu bao bì không hướng dẫn.",
     "usage": "",
@@ -3220,90 +3621,94 @@
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026.webp",
-      "/assets/products/uploads/1791429688559-chatgpt-image-18-45-14-13-thg-8-2026-2.webp",
-      "/assets/products/uploads/1791429705054-sds.webp",
-      "/assets/products/uploads/1791429710930-chatgpt-image-18-52-30-10-thg-8-2026.webp"
+      "/assets/products/uploads/combo-thao-moc-bia-1.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-2.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-3.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-4.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-5.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-6.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-7.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-8.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_238169116862",
         "name": "GÓI THANH LỌC KO KHÍ",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429747968-chatgpt-image-19-21-41-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-thanh-loc.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116864",
         "name": "GÓI XÔNG XUA MUỖI",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429753567-chatgpt-image-19-24-56-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-xua-muoi.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116859",
         "name": "GÓI XÔNG NHÀ MỚI",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429764780-chatgpt-image-19-28-36-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-nha-moi.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116861",
         "name": "GÓI XÔNG THƯ GIÃN",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429768226-chatgpt-image-19-04-53-10-thg-8-2026-2-2.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-thu-gian.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_355817710874",
         "name": "GÓI COMBO 12 LOẠI",
         "sku": "",
-        "price": 60000,
-        "originalPrice": 103000,
+        "price": 69000,
+        "originalPrice": 98000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429773228-chatgpt-image-19-34-28-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-mix12.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116860",
         "name": "GÓI XÔNG KHỬ MÙI",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429779036-chatgpt-image-19-35-48-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-khu-mui.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116863",
         "name": "GÓI XÔNG GIẢI CẢM",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429781578-chatgpt-image-19-37-19-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-giai-cam.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_286959241893",
         "name": "GÓI XÔNG TẨY UẾ",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429786147-chatgpt-image-19-09-40-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-nong-am.webp",
         "options": {}
       }
     ],
@@ -3347,8 +3752,8 @@
     "sku": "SP-22080262041",
     "categoryId": "bep-xong",
     "name": "Đèn xông tinh dầu bằng gốm dùng nến tealight",
-    "price": 89000,
-    "originalPrice": null,
+    "price": 62000,
+    "originalPrice": 89000,
     "shortDesc": "Đèn xông tinh dầu gốm sứ dùng nến tealight, nhiều mẫu hoa trắng, búp sen, đài sen; có lựa chọn kèm đế trắng.",
     "description": "Đèn xông tinh dầu bằng gốm sứ dùng nến tealight, nhiều kiểu dáng: hoa trắng, búp sen, đài sen, có lựa chọn kèm đế trắng. Vừa làm nóng tinh dầu vừa trang trí phòng ngủ, phòng khách.\n\nĐiểm nổi bật:\n- Gốm sứ cứng cáp, kiểu dáng nhỏ gọn.\n- Nhiều mẫu: hoa trắng nhỏ, hoa trắng to, búp sen, đài sen.\n- Dùng nến tealight, không cần điện.\n- Có lựa chọn kèm đế trắng.\n\nThông số:\n- Chất liệu: gốm sứ\n- Hoa trắng nhỏ: 7,5 x 7,5 x 8,5 cm\n- Hoa trắng to: 10 x 10 x 10 cm\n- Búp sen: 7,5 x 7,5 x 10,5 cm\n\nCách dùng:\n1. Đặt nến tealight vào khoang đốt và châm lửa.\n2. Đổ nước ấm khoảng 60°C vào khoảng 2/3 chén đựng nước.\n3. Nhỏ 3–4 giọt tinh dầu vào nước.\n\nLưu ý & bảo quản:\n- Không để chén cạn nước khi nến còn cháy.\n- Đặt đèn trên mặt phẳng, xa vật dễ cháy; không để nến cháy khi không có người trông.\n- Chờ đèn nguội rồi mới lau; tránh rơi, va đập.",
     "usage": "",
@@ -3379,15 +3784,13 @@
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791517127355-chatgpt-image-18-39-38-10-thg-8-2026.webp",
-      "/assets/products/mirrored/35bad26e.webp",
-      "/assets/products/mirrored/c8b1c450.webp",
-      "/assets/products/mirrored/dc290562.webp",
-      "/assets/products/mirrored/1af6be42.webp",
-      "/assets/products/mirrored/337d4903.webp",
-      "/assets/products/mirrored/d6af1029.webp",
-      "/assets/products/mirrored/950d8fc2.webp",
-      "/assets/products/mirrored/262cd1a5.webp"
+      "/assets/products/uploads/den-xong-1.webp",
+      "/assets/products/uploads/den-xong-2.webp",
+      "/assets/products/uploads/den-xong-3.webp",
+      "/assets/products/uploads/den-xong-4.webp",
+      "/assets/products/uploads/den-xong-5.webp",
+      "/assets/products/uploads/den-xong-6.webp",
+      "/assets/products/uploads/den-xong-7.webp"
     ],
     "variants": [
       {
@@ -3397,7 +3800,7 @@
         "price": 95000,
         "originalPrice": 150000,
         "weight": 400,
-        "image": "/assets/products/mirrored/cc48756e.webp",
+        "image": "/assets/products/uploads/pl-v-den-bupsende.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
           "Kiểu dáng": "BÚP SEN + ĐẾ TRẮNG"
@@ -3407,10 +3810,10 @@
         "id": "shopee_variant_214581260520",
         "name": "HOA TRẮNG NHỎ",
         "sku": "2",
-        "price": 65000,
-        "originalPrice": 110000,
+        "price": 62000,
+        "originalPrice": 89000,
         "weight": 400,
-        "image": "/assets/products/mirrored/805754e1.webp",
+        "image": "/assets/products/uploads/pl-v-den-hoanho.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
           "Kiểu dáng": "HOA TRẮNG NHỎ"
@@ -3420,10 +3823,10 @@
         "id": "shopee_variant_49699073016",
         "name": "ĐÈN TO + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 115000,
-        "originalPrice": 170000,
+        "price": 102000,
+        "originalPrice": 145000,
         "weight": 400,
-        "image": "/assets/products/mirrored/9484b668.webp",
+        "image": "/assets/products/uploads/pl-v-den-tode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
           "Kiểu dáng": "ĐÈN TO + ĐẾ TRẮNG"
@@ -3436,7 +3839,7 @@
         "price": 75000,
         "originalPrice": 120000,
         "weight": 400,
-        "image": "/assets/products/mirrored/2712a0ba.webp",
+        "image": "/assets/products/uploads/pl-v-den-bupsen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
           "Kiểu dáng": "BÚP SEN"
@@ -3446,10 +3849,10 @@
         "id": "shopee_variant_385209422961",
         "name": "ĐÀI SEN",
         "sku": "2",
-        "price": 79000,
-        "originalPrice": 150000,
+        "price": 67000,
+        "originalPrice": 95000,
         "weight": 500,
-        "image": "/assets/products/mirrored/de42a70b.webp",
+        "image": "/assets/products/uploads/pl-v-den-daisen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
           "Kiểu dáng": "ĐÀI SEN"
@@ -3459,10 +3862,10 @@
         "id": "shopee_variant_49699073015",
         "name": "ĐÈN NHỎ + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 79000,
-        "originalPrice": 120000,
+        "price": 74000,
+        "originalPrice": 105000,
         "weight": 400,
-        "image": "/assets/products/mirrored/eb23643c.webp",
+        "image": "/assets/products/uploads/pl-v-den-nhode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
           "Kiểu dáng": "ĐÈN NHỎ + ĐẾ TRẮNG"
@@ -3472,10 +3875,10 @@
         "id": "shopee_variant_385209422962",
         "name": "ĐÀI SEN + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 95000,
-        "originalPrice": 150000,
+        "price": 83000,
+        "originalPrice": 119000,
         "weight": 500,
-        "image": "/assets/products/mirrored/5301d87f.webp",
+        "image": "/assets/products/uploads/pl-v-den-daisende.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
           "Kiểu dáng": "ĐÀI SEN + ĐẾ TRẮNG"
@@ -3485,10 +3888,10 @@
         "id": "shopee_variant_214581260521",
         "name": "HOA TRẮNG TO",
         "sku": "2",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 90000,
+        "originalPrice": 129000,
         "weight": 600,
-        "image": "/assets/products/mirrored/aa457a01.webp",
+        "image": "/assets/products/uploads/pl-v-den-hoato.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
           "Kiểu dáng": "HOA TRẮNG TO"
@@ -3762,23 +4165,36 @@
     "sku": "SP-6203380691",
     "categoryId": "nen-ly",
     "name": "Nến ly nơ lớn dùng thờ cúng",
-    "price": 195000,
-    "originalPrice": null,
+    "price": 175000,
+    "originalPrice": 250000,
     "shortDesc": "Nến ly nơ lớn thờ cúng, mỗi ly cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly.",
-    "description": "Nến ly nơ lớn dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 3–4 ngày. Hộp 6 ly, màu vàng, đỏ hoặc trắng (Thánh Giá).\n\nĐiểm nổi bật:\n- Cháy liên tục khoảng 3–4 ngày mỗi ly.\n- Không mùi, ít khói.\n- Hộp 6 ly, tiện dùng cho bàn thờ.\n- 3 màu: vàng, đỏ, trắng (Thánh Giá).\n\nThông số:\n- Kích thước: cao 14 cm, rộng 6 cm\n- Thời gian cháy: khoảng 3–4 ngày/ly\n- Quy cách: 6 ly/hộp\n- Màu: vàng, đỏ, trắng (Thánh Giá)\n\nCách dùng:\n1. Đặt ly nến trên mặt phẳng, chịu nhiệt, xa vật dễ cháy.\n2. Châm lửa ở tim nến.\n3. Khi không dùng nữa, tắt nến và chờ nguội rồi mới cất.\n\nLưu ý & bảo quản:\n- Không đặt nến gần rèm, giấy, vải thờ hoặc vật dễ cháy.\n- Không di chuyển ly khi nến đang cháy.\n- Bảo quản nơi thoáng mát, tránh bụi và ánh nắng trực tiếp.",
+    "description": "Nến ly nơ lớn dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 3–4 ngày. Hộp 6 ly, màu vàng hoặc đỏ.\n\nĐiểm nổi bật:\n- Cháy liên tục khoảng 3–4 ngày mỗi ly.\n- Không mùi, ít khói.\n- Hộp 6 ly, tiện dùng cho bàn thờ.\n- 2 màu: vàng, đỏ.\n\nThông số:\n- Kích thước: cao 14 cm, rộng 6 cm\n- Thời gian cháy: khoảng 3–4 ngày/ly\n- Quy cách: 6 ly/hộp\n- Màu: vàng, đỏ\n\nCách dùng:\n1. Đặt ly nến trên mặt phẳng, chịu nhiệt, xa vật dễ cháy.\n2. Châm lửa ở tim nến.\n3. Khi không dùng nữa, tắt nến và chờ nguội rồi mới cất.\n\nLưu ý & bảo quản:\n- Không đặt nến gần rèm, giấy, vải thờ hoặc vật dễ cháy.\n- Không di chuyển ly khi nến đang cháy.\n- Bảo quản nơi thoáng mát, tránh bụi và ánh nắng trực tiếp.",
     "usage": "",
     "tag": "Mới",
     "weight": 1000,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Màu Sắc",
+        "values": [
+          "Vàng",
+          "Đỏ"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu Sắc": {
+        "Vàng": "/assets/products/uploads/pl-v-ly-vang.webp",
+        "Đỏ": "/assets/products/uploads/pl-v-ly-do.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791535376696-chatgpt-image-16-33-52-19-thg-7-2026.webp",
-      "/assets/products/mirrored/9719b9db.webp",
-      "/assets/products/mirrored/db423a79.webp",
-      "/assets/products/mirrored/f63537e2.webp",
-      "/assets/products/mirrored/1fcc64b4.webp",
-      "/assets/products/mirrored/32fa3b73.webp"
+      "/assets/products/uploads/nen-ly-no-lon-1.webp",
+      "/assets/products/uploads/nen-ly-no-lon-2.webp",
+      "/assets/products/uploads/nen-ly-no-lon-3.webp",
+      "/assets/products/uploads/nen-ly-no-lon-4.webp",
+      "/assets/products/uploads/nen-ly-no-lon-5.webp",
+      "/assets/products/uploads/nen-ly-no-lon-6.webp"
     ],
     "variants": [
       {
@@ -3786,42 +4202,36 @@
         "name": "Vàng",
         "sku": "",
         "price": 175000,
-        "originalPrice": 195000,
+        "originalPrice": 250000,
         "weight": 2000,
-        "image": "/assets/products/mirrored/b0948bfb.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-ly-vang.webp",
+        "options": {
+          "Màu Sắc": "Vàng"
+        }
       },
       {
         "id": "shopee_variant_8641104010",
         "name": "Đỏ",
         "sku": "",
         "price": 175000,
-        "originalPrice": 195000,
+        "originalPrice": 250000,
         "weight": 2000,
-        "image": "/assets/products/mirrored/79fab2eb.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_8641104011",
-        "name": "Trắng(Thánh Giá)",
-        "sku": "",
-        "price": 175000,
-        "originalPrice": 195000,
-        "weight": 2000,
-        "image": "/assets/products/mirrored/746ae758.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-ly-do.webp",
+        "options": {
+          "Màu Sắc": "Đỏ"
+        }
       }
     ],
     "slug": "nen-ly-72h-no-lon-tho-cung-khong-khoi-phuong-lam",
     "seoTitle": "Nến ly nơ lớn thờ cúng cháy 3–4 ngày | Phương Lâm",
-    "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu vàng, đỏ hoặc trắng (Thánh Giá).",
+    "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu vàng hoặc đỏ.",
     "content": {
-      "intro": "Nến ly nơ lớn dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 3–4 ngày. Hộp 6 ly, màu vàng, đỏ hoặc trắng (Thánh Giá).",
+      "intro": "Nến ly nơ lớn dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 3–4 ngày. Hộp 6 ly, màu vàng hoặc đỏ.",
       "highlights": [
         "Cháy liên tục khoảng 3–4 ngày mỗi ly.",
         "Không mùi, ít khói.",
         "Hộp 6 ly, tiện dùng cho bàn thờ.",
-        "3 màu: vàng, đỏ, trắng (Thánh Giá)."
+        "2 màu: vàng, đỏ."
       ],
       "specs": [
         {
@@ -3838,7 +4248,7 @@
         },
         {
           "label": "Màu",
-          "value": "vàng, đỏ, trắng (Thánh Giá)"
+          "value": "vàng, đỏ"
         }
       ],
       "steps": [
@@ -3859,59 +4269,66 @@
     "sku": "SP-4903385000",
     "categoryId": "nen-ly",
     "name": "Nến ly nơ đại 120 giờ dùng thờ cúng",
-    "price": 190000,
-    "originalPrice": null,
+    "price": 259000,
+    "originalPrice": 370000,
     "shortDesc": "Nến ly nơ đại thờ cúng cao 22 cm, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly.",
-    "description": "Nến ly nơ đại dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày). Hộp 6 ly (3 cặp), chọn màu vàng, đỏ hoặc trắng.\n\nĐiểm nổi bật:\n- Cháy liên tục khoảng 120 giờ (5 ngày) mỗi ly.\n- Không mùi, không khói.\n- Ly cao 22 cm, trang nghiêm trên bàn thờ.\n- Hộp 6 ly, đủ 3 cặp.\n\nThông số:\n- Kích thước: cao 22 cm, rộng 7 cm\n- Thời gian cháy: khoảng 120 giờ (5 ngày)/ly\n- Quy cách: 6 ly/hộp (3 cặp)\n- Màu: vàng, đỏ, trắng\n\nCách dùng:\n1. Đặt ly nến trên mặt phẳng, chịu nhiệt, xa vật dễ cháy.\n2. Châm lửa ở tim nến.\n3. Khi không dùng nữa, tắt nến và chờ nguội rồi mới cất.\n\nLưu ý & bảo quản:\n- Không đặt nến gần rèm, giấy, vải thờ hoặc vật dễ cháy.\n- Không di chuyển ly khi nến đang cháy.\n- Bảo quản nơi thoáng mát, tránh bụi và ánh nắng trực tiếp.",
+    "description": "Nến ly nơ đại dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày). Hộp 6 ly (3 cặp), chọn màu vàng hoặc đỏ.\n\nĐiểm nổi bật:\n- Cháy liên tục khoảng 120 giờ (5 ngày) mỗi ly.\n- Không mùi, không khói.\n- Ly cao 22 cm, trang nghiêm trên bàn thờ.\n- Hộp 6 ly, đủ 3 cặp.\n\nThông số:\n- Kích thước: cao 22 cm, rộng 7 cm\n- Thời gian cháy: khoảng 120 giờ (5 ngày)/ly\n- Quy cách: 6 ly/hộp (3 cặp)\n- Màu: vàng, đỏ\n\nCách dùng:\n1. Đặt ly nến trên mặt phẳng, chịu nhiệt, xa vật dễ cháy.\n2. Châm lửa ở tim nến.\n3. Khi không dùng nữa, tắt nến và chờ nguội rồi mới cất.\n\nLưu ý & bảo quản:\n- Không đặt nến gần rèm, giấy, vải thờ hoặc vật dễ cháy.\n- Không di chuyển ly khi nến đang cháy.\n- Bảo quản nơi thoáng mát, tránh bụi và ánh nắng trực tiếp.",
     "usage": "",
     "tag": "",
     "weight": 1000,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Hộp Nơ Đại (Vàng)",
+          "Hộp Nơ Đại (Đỏ)"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Hộp Nơ Đại (Vàng)": "/assets/products/uploads/pl-v-dai-vang.webp",
+        "Hộp Nơ Đại (Đỏ)": "/assets/products/uploads/pl-v-dai-do.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791536300504-chatgpt-image-16-35-44-19-thg-7-2026.webp",
-      "/assets/products/mirrored/5dccccf3.webp",
-      "/assets/products/mirrored/eeaa83a2.webp",
-      "/assets/products/mirrored/fc1c4310.webp"
+      "/assets/products/uploads/nen-ly-no-dai-1.webp",
+      "/assets/products/uploads/nen-ly-no-dai-2.webp",
+      "/assets/products/uploads/nen-ly-no-dai-3.webp",
+      "/assets/products/uploads/nen-ly-no-dai-4.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_8642375206",
         "name": "Hộp Nơ Đại (Vàng)",
         "sku": "",
-        "price": 230000,
-        "originalPrice": 320000,
+        "price": 259000,
+        "originalPrice": 370000,
         "weight": 2000,
-        "image": "",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_77432782821",
-        "name": "Hộp Nơ Đại (Trắng)",
-        "sku": "",
-        "price": 230000,
-        "originalPrice": 320000,
-        "weight": 2000,
-        "image": "",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-dai-vang.webp",
+        "options": {
+          "Màu": "Hộp Nơ Đại (Vàng)"
+        }
       },
       {
         "id": "shopee_variant_8642375205",
         "name": "Hộp Nơ Đại (Đỏ)",
         "sku": "",
-        "price": 230000,
-        "originalPrice": 320000,
+        "price": 259000,
+        "originalPrice": 370000,
         "weight": 2000,
-        "image": "",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-dai-do.webp",
+        "options": {
+          "Màu": "Hộp Nơ Đại (Đỏ)"
+        }
       }
     ],
     "slug": "nen-ly-no-dai-120h-tho-cung-no-dai-khong-khoi-trang-nghiem",
     "seoTitle": "Nến ly nơ đại thờ cúng cháy 120 giờ | Phương Lâm",
-    "seoDescription": "Nến ly nơ đại thờ cúng cao 22 cm, cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly (3 cặp), chọn màu vàng, đỏ hoặc trắng.",
+    "seoDescription": "Nến ly nơ đại thờ cúng cao 22 cm, cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly (3 cặp), chọn màu vàng hoặc đỏ.",
     "content": {
-      "intro": "Nến ly nơ đại dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày). Hộp 6 ly (3 cặp), chọn màu vàng, đỏ hoặc trắng.",
+      "intro": "Nến ly nơ đại dùng thờ cúng, đốt rằm, Tết và khai trương, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày). Hộp 6 ly (3 cặp), chọn màu vàng hoặc đỏ.",
       "highlights": [
         "Cháy liên tục khoảng 120 giờ (5 ngày) mỗi ly.",
         "Không mùi, không khói.",
@@ -3933,7 +4350,7 @@
         },
         {
           "label": "Màu",
-          "value": "vàng, đỏ, trắng"
+          "value": "vàng, đỏ"
         }
       ],
       "steps": [
@@ -3953,15 +4370,15 @@
     "id": "shopee_54367578815",
     "sku": "",
     "categoryId": "tui-thom",
-    "name": "Túi Thơm Treo Xe, Treo Phòng, Tủ Quần Áo PHUONGLAM – Ngọc Am, Xá Xị Đỏ, Hoa Đại Hồi, Cà Phê Rang",
+    "name": "Túi thơm vải treo xe, tủ quần áo – Phương Lâm",
     "slug": "tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang",
-    "price": 32000,
-    "originalPrice": null,
-    "shortDesc": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày; mùi ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang. Có ruột thay thế.",
-    "description": "Túi thơm Phương Lâm làm từ gỗ và thảo mộc, treo xe ô tô, tủ quần áo, tủ giày hoặc đặt trong phòng, túi xách để tạo hương nhẹ. Có 4 mùi: ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang.\n\nĐiểm nổi bật:\n- Hương gỗ, thảo mộc nhẹ, không quá nồng.\n- Thơm rõ nhất khoảng 30 ngày đầu, dùng tốt trong 1–2 tháng sau khi mở.\n- Có gói ruột thay thế để dùng tiếp, tiết kiệm hơn.\n- Khoảng 70 g mỗi túi.\n\nThông số:\n- Mùi: ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang\n- Khối lượng: khoảng 70 g/túi\n- Thời gian thơm: rõ nhất khoảng 30 ngày đầu\n- Hạn sử dụng: 12 tháng khi bảo quản đúng cách\n\nCách dùng:\n1. Treo hoặc đặt túi ở nơi cần tạo hương: xe ô tô, tủ quần áo, tủ giày, ngăn kéo, toilet, túi xách.\n2. Khi mùi giảm, vò hoặc bóp nhẹ túi để hương tỏa thêm.\n3. Thay gói ruột mới khi túi hết mùi.\n\nLưu ý & bảo quản:\n- Tránh nước và ánh nắng trực tiếp; bảo quản nơi khô ráo.\n- Ngưng dùng nếu thấy khó chịu với mùi hương.",
+    "price": 17000,
+    "originalPrice": 24000,
+    "shortDesc": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày; mùi ngọc am, xá xị đỏ, cà phê rang. Có ruột thay thế.",
+    "description": "Túi thơm Phương Lâm làm từ gỗ và thảo mộc, treo xe ô tô, tủ quần áo, tủ giày hoặc đặt trong phòng, túi xách để tạo hương nhẹ. Có 3 mùi: ngọc am, xá xị đỏ, cà phê rang.\n\nĐiểm nổi bật:\n- Hương gỗ, thảo mộc nhẹ, không quá nồng.\n- Thơm rõ nhất khoảng 30 ngày đầu, dùng tốt trong 1–2 tháng sau khi mở.\n- Có gói ruột thay thế để dùng tiếp, tiết kiệm hơn.\n- Khoảng 70 g mỗi túi.\n\nThông số:\n- Mùi: ngọc am, xá xị đỏ, cà phê rang\n- Khối lượng: khoảng 70 g/túi\n- Thời gian thơm: rõ nhất khoảng 30 ngày đầu\n- Hạn sử dụng: 12 tháng khi bảo quản đúng cách\n\nCách dùng:\n1. Treo hoặc đặt túi ở nơi cần tạo hương: xe ô tô, tủ quần áo, tủ giày, ngăn kéo, toilet, túi xách.\n2. Khi mùi giảm, vò hoặc bóp nhẹ túi để hương tỏa thêm.\n3. Thay gói ruột mới khi túi hết mùi.\n\nLưu ý & bảo quản:\n- Tránh nước và ánh nắng trực tiếp; bảo quản nơi khô ráo.\n- Ngưng dùng nếu thấy khó chịu với mùi hương.",
     "usage": "",
-    "seoTitle": "Túi thơm treo xe, tủ quần áo gỗ và thảo mộc | Phương Lâm",
-    "seoDescription": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày: mùi ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang. Khoảng 70 g, có ruột thay thế.",
+    "seoTitle": "Túi thơm vải treo xe, tủ quần áo | Phương Lâm",
+    "seoDescription": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày: mùi ngọc am, xá xị đỏ, cà phê rang. Khoảng 70 g, có ruột thay thế.",
     "tag": "Bán chạy",
     "weight": null,
     "hidden": false,
@@ -3969,153 +4386,125 @@
       {
         "name": "PHÂN LOẠI",
         "values": [
-          "Túi thơm hoa hồi🔥",
-          "Túi thơm hạt cà phê🔥",
-          "Túi thơm ngọc am🔥",
-          "Hạt cà phê thay thế",
-          "Ngọc am thay thế",
-          "Xá xị thay thế",
           "Túi thơm xá xị🔥",
-          "2 Thanh Gỗ Treo🔥",
-          "Hoa đại hồi thay thế"
+          "Túi thơm ngọc am🔥",
+          "Túi thơm hạt cà phê🔥",
+          "Xá xị thay thế",
+          "Ngọc am thay thế",
+          "Hạt cà phê thay thế",
+          "2 Thanh Gỗ Treo🔥"
         ]
       }
     ],
     "optionImages": {
       "PHÂN LOẠI": {
-        "Túi thơm xá xị🔥": "/assets/products/mirrored/1b9465fecc41.webp",
-        "Túi thơm ngọc am🔥": "/assets/products/mirrored/a75d25964b80.webp",
-        "Túi thơm hoa hồi🔥": "/assets/products/mirrored/eeeb7142d423.webp",
-        "Túi thơm hạt cà phê🔥": "/assets/products/mirrored/bc6cb6cd14fc.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/mirrored/6f19f1ebfbbc.webp",
-        "Xá xị thay thế": "/assets/products/mirrored/f8324fd965b6.webp",
-        "Ngọc am thay thế": "/assets/products/mirrored/fcc9ec4ce015.webp",
-        "Hoa đại hồi thay thế": "/assets/products/mirrored/3dfb95263707.webp",
-        "Hạt cà phê thay thế": "/assets/products/mirrored/d72ac491ff76.webp"
+        "Túi thơm xá xị🔥": "/assets/products/uploads/pl-v-tui-xaxi.webp",
+        "Túi thơm ngọc am🔥": "/assets/products/uploads/pl-v-tui-ngocam.webp",
+        "Túi thơm hạt cà phê🔥": "/assets/products/uploads/pl-v-tui-cafe.webp",
+        "Xá xị thay thế": "/assets/products/uploads/pl-v-tt-xaxi.webp",
+        "Ngọc am thay thế": "/assets/products/uploads/pl-v-tt-ngocam.webp",
+        "Hạt cà phê thay thế": "/assets/products/uploads/pl-v-tt-cafe.webp",
+        "2 Thanh Gỗ Treo🔥": "/assets/products/uploads/pl-v-tui-thanh.webp"
       }
     },
     "images": [
-      "/assets/products/mirrored/a9132335caa7.webp",
-      "/assets/products/mirrored/b272b04e9c23.webp",
-      "/assets/products/mirrored/98b14de57344.webp",
-      "/assets/products/mirrored/186777c7d5cd.webp",
-      "/assets/products/mirrored/9ea6ace4d46e.webp",
-      "/assets/products/mirrored/3efa66f186f6.webp",
-      "/assets/products/mirrored/bb60e3de852c.webp",
-      "/assets/products/mirrored/840a260c5918.webp"
+      "/assets/products/uploads/tui-vai-1.webp",
+      "/assets/products/uploads/tui-vai-2.webp",
+      "/assets/products/uploads/tui-vai-3.webp",
+      "/assets/products/uploads/tui-vai-4.webp",
+      "/assets/products/uploads/tui-vai-5.webp",
+      "/assets/products/uploads/tui-vai-6.webp",
+      "/assets/products/uploads/tui-vai-7.webp",
+      "/assets/products/uploads/tui-vai-8.webp"
     ],
     "variants": [
       {
-        "id": "361488526196",
-        "name": "Túi thơm hoa hồi🔥",
-        "sku": "720860_tui_thom_hoa_hoi",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/eeeb7142d423.webp",
+        "id": "361488526194",
+        "name": "Túi thơm xá xị🔥",
+        "sku": "720860_tui_thom_xa_xi",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-xaxi.webp",
         "options": {
-          "PHÂN LOẠI": "Túi thơm hoa hồi🔥"
-        }
-      },
-      {
-        "id": "361488526197",
-        "name": "Túi thơm hạt cà phê🔥",
-        "sku": "720860_tui_thom_hat_ca_phe",
-        "price": 62000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/bc6cb6cd14fc.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi thơm hạt cà phê🔥"
+          "PHÂN LOẠI": "Túi thơm xá xị🔥"
         }
       },
       {
         "id": "361488526195",
         "name": "Túi thơm ngọc am🔥",
         "sku": "720860_tui_thom_ngoc_am",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/a75d25964b80.webp",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-ngocam.webp",
         "options": {
           "PHÂN LOẠI": "Túi thơm ngọc am🔥"
         }
       },
       {
-        "id": "361488526201",
-        "name": "Hạt cà phê thay thế",
-        "sku": "720860_hat_ca_phe_thay_the",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/d72ac491ff76.webp",
+        "id": "361488526197",
+        "name": "Túi thơm hạt cà phê🔥",
+        "sku": "720860_tui_thom_hat_ca_phe",
+        "price": 35000,
+        "originalPrice": 49600,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-cafe.webp",
         "options": {
-          "PHÂN LOẠI": "Hạt cà phê thay thế"
-        }
-      },
-      {
-        "id": "361488526199",
-        "name": "Ngọc am thay thế",
-        "sku": "720860_ngoc_am_thay_the",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/fcc9ec4ce015.webp",
-        "options": {
-          "PHÂN LOẠI": "Ngọc am thay thế"
+          "PHÂN LOẠI": "Túi thơm hạt cà phê🔥"
         }
       },
       {
         "id": "361488526198",
         "name": "Xá xị thay thế",
         "sku": "720860_xa_xi_thay_the",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/f8324fd965b6.webp",
+        "price": 18000,
+        "originalPrice": 25600,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-xaxi.webp",
         "options": {
           "PHÂN LOẠI": "Xá xị thay thế"
         }
       },
       {
-        "id": "361488526194",
-        "name": "Túi thơm xá xị🔥",
-        "sku": "720860_tui_thom_xa_xi",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/1b9465fecc41.webp",
+        "id": "361488526199",
+        "name": "Ngọc am thay thế",
+        "sku": "720860_ngoc_am_thay_the",
+        "price": 18000,
+        "originalPrice": 25600,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-ngocam.webp",
         "options": {
-          "PHÂN LOẠI": "Túi thơm xá xị🔥"
+          "PHÂN LOẠI": "Ngọc am thay thế"
+        }
+      },
+      {
+        "id": "361488526201",
+        "name": "Hạt cà phê thay thế",
+        "sku": "720860_hat_ca_phe_thay_the",
+        "price": 27000,
+        "originalPrice": 39200,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-cafe.webp",
+        "options": {
+          "PHÂN LOẠI": "Hạt cà phê thay thế"
         }
       },
       {
         "id": "326512681886",
         "name": "2 Thanh Gỗ Treo🔥",
         "sku": "720860_2_thanh_go_treo",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/6f19f1ebfbbc.webp",
+        "price": 17000,
+        "originalPrice": 24000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-thanh.webp",
         "options": {
           "PHÂN LOẠI": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "361488526200",
-        "name": "Hoa đại hồi thay thế",
-        "sku": "720860_hoa_dai_hoi_thay_the",
-        "price": 38000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/3dfb95263707.webp",
-        "options": {
-          "PHÂN LOẠI": "Hoa đại hồi thay thế"
         }
       }
     ],
     "content": {
-      "intro": "Túi thơm Phương Lâm làm từ gỗ và thảo mộc, treo xe ô tô, tủ quần áo, tủ giày hoặc đặt trong phòng, túi xách để tạo hương nhẹ. Có 4 mùi: ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang.",
+      "intro": "Túi thơm Phương Lâm làm từ gỗ và thảo mộc, treo xe ô tô, tủ quần áo, tủ giày hoặc đặt trong phòng, túi xách để tạo hương nhẹ. Có 3 mùi: ngọc am, xá xị đỏ, cà phê rang.",
       "highlights": [
         "Hương gỗ, thảo mộc nhẹ, không quá nồng.",
         "Thơm rõ nhất khoảng 30 ngày đầu, dùng tốt trong 1–2 tháng sau khi mở.",
@@ -4125,7 +4514,7 @@
       "specs": [
         {
           "label": "Mùi",
-          "value": "ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang"
+          "value": "ngọc am, xá xị đỏ, cà phê rang"
         },
         {
           "label": "Khối lượng",
@@ -4369,7 +4758,7 @@
     "seoDescription": "Gỗ xông nhà Phương Lâm gồm ngọc am, xá xị đỏ và Palo Santo. Đốt xông hoặc dùng với bếp xông để làm thơm, khử mùi phòng. Xem phân loại và giá.",
     "tag": "Bán chạy",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "Phân Loại",
@@ -4500,8 +4889,8 @@
     "sku": "SP-56102764086",
     "categoryId": "phu-kien",
     "name": "Rế lót bếp xông thảo mộc đan thủ công – Phương Lâm",
-    "price": 24000,
-    "originalPrice": 40000,
+    "price": 20000,
+    "originalPrice": 28000,
     "shortDesc": "Rế lót đan thủ công từ sợi tự nhiên, đặt dưới bếp xông thảo mộc hoặc bếp xông tinh dầu để bếp đứng chắc và gọn gàng.",
     "description": "Rế lót đan thủ công dùng kèm bếp xông thảo mộc, bếp xông tinh dầu hoặc bếp đun nến, giúp bộ bếp đứng chắc, gọn gàng và mộc mạc hơn.\n\nĐiểm nổi bật:\n- Đáy bếp không đặt trực tiếp lên mặt bàn.\n- Hỗ trợ hứng vụn thảo mộc, tro hoặc bụi rơi vãi khi xông.\n- Đan thủ công từ sợi tự nhiên, màu nâu vàng mộc.\n- Hợp trang trí phòng khách, phòng ngủ, góc thiền hoặc bàn thờ.\n\nThông số:\n- Chất liệu: sợi tự nhiên đan thủ công\n- Màu: nâu vàng\n- Kích thước: 10–13 cm hoặc 16 cm\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đặt rế trên mặt phẳng.\n2. Đặt bếp xông lên giữa rế.\n3. Sau khi dùng, chờ bếp nguội rồi phủi sạch vụn thảo mộc trên rế.\n\nLưu ý & bảo quản:\n- Sản phẩm chỉ gồm rế lót, không kèm bếp, nến và thảo mộc.\n- Rế làm từ sợi tự nhiên; không đặt trực tiếp lên lửa hoặc nến.\n- Đan thủ công nên màu và đường đan có thể chênh nhẹ giữa các sản phẩm.\n- Bảo quản nơi khô ráo, thoáng khí.",
     "usage": "",
@@ -4521,22 +4910,22 @@
     ],
     "optionImages": {
       "SIZE": {
-        "Rế 10-13cm": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp",
-        "Rế 16cm": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp"
+        "Rế 10-13cm": "/assets/products/uploads/pl-v-re.webp",
+        "Rế 16cm": "/assets/products/uploads/pl-v-re.webp"
       }
     },
     "images": [
-      "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp"
+      "/assets/products/uploads/phu-kien-re-1.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_386131497296",
         "name": "Rế 10-13cm",
         "sku": "635173_re_10_13cm",
-        "price": 24000,
-        "originalPrice": 40000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 111,
-        "image": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp",
+        "image": "/assets/products/uploads/pl-v-re.webp",
         "options": {
           "SIZE": "Rế 10-13cm"
         }
@@ -4545,10 +4934,10 @@
         "id": "shopee_variant_386131497297",
         "name": "Rế 16cm",
         "sku": "635173_re_16cm",
-        "price": 27000,
-        "originalPrice": 45000,
+        "price": 22000,
+        "originalPrice": 31500,
         "weight": 111,
-        "image": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp",
+        "image": "/assets/products/uploads/pl-v-re.webp",
         "options": {
           "SIZE": "Rế 16cm"
         }
@@ -4609,7 +4998,7 @@
     "seoDescription": "Lá dứa khô 100% lá dứa, gói 100g, hương thơm dịu nhẹ. Dùng xông nhà, nấu nước hoặc làm nguyên liệu nấu ăn. Xem hướng dẫn sử dụng và bảo quản.",
     "tag": "Sale",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -4663,9 +5052,9 @@
     "id": "shopee_50267690045",
     "sku": "SP-50267690045",
     "categoryId": "go-thom",
-    "name": "Gỗ xá xị đỏ dăm bào xông nhà – Phương Lâm",
-    "price": 19200,
-    "originalPrice": 32000,
+    "name": "Gỗ xá xị đỏ xông nhà – Phương Lâm",
+    "price": 17000,
+    "originalPrice": 24000,
     "shortDesc": "Gỗ xá xị đỏ tự nhiên dạng dăm bào, hương gỗ ấm ngọt dịu; dùng với bếp xông để làm thơm và giảm cảm giác mùi ẩm, mùi bí trong phòng.",
     "description": "Gỗ xá xị đỏ tự nhiên dạng dăm, miếng nhỏ, hương gỗ ấm áp, ngọt dịu. Dùng với bếp xông gỗ hoặc bếp xông thảo mộc cho phòng khách, phòng ngủ, phòng làm việc, cửa hàng.\n\nĐiểm nổi bật:\n- Hương gỗ ấm ngọt, dịu nhẹ, không quá nồng.\n- Giảm cảm giác mùi ẩm, mùi bí trong phòng.\n- Dùng được với nhiều loại bếp xông gốm.\n- Có lựa chọn túi treo thơm, gói thay thế và 2 thanh gỗ treo.\n\nThông số:\n- Dạng: gỗ xá xị đỏ dăm bào, miếng nhỏ\n- Quy cách: 50 g, 100 g, túi treo, gói thay thế, 2 thanh gỗ treo\n\nCách dùng:\n1. Cho lượng gỗ vừa đủ lên khay bếp xông.\n2. Đặt nến hoặc dùng nguồn nhiệt theo thiết kế của bếp.\n3. Tăng hoặc giảm lượng gỗ tùy diện tích phòng.\n\nLưu ý & bảo quản:\n- Dùng ở nơi thông thoáng, đặt trên vật dụng chịu nhiệt và xa vật dễ cháy.\n- Không để trẻ em tự sử dụng.\n- Gỗ tự nhiên nên màu sắc, kích thước và độ đậm của hương có thể khác nhau giữa các lô.\n- Bảo quản nơi khô ráo, tránh ẩm.",
     "usage": "",
@@ -4709,8 +5098,8 @@
         "id": "shopee_variant_331496897599",
         "name": "Gỗ Xá Xị 50g",
         "sku": "720861_go_xa_xi_50g",
-        "price": 41400,
-        "originalPrice": 69000,
+        "price": 24000,
+        "originalPrice": 34500,
         "weight": 100,
         "image": "/assets/products/uploads/1791518818721-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
         "options": {
@@ -4721,8 +5110,8 @@
         "id": "shopee_variant_331496897600",
         "name": "Gỗ Xá Xị 100g",
         "sku": "720861_go_xa_xi_100g",
-        "price": 59400,
-        "originalPrice": 99000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518819674-shopee-vn-11134207-81ztc-msy5c1151nuo83.webp",
         "options": {
@@ -4733,8 +5122,8 @@
         "id": "shopee_variant_331496897601",
         "name": "Túi Treo Thơm🔥",
         "sku": "720861_tui_treo_thom",
-        "price": 37200,
-        "originalPrice": 62000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518820489-shopee-vn-11134207-81ztc-msw6wb383cw24f.webp",
         "options": {
@@ -4745,8 +5134,8 @@
         "id": "shopee_variant_331496897602",
         "name": "Gói thay thế",
         "sku": "720861_goi_thay_the",
-        "price": 19200,
-        "originalPrice": 32000,
+        "price": 18000,
+        "originalPrice": 25600,
         "weight": 100,
         "image": "/assets/products/uploads/1791518821443-shopee-vn-11134207-81ztc-msvediv6e1add7.webp",
         "options": {
@@ -4757,8 +5146,8 @@
         "id": "shopee_variant_396512673503",
         "name": "2 Thanh Gỗ Treo🔥",
         "sku": "720861_2_thanh_go_treo",
-        "price": 19200,
-        "originalPrice": 32000,
+        "price": 17000,
+        "originalPrice": 24000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518822341-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
         "options": {
@@ -4804,13 +5193,13 @@
     "sku": "SP-48864137960",
     "categoryId": "go-thom",
     "name": "Thanh gỗ Palo Santo tự nhiên 10cm – Phương Lâm",
-    "price": 21000,
-    "originalPrice": 35000,
+    "price": 20000,
+    "originalPrice": 28000,
     "shortDesc": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương gỗ dịu nhẹ. Chọn loại 3–4,5 g hoặc 6–10 g.",
-    "description": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, hương gỗ dịu nhẹ. Chỉ cần đốt đầu thanh, thổi tắt ngọn lửa để gỗ âm ỉ tỏa khói thơm.\n\nĐiểm nổi bật:\n- 100% gỗ Palo Santo tự nhiên, không tẩm hương liệu.\n- Dễ dùng: đốt đầu thanh gỗ.\n- Mỗi thanh dùng được nhiều lần, tùy thời gian đốt.\n- Hợp phòng khách, phòng ngủ, góc đọc sách, thiền, yoga.\n\nThông số:\n- Chiều dài: 10 cm\n- Khối lượng mỗi thanh: 3–4,5 g hoặc 6–10 g\n- Quy cách: 1 thanh, 2 thanh, 5 thanh (tặng 1)\n\nCách dùng:\n1. Đốt đầu thanh gỗ khoảng 20–30 giây đến khi cháy.\n2. Thổi tắt ngọn lửa để gỗ âm ỉ tỏa hương.\n3. Đi quanh phòng hoặc đặt thanh gỗ trên đế chịu nhiệt.\n4. Sau khi dùng, để gỗ tự tắt hẳn trên đế chịu nhiệt.\n\nLưu ý & bảo quản:\n- Không chạm vào đầu gỗ đang cháy.\n- Dùng ở nơi thông thoáng, đặt trên vật dụng chịu nhiệt và xa vật dễ cháy.\n- Không để trẻ em tự sử dụng.\n- Gỗ tự nhiên nên màu sắc, kích thước và độ đậm của hương có thể khác nhau giữa các lô.\n- Bảo quản nơi khô ráo, tránh ẩm.",
+    "description": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, hương gỗ dịu nhẹ. Chỉ cần đốt đầu thanh, thổi tắt ngọn lửa để gỗ âm ỉ tỏa khói thơm.\n\nĐiểm nổi bật:\n- 100% gỗ Palo Santo tự nhiên, không tẩm hương liệu.\n- Dễ dùng: đốt đầu thanh gỗ.\n- Mỗi thanh dùng được nhiều lần, tùy thời gian đốt.\n- Hợp phòng khách, phòng ngủ, góc đọc sách, thiền, yoga.\n\nThông số:\n- Chiều dài: 10 cm\n- Khối lượng mỗi thanh: 3–4,5 g hoặc 6–10 g\n- Quy cách: 1 thanh\n\nCách dùng:\n1. Đốt đầu thanh gỗ khoảng 20–30 giây đến khi cháy.\n2. Thổi tắt ngọn lửa để gỗ âm ỉ tỏa hương.\n3. Đi quanh phòng hoặc đặt thanh gỗ trên đế chịu nhiệt.\n4. Sau khi dùng, để gỗ tự tắt hẳn trên đế chịu nhiệt.\n\nLưu ý & bảo quản:\n- Không chạm vào đầu gỗ đang cháy.\n- Dùng ở nơi thông thoáng, đặt trên vật dụng chịu nhiệt và xa vật dễ cháy.\n- Không để trẻ em tự sử dụng.\n- Gỗ tự nhiên nên màu sắc, kích thước và độ đậm của hương có thể khác nhau giữa các lô.\n- Bảo quản nơi khô ráo, tránh ẩm.",
     "usage": "",
     "seoTitle": "Thanh gỗ Palo Santo tự nhiên 10cm | Phương Lâm",
-    "seoDescription": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương dịu nhẹ, không tẩm hương liệu. Loại 3–4,5 g hoặc 6–10 g; mua 1, 2 hoặc 5 thanh.",
+    "seoDescription": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương dịu nhẹ, không tẩm hương liệu. Loại 3–4,5 g hoặc 6–10 g.",
     "tag": "Nổi bật",
     "weight": null,
     "hidden": false,
@@ -4820,14 +5209,6 @@
         "values": [
           "6 - 10gram / 10cm",
           "3 - 4,5gram / 10cm"
-        ]
-      },
-      {
-        "name": "Số Lượng",
-        "values": [
-          "1 Cây",
-          "2 Cây",
-          "5 cây tặng 1"
         ]
       }
     ],
@@ -4849,81 +5230,27 @@
     ],
     "variants": [
       {
-        "id": "shopee_variant_341347354050",
+        "id": "p_1791535619569_pgikz",
         "name": "6 - 10gram / 10cm",
-        "sku": "720865_6_10gram_10cm",
-        "price": 36000,
-        "originalPrice": 60000,
+        "sku": "",
+        "price": 25000,
+        "originalPrice": 35000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518840393-shopee-vn-11134207-81ztc-mtdmap9vc8aud3.webp",
         "options": {
-          "Phân loại": "6 - 10gram / 10cm",
-          "Số Lượng": "1 Cây"
-        }
-      },
-      {
-        "id": "shopee_variant_341347354049",
-        "name": "3 - 4,5gram / 10cm",
-        "sku": "720865_3_4d5gram_10cm",
-        "price": 30000,
-        "originalPrice": 50000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791518841935-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp",
-        "options": {
-          "Phân loại": "3 - 4,5gram / 10cm",
-          "Số Lượng": "1 Cây"
-        }
-      },
-      {
-        "id": "p_1791535619569_8vu9u",
-        "name": "6 - 10gram / 10cm / 2 Cây",
-        "sku": "",
-        "price": 60000,
-        "originalPrice": 90000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791535661722-chatgpt-image-15-43-53-21-thg-9-2026.webp",
-        "options": {
-          "Phân loại": "6 - 10gram / 10cm",
-          "Số Lượng": "2 Cây"
-        }
-      },
-      {
-        "id": "p_1791535619569_pgikz",
-        "name": "6 - 10gram / 10cm / 5 cây tặng 1",
-        "sku": "",
-        "price": 149000,
-        "originalPrice": 200000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791535673753-chatgpt-image-15-43-53-21-thg-9-2026.webp",
-        "options": {
-          "Phân loại": "6 - 10gram / 10cm",
-          "Số Lượng": "5 cây tặng 1"
-        }
-      },
-      {
-        "id": "p_1791535619569_dw7c1",
-        "name": "3 - 4,5gram / 10cm / 2 Cây",
-        "sku": "",
-        "price": 55000,
-        "originalPrice": 70000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791535678335-chatgpt-image-15-43-53-21-thg-9-2026.webp",
-        "options": {
-          "Phân loại": "3 - 4,5gram / 10cm",
-          "Số Lượng": "2 Cây"
+          "Phân loại": "6 - 10gram / 10cm"
         }
       },
       {
         "id": "p_1791535619569_5zkny",
-        "name": "3 - 4,5gram / 10cm / 5 cây tặng 1",
+        "name": "3 - 4,5gram / 10cm",
         "sku": "",
-        "price": 135000,
-        "originalPrice": 160000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 100,
-        "image": "/assets/products/uploads/1791535681124-chatgpt-image-15-43-53-21-thg-9-2026.webp",
+        "image": "/assets/products/uploads/1791518841935-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp",
         "options": {
-          "Phân loại": "3 - 4,5gram / 10cm",
-          "Số Lượng": "5 cây tặng 1"
+          "Phân loại": "3 - 4,5gram / 10cm"
         }
       }
     ],
@@ -4947,7 +5274,7 @@
         },
         {
           "label": "Quy cách",
-          "value": "1 thanh, 2 thanh, 5 thanh (tặng 1)"
+          "value": "1 thanh"
         }
       ],
       "steps": [
@@ -4980,7 +5307,7 @@
     "seoDescription": "Bộ 2 thanh gỗ xá xị đỏ tự nhiên dài khoảng 10cm, hương gỗ dịu nhẹ, có dây treo. Đặt bàn hoặc treo tủ, phòng, nhà tắm. Không cần đốt hay dùng điện.",
     "tag": "Nổi bật",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "PHÂN LOẠI",
@@ -5110,8 +5437,8 @@
     "sku": "SP-46517698279",
     "categoryId": "go-thom",
     "name": "Gỗ ngọc am (hoàng đàn) dăm gỗ xông nhà – Phương Lâm",
-    "price": 19200,
-    "originalPrice": 32000,
+    "price": 18000,
+    "originalPrice": 25600,
     "shortDesc": "Gỗ ngọc am (hoàng đàn) dạng dăm, miếng nhỏ dùng với bếp xông; hương gỗ ấm dịu, thanh nhẹ, làm thơm không gian.",
     "description": "Gỗ ngọc am (hoàng đàn) dạng dăm, miếng nhỏ, dùng với bếp xông để tạo hương gỗ tự nhiên. Khi được làm nóng, gỗ tỏa mùi ấm dịu, thanh nhẹ.\n\nĐiểm nổi bật:\n- Hương gỗ ấm dịu, thanh sạch, không quá nồng.\n- Giảm các mùi khó chịu trong phòng.\n- Dùng được với các loại bếp xông phù hợp.\n- Có lựa chọn túi treo thơm và gói thay thế.\n\nThông số:\n- Dạng: gỗ ngọc am dăm, miếng nhỏ\n- Quy cách: 50 g, 100 g, túi treo thơm, gói thay thế\n\nCách dùng:\n1. Cho một lượng nhỏ dăm gỗ vào khay bếp xông.\n2. Làm nóng từ từ đến khi gỗ tỏa hương.\n3. Điều chỉnh lượng gỗ theo diện tích phòng; thêm gỗ khi hương giảm.\n\nLưu ý & bảo quản:\n- Dùng ở nơi thông thoáng, đặt trên vật dụng chịu nhiệt và xa vật dễ cháy.\n- Không để trẻ em tự sử dụng.\n- Gỗ tự nhiên nên màu sắc, kích thước và độ đậm của hương có thể khác nhau giữa các lô.\n- Bảo quản nơi khô ráo, tránh ẩm.",
     "usage": "",
@@ -5124,19 +5451,19 @@
       {
         "name": "PHÂN LOẠI",
         "values": [
-          "Gói thay thế",
           "Gỗ Ngọc am 50g🔥",
           "Gỗ Ngọc am 100g🔥",
-          "Túi Treo Thơm"
+          "Túi Treo Thơm",
+          "Gói thay thế"
         ]
       }
     ],
     "optionImages": {
       "PHÂN LOẠI": {
-        "Gói thay thế": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp",
         "Gỗ Ngọc am 50g🔥": "/assets/products/uploads/1791518858174-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
         "Gỗ Ngọc am 100g🔥": "/assets/products/uploads/1791518859006-shopee-vn-11134207-81ztc-msy3ot0nt5hg82.webp",
-        "Túi Treo Thơm": "/assets/products/uploads/1791518859864-shopee-vn-11134207-81ztc-msw6vv84ngne1d.webp"
+        "Túi Treo Thơm": "/assets/products/uploads/1791518859864-shopee-vn-11134207-81ztc-msw6vv84ngne1d.webp",
+        "Gói thay thế": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp"
       }
     },
     "images": [
@@ -5150,23 +5477,11 @@
     ],
     "variants": [
       {
-        "id": "shopee_variant_401496769490",
-        "name": "Gói thay thế",
-        "sku": "720863_goi_thay_the",
-        "price": 19200,
-        "originalPrice": 32000,
-        "weight": 222,
-        "image": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp",
-        "options": {
-          "PHÂN LOẠI": "Gói thay thế"
-        }
-      },
-      {
         "id": "shopee_variant_401496769487",
         "name": "Gỗ Ngọc am 50g🔥",
         "sku": "720863_go_ngoc_am_50g",
-        "price": 41400,
-        "originalPrice": 69000,
+        "price": 24000,
+        "originalPrice": 34500,
         "weight": 222,
         "image": "/assets/products/uploads/1791518858174-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
         "options": {
@@ -5177,8 +5492,8 @@
         "id": "shopee_variant_401496769488",
         "name": "Gỗ Ngọc am 100g🔥",
         "sku": "720863_go_ngoc_am_100g",
-        "price": 59400,
-        "originalPrice": 99000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 222,
         "image": "/assets/products/uploads/1791518859006-shopee-vn-11134207-81ztc-msy3ot0nt5hg82.webp",
         "options": {
@@ -5189,12 +5504,24 @@
         "id": "shopee_variant_401496769489",
         "name": "Túi Treo Thơm",
         "sku": "720863_tui_treo_thom",
-        "price": 29400,
-        "originalPrice": 49000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 222,
         "image": "/assets/products/uploads/1791518859864-shopee-vn-11134207-81ztc-msw6vv84ngne1d.webp",
         "options": {
           "PHÂN LOẠI": "Túi Treo Thơm"
+        }
+      },
+      {
+        "id": "shopee_variant_401496769490",
+        "name": "Gói thay thế",
+        "sku": "720863_goi_thay_the",
+        "price": 18000,
+        "originalPrice": 25600,
+        "weight": 222,
+        "image": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp",
+        "options": {
+          "PHÂN LOẠI": "Gói thay thế"
         }
       }
     ],
@@ -5245,7 +5572,7 @@
     "seoDescription": "Lá khuynh diệp (bạch đàn) khô 100%, túi zip 50g, 100g, 200g. Dùng với bếp xông thảo mộc, kết hợp bồ kết, vỏ bưởi, quế, hoa hồi. Xuất xứ Yên Bái.",
     "tag": "Nổi bật",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "Quy Cách",
@@ -5361,7 +5688,7 @@
     "seoDescription": "Hoa đại hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, hoặc làm gia vị nấu phở, món kho. Có túi 10g, 50g, 100g và túi treo hoa hồi.",
     "tag": "Bán chạy",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "Phân Loại",
@@ -5487,7 +5814,7 @@
     "seoDescription": "Lát cam vàng sấy khô 100%, túi 20g, 50g, 100g. Đặt lên bếp xông cùng thảo mộc để xông nhà, hoặc pha trà, trang trí. Xuất xứ Việt Nam.",
     "tag": "Nổi bật",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "PHÂN LOẠI",
@@ -5600,7 +5927,7 @@
     "seoDescription": "Lá nguyệt quế (bay leaves) khô 100%, túi zip 50g, 100g, 200g. Dùng xông nhà cùng bồ kết, vỏ bưởi hoặc làm gia vị món ăn. Xuất xứ Việt Nam.",
     "tag": "Mới",
     "weight": null,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [
       {
         "name": "Phân Loại",
@@ -5707,8 +6034,8 @@
     "sku": "SP-24604156053",
     "categoryId": "bep-xong",
     "name": "Tinh dầu thơm phòng hương khách sạn 10ml, 12 mùi – Phương Lâm",
-    "price": 36000,
-    "originalPrice": 60000,
+    "price": 21000,
+    "originalPrice": 30000,
     "shortDesc": "Tinh dầu thơm phòng chai 10ml với 12 mùi hương theo phong cách khách sạn và resort; nhỏ vào đèn xông hoặc máy khuếch tán.",
     "description": "Tinh dầu thơm phòng dung tích 10 ml, 12 mùi hương theo phong cách khách sạn và resort, dùng với đèn xông hoặc máy khuếch tán.\n\nĐiểm nổi bật:\n- 12 mùi: sả, Sheraton, Holiday, Hilton, trà trắng, Coco, mộc tê trà đào, oải hương, B Girl, xô thơm & muối biển, gỗ đàn hương, hoa lê anh.\n- Dùng với đèn xông đốt nến, đèn điện hoặc máy khuếch tán.\n- Chai thủy tinh tối màu.\n\nThông số:\n- Dung tích: 10 ml\n- Đóng gói: chai thủy tinh tối màu\n- Số mùi: 12\n\nCách dùng:\n1. Xông phòng: nhỏ 3–5 giọt vào đèn xông hoặc máy khuếch tán đã có nước.\n2. Treo xe, tủ quần áo: dùng kèm túi thơm hoặc đá khuếch tán.\n\nLưu ý & bảo quản:\n- Không uống; tránh để tinh dầu dính vào mắt.\n- Để xa tầm tay trẻ em.\n- Đậy kín nắp, để nơi thoáng mát, tránh nắng.",
     "usage": "",
@@ -5767,8 +6094,8 @@
         "id": "shopee_variant_401559511963",
         "name": "Sả🔥",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535181500-shopee-vn-11134207-81ztc-mtp9ddo3rojr4f.webp",
         "options": {
@@ -5779,8 +6106,8 @@
         "id": "shopee_variant_360296129288",
         "name": "Khách sạn Sheraton",
         "sku": "537671_resort_sheraton",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535182464-shopee-vn-11134207-81ztc-mlc575gudslf5a.webp",
         "options": {
@@ -5791,8 +6118,8 @@
         "id": "shopee_variant_440296119909",
         "name": "Holiday🔥",
         "sku": "537671_am_ap_que_thong",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535183257-shopee-vn-11134207-81ztc-mtp9atlreg3sba.webp",
         "options": {
@@ -5803,8 +6130,8 @@
         "id": "shopee_variant_250211429868",
         "name": "Khánh Sạn Hilton🔥",
         "sku": "537671_khanh_san_hilton",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 21000,
+        "originalPrice": 30000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535184186-shopee-vn-11134207-81ztc-mtp9ail1sjr711.webp",
         "options": {
@@ -5815,8 +6142,8 @@
         "id": "shopee_variant_440296119910",
         "name": "Trà Trắng(Mùi Sang)🔥",
         "sku": "537671_tra_trang_mui_sang",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535185250-shopee-vn-11134207-81ztc-mtp9aqr8g9hmbe.webp",
         "options": {
@@ -5827,8 +6154,8 @@
         "id": "shopee_variant_440296119908",
         "name": "Coco (Ngọt Ngào)",
         "sku": "537671_coco_ngot_ngao",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535179093-shopee-vn-11134207-820l4-mi8mwfaorh8m35.webp",
         "options": {
@@ -5839,8 +6166,8 @@
         "id": "shopee_variant_361547868181",
         "name": "Mộc Tê Trà Đào",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535186092-shopee-vn-11134207-81ztc-mtjc773j44qv19.webp",
         "options": {
@@ -5851,8 +6178,8 @@
         "id": "shopee_variant_401559511964",
         "name": "Oải Hương",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535187028-shopee-vn-11134207-81ztc-mtp9dpu2kphfc1.webp",
         "options": {
@@ -5863,8 +6190,8 @@
         "id": "shopee_variant_440296119912",
         "name": "B Girl ( Hoa Hồng )",
         "sku": "537671_hoa_le_anh",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 21000,
+        "originalPrice": 30000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535187949-shopee-vn-11134207-81ztc-mlc53qh26adgec.webp",
         "options": {
@@ -5875,8 +6202,8 @@
         "id": "shopee_variant_401559511962",
         "name": "Xô Thơm & Muối Biển🔥",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535188768-shopee-vn-11134207-81ztc-mtp9dmtvvdage2.webp",
         "options": {
@@ -5887,8 +6214,8 @@
         "id": "shopee_variant_440296119911",
         "name": "Gỗ Đàn Hương",
         "sku": "537671_go_dan_huong",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535189708-shopee-vn-11134207-81ztc-mlc51x9162o8f7.webp",
         "options": {
@@ -5899,8 +6226,8 @@
         "id": "shopee_variant_421547859583",
         "name": "Hoa Lê Anh",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535190529-shopee-vn-11134207-81ztc-mtjc3y0zs93cc0.webp",
         "options": {
@@ -6243,5 +6570,510 @@
     ],
     "reviews": null,
     "code": "S44"
+  },
+  {
+    "id": "p_de_nen_nhom",
+    "sku": "",
+    "categoryId": "phu-kien",
+    "name": "Đế đựng nến nhôm có tay cầm",
+    "price": 22000,
+    "originalPrice": 32000,
+    "shortDesc": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "description": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.\n\nĐiểm nổi bật:\n- Nhẹ, bền, không sợ vỡ.\n- Tay cầm giúp đưa nến vào, lấy ra gọn.\n\nThông số:\n- Chất liệu: nhôm\n- Màu: trắng, đen\n- Kích thước: lòng 4,1 cm; dài 8,3 cm; cao 1,6 cm\n\nCách dùng:\n1. Đặt nến tealight vào đế.\n2. Châm nến rồi đưa vào đèn hoặc bếp.\n\nLưu ý & bảo quản:\n- Nhôm dẫn nhiệt, chờ nguội rồi mới chạm vào.",
+    "usage": "",
+    "tag": "Mới",
+    "weight": 200,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Đế nhôm trắng",
+          "Đế nhôm đen"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Đế nhôm trắng": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "Đế nhôm đen": "/assets/products/uploads/pl-v-nhom-den.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/phu-kien-nhom-1.webp",
+      "/assets/products/uploads/phu-kien-nhom-2.webp",
+      "/assets/products/uploads/phu-kien-nhom-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_de_nen_nhom__1",
+        "name": "Đế nhôm trắng",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "options": {
+          "Màu": "Đế nhôm trắng"
+        }
+      },
+      {
+        "id": "p_de_nen_nhom__2",
+        "name": "Đế nhôm đen",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-den.webp",
+        "options": {
+          "Màu": "Đế nhôm đen"
+        }
+      }
+    ],
+    "slug": "de-dung-nen-tealight-nhom-co-tay-cam",
+    "seoTitle": "Đế đựng nến tealight bằng nhôm | Phương Lâm",
+    "seoDescription": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "content": {
+      "intro": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
+      "highlights": [
+        "Nhẹ, bền, không sợ vỡ.",
+        "Tay cầm giúp đưa nến vào, lấy ra gọn."
+      ],
+      "specs": [
+        {
+          "label": "Chất liệu",
+          "value": "nhôm"
+        },
+        {
+          "label": "Màu",
+          "value": "trắng, đen"
+        },
+        {
+          "label": "Kích thước",
+          "value": "lòng 4,1 cm; dài 8,3 cm; cao 1,6 cm"
+        }
+      ],
+      "steps": [
+        "Đặt nến tealight vào đế.",
+        "Châm nến rồi đưa vào đèn hoặc bếp."
+      ],
+      "care": [
+        "Nhôm dẫn nhiệt, chờ nguội rồi mới chạm vào."
+      ]
+    },
+    "code": "S60"
+  },
+  {
+    "id": "p_khay_dot_go",
+    "sku": "",
+    "categoryId": "go-thom",
+    "name": "Khay đốt gỗ Palo Santo bằng gốm",
+    "price": 62000,
+    "originalPrice": 89000,
+    "shortDesc": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
+    "description": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.\n\nĐiểm nổi bật:\n- Giữ thanh gỗ đứng, hứng tro gọn.\n- Gốm bền, dùng trang trí được.\n\nThông số:\n- Chất liệu: gốm ceramic\n- Màu: trắng, trắng đốm\n- Bộ gồm: 1 khay (không kèm gỗ)\n\nCách dùng:\n1. Cắm thanh gỗ vào lỗ giữa khay.\n2. Đốt đầu thanh, thổi tắt lửa để gỗ âm ỉ.\n\nLưu ý & bảo quản:\n- Đặt xa vật dễ cháy.\n- Chờ tro và khay nguội rồi mới dọn.",
+    "usage": "",
+    "tag": "Mới",
+    "weight": 200,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Khay trắng",
+          "Khay trắng đốm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Khay trắng": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "Khay trắng đốm": "/assets/products/uploads/pl-v-khay-nau.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/phu-kien-khay-1.webp",
+      "/assets/products/uploads/phu-kien-khay-2.webp",
+      "/assets/products/uploads/phu-kien-khay-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_khay_dot_go__1",
+        "name": "Khay trắng",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "options": {
+          "Màu": "Khay trắng"
+        }
+      },
+      {
+        "id": "p_khay_dot_go__2",
+        "name": "Khay trắng đốm",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-nau.webp",
+        "options": {
+          "Màu": "Khay trắng đốm"
+        }
+      }
+    ],
+    "slug": "khay-dot-go-palo-santo-bang-gom",
+    "seoTitle": "Khay đốt gỗ Palo Santo bằng gốm | Phương Lâm",
+    "seoDescription": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
+    "content": {
+      "intro": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
+      "highlights": [
+        "Giữ thanh gỗ đứng, hứng tro gọn.",
+        "Gốm bền, dùng trang trí được."
+      ],
+      "specs": [
+        {
+          "label": "Chất liệu",
+          "value": "gốm ceramic"
+        },
+        {
+          "label": "Màu",
+          "value": "trắng, trắng đốm"
+        },
+        {
+          "label": "Bộ gồm",
+          "value": "1 khay (không kèm gỗ)"
+        }
+      ],
+      "steps": [
+        "Cắm thanh gỗ vào lỗ giữa khay.",
+        "Đốt đầu thanh, thổi tắt lửa để gỗ âm ỉ."
+      ],
+      "care": [
+        "Đặt xa vật dễ cháy.",
+        "Chờ tro và khay nguội rồi mới dọn."
+      ]
+    },
+    "code": "S61"
+  },
+  {
+    "id": "p_tui_thom_luoi",
+    "sku": "",
+    "categoryId": "tui-thom",
+    "name": "Túi thơm lưới treo xe, tủ quần áo – Phương Lâm",
+    "slug": "tui-thom-luoi-treo-xe-tu-quan-ao",
+    "price": 21000,
+    "originalPrice": 30400,
+    "shortDesc": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.",
+    "description": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.\n\nĐiểm nổi bật:\n- Hương hồi ấm ngọt, dịu nhẹ.\n- Có gói ruột thay thế để dùng tiếp.\n\nThông số:\n- Mùi: hoa đại hồi\n- Túi: vải lưới dây rút\n\nCách dùng:\n1. Treo hoặc đặt túi ở nơi cần tạo hương.\n2. Khi mùi giảm, bóp nhẹ túi hoặc thay ruột.\n\nLưu ý & bảo quản:\n- Tránh nước và nắng trực tiếp.\n- Ngưng dùng nếu thấy khó chịu với mùi.",
+    "usage": "",
+    "seoTitle": "Túi thơm lưới hoa đại hồi | Phương Lâm",
+    "seoDescription": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.",
+    "tag": "Mới",
+    "weight": null,
+    "hidden": true,
+    "optionGroups": [
+      {
+        "name": "Phân loại",
+        "values": [
+          "Túi lưới hoa hồi",
+          "Hoa đại hồi thay thế"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Phân loại": {
+        "Túi lưới hoa hồi": "/assets/products/uploads/pl-v-tui-hoahoi.webp",
+        "Hoa đại hồi thay thế": "/assets/products/uploads/pl-v-tt-hoahoi.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/tui-luoi-1.webp",
+      "/assets/products/uploads/tui-luoi-2.webp",
+      "/assets/products/uploads/tui-luoi-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_tui_thom_luoi__1",
+        "name": "Túi lưới hoa hồi",
+        "sku": "",
+        "price": 31000,
+        "originalPrice": 44000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-hoahoi.webp",
+        "options": {
+          "Phân loại": "Túi lưới hoa hồi"
+        }
+      },
+      {
+        "id": "p_tui_thom_luoi__2",
+        "name": "Hoa đại hồi thay thế",
+        "sku": "",
+        "price": 21000,
+        "originalPrice": 30400,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-hoahoi.webp",
+        "options": {
+          "Phân loại": "Hoa đại hồi thay thế"
+        }
+      }
+    ],
+    "content": {
+      "intro": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.",
+      "highlights": [
+        "Hương hồi ấm ngọt, dịu nhẹ.",
+        "Có gói ruột thay thế để dùng tiếp."
+      ],
+      "specs": [
+        {
+          "label": "Mùi",
+          "value": "hoa đại hồi"
+        },
+        {
+          "label": "Túi",
+          "value": "vải lưới dây rút"
+        }
+      ],
+      "steps": [
+        "Treo hoặc đặt túi ở nơi cần tạo hương.",
+        "Khi mùi giảm, bóp nhẹ túi hoặc thay ruột."
+      ],
+      "care": [
+        "Tránh nước và nắng trực tiếp.",
+        "Ngưng dùng nếu thấy khó chịu với mùi."
+      ]
+    },
+    "code": "S62"
+  },
+  {
+    "id": "p_nen_ly_thanh_gia",
+    "sku": "",
+    "categoryId": "nen-ly",
+    "name": "Nến ly Thánh Giá thờ cúng 72 giờ – hộp 6 ly",
+    "price": 175000,
+    "originalPrice": 250000,
+    "shortDesc": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
+    "description": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.\n\nĐiểm nổi bật:\n- Cháy liên tục khoảng 72 giờ mỗi ly.\n- Không mùi, không khói.\n- Ly in Thánh Giá, hộp 6 ly.\n\nThông số:\n- Kích thước: cao 14 cm, đường kính 6 cm\n- Thời gian cháy: khoảng 72 giờ/ly\n- Quy cách: 6 ly/hộp\n- Màu: trắng\n\nCách dùng:\n1. Đặt ly nến trên mặt phẳng, chịu nhiệt, xa vật dễ cháy.\n2. Châm lửa ở tim nến.\n3. Tắt nến khi không dùng.\n\nLưu ý & bảo quản:\n- Không đặt gần rèm, giấy, vải.\n- Không di chuyển ly khi nến đang cháy.",
+    "usage": "",
+    "tag": "Mới",
+    "weight": 1000,
+    "hidden": false,
+    "optionGroups": [],
+    "optionImages": {},
+    "images": [
+      "/assets/products/uploads/nen-ly-thanh-gia-1.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-2.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-3.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-4.webp"
+    ],
+    "variants": [],
+    "slug": "nen-ly-thanh-gia-72h",
+    "seoTitle": "Nến ly Thánh Giá cháy 72 giờ, hộp 6 ly | Phương Lâm",
+    "seoDescription": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
+    "content": {
+      "intro": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
+      "highlights": [
+        "Cháy liên tục khoảng 72 giờ mỗi ly.",
+        "Không mùi, không khói.",
+        "Ly in Thánh Giá, hộp 6 ly."
+      ],
+      "specs": [
+        {
+          "label": "Kích thước",
+          "value": "cao 14 cm, đường kính 6 cm"
+        },
+        {
+          "label": "Thời gian cháy",
+          "value": "khoảng 72 giờ/ly"
+        },
+        {
+          "label": "Quy cách",
+          "value": "6 ly/hộp"
+        },
+        {
+          "label": "Màu",
+          "value": "trắng"
+        }
+      ],
+      "steps": [
+        "Đặt ly nến trên mặt phẳng, chịu nhiệt, xa vật dễ cháy.",
+        "Châm lửa ở tim nến.",
+        "Tắt nến khi không dùng."
+      ],
+      "care": [
+        "Không đặt gần rèm, giấy, vải.",
+        "Không di chuyển ly khi nến đang cháy."
+      ]
+    },
+    "code": "S63"
+  },
+  {
+    "id": "p_tui_luoi_ca_phe",
+    "sku": "",
+    "categoryId": "tui-thom",
+    "name": "Túi lưới cà phê treo xe, tủ quần áo",
+    "slug": "tui-luoi-ca-phe-treo-xe-tu-quan-ao",
+    "price": 0,
+    "originalPrice": null,
+    "shortDesc": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
+    "description": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.\n\nĐiểm nổi bật:\n- Treo xe ô tô, tủ quần áo, tủ giày.\n- Túi lưới dây rút, nhìn thấy nguyên liệu bên trong.\n\nThông số:\n- Nguyên liệu: hạt cà phê rang\n- Cỡ: 7×9 cm, 9×12 cm\n- Túi: vải lưới dây rút",
+    "usage": "",
+    "seoTitle": "Túi lưới cà phê treo xe, tủ quần áo",
+    "seoDescription": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
+    "tag": "Mới",
+    "weight": null,
+    "hidden": true,
+    "optionGroups": [
+      {
+        "name": "Kích cỡ",
+        "values": [
+          "Nhỏ 7×9 cm",
+          "Lớn 9×12 cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Kích cỡ": {
+        "Nhỏ 7×9 cm": "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp",
+        "Lớn 9×12 cm": "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp",
+      "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_tui_luoi_ca_phe__1",
+        "name": "Nhỏ 7×9 cm",
+        "sku": "",
+        "price": 0,
+        "originalPrice": null,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp",
+        "options": {
+          "Kích cỡ": "Nhỏ 7×9 cm"
+        }
+      },
+      {
+        "id": "p_tui_luoi_ca_phe__2",
+        "name": "Lớn 9×12 cm",
+        "sku": "",
+        "price": 0,
+        "originalPrice": null,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp",
+        "options": {
+          "Kích cỡ": "Lớn 9×12 cm"
+        }
+      }
+    ],
+    "content": {
+      "intro": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
+      "highlights": [
+        "Treo xe ô tô, tủ quần áo, tủ giày.",
+        "Túi lưới dây rút, nhìn thấy nguyên liệu bên trong."
+      ],
+      "specs": [
+        {
+          "label": "Nguyên liệu",
+          "value": "hạt cà phê rang"
+        },
+        {
+          "label": "Cỡ",
+          "value": "7×9 cm, 9×12 cm"
+        },
+        {
+          "label": "Túi",
+          "value": "vải lưới dây rút"
+        }
+      ],
+      "steps": [
+        "Treo hoặc đặt túi ở nơi cần tạo hương.",
+        "Khi mùi giảm, bóp nhẹ túi để hương tỏa thêm."
+      ],
+      "care": [
+        "Tránh nước và nắng trực tiếp.",
+        "Ngưng dùng nếu thấy khó chịu với mùi."
+      ]
+    },
+    "code": "S64"
+  },
+  {
+    "id": "p_tui_luoi_xa_xi",
+    "sku": "",
+    "categoryId": "tui-thom",
+    "name": "Túi lưới xá xị treo xe, tủ quần áo",
+    "slug": "tui-luoi-xa-xi-treo-xe-tu-quan-ao",
+    "price": 0,
+    "originalPrice": null,
+    "shortDesc": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
+    "description": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.\n\nĐiểm nổi bật:\n- Treo xe ô tô, tủ quần áo, tủ giày.\n- Túi lưới dây rút, nhìn thấy nguyên liệu bên trong.\n\nThông số:\n- Nguyên liệu: gỗ xá xị\n- Cỡ: 9×12 cm\n- Túi: vải lưới dây rút",
+    "usage": "",
+    "seoTitle": "Túi lưới xá xị treo xe, tủ quần áo",
+    "seoDescription": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
+    "tag": "Mới",
+    "weight": null,
+    "hidden": true,
+    "optionGroups": [
+      {
+        "name": "Kích cỡ",
+        "values": [
+          "9×12 cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Kích cỡ": {
+        "9×12 cm": "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_tui_luoi_xa_xi__1",
+        "name": "9×12 cm",
+        "sku": "",
+        "price": 0,
+        "originalPrice": null,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp",
+        "options": {
+          "Kích cỡ": "9×12 cm"
+        }
+      }
+    ],
+    "content": {
+      "intro": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
+      "highlights": [
+        "Treo xe ô tô, tủ quần áo, tủ giày.",
+        "Túi lưới dây rút, nhìn thấy nguyên liệu bên trong."
+      ],
+      "specs": [
+        {
+          "label": "Nguyên liệu",
+          "value": "gỗ xá xị"
+        },
+        {
+          "label": "Cỡ",
+          "value": "9×12 cm"
+        },
+        {
+          "label": "Túi",
+          "value": "vải lưới dây rút"
+        }
+      ],
+      "steps": [
+        "Treo hoặc đặt túi ở nơi cần tạo hương.",
+        "Khi mùi giảm, bóp nhẹ túi để hương tỏa thêm."
+      ],
+      "care": [
+        "Tránh nước và nắng trực tiếp.",
+        "Ngưng dùng nếu thấy khó chịu với mùi."
+      ]
+    },
+    "code": "S65"
   }
 ]

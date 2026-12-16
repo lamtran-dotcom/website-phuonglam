@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16
+
+- Thảo mộc còn 2 link (lẻ tự chọn, combo); gỗ thơm, phụ kiện, đèn và tinh dầu, túi thơm, nến ly theo bố cục mới, giá và ảnh từ Shopee. Sản phẩm cũ ẩn và chuyển hướng. 2 túi lưới chờ giá (ẩn).
+
 ## 2026-12-16 (tealight products from Shopee)
 - Vỉ 10, 2h Mai, 4h Trơn, hương lài: Shopee variant photos, price = Shopee × 0.7. Colour group removed from 4h Trơn and hương lài.
 - 8h vỏ nhôm: new cover, used for every variant. New product "Vỉ 10 nến tealight 8 giờ vỏ nhôm" (1–5 vỉ); 8h vỉ also added to the vỉ 10 product.

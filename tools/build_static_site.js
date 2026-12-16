@@ -189,6 +189,16 @@ const replaceDataUrlsInObject = (value, extractor) => {
 // Retired URLs (owner approved 2026-12-11). Each becomes an instant redirect page (canonical + meta refresh,
 // which Google treats as a permanent redirect), so old links and search results land on the right page.
 const legacyRedirects = {
+  '/san-pham/ly-dung-nen-dat-nung-dung-bep-xong-an-toan-tien-cam/': '/san-pham/bo-phu-kien-xong-nha-dat-nung-dung-bep-nieu-tien-loi/',
+  '/san-pham/que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/bo-ket-kho-goi-dau-xong-nha-khu-mui-thom-tu-nhien/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/la-dua-kho-tu-nhien-100g-phuong-lam/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/la-khuynh-diep-kho-xong-nha-phuong-lam/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/hoa-dai-hoi-kho-xong-nha-nau-an-phuong-lam/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/lat-cam-vang-say-kho-xong-nha-pha-tra-phuong-lam/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/la-nguyet-que-kho-xong-nha-lam-gia-vi-phuong-lam/': '/san-pham/thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon/',
+  '/san-pham/go-xong-nha-phuong-lam-ngoc-am-xa-xi-do-palo-santo/': '/danh-muc/go-thom/',
+  '/san-pham/thanh-go-xa-xi-do-10cm-de-ban-treo-phong-phuong-lam/': '/san-pham/go-xa-xi-do-dam-bao-xong-nha-phuong-lam/',
   '/san-pham/bo-xong-nha-tay-ue-thao-moc-khu-mui-thu-hut-may-man/': '/san-pham/bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du/',
   '/san-pham/bo-xong-nha-thao-moc-mini-10cm-bep-nieu-dat-nung/': '/san-pham/bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du/',
   '/san-pham/hot-quet-gas-thap-nen-dau-dai-an-co-the-thu-gon-tien-loi-i-phuong-lam/': '/danh-muc/phu-kien/',
