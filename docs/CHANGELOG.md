@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 (bếp xông products from Shopee)
+- Bộ bếp xông đầy đủ: 10/13/16cm with and without rế, 8 herb packs, herb ingredient table (`herbGuide`), Shopee photos, price = Shopee × 0.7 (no-rế 25.000đ less).
+- Bếp lẻ (10cm added) and bộ trải nghiệm: new prices and photos.
+- Two old xông sets hidden; their URLs redirect to the new set.
+- Option buttons fit their text on every product page.
+
 ## 2026-12-12 (order bot quick copy)
 - Telegram order message: one-tap "Copy nhanh" line with name, phone, address (comma-separated) for the shipping tool.
 

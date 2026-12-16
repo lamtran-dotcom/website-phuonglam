@@ -215,6 +215,8 @@ const replaceDataUrlsInObject = (value, extractor) => {
 // Retired URLs (owner approved 2026-12-11). Each becomes an instant redirect page (canonical + meta refresh,
 // which Google treats as a permanent redirect), so old links and search results land on the right page.
 const legacyRedirects = {
+  '/san-pham/bo-xong-nha-tay-ue-thao-moc-khu-mui-thu-hut-may-man/': '/san-pham/bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du/',
+  '/san-pham/bo-xong-nha-thao-moc-mini-10cm-bep-nieu-dat-nung/': '/san-pham/bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du/',
   '/san-pham/hot-quet-gas-thap-nen-dau-dai-an-co-the-thu-gon-tien-loi-i-phuong-lam/': '/danh-muc/phu-kien/',
   '/san-pham/tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang-ban-sao/': '/san-pham/tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang/',
   '/blog/huong-dan-xong/cach-chon-nen-tealight-4-gio-khong-khoi/': '/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/',
@@ -706,9 +708,8 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .variant-group-stacked { grid-template-columns: minmax(0, 1fr); gap: 9px; }
 .variant-label { color: var(--color-text); font-size: 14px; font-weight: 700; padding-top: 0; }
 .variant-options { display: flex; flex-wrap: wrap; gap: 9px; min-width: 0; }
-.variant-group-stacked .variant-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.variant-group-stacked .variant-options { align-items: stretch; }
 .variant-pill { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; max-width: 100%; padding: 7px 12px; border: 1.5px solid var(--color-border-strong); border-radius: var(--radius-sm); background: #fff; color: var(--seo-text); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: border-color .15s ease, background .15s ease, color .15s ease, opacity .15s ease; }
-.variant-group-stacked .variant-pill { width: 100%; }
 .variant-pill:hover { border-color: var(--color-primary); color: var(--color-primary-strong); }
 .variant-pill.is-active { border: 2px solid var(--color-primary); background: var(--color-primary-tint); color: var(--color-primary-strong); font-weight: 800; }
 .variant-pill.is-active::after { content: ""; position: absolute; right: 0; bottom: 0; width: 0; height: 0; border-style: solid; border-width: 0 0 14px 14px; border-color: transparent transparent var(--seo-primary) transparent; }
@@ -716,6 +717,12 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .variant-pill-thumb { width: 28px; height: 28px; object-fit: cover; border-radius: 3px; flex-shrink: 0; background: var(--seo-bg); }
 .variant-pill-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.3; }
 .buy-purchase { display: grid; gap: 18px; margin-top: 8px; }
+.variant-options.variant-options-split { display: grid; grid-template-columns: repeat(2, max-content); grid-template-rows: repeat(var(--split-rows), auto); grid-auto-flow: column; }
+.herb-guide summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 14px; font-weight: 700; color: var(--color-primary-strong); text-decoration: underline; }
+.herb-guide table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.45; }
+.herb-guide th, .herb-guide td { border: 1px solid var(--seo-border); padding: 8px 10px; text-align: left; vertical-align: top; }
+.herb-guide tbody th { width: 34%; }
+.herb-guide small { display: block; margin-top: 2px; font-weight: 400; font-size: 12px; opacity: .75; }
 .qty-row { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; align-items: center; }
 .qty-label { color: var(--color-text); font-size: 14px; font-weight: 700; }
 .qty-line { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
@@ -727,7 +734,8 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .buy-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: stretch; }
 .buy-btn { border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 18px; min-height: 52px; background: var(--color-surface); color: var(--color-primary-strong); font: inherit; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
 .buy-icon { width: 24px; height: 24px; flex: 0 0 auto; stroke: currentColor; }
-.price-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 8px; align-self: center; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; vertical-align: middle; }
+.price-badge[hidden] { display: none; }
+.price-badge:not([hidden]) { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 8px; align-self: center; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; vertical-align: middle; }
 .trust-row { list-style: none; margin: 4px 0 0; padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; background: var(--color-background); border-radius: var(--radius-md); }
 .trust-row a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--color-text); font-size: 14px; text-decoration: none; }
 .trust-row a:hover { color: var(--color-primary-strong); text-decoration: underline; }
@@ -825,7 +833,6 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
   h1 { font-size: 28px; line-height: 1.15; }
   .product-layout h1 { font-size: 18px; line-height: 1.36; }
   .variant-group { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-  .variant-group-stacked .variant-options { grid-template-columns: minmax(0, 1fr); }
   .variant-label { padding-top: 0; }
   .variant-pill { min-height: 44px; padding: 6px 11px; font-size: 14px; }
   .variant-pill-thumb { width: 24px; height: 24px; }
@@ -1297,13 +1304,36 @@ const renderTrustRow = () => {
     </ul>`;
 };
 
+// Bảng thành phần các gói thảo mộc (như bảng chọn size), giúp khách chọn phân loại.
+const renderHerbGuide = (product) => {
+  const rows = Array.isArray(product.herbGuide) ? product.herbGuide : [];
+  if (!rows.length) return '';
+  return `<details class="herb-guide">
+      <summary>Xem thành phần từng gói thảo mộc</summary>
+      <table>
+        <thead><tr><th scope="col">Gói</th><th scope="col">Gồm có</th></tr></thead>
+        <tbody>
+          ${rows.map((row) => `<tr><th scope="row">${escapeHtml(row.name)}<small>${escapeHtml(row.weight)}</small></th><td>${escapeHtml(row.items)}<small>Hợp khi: ${escapeHtml(row.use)}</small></td></tr>`).join('\n          ')}
+        </tbody>
+      </table>
+    </details>
+    `;
+};
+
+// Nhóm kiểu "… có rế" / "… không rế": xếp 2 cột, mỗi bên một loại (danh sách giá trị: hết "có" rồi tới "không").
+const splitColumns = (values) => {
+  const half = values.length / 2;
+  const split = half >= 1 && values.every((value, i) => / không rế$/.test(value) === (i >= half));
+  return split ? ` variant-options-split" style="--split-rows:${half}` : '';
+};
+
 const renderStaticBuyBox = (product) => {
   const variants = normalizeProductVariants(product);
   const optionGroups = getStaticOptionGroups(product, variants);
   const optionFields = optionGroups.length ? `<div class="buy-options">
       ${optionGroups.map((group, index) => `<div class="variant-group${index > 0 ? ' variant-group-stacked' : ''}">
         <div class="variant-label">${escapeHtml(displayGroupName(group.name))}</div>
-        <div class="variant-options" data-option-pills data-option-index="${index}" data-option-name="${escapeHtml(group.name)}">
+        <div class="variant-options${splitColumns(group.values)}" data-option-pills data-option-index="${index}" data-option-name="${escapeHtml(group.name)}">
           ${group.values.map((value) => renderStaticVariantPill({
             value,
             image: index === 0 ? '' : getStaticOptionImage(product, variants, group.name, value),
@@ -1325,7 +1355,7 @@ const renderStaticBuyBox = (product) => {
     ` : '';
 
   return `<form class="buy-box" data-buy-box>
-    ${optionFields}${variantField}<div class="buy-purchase" data-purchase-panel hidden>
+    ${optionFields}${variantField}${renderHerbGuide(product)}<div class="buy-purchase" data-purchase-panel hidden>
       <div class="qty-row">
         <div class="qty-label">Số lượng</div>
         <div class="qty-line">
@@ -1834,7 +1864,7 @@ const categorySeoContent = {
   "combo": {
     title: "Bộ xông nhà thảo mộc: bếp niêu, nến, thảo mộc | Phương Lâm",
     heading: "Bộ xông nhà thảo mộc dùng bếp niêu đất nung và nến tealight",
-    description: "Bộ xông nhà thảo mộc Phương Lâm: bộ trải nghiệm, bộ đầy đủ, bộ cao cấp 5 món, bộ mini 10 cm và bếp niêu lẻ 13 cm hoặc 16 cm. So sánh món đi kèm.",
+    description: "Bộ xông nhà thảo mộc Phương Lâm: bộ trải nghiệm, bộ đầy đủ, bộ cao cấp 5 món, bộ mini 10 cm và bếp niêu lẻ 10, 13 hoặc 16 cm. So sánh món đi kèm.",
     sections: [
       ["Bộ xông nhà gồm những gì?", "Mỗi bộ dùng chung một cách xông: bếp niêu đất nung, nến tealight đặt trong lòng bếp và thảo mộc khô rải trên nắp. Bộ trải nghiệm có 1 bếp, 30 g thảo mộc (hoa hồi, vỏ bưởi, vỏ quế, bồ kết, gừng) và 1 nến tealight 4 giờ. Bộ xông nhà thảo mộc có bếp, nến, đế đựng nến và gói thảo mộc theo phân loại. Bộ cao cấp có 5 món: bếp, dĩa lót, đế nến có tay cầm, 10 nến tealight 4 giờ và gói thảo mộc phối sẵn."],
       ["Chọn bộ nào?", "Lần đầu dùng thử: chọn bộ trải nghiệm. Muốn xông thường xuyên và đủ dụng cụ: chọn bộ cao cấp, lượng nến và thảo mộc trong bộ dùng được khoảng 8–10 lần. Phòng ngủ, căn hộ nhỏ, góc làm việc: xem bộ mini với bếp 10 cm. Đã có sẵn nến và thảo mộc: mua bếp niêu lẻ."],
