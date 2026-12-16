@@ -462,31 +462,6 @@ const normalizeProductVariants = (product) => {
     .filter(variant => variant.name && variant.price > 0);
 };
 
-const getPl004Quantity = (name) => {
-  const text = normalizeSearchText(name);
-  if (text.includes('100')) return 'Hộp 100 Viên 4h';
-  if (text.includes('50')) return '50 Viên 4h';
-  return '2 Vỉ 4h = 20 viên';
-};
-
-const normalizePl004Options = (product) => {
-  if (product?.sku !== 'PL-004') return product;
-  return {
-    ...product,
-    optionGroups: [
-      { name: 'Màu', values: ['Hương lài'] },
-      { name: 'Số lượng', values: ['2 Vỉ 4h = 20 viên', '50 Viên 4h', 'Hộp 100 Viên 4h'] },
-    ],
-    variants: (product.variants || []).map(variant => ({
-      ...variant,
-      options: {
-        'Màu': 'Hương lài',
-        'Số lượng': getPl004Quantity(variant.name),
-      },
-    })),
-  };
-};
-
 const sp196OptionValues = [
   '2 hộp / 20V - Trơn',
   'Hộp 10V - Trơn',
@@ -496,6 +471,7 @@ const sp196OptionValues = [
   '2 hộp / 20V - Trắng',
   'Hộp 10V - Lài',
   '2 hộp / 20V - Lài',
+  'Hộp 10V - 8h',
 ];
 
 const sp196OptionByVariantId = {
@@ -518,7 +494,7 @@ const normalizeSp196Options = (product) => {
   return {
     ...product,
     optionGroups: [
-      { name: 'Loại', values: ['4 Giờ Mai', '4 Giờ Trơn', '4 Giờ Lài', '2h Giờ'] },
+      { name: 'Loại', values: ['4 Giờ Mai', '4 Giờ Trơn', '4 Giờ Lài', '2h Giờ', '8 Giờ'] },
       { name: 'Số lượng', values: sp196OptionValues },
     ],
     variants: (product.variants || []).map(variant => ({
@@ -532,7 +508,7 @@ const normalizeSp196Options = (product) => {
 };
 
 const isProductHidden = (product) => product?.hidden === true || product?.hidden === 'true';
-const getVisibleProducts = (products = []) => products.map(product => normalizeSp196Options(normalizePl004Options(product))).filter(product => !isProductHidden(product));
+const getVisibleProducts = (products = []) => products.map(product => normalizeSp196Options(product)).filter(product => !isProductHidden(product));
 
 const getProductPriceInfo = (product) => {
   const variants = normalizeProductVariants(product);

@@ -1492,8 +1492,8 @@
     "sku": "SP-12551285956",
     "categoryId": "nen-thom",
     "name": "Nến tealight 2 giờ loại Mai Phương Lâm",
-    "price": 55000,
-    "originalPrice": null,
+    "price": 49000,
+    "originalPrice": 70000,
     "shortDesc": "Nến tealight loại Mai, vỏ nhôm, cháy thực tế khoảng 1 giờ 35–50 phút mỗi viên. Chọn màu và quy cách 20, 50 hoặc 100 viên.",
     "description": "Nến tealight 2 giờ loại Mai là nến viên vỏ nhôm, cháy thực tế khoảng 1 giờ 35 đến 1 giờ 50 phút mỗi viên. Phù hợp cho đèn xông tinh dầu, bếp xông thảo mộc, hâm trà hoặc trang trí khi chỉ cần thắp trong thời gian ngắn.\n\nĐiểm nổi bật:\n- Ít khói, mùi nhẹ, không lấn át hương tinh dầu hay thảo mộc.\n- Vỏ nhôm giữ sáp ổn định, dễ thay sau khi dùng.\n- 3 màu trắng, vàng, đỏ.\n- Quy cách 20, 50 hoặc 100 viên.\n\nThông số:\n- Thời gian cháy: khoảng 1 giờ 35 – 1 giờ 50 phút/viên\n- Kích thước 1 viên: khoảng 3,8 x 3,8 x 1 cm\n- Chất liệu: vỏ nhôm, sáp cọ\n- Màu: trắng, vàng, đỏ\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
@@ -1532,10 +1532,10 @@
         "id": "p_1777468148980_4ztop__pl001_trang_20v",
         "name": "Trắng - 2 Vỉ 2h = 20 viên",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 40000,
+        "price": 49000,
+        "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791377163583-10.webp",
+        "image": "/assets/products/uploads/nen-2h-20.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "2 Vỉ 2h = 20 viên"
@@ -1545,10 +1545,10 @@
         "id": "p_1777468148980_4ztop__pl001_trang_50v",
         "name": "Trắng - 50 Viên 2h",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 80000,
+        "price": 69000,
+        "originalPrice": 99000,
         "weight": 700,
-        "image": "/assets/products/uploads/1791377078398-qeqwe.webp",
+        "image": "/assets/products/uploads/nen-2h-50-trang.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "50 Viên 2h"
@@ -1558,10 +1558,10 @@
         "id": "p_1777468148980_4ztop__pl001_trang_100v",
         "name": "Trắng - Hộp 100 Viên 2h",
         "sku": "",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 129000,
+        "originalPrice": 185000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791377096390-chatgpt-image-18-38-32-23-thg-5-2026.webp",
+        "image": "/assets/products/uploads/nen-2h-100-trang.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "Hộp 100 Viên 2h"
@@ -1571,8 +1571,8 @@
         "id": "p_1777468148980_4ztop__pl001_vang_20v",
         "name": "Vàng - 2 Vỉ 2h = 20 viên",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 40000,
+        "price": 49000,
+        "originalPrice": 70000,
         "weight": 200,
         "image": "/assets/products/uploads/1791377150670-vi-2h-vang.webp",
         "options": {
@@ -1584,10 +1584,10 @@
         "id": "p_1777468148980_4ztop__pl001_vang_50v",
         "name": "Vàng - 50 Viên 2h",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 80000,
+        "price": 69000,
+        "originalPrice": 99000,
         "weight": 700,
-        "image": "/assets/products/uploads/1791377120400-wer.webp",
+        "image": "/assets/products/uploads/nen-2h-50-vang.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "50 Viên 2h"
@@ -1597,10 +1597,10 @@
         "id": "p_1777468148980_4ztop__pl001_vang_100v",
         "name": "Vàng - Hộp 100 Viên 2h",
         "sku": "",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 129000,
+        "originalPrice": 185000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791377102710-chatgpt-image-18-44-10-23-thg-5-2026.webp",
+        "image": "/assets/products/uploads/nen-2h-100-vang.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "Hộp 100 Viên 2h"
@@ -1610,8 +1610,8 @@
         "id": "p_1777468148980_4ztop__pl001_do_20v",
         "name": "Đỏ - 2 Vỉ 2h = 20 viên",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 40000,
+        "price": 49000,
+        "originalPrice": 70000,
         "weight": 200,
         "image": "/assets/products/uploads/1791377157521-vi-2h-do.webp",
         "options": {
@@ -1623,10 +1623,10 @@
         "id": "p_1777468148980_4ztop__pl001_do_50v",
         "name": "Đỏ - 50 Viên 2h",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 80000,
+        "price": 69000,
+        "originalPrice": 99000,
         "weight": 700,
-        "image": "/assets/products/uploads/1791377115190-qwe.webp",
+        "image": "/assets/products/uploads/nen-2h-50-do.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "50 Viên 2h"
@@ -1636,10 +1636,10 @@
         "id": "p_1777468148980_4ztop__pl001_do_100v",
         "name": "Đỏ - Hộp 100 Viên 2h",
         "sku": "",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 129000,
+        "originalPrice": 185000,
         "weight": 1000,
-        "image": "/assets/products/uploads/1791377108104-chatgpt-image-18-42-53-23-thg-5-2026.webp",
+        "image": "/assets/products/uploads/nen-2h-100-do.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "Hộp 100 Viên 2h"
@@ -1702,21 +1702,15 @@
     "sku": "PL-002",
     "categoryId": "nen-thom",
     "name": "Nến tealight 4 giờ loại Trơn Phương Lâm",
-    "price": 55000,
-    "originalPrice": null,
+    "price": 53000,
+    "originalPrice": 75000,
     "shortDesc": "Nến tealight loại Trơn, vỏ nhôm, cháy khoảng 4 giờ mỗi viên, không khói, không mùi. Dùng cho bếp xông, đèn xông, hâm trà hoặc trang trí.",
-    "description": "Nến tealight 4 giờ loại Trơn có thiết kế đơn giản, vỏ nhôm, cháy ổn định khoảng 4 giờ mỗi viên. Dùng cho bếp xông thảo mộc, đèn xông tinh dầu, hâm trà, hâm nóng món ăn nhẹ và trang trí.\n\nĐiểm nổi bật:\n- Không khói, không mùi, ngọn lửa nhỏ và đều.\n- Thiết kế trơn, dễ phối với nhiều không gian.\n- Dùng được với đế hâm trà và khay hâm chịu nhiệt.\n- 3 màu; quy cách 20, 50 hoặc 100 viên, tiện mua dự trữ.\n\nThông số:\n- Thời gian cháy: khoảng 4 giờ/viên\n- Vỏ: nhôm\n- Màu: trắng, vàng, đỏ\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n\nCách dùng:\n1. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Hâm trà hoặc đồ ăn: đặt nến đúng vị trí của đế hâm; chỉ dùng dụng cụ chịu nhiệt.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "description": "Nến tealight 4 giờ loại Trơn có thiết kế đơn giản, vỏ nhôm, cháy ổn định khoảng 4 giờ mỗi viên. Dùng cho bếp xông thảo mộc, đèn xông tinh dầu, hâm trà, hâm nóng món ăn nhẹ và trang trí.\n\nĐiểm nổi bật:\n- Không khói, không mùi, ngọn lửa nhỏ và đều.\n- Thiết kế trơn, dễ phối với nhiều không gian.\n- Dùng được với đế hâm trà và khay hâm chịu nhiệt.\n- Màu trắng; quy cách 20, 50 hoặc 100 viên, tiện mua dự trữ.\n\nThông số:\n- Thời gian cháy: khoảng 4 giờ/viên\n- Vỏ: nhôm\n- Màu: trắng\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n\nCách dùng:\n1. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Hâm trà hoặc đồ ăn: đặt nến đúng vị trí của đế hâm; chỉ dùng dụng cụ chịu nhiệt.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
     "optionGroups": [
-      {
-        "name": "Màu",
-        "values": [
-          "Trắng"
-        ]
-      },
       {
         "name": "Số lượng",
         "values": [
@@ -1741,118 +1735,37 @@
     "variants": [
       {
         "id": "p_1777435996053_fbofd__pl001_trang_20v",
-        "name": "Trắng - 2 Vỉ 4h = 20 viên",
+        "name": "2 Vỉ 4h = 20 viên",
         "sku": "PL-001-TRANG-20V",
-        "price": 38000,
-        "originalPrice": 50000,
+        "price": 53000,
+        "originalPrice": 75000,
         "weight": 200,
-        "image": "/assets/products/uploads/1777436104847-11.webp",
+        "image": "/assets/products/uploads/nen-4h-20-tron.webp",
         "options": {
-          "Màu": "Trắng",
           "Số lượng": "2 Vỉ 4h = 20 viên"
         }
       },
       {
         "id": "p_1777435996053_fbofd__pl001_trang_50v",
-        "name": "Trắng - 50 Viên 4h",
+        "name": "50 Viên 4h",
         "sku": "PL-001-TRANG-50V",
-        "price": 78000,
-        "originalPrice": 100000,
+        "price": 81000,
+        "originalPrice": 115000,
         "weight": 700,
-        "image": "/assets/products/uploads/1777436122417-10.webp",
+        "image": "/assets/products/uploads/nen-4h-50-tron.webp",
         "options": {
-          "Màu": "Trắng",
           "Số lượng": "50 Viên 4h"
         }
       },
       {
         "id": "p_1777435996053_fbofd__pl001_trang_100v",
-        "name": "Trắng - Hộp 100 Viên 4h",
+        "name": "Hộp 100 Viên 4h",
         "sku": "PL-001-TRANG-100V",
-        "price": 150000,
-        "originalPrice": 200000,
+        "price": 151000,
+        "originalPrice": 215000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1777436090522-nen-4h-tron-100v.webp",
+        "image": "/assets/products/uploads/nen-4h-100-tron.webp",
         "options": {
-          "Màu": "Trắng",
-          "Số lượng": "Hộp 100 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_vang_20v",
-        "name": "Vàng - 2 Vỉ 4h = 20 viên",
-        "sku": "PL-001-VANG-20V",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": 200,
-        "image": "",
-        "options": {
-          "Màu": "Vàng",
-          "Số lượng": "2 Vỉ 4h = 20 viên"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_vang_50v",
-        "name": "Vàng - 50 Viên 4h",
-        "sku": "PL-001-VANG-50V",
-        "price": 95000,
-        "originalPrice": null,
-        "weight": 700,
-        "image": "/assets/products/uploads/1777435902832-8.webp",
-        "options": {
-          "Màu": "Vàng",
-          "Số lượng": "50 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_vang_100v",
-        "name": "Vàng - Hộp 100 Viên 4h",
-        "sku": "PL-001-VANG-100V",
-        "price": 175000,
-        "originalPrice": null,
-        "weight": 1300,
-        "image": "/assets/products/generated/product-001.jpg",
-        "options": {
-          "Màu": "Vàng",
-          "Số lượng": "Hộp 100 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_do_20v",
-        "name": "Đỏ - 2 Vỉ 4h = 20 viên",
-        "sku": "PL-001-DO-20V",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": 200,
-        "image": "",
-        "options": {
-          "Màu": "Đỏ",
-          "Số lượng": "2 Vỉ 4h = 20 viên"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_do_50v",
-        "name": "Đỏ - 50 Viên 4h",
-        "sku": "PL-001-DO-50V",
-        "price": 95000,
-        "originalPrice": null,
-        "weight": 700,
-        "image": "/assets/products/uploads/1777435920684-11.webp",
-        "options": {
-          "Màu": "Đỏ",
-          "Số lượng": "50 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_do_100v",
-        "name": "Đỏ - Hộp 100 Viên 4h",
-        "sku": "PL-001-DO-100V",
-        "price": 175000,
-        "originalPrice": null,
-        "weight": 1300,
-        "image": "/assets/products/generated/product-003.jpg",
-        "options": {
-          "Màu": "Đỏ",
           "Số lượng": "Hộp 100 Viên 4h"
         }
       }
@@ -1866,7 +1779,7 @@
         "Không khói, không mùi, ngọn lửa nhỏ và đều.",
         "Thiết kế trơn, dễ phối với nhiều không gian.",
         "Dùng được với đế hâm trà và khay hâm chịu nhiệt.",
-        "3 màu; quy cách 20, 50 hoặc 100 viên, tiện mua dự trữ."
+        "Màu trắng; quy cách 20, 50 hoặc 100 viên, tiện mua dự trữ."
       ],
       "specs": [
         {
@@ -1879,7 +1792,7 @@
         },
         {
           "label": "Màu",
-          "value": "trắng, vàng, đỏ"
+          "value": "trắng"
         },
         {
           "label": "Quy cách",
@@ -2437,8 +2350,8 @@
     "sku": "PL-004",
     "categoryId": "nen-thom",
     "name": "Nến tealight 4 giờ hương lài",
-    "price": 55000,
-    "originalPrice": 72000,
+    "price": 62000,
+    "originalPrice": 89000,
     "shortDesc": "Nến tealight hương lài, vỏ nhôm, sáp cọ, cháy khoảng 4 giờ mỗi viên, không khói. Chọn 20, 50 hoặc 100 viên.",
     "description": "Nến tealight 4 giờ hương lài cháy khoảng 4 tiếng mỗi viên, không khói, tỏa mùi lài nhẹ khi đốt. Dùng trang trí tiệc, phòng ngủ, spa, quán cà phê hoặc đốt đèn xông.\n\nĐiểm nổi bật:\n- Hương lài nhẹ khi đốt.\n- Cháy khoảng 4 giờ, không khói.\n- Vỏ nhôm, sáp cọ.\n- Quy cách 20, 50 hoặc 100 viên.\n\nThông số:\n- Hương: lài\n- Thời gian cháy: khoảng 4 giờ/viên\n- Kích thước 1 viên: 3,8 x 3,8 x 1,6 cm\n- Khối lượng: khoảng 13 g/viên\n- Chất liệu: vỏ nhôm, sáp cọ\n- Quy cách: 2 vỉ (20 viên), hộp 50 viên, hộp 100 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Để xa tầm tay trẻ em và vật nuôi.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
@@ -2446,12 +2359,6 @@
     "weight": 200,
     "hidden": false,
     "optionGroups": [
-      {
-        "name": "Màu",
-        "values": [
-          "Hương lài"
-        ]
-      },
       {
         "name": "Số lượng",
         "values": [
@@ -2461,13 +2368,7 @@
         ]
       }
     ],
-    "optionImages": {
-      "Số lượng": {
-        "2 Vỉ 4h = 20 viên": "/assets/products/uploads/1795061555762-chatgpt-image-19-39-43-29-thg-4-2026.webp",
-        "50 Viên 4h": "/assets/products/uploads/1795061572266-q231.webp",
-        "Hộp 100 Viên 4h": "/assets/products/uploads/1795061576050-21312.webp"
-      }
-    },
+    "optionImages": {},
     "images": [
       "/assets/products/uploads/1777466312414-image.webp",
       "/assets/products/mirrored/5c62b76f.webp",
@@ -2483,12 +2384,11 @@
         "id": "shopee_variant_185395649762",
         "name": "50 Viên 4h",
         "sku": "",
-        "price": 115000,
-        "originalPrice": 150000,
+        "price": 140000,
+        "originalPrice": 200000,
         "weight": 700,
-        "image": "/assets/products/mirrored/a11cc19a.webp",
+        "image": "/assets/products/uploads/nen-lai-50.webp",
         "options": {
-          "Màu": "Hương lài",
           "Số lượng": "50 Viên 4h"
         }
       },
@@ -2496,12 +2396,11 @@
         "id": "shopee_variant_185395649763",
         "name": "2 Vỉ 4h = 20 viên",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 72000,
+        "price": 62000,
+        "originalPrice": 89000,
         "weight": 200,
-        "image": "/assets/products/mirrored/de9ea08a.webp",
+        "image": "/assets/products/uploads/nen-lai-20.webp",
         "options": {
-          "Màu": "Hương lài",
           "Số lượng": "2 Vỉ 4h = 20 viên"
         }
       },
@@ -2509,12 +2408,11 @@
         "id": "shopee_variant_185395649761",
         "name": "Hộp 100 Viên 4h",
         "sku": "",
-        "price": 220000,
-        "originalPrice": 286000,
+        "price": 245000,
+        "originalPrice": 350000,
         "weight": 1500,
-        "image": "/assets/products/mirrored/42235667.webp",
+        "image": "/assets/products/uploads/nen-lai-100.webp",
         "options": {
-          "Màu": "Hương lài",
           "Số lượng": "Hộp 100 Viên 4h"
         }
       }
@@ -2663,7 +2561,7 @@
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1777462920577-chatgpt-image-17-20-00-29-thg-4-2026.webp",
+      "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
       "/assets/products/mirrored/40197b9f.webp",
       "/assets/products/mirrored/552f7f4e.webp",
       "/assets/products/mirrored/b4b92d7d.webp",
@@ -2679,7 +2577,7 @@
         "price": 325000,
         "originalPrice": 450000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777462967683-gemini-generated-image-17lmfa17lmfa17lm.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       },
       {
@@ -2689,7 +2587,7 @@
         "price": 135000,
         "originalPrice": 180000,
         "weight": 500,
-        "image": "/assets/products/uploads/1777463014205-chatgpt-image-18-43-20-29-thg-4-2026.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       },
       {
@@ -2699,7 +2597,7 @@
         "price": 69000,
         "originalPrice": 90000,
         "weight": 200,
-        "image": "/assets/products/uploads/1777463015691-chatgpt-image-18-43-20-29-thg-4-2026.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       },
       {
@@ -2709,7 +2607,7 @@
         "price": 35000,
         "originalPrice": 45000,
         "weight": 100,
-        "image": "/assets/products/uploads/1777463017288-chatgpt-image-18-43-20-29-thg-4-2026.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       }
     ],
@@ -2763,6 +2661,145 @@
       ]
     },
     "code": "S40"
+  },
+  {
+    "id": "p_vi10_8h_vo_nhom",
+    "sku": "PL-VI10-8H",
+    "categoryId": "nen-thom",
+    "name": "Vỉ 10 nến tealight 8 giờ vỏ nhôm",
+    "price": 60000,
+    "originalPrice": 85000,
+    "shortDesc": "Vỉ 10 viên nến tealight vỏ nhôm, cháy khoảng 8 tiếng mỗi viên, không khói, không mùi. Chọn 1 đến 5 vỉ.",
+    "description": "Nến tealight vỉ 10 viên, vỏ nhôm, sáp trắng, cháy khoảng 8 tiếng mỗi viên, không khói, không mùi. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc hoặc trang trí.\n\nĐiểm nổi bật:\n- 1 viên cháy khoảng 8 tiếng.\n- Không khói, không mùi.\n- Đóng vỉ 10 viên gọn, dễ cất và bảo quản.\n- Chọn mua từ 1 đến 5 vỉ.\n\nThông số:\n- Quy cách: 1 vỉ 10 viên\n- Thời gian cháy: khoảng 8 tiếng/viên\n- Màu nến: trắng\n- Vỏ: nhôm\n\nCách dùng:\n1. Đặt nến vào khay hoặc đế chịu nhiệt.\n2. Châm lửa vào tim nến.\n3. Dùng với đèn xông, bếp xông hoặc để trang trí.\n4. Tắt nến sau khi dùng xong.\n\nLưu ý & bảo quản:\n- Đặt nơi thoáng và tránh xa vật dễ cháy.\n- Không để nến cháy khi không có người trông.\n- Để xa trẻ nhỏ và vật nuôi.",
+    "usage": "",
+    "tag": "",
+    "weight": 250,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "1 vỉ (10 viên)",
+          "2 vỉ (20 viên)",
+          "3 vỉ (30 viên)",
+          "4 vỉ (40 viên)",
+          "5 vỉ (50 viên)"
+        ]
+      }
+    ],
+    "optionImages": {},
+    "images": [
+      "/assets/products/uploads/nen-8h-vi-10-1.webp",
+      "/assets/products/uploads/nen-8h-vi-10-2.webp",
+      "/assets/products/uploads/nen-8h-vi-10-3.webp",
+      "/assets/products/uploads/nen-8h-vi-10-4.webp",
+      "/assets/products/uploads/nen-8h-vi-10-5.webp",
+      "/assets/products/uploads/nen-8h-vi-10-6.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_vi10_8h_vo_nhom__1",
+        "name": "1 vỉ (10 viên)",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": 85000,
+        "weight": 250,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "1 vỉ (10 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__2",
+        "name": "2 vỉ (20 viên)",
+        "sku": "",
+        "price": 120000,
+        "originalPrice": 170000,
+        "weight": 500,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "2 vỉ (20 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__3",
+        "name": "3 vỉ (30 viên)",
+        "sku": "",
+        "price": 180000,
+        "originalPrice": 255000,
+        "weight": 750,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "3 vỉ (30 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__4",
+        "name": "4 vỉ (40 viên)",
+        "sku": "",
+        "price": 240000,
+        "originalPrice": 340000,
+        "weight": 1000,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "4 vỉ (40 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__5",
+        "name": "5 vỉ (50 viên)",
+        "sku": "",
+        "price": 300000,
+        "originalPrice": 425000,
+        "weight": 1250,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "5 vỉ (50 viên)"
+        }
+      }
+    ],
+    "slug": "vi-10-nen-tealight-8-gio-vo-nhom",
+    "seoTitle": "Vỉ 10 nến tealight 8 giờ vỏ nhôm | Phương Lâm",
+    "seoDescription": "Vỉ 10 nến tealight 8 tiếng vỏ nhôm, không khói, không mùi. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc, trang trí. Chọn 1–5 vỉ.",
+    "content": {
+      "intro": "Nến tealight vỉ 10 viên, vỏ nhôm, sáp trắng, cháy khoảng 8 tiếng mỗi viên, không khói, không mùi. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc hoặc trang trí.",
+      "highlights": [
+        "1 viên cháy khoảng 8 tiếng.",
+        "Không khói, không mùi.",
+        "Đóng vỉ 10 viên gọn, dễ cất và bảo quản.",
+        "Chọn mua từ 1 đến 5 vỉ."
+      ],
+      "specs": [
+        {
+          "label": "Quy cách",
+          "value": "1 vỉ 10 viên"
+        },
+        {
+          "label": "Thời gian cháy",
+          "value": "khoảng 8 tiếng/viên"
+        },
+        {
+          "label": "Màu nến",
+          "value": "trắng"
+        },
+        {
+          "label": "Vỏ",
+          "value": "nhôm"
+        }
+      ],
+      "steps": [
+        "Đặt nến vào khay hoặc đế chịu nhiệt.",
+        "Châm lửa vào tim nến.",
+        "Dùng với đèn xông, bếp xông hoặc để trang trí.",
+        "Tắt nến sau khi dùng xong."
+      ],
+      "care": [
+        "Đặt nơi thoáng và tránh xa vật dễ cháy.",
+        "Không để nến cháy khi không có người trông.",
+        "Để xa trẻ nhỏ và vật nuôi."
+      ]
+    },
+    "code": "S59"
   },
   {
     "id": "shopee_26007254880",
@@ -3504,11 +3541,11 @@
     "id": "shopee_19636361517",
     "sku": "SP-19636361517",
     "categoryId": "nen-thom",
-    "name": "Vỉ 10 nến tealight loại 2 giờ hoặc 4 giờ",
-    "price": 40000,
-    "originalPrice": null,
-    "shortDesc": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2 giờ hoặc 4 giờ, trắng, trơn hoặc hương lài.",
-    "description": "Hộp 10 viên nến tealight, chọn loại cháy 2 giờ hoặc 4 giờ, nến trắng, nến trơn hoặc hương lài. Quy cách nhỏ, tiện dùng thử hoặc dùng hằng ngày cho đèn xông, bếp xông và trang trí.\n\nĐiểm nổi bật:\n- Hộp 10 viên hoặc 2 hộp 20 viên.\n- Có loại 2 giờ và 4 giờ.\n- Không khói; loại trắng và trơn không mùi, loại lài có hương lài.\n- Vỏ nhôm, sáp cọ.\n\nThông số:\n- Thời gian cháy: khoảng 2 giờ hoặc 4 giờ/viên tùy loại\n- Kích thước nến 4 giờ: 3,8 x 3,8 x 1,6 cm\n- Kích thước nến 2 giờ: 3,8 x 3,8 x 1 cm\n- Khối lượng: 8–14 g/viên\n- Chất liệu: vỏ nhôm, sáp cọ\n- Quy cách: hộp 10 viên, 2 hộp 20 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "name": "Vỉ 10 nến tealight loại 2, 4 hoặc 8 giờ",
+    "price": 22000,
+    "originalPrice": 32000,
+    "shortDesc": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài.",
+    "description": "Hộp 10 viên nến tealight, chọn loại cháy 2, 4 hoặc 8 giờ, nến trắng, nến trơn hoặc hương lài. Quy cách nhỏ, tiện dùng thử hoặc dùng hằng ngày cho đèn xông, bếp xông và trang trí.\n\nĐiểm nổi bật:\n- Hộp 10 viên hoặc 2 hộp 20 viên.\n- Có loại 2 giờ và 4 giờ.\n- Không khói; loại trắng và trơn không mùi, loại lài có hương lài.\n- Vỏ nhôm, sáp cọ.\n\nThông số:\n- Thời gian cháy: khoảng 2, 4 hoặc 8 giờ/viên tùy loại\n- Kích thước nến 4 giờ: 3,8 x 3,8 x 1,6 cm\n- Kích thước nến 2 giờ: 3,8 x 3,8 x 1 cm\n- Khối lượng: 8–14 g/viên\n- Chất liệu: vỏ nhôm, sáp cọ\n- Quy cách: hộp 10 viên, 2 hộp 20 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Sale",
     "weight": 100,
@@ -3520,7 +3557,8 @@
           "4 Giờ Mai",
           "4 Giờ Trơn",
           "4 Giờ Lài",
-          "2h Giờ"
+          "2h Giờ",
+          "8 Giờ"
         ]
       },
       {
@@ -3533,7 +3571,8 @@
           "2 hộp / 20V - Vàng",
           "2 hộp / 20V - Trắng",
           "Hộp 10V - Lài",
-          "2 hộp / 20V - Lài"
+          "2 hộp / 20V - Lài",
+          "Hộp 10V - 8h"
         ]
       }
     ],
@@ -3548,10 +3587,10 @@
         "id": "shopee_variant_181860225801",
         "name": "2 HỘP/ 20V 4H TRƠN🤍",
         "sku": "",
-        "price": 38000,
-        "originalPrice": 55000,
+        "price": 53000,
+        "originalPrice": 75000,
         "weight": 100,
-        "image": "/assets/products/mirrored/fb091dc4.webp",
+        "image": "/assets/products/uploads/nen-20v-tron.webp",
         "options": {
           "Loại": "4 Giờ Trơn",
           "Số lượng": "2 hộp / 20V - Trơn"
@@ -3561,10 +3600,10 @@
         "id": "shopee_variant_281265692611",
         "name": "HỘP 10V TRƠN 4H🤍",
         "sku": "",
-        "price": 19000,
-        "originalPrice": 25000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 100,
-        "image": "/assets/products/mirrored/7b5113de.webp",
+        "image": "/assets/products/uploads/nen-10v-tron.webp",
         "options": {
           "Loại": "4 Giờ Trơn",
           "Số lượng": "Hộp 10V - Trơn"
@@ -3574,10 +3613,10 @@
         "id": "shopee_variant_281265692609",
         "name": "HỘP 10V TRẮNG 4H🤍",
         "sku": "",
-        "price": 16000,
-        "originalPrice": 22000,
+        "price": 27000,
+        "originalPrice": 39000,
         "weight": 100,
-        "image": "/assets/products/mirrored/720aea9f.webp",
+        "image": "/assets/products/uploads/nen-10v-trang.webp",
         "options": {
           "Loại": "4 Giờ Mai",
           "Số lượng": "Hộp 10V - Trắng"
@@ -3587,10 +3626,10 @@
         "id": "shopee_variant_281265692610",
         "name": "HỘP 10V TRẮNG 2H🤍",
         "sku": "",
-        "price": 14000,
-        "originalPrice": 20000,
+        "price": 22000,
+        "originalPrice": 32000,
         "weight": 100,
-        "image": "/assets/products/mirrored/55ec03bd.webp",
+        "image": "/assets/products/uploads/nen-10v-trang.webp",
         "options": {
           "Loại": "2h Giờ",
           "Số lượng": "Hộp 10V - Trắng"
@@ -3600,10 +3639,10 @@
         "id": "shopee_variant_220387704321",
         "name": "2 HỘP/ 20V 4H🤍",
         "sku": "",
-        "price": 32000,
-        "originalPrice": 45000,
+        "price": 50000,
+        "originalPrice": 72000,
         "weight": 100,
-        "image": "/assets/products/mirrored/84610ca8.webp",
+        "image": "/assets/products/uploads/nen-20v-trang.webp",
         "options": {
           "Loại": "4 Giờ Mai",
           "Số lượng": "2 hộp / 20V - Trắng"
@@ -3613,10 +3652,10 @@
         "id": "shopee_variant_291432885081",
         "name": "HỘP 10V LÀI 4H💛",
         "sku": "",
-        "price": 25000,
-        "originalPrice": 30000,
+        "price": 34000,
+        "originalPrice": 49000,
         "weight": 100,
-        "image": "/assets/products/mirrored/c5d70fd1.webp",
+        "image": "/assets/products/uploads/nen-10v-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
           "Số lượng": "Hộp 10V - Lài"
@@ -3626,10 +3665,10 @@
         "id": "shopee_variant_272429767579",
         "name": "2 HỘP/ 20V 4H - LÀI🔥",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 70000,
+        "price": 62000,
+        "originalPrice": 89000,
         "weight": 100,
-        "image": "/assets/products/mirrored/4283a5c2.webp",
+        "image": "/assets/products/uploads/nen-20v-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
           "Số lượng": "2 hộp / 20V - Lài"
@@ -3639,21 +3678,34 @@
         "id": "shopee_variant_240485670557",
         "name": "2 HỘP/ 20V 2H🤍",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 35000,
+        "price": 48000,
+        "originalPrice": 69000,
         "weight": 100,
-        "image": "/assets/products/mirrored/099fcfd4.webp",
+        "image": "/assets/products/uploads/nen-20v-trang.webp",
         "options": {
           "Loại": "2h Giờ",
           "Số lượng": "2 hộp / 20V - Trắng"
         }
+      },
+      {
+        "id": "vi10_8h_trang",
+        "name": "HỘP 10V TRẮNG 8H",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": 85000,
+        "weight": 250,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Loại": "8 Giờ",
+          "Số lượng": "Hộp 10V - 8h"
+        }
       }
     ],
     "slug": "vi-nen-tealight-2h-4h-khong-khoi-khong-mui-10-vien-vi",
-    "seoTitle": "Hộp 10 nến tealight 2 giờ, 4 giờ | Phương Lâm",
-    "seoDescription": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2 giờ hoặc 4 giờ, trắng, trơn hoặc hương lài. Dùng cho đèn xông, bếp xông, hâm trà, trang trí.",
+    "seoTitle": "Hộp 10 nến tealight 2, 4, 8 giờ | Phương Lâm",
+    "seoDescription": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài. Dùng cho đèn xông, bếp xông, hâm trà, trang trí.",
     "content": {
-      "intro": "Hộp 10 viên nến tealight, chọn loại cháy 2 giờ hoặc 4 giờ, nến trắng, nến trơn hoặc hương lài. Quy cách nhỏ, tiện dùng thử hoặc dùng hằng ngày cho đèn xông, bếp xông và trang trí.",
+      "intro": "Hộp 10 viên nến tealight, chọn loại cháy 2, 4 hoặc 8 giờ, nến trắng, nến trơn hoặc hương lài. Quy cách nhỏ, tiện dùng thử hoặc dùng hằng ngày cho đèn xông, bếp xông và trang trí.",
       "highlights": [
         "Hộp 10 viên hoặc 2 hộp 20 viên.",
         "Có loại 2 giờ và 4 giờ.",
@@ -3663,7 +3715,7 @@
       "specs": [
         {
           "label": "Thời gian cháy",
-          "value": "khoảng 2 giờ hoặc 4 giờ/viên tùy loại"
+          "value": "khoảng 2, 4 hoặc 8 giờ/viên tùy loại"
         },
         {
           "label": "Kích thước nến 4 giờ",

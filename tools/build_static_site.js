@@ -39,33 +39,6 @@ const categoryAliases = {
 };
 
 const normalizeCategoryId = (value) => categoryAliases[String(value || '')] || String(value || 'nen-thom');
-const pl004Quantities = ['2 Vỉ 4h = 20 viên', '50 Viên 4h', 'Hộp 100 Viên 4h'];
-
-const pl004QuantityFromName = (name) => {
-  const text = String(name || '').toLowerCase();
-  if (text.includes('100')) return pl004Quantities[2];
-  if (text.includes('50')) return pl004Quantities[1];
-  return pl004Quantities[0];
-};
-
-const normalizePl004Product = (product) => {
-  if (product?.sku !== 'PL-004') return product;
-  return {
-    ...product,
-    optionGroups: [
-      { name: 'Màu', values: ['Hương lài'] },
-      { name: 'Số lượng', values: pl004Quantities },
-    ],
-    variants: (product.variants || []).map((variant) => ({
-      ...variant,
-      options: {
-        'Màu': 'Hương lài',
-        'Số lượng': pl004QuantityFromName(variant.name),
-      },
-    })),
-  };
-};
-
 const sp196OptionValues = [
   '2 hộp / 20V - Trơn',
   'Hộp 10V - Trơn',
@@ -75,6 +48,7 @@ const sp196OptionValues = [
   '2 hộp / 20V - Trắng',
   'Hộp 10V - Lài',
   '2 hộp / 20V - Lài',
+  'Hộp 10V - 8h',
 ];
 
 const sp196OptionByVariantId = {
@@ -97,7 +71,7 @@ const normalizeSp196Product = (product) => {
   return {
     ...product,
     optionGroups: [
-      { name: 'Loại', values: ['4 Giờ Mai', '4 Giờ Trơn', '4 Giờ Lài', '2h Giờ'] },
+      { name: 'Loại', values: ['4 Giờ Mai', '4 Giờ Trơn', '4 Giờ Lài', '2h Giờ', '8 Giờ'] },
       { name: 'Số lượng', values: sp196OptionValues },
     ],
     variants: (product.variants || []).map((variant) => ({
@@ -1336,7 +1310,7 @@ const renderStaticBuyBox = (product) => {
         <div class="variant-options${splitColumns(group.values)}" data-option-pills data-option-index="${index}" data-option-name="${escapeHtml(group.name)}">
           ${group.values.map((value) => renderStaticVariantPill({
             value,
-            image: index === 0 ? '' : getStaticOptionImage(product, variants, group.name, value),
+            image: index === 0 && optionGroups.length > 1 ? '' : getStaticOptionImage(product, variants, group.name, value),
           })).join('\n          ')}
         </div>
       </div>`).join('\n      ')}
@@ -2509,10 +2483,10 @@ const updateProductsJson = () => {
     prefix: 'product',
   });
   const original = JSON.parse(fs.readFileSync(paths.products, 'utf8'));
-  const products = makeUniqueSlugs(replaceDataUrlsInObject(original, extractor).map((product) => normalizeSp196Product(normalizePl004Product({
+  const products = makeUniqueSlugs(replaceDataUrlsInObject(original, extractor).map((product) => normalizeSp196Product({
     ...product,
     categoryId: normalizeCategoryId(product.categoryId),
-  }))));
+  })));
   fs.writeFileSync(paths.products, JSON.stringify(products, null, 2) + '\n');
   return products;
 };

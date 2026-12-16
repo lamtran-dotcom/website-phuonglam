@@ -49,6 +49,12 @@ Bộ bếp xông kèm rế (test product from Shopee) — 2026-12-16, published 
 No-tray sets (decoy): same sizes/herbs, web price = with-tray price − 25.000đ, no crossed-out price (owner 2026-12-16); 48 variants, group values "13cm - có rế" / "13cm - không rế".
 Also updated: bếp lẻ `shopee_17395821074` (added 10cm) and bộ trải nghiệm `p_1777474804043_1b5kn` — Shopee images + prices ×0.7; snapshot `data/shopee/bep-le-va-tiet-kiem.json`.
 Owner removed `shopee_28991652145` and `shopee_53710267498` (set `hidden: true`, not deleted) (old URLs redirect to the bếp xông set).
+Vỉ 10 nến `shopee_19636361517`: variant photos + prices from Shopee ×0.7 (`data/shopee/nen-tealight-vi-10.json`).
+Nến 2h Mai + 4h Trơn: Shopee photos/prices ×0.7 (`data/shopee/nen-2h-mai-4h-tron.json`); 4h Trơn dropped Màu group and its Vàng/Đỏ variants.
+Nến hương lài `shopee_29011454025`: Màu group removed, Shopee photos/prices ×0.7 (`data/shopee/nen-huong-lai.json`).
+Nến 8h vỏ nhôm `shopee_28251842874`: new cover (owner file) also used for every variant.
+New product `p_vi10_8h_vo_nhom` (vỉ 10 nến 8h, 1–5 vỉ, 60k/vỉ linear; images from `~/Desktop/VỈ 10 VIÊN 8H VỎ NHÔM`).
+Vỉ 10 (`shopee_19636361517`) also has 8h vỏ nhôm (60k); Loại/Số lượng lists are hardcoded in `build_static_site.js` and `app.jsx` (sp196).
 Herb pack table: product field `herbGuide` renders as a collapsible table above the quantity stepper (`renderHerbGuide`, `tools/build_static_site.js`). Recipes from the owner's cost page sample (12/12): mix is 160 g and Thư giãn has no coffee beans, while the Shopee listing says 180 g and includes them — owner confirmed (2026-12-16): recipes follow the cost page, but Mix 12 is 180 g (cost page recipe still adds up to 160 g).
 
 Telegram "Copy nhanh" line — 2026-12-12 (pushed `89b78921`, deployed): the order bot's first message now has `📋 Copy nhanh: <code>Tên, SĐT, Địa chỉ</code>` under the title (no salutation) so one tap copies everything for the shipping tool's quick-paste box; the separate Tên/SĐT/Địa chỉ rows stay. Deployed by editing the live bundled code in the Cloudflare dashboard quick editor (version 3d51aaef; the pane cannot paste from the Mac clipboard, so only the new lines were typed in). Checked with a stubbed-Telegram run and GET 405 / OPTIONS 204 on the live worker. Not checked: a real order message in Telegram.
