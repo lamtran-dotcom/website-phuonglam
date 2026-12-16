@@ -1825,7 +1825,7 @@
     "usage": "",
     "tag": "",
     "weight": 200,
-    "hidden": true,
+    "hidden": false,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -4531,147 +4531,6 @@
     "code": "S30"
   },
   {
-    "id": "shopee_57367595064",
-    "slug": "go-xong-nha-phuong-lam-ngoc-am-xa-xi-do-palo-santo",
-    "sku": "SP-57367595064",
-    "categoryId": "go-thom",
-    "name": "Gỗ xông nhà Phương Lâm – Ngọc am, xá xị đỏ, Palo Santo",
-    "price": 19200,
-    "originalPrice": 32000,
-    "shortDesc": "Gỗ ngọc am, xá xị đỏ dạng băm và thanh Palo Santo, dùng đốt xông hoặc xông với bếp để làm thơm và khử mùi phòng.",
-    "description": "Gỗ xông nhà Phương Lâm gồm gỗ ngọc am, gỗ xá xị đỏ dạng băm và thanh gỗ Palo Santo, dùng đốt xông hoặc xông với bếp để hương gỗ lan tỏa, làm thơm và khử mùi phòng.\n\nĐiểm nổi bật:\n- Ngọc am: hương gỗ đặc trưng, ấm và dễ chịu.\n- Xá xị đỏ: hương gỗ ấm, ngọt nhẹ, thơm rõ.\n- Palo Santo: hương gỗ dịu.\n- Có lựa chọn 2 thanh gỗ treo.\n\nThông số:\n- Phân loại: gỗ băm xá xị 50 g, gỗ băm ngọc am 50 g, thanh Palo Santo 4 g hoặc 10 g, 2 thanh gỗ treo\n- Nguyên liệu: gỗ tự nhiên\n\nCách dùng:\n1. Đốt xông: đốt một đầu miếng gỗ, dập lửa để gỗ âm ỉ tạo khói thơm.\n2. Dùng bếp xông: cho lượng gỗ vừa đủ lên bếp, làm nóng để hương lan tỏa từ từ.\n3. Đặt gỗ đang âm ỉ trên vật dụng chịu nhiệt.\n\nLưu ý & bảo quản:\n- Dùng ở nơi thông thoáng, đặt trên vật dụng chịu nhiệt và xa vật dễ cháy.\n- Không để trẻ em tự sử dụng.\n- Gỗ tự nhiên nên màu sắc, kích thước và độ đậm của hương có thể khác nhau giữa các lô.\n- Bảo quản nơi khô ráo, tránh ẩm.",
-    "usage": "",
-    "seoTitle": "Gỗ xông nhà Ngọc Am, Xá Xị Đỏ, Palo Santo | Phương Lâm",
-    "seoDescription": "Gỗ xông nhà Phương Lâm gồm ngọc am, xá xị đỏ và Palo Santo. Đốt xông hoặc dùng với bếp xông để làm thơm, khử mùi phòng. Xem phân loại và giá.",
-    "tag": "Bán chạy",
-    "weight": null,
-    "hidden": true,
-    "optionGroups": [
-      {
-        "name": "Phân Loại",
-        "values": [
-          "Gỗ băm xá xị 50g",
-          "Gỗ băm ngọc am 50g",
-          "2 Thanh Gỗ Treo🔥",
-          "Thanh Gỗ Palo 10g",
-          "Thanh Gỗ Palo 4g"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Phân Loại": {
-        "Gỗ băm xá xị 50g": "/assets/products/uploads/1791517946489-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "Gỗ băm ngọc am 50g": "/assets/products/uploads/1791517947332-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/uploads/1791517948127-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "Thanh Gỗ Palo 10g": "/assets/products/uploads/1791517949259-shopee-vn-11134207-81ztc-mtdmap9vc8aud3.webp",
-        "Thanh Gỗ Palo 4g": "/assets/products/uploads/1791517950234-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/1791517938697-shopee-vn-11134207-81ztc-msvef7wekdmx33.webp",
-      "/assets/products/uploads/1791517939681-shopee-vn-11134207-81ztc-msw6q6b67htsc8.webp",
-      "/assets/products/uploads/1791517940555-shopee-vn-11134207-81ztc-msw6rayfpwjr24.webp",
-      "/assets/products/uploads/1791517941409-shopee-vn-11134207-81ztc-msw6q9c1lzi918.webp",
-      "/assets/products/uploads/1791517942292-shopee-vn-11134207-81ztc-msveazpfdurq33.webp",
-      "/assets/products/uploads/1791517943195-shopee-vn-11134207-81ztc-msw6pzvdrh1m01.webp",
-      "/assets/products/uploads/1791517944032-shopee-vn-11134207-81ztc-msw6q43cm7lt2e.webp",
-      "/assets/products/uploads/1791517945713-shopee-vn-11134207-81ztc-mtdma8w5znr9c8.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_401488979745",
-        "name": "Gỗ băm xá xị 50g",
-        "sku": "720859_go_bam_xa_xi_50g",
-        "price": 41400,
-        "originalPrice": 69000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517946489-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "options": {
-          "Phân Loại": "Gỗ băm xá xị 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_401488979746",
-        "name": "Gỗ băm ngọc am 50g",
-        "sku": "720859_go_bam_ngoc_am_50g",
-        "price": 41400,
-        "originalPrice": 69000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517947332-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
-        "options": {
-          "Phân Loại": "Gỗ băm ngọc am 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_406512678476",
-        "name": "2 Thanh Gỗ Treo🔥",
-        "sku": "720859_2_thanh_go_treo",
-        "price": 19200,
-        "originalPrice": 32000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517948127-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "options": {
-          "Phân Loại": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_401488979743",
-        "name": "Thanh Gỗ Palo 10g",
-        "sku": "720859_thanh_go_palo_10g",
-        "price": 36000,
-        "originalPrice": 60000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517949259-shopee-vn-11134207-81ztc-mtdmap9vc8aud3.webp",
-        "options": {
-          "Phân Loại": "Thanh Gỗ Palo 10g"
-        }
-      },
-      {
-        "id": "shopee_variant_401488979744",
-        "name": "Thanh Gỗ Palo 4g",
-        "sku": "720859_thanh_go_palo_4g",
-        "price": 30000,
-        "originalPrice": 50000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517950234-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp",
-        "options": {
-          "Phân Loại": "Thanh Gỗ Palo 4g"
-        }
-      }
-    ],
-    "content": {
-      "intro": "Gỗ xông nhà Phương Lâm gồm gỗ ngọc am, gỗ xá xị đỏ dạng băm và thanh gỗ Palo Santo, dùng đốt xông hoặc xông với bếp để hương gỗ lan tỏa, làm thơm và khử mùi phòng.",
-      "highlights": [
-        "Ngọc am: hương gỗ đặc trưng, ấm và dễ chịu.",
-        "Xá xị đỏ: hương gỗ ấm, ngọt nhẹ, thơm rõ.",
-        "Palo Santo: hương gỗ dịu.",
-        "Có lựa chọn 2 thanh gỗ treo."
-      ],
-      "specs": [
-        {
-          "label": "Phân loại",
-          "value": "gỗ băm xá xị 50 g, gỗ băm ngọc am 50 g, thanh Palo Santo 4 g hoặc 10 g, 2 thanh gỗ treo"
-        },
-        {
-          "label": "Nguyên liệu",
-          "value": "gỗ tự nhiên"
-        }
-      ],
-      "steps": [
-        "Đốt xông: đốt một đầu miếng gỗ, dập lửa để gỗ âm ỉ tạo khói thơm.",
-        "Dùng bếp xông: cho lượng gỗ vừa đủ lên bếp, làm nóng để hương lan tỏa từ từ.",
-        "Đặt gỗ đang âm ỉ trên vật dụng chịu nhiệt."
-      ],
-      "care": [
-        "Dùng ở nơi thông thoáng, đặt trên vật dụng chịu nhiệt và xa vật dễ cháy.",
-        "Không để trẻ em tự sử dụng.",
-        "Gỗ tự nhiên nên màu sắc, kích thước và độ đậm của hương có thể khác nhau giữa các lô.",
-        "Bảo quản nơi khô ráo, tránh ẩm."
-      ]
-    },
-    "code": "S33"
-  },
-  {
     "id": "shopee_56102764086",
     "sku": "SP-56102764086",
     "categoryId": "phu-kien",
@@ -5029,29 +4888,10 @@
     "seoTitle": "Thanh gỗ xá xị đỏ 10cm để bàn, treo tủ | Phương Lâm",
     "seoDescription": "Bộ 2 thanh gỗ xá xị đỏ tự nhiên dài khoảng 10cm, hương gỗ dịu nhẹ, có dây treo. Đặt bàn hoặc treo tủ, phòng, nhà tắm. Không cần đốt hay dùng điện.",
     "tag": "Nổi bật",
-    "weight": null,
-    "hidden": true,
-    "optionGroups": [
-      {
-        "name": "PHÂN LOẠI",
-        "values": [
-          "Gỗ Xá Xị 50g",
-          "Gỗ Xá Xị 100g",
-          "Gói thay thế",
-          "2 Thanh Gỗ Treo🔥",
-          "Túi Treo Thơm🔥"
-        ]
-      }
-    ],
-    "optionImages": {
-      "PHÂN LOẠI": {
-        "Gỗ Xá Xị 50g": "/assets/products/uploads/1791518846988-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "Gỗ Xá Xị 100g": "/assets/products/uploads/1791518847878-shopee-vn-11134207-81ztc-msy5c1151nuo83.webp",
-        "Gói thay thế": "/assets/products/uploads/1791518848725-shopee-vn-11134207-81ztc-msvediv6e1add7.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/uploads/1791518849576-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "Túi Treo Thơm🔥": "/assets/products/uploads/1791518850379-shopee-vn-11134207-81ztc-msw6wb383cw24f.webp"
-      }
-    },
+    "weight": 111,
+    "hidden": false,
+    "optionGroups": [],
+    "optionImages": {},
     "images": [
       "/assets/products/uploads/1791518842671-shopee-vn-11134207-81ztc-mt5at8jw8d1k87.webp",
       "/assets/products/uploads/1791518843527-shopee-vn-11134207-81ztc-mt5atawlbtoocd.webp",
@@ -5059,68 +4899,7 @@
       "/assets/products/uploads/1791518845304-shopee-vn-11134207-81ztc-mt65yojihm2y74.webp",
       "/assets/products/uploads/1791518846258-shopee-vn-11134207-81ztc-mt65z6lrvkeh17.webp"
     ],
-    "variants": [
-      {
-        "id": "shopee_variant_356512672788",
-        "name": "Gỗ Xá Xị 50g",
-        "sku": "720862_go_xa_xi_50g",
-        "price": 41400,
-        "originalPrice": 69000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518846988-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "options": {
-          "PHÂN LOẠI": "Gỗ Xá Xị 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672789",
-        "name": "Gỗ Xá Xị 100g",
-        "sku": "720862_go_xa_xi_100g",
-        "price": 72000,
-        "originalPrice": 120000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518847878-shopee-vn-11134207-81ztc-msy5c1151nuo83.webp",
-        "options": {
-          "PHÂN LOẠI": "Gỗ Xá Xị 100g"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672790",
-        "name": "Gói thay thế",
-        "sku": "720862_goi_thay_the",
-        "price": 19200,
-        "originalPrice": 32000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518848725-shopee-vn-11134207-81ztc-msvediv6e1add7.webp",
-        "options": {
-          "PHÂN LOẠI": "Gói thay thế"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672786",
-        "name": "2 Thanh Gỗ Treo🔥",
-        "sku": "720862_2_thanh_go_treo",
-        "price": 21000,
-        "originalPrice": 35000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518849576-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "options": {
-          "PHÂN LOẠI": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672787",
-        "name": "Túi Treo Thơm🔥",
-        "sku": "720862_tui_treo_thom",
-        "price": 29400,
-        "originalPrice": 49000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518850379-shopee-vn-11134207-81ztc-msw6wb383cw24f.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi Treo Thơm🔥"
-        }
-      }
-    ],
+    "variants": [],
     "slug": "thanh-go-xa-xi-do-10cm-de-ban-treo-phong-phuong-lam",
     "content": {
       "intro": "Thanh gỗ xá xị đỏ có hương gỗ ấm nhẹ, dễ chịu, dùng đặt bàn, treo phòng, treo tủ quần áo hoặc nhà tắm; vừa tạo hương nhẹ vừa làm vật trang trí mộc mạc.",
@@ -6010,95 +5789,6 @@
     "code": "S61"
   },
   {
-    "id": "p_tui_thom_luoi",
-    "sku": "",
-    "categoryId": "tui-thom",
-    "name": "Túi thơm lưới treo xe, tủ quần áo – Phương Lâm",
-    "slug": "tui-thom-luoi-treo-xe-tu-quan-ao",
-    "price": 21000,
-    "originalPrice": 30400,
-    "shortDesc": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.",
-    "description": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.\n\nĐiểm nổi bật:\n- Hương hồi ấm ngọt, dịu nhẹ.\n- Có gói ruột thay thế để dùng tiếp.\n\nThông số:\n- Mùi: hoa đại hồi\n- Túi: vải lưới dây rút\n\nCách dùng:\n1. Treo hoặc đặt túi ở nơi cần tạo hương.\n2. Khi mùi giảm, bóp nhẹ túi hoặc thay ruột.\n\nLưu ý & bảo quản:\n- Tránh nước và nắng trực tiếp.\n- Ngưng dùng nếu thấy khó chịu với mùi.",
-    "usage": "",
-    "seoTitle": "Túi thơm lưới hoa đại hồi | Phương Lâm",
-    "seoDescription": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.",
-    "tag": "Mới",
-    "weight": null,
-    "hidden": true,
-    "optionGroups": [
-      {
-        "name": "Phân loại",
-        "values": [
-          "Túi lưới hoa hồi",
-          "Hoa đại hồi thay thế"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Phân loại": {
-        "Túi lưới hoa hồi": "/assets/products/uploads/pl-v-tui-hoahoi.webp",
-        "Hoa đại hồi thay thế": "/assets/products/uploads/pl-v-tt-hoahoi.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/tui-luoi-1.webp",
-      "/assets/products/uploads/tui-luoi-2.webp",
-      "/assets/products/uploads/tui-luoi-3.webp"
-    ],
-    "variants": [
-      {
-        "id": "p_tui_thom_luoi__1",
-        "name": "Túi lưới hoa hồi",
-        "sku": "",
-        "price": 31000,
-        "originalPrice": 44000,
-        "weight": 100,
-        "image": "/assets/products/uploads/pl-v-tui-hoahoi.webp",
-        "options": {
-          "Phân loại": "Túi lưới hoa hồi"
-        }
-      },
-      {
-        "id": "p_tui_thom_luoi__2",
-        "name": "Hoa đại hồi thay thế",
-        "sku": "",
-        "price": 21000,
-        "originalPrice": 30400,
-        "weight": 100,
-        "image": "/assets/products/uploads/pl-v-tt-hoahoi.webp",
-        "options": {
-          "Phân loại": "Hoa đại hồi thay thế"
-        }
-      }
-    ],
-    "content": {
-      "intro": "Túi lưới hoa đại hồi treo xe ô tô, tủ quần áo, tủ giày để tạo hương ấm nhẹ. Có gói thay thế.",
-      "highlights": [
-        "Hương hồi ấm ngọt, dịu nhẹ.",
-        "Có gói ruột thay thế để dùng tiếp."
-      ],
-      "specs": [
-        {
-          "label": "Mùi",
-          "value": "hoa đại hồi"
-        },
-        {
-          "label": "Túi",
-          "value": "vải lưới dây rút"
-        }
-      ],
-      "steps": [
-        "Treo hoặc đặt túi ở nơi cần tạo hương.",
-        "Khi mùi giảm, bóp nhẹ túi hoặc thay ruột."
-      ],
-      "care": [
-        "Tránh nước và nắng trực tiếp.",
-        "Ngưng dùng nếu thấy khó chịu với mùi."
-      ]
-    },
-    "code": "S62"
-  },
-  {
     "id": "p_nen_ly_thanh_gia",
     "sku": "",
     "categoryId": "nen-ly",
@@ -6175,7 +5865,7 @@
     "seoDescription": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
     "tag": "Mới",
     "weight": null,
-    "hidden": true,
+    "hidden": false,
     "optionGroups": [
       {
         "name": "Kích cỡ",
@@ -6267,7 +5957,7 @@
     "seoDescription": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
     "tag": "Mới",
     "weight": null,
-    "hidden": true,
+    "hidden": false,
     "optionGroups": [
       {
         "name": "Kích cỡ",
