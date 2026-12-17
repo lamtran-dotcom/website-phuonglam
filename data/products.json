@@ -1416,10 +1416,7 @@
       "/assets/products/uploads/1777455426597-chatgpt-image-16-13-51-29-thg-4-2026.webp",
       "/assets/products/uploads/1777455435623-chatgpt-image-16-18-14-29-thg-4-2026.webp",
       "/assets/products/uploads/1777435866129-nen-tealight-ban-tho-gia-dinh.webp",
-      "/assets/products/uploads/1777435871149-bo-ket-xong-nha-phuong-lam-202604280416-luu-y-an-toan-xong-nha-bo-ket.webp",
-      "/assets/products/uploads/1777455438162-chatgpt-image-16-16-54-29-thg-4-2026.webp",
-      "/assets/products/uploads/1777455472866-bo-ket-xong-nha-phuong-lam-202604280416-bep-xong-thao-moc-bo-ket-nen-tealight.webp",
-      "/assets/products/uploads/1777455477308-bep-xong-thao-moc-san-pham-chinh.webp"
+      "/assets/products/uploads/1797509789050-chatgpt-image-10-05-40-18-thg-5-2026.webp"
     ],
     "variants": [
       {
@@ -1429,7 +1426,7 @@
         "price": 53000,
         "originalPrice": 75000,
         "weight": 200,
-        "image": "/assets/products/uploads/nen-4h-20-tron.webp",
+        "image": "/assets/products/uploads/1797509797433-hai-hop-nen-tra-xanh-tuoi.webp",
         "options": {
           "Số lượng": "2 Vỉ 4h = 20 viên"
         }
@@ -1453,7 +1450,7 @@
         "price": 151000,
         "originalPrice": 215000,
         "weight": 1300,
-        "image": "/assets/products/uploads/nen-4h-100-tron.webp",
+        "image": "/assets/products/uploads/1797509807206-hop-100-vien-4h-tron-2.webp",
         "options": {
           "Số lượng": "Hộp 100 Viên 4h"
         }
@@ -1604,8 +1601,25 @@
     "tag": "Mới",
     "weight": 2000,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Phân loại",
+        "values": [
+          "50 Viên",
+          "20 Viên",
+          "10 Viên",
+          "5 Viên"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Phân loại": {
+        "50 Viên": "/assets/products/uploads/1777456336392-gemini-generated-image-17lmfa17lmfa17lm.webp",
+        "20 Viên": "/assets/products/uploads/1797509851768-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "10 Viên": "/assets/products/uploads/1797509855629-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "5 Viên": "/assets/products/uploads/1797509846885-nen-trang-tri-trong-suot-chay-8-tieng.webp"
+      }
+    },
     "images": [
       "/assets/products/uploads/1777463252181-chatgpt-image-16-52-36-29-thg-4-2026.webp",
       "/assets/products/mirrored/1cde6bc9.webp",
@@ -1624,7 +1638,9 @@
         "originalPrice": 550000,
         "weight": 2000,
         "image": "/assets/products/uploads/1777456336392-gemini-generated-image-17lmfa17lmfa17lm.webp",
-        "options": {}
+        "options": {
+          "Phân loại": "50 Viên"
+        }
       },
       {
         "id": "p_1777455989449_h4bxv",
@@ -1633,8 +1649,10 @@
         "price": 145000,
         "originalPrice": 220000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777456986752-chatgpt-image-16-52-36-29-thg-4-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/1797509851768-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "options": {
+          "Phân loại": "20 Viên"
+        }
       },
       {
         "id": "p_1777455991092_3eay7",
@@ -1643,8 +1661,10 @@
         "price": 75000,
         "originalPrice": 110000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777456985099-chatgpt-image-16-52-36-29-thg-4-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/1797509855629-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "options": {
+          "Phân loại": "10 Viên"
+        }
       },
       {
         "id": "p_1777456018392_mnrfv",
@@ -1653,8 +1673,10 @@
         "price": 38000,
         "originalPrice": 55000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777456983322-chatgpt-image-16-52-36-29-thg-4-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/1797509846885-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "options": {
+          "Phân loại": "5 Viên"
+        }
       }
     ],
     "slug": "nen-tealight-8-gio-trang-tri-tiec-anh-sang-am-chay-on-dinh-l-phuong-lam",
@@ -3673,7 +3695,7 @@
         "price": 34000,
         "originalPrice": 49000,
         "weight": 100,
-        "image": "/assets/products/uploads/nen-10v-lai.webp",
+        "image": "/assets/products/uploads/1797509911127-vi-10-vien-4h-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
           "Số lượng": "Hộp 10V"
