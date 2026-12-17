@@ -982,13 +982,13 @@
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1794453501545-nen-tea-lights-apollo-imex-am-ap.webp",
       "/assets/products/uploads/1777435799447-chatgpt-image-14-52-27-22-thg-4-2026.webp",
       "/assets/products/uploads/1777435820024-image.webp",
-      "/assets/products/uploads/1777455636813-chatgpt-image-16-12-04-29-thg-4-2026.webp",
       "/assets/products/uploads/1777455528964-chatgpt-image-16-31-23-29-thg-4-2026.webp",
-      "/assets/products/uploads/1777435866129-nen-tealight-ban-tho-gia-dinh.webp",
+      "/assets/products/uploads/1794453501545-nen-tea-lights-apollo-imex-am-ap.webp",
       "/assets/products/uploads/1791376424822-image.webp",
+      "/assets/products/uploads/1777455636813-chatgpt-image-16-12-04-29-thg-4-2026.webp",
+      "/assets/products/uploads/1777435866129-nen-tealight-ban-tho-gia-dinh.webp",
       "/assets/products/uploads/1794453528407-lo-dat-thao-moc-ben-hoa-mai-2.webp",
       "/assets/products/uploads/1794453534297-chatgpt-image-11-00-19-18-thg-5-2026.webp"
     ],
@@ -1210,12 +1210,11 @@
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1777468243866-chatgpt-image-19-49-49-29-thg-4-2026.webp",
+      "/assets/products/uploads/1797509623369-hop-100-vien-2h.webp",
       "/assets/products/uploads/1791377316179-image.webp",
-      "/assets/products/uploads/1777468252141-bo-ket-xong-nha-phuong-lam-202604280416-bep-xong-thao-moc-bo-ket-nen-tealight.webp",
-      "/assets/products/uploads/1777468254549-nen-tealight-ban-tho-gia-dinh.webp",
-      "/assets/products/uploads/1777468258852-luu-y-an-toan-bep-xong-thao-moc.webp",
-      "/assets/products/uploads/1791377261728-chatgpt-image-10-05-40-18-thg-5-2026.webp"
+      "/assets/products/uploads/1797509663799-chatgpt-image-12-45-26-12-thg-5-2026.webp",
+      "/assets/products/uploads/1797509664010-chatgpt-image-12-47-52-12-thg-5-2026.webp",
+      "/assets/products/uploads/1797509673629-bep-huong-thao-moc-dat-nung-am-cung.webp"
     ],
     "variants": [
       {
@@ -1225,7 +1224,7 @@
         "price": 49000,
         "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/nen-2h-20.webp",
+        "image": "/assets/products/uploads/1797509706669-hop-nen-tealight-apollo-trueliving-2.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "2 Vỉ 2h = 20 viên"
@@ -1264,7 +1263,7 @@
         "price": 49000,
         "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791377150670-vi-2h-vang.webp",
+        "image": "/assets/products/uploads/1797509710744-hop-nen-tealight-xanh-apollo-imex.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "2 Vỉ 2h = 20 viên"
@@ -1303,7 +1302,7 @@
         "price": 49000,
         "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791377157521-vi-2h-do.webp",
+        "image": "/assets/products/uploads/1797509714217-hop-nen-tealight-do-apollo-imex.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "2 Vỉ 2h = 20 viên"
