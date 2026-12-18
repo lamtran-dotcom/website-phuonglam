@@ -177,3 +177,10 @@ test('products retired through legacyRedirects count as hidden', () => {
   assert.equal(isHiddenProduct(product({ slug: 'la-khuynh-diep-kho-xong-nha-phuong-lam' })), true);
   assert.equal(isHiddenProduct(product({ slug: 'san-pham-a' })), false);
 });
+
+test('product schema carries the return policy and shipping details from the policy pages', () => {
+  const html = renderProductPage({ product: product({ price: 10000 }), categoryName: 'Nến thơm' });
+  assert.match(html, /"@type":\s*"MerchantReturnPolicy"/);
+  assert.match(html, /"merchantReturnDays":\s*7/);
+  assert.match(html, /"@type":\s*"OfferShippingDetails"/);
+});

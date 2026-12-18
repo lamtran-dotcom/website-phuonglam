@@ -61,7 +61,36 @@
         "priceCurrency": "VND",
         "price": 259000,
         "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition"
+        "itemCondition": "https://schema.org/NewCondition",
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "VN",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+          "merchantReturnDays": 7,
+          "returnFees": "https://schema.org/FreeReturn",
+          "merchantReturnLink": "https://phuonglam.com/chinh-sach-doi-tra/"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "VN"
+          },
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 0,
+            "currency": "VND"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            }
+          }
+        }
       }
     }
   ]
@@ -83,13 +112,13 @@
       <a href="/blog/">Hướng Dẫn</a>
     </nav>
     <div class="seo-actions">
-      <a class="seo-icon-link" href="/?search=open" aria-label="Tìm kiếm">
+      <a class="seo-icon-link" href="/?search=open" rel="nofollow" aria-label="Tìm kiếm">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
       </a>
       <span class="seo-cart-wrap">
-      <a class="seo-cart" href="/?cart=open" aria-label="Xem giỏ hàng">
+      <a class="seo-cart" href="/?cart=open" rel="nofollow" aria-label="Xem giỏ hàng">
         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path>
         </svg>

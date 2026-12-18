@@ -977,13 +977,13 @@ const pageShell = ({ title, description, canonical, image, schema, body, scripts
       <a href="/blog/">Hướng Dẫn</a>
     </nav>
     <div class="seo-actions">
-      <a class="seo-icon-link" href="/?search=open" aria-label="Tìm kiếm">
+      <a class="seo-icon-link" href="/?search=open" rel="nofollow" aria-label="Tìm kiếm">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
       </a>
       <span class="seo-cart-wrap">
-      <a class="seo-cart" href="/?cart=open" aria-label="Xem giỏ hàng">
+      <a class="seo-cart" href="/?cart=open" rel="nofollow" aria-label="Xem giỏ hàng">
         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 01-8 0"></path>
         </svg>
@@ -1023,6 +1023,18 @@ const breadcrumbSchema = (items) => ({
   })),
 });
 
+// Mirrors /chinh-sach-van-chuyen/: normal delivery is free from the small-order threshold, else the small-order fee;
+// 1-3 days nationwide. Weight surcharges depend on the cart, so they are left out.
+const offerShippingDetails = (price) => {
+  const s = trustShipping();
+  return {
+    '@type': 'OfferShippingDetails',
+    shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'VN' },
+    shippingRate: { '@type': 'MonetaryAmount', value: price >= s.smallOrderThreshold ? 0 : s.smallOrderFee, currency: 'VND' },
+    deliveryTime: { '@type': 'ShippingDeliveryTime', transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' } },
+  };
+};
+
 const productSchema = ({ product, categoryName, url, image }) => {
   const priceInfo = getStaticPriceInfo(product);
   const reviews = getGenuineReviews(product);
@@ -1050,6 +1062,15 @@ const productSchema = ({ product, categoryName, url, image }) => {
           price: priceInfo.price,
           availability: 'https://schema.org/InStock',
           itemCondition: 'https://schema.org/NewCondition',
+          hasMerchantReturnPolicy: {
+            '@type': 'MerchantReturnPolicy',
+            applicableCountry: 'VN',
+            returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+            merchantReturnDays: 7,
+            returnFees: 'https://schema.org/FreeReturn',
+            merchantReturnLink: `${siteUrl}/chinh-sach-doi-tra/`,
+          },
+          shippingDetails: offerShippingDetails(priceInfo.price),
         },
         ...(reviews.length ? {
           aggregateRating: { '@type': 'AggregateRating', ratingValue: stats.average, reviewCount: stats.count, bestRating: 5, worstRating: 1 },
