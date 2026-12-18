@@ -816,7 +816,9 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .review-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-bottom: 6px; }
 .review-name { font-weight: 700; }
 .review-meta { color: var(--seo-muted); font-size: 13px; }
-.review-comment { margin: 0; line-height: 1.7; }
+.review-comment { margin: 0; line-height: 1.7; white-space: pre-line; }
+.review-photos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.review-photos img { width: 88px; height: 88px; object-fit: cover; border-radius: 10px; border: 1px solid var(--seo-border); display: block; }
 .related-products { padding-top: 10px; border-top: 1px solid var(--color-border); }
 .related-products ul { padding-left: 22px; }
 .related-products li { margin: 8px 0; }
@@ -1675,7 +1677,7 @@ const renderReviewsSection = (reviews) => {
   const { count, average } = getReviewStats(reviews);
   const items = reviews.map((review) => `<article class="review-item">
           <div class="review-head"><span class="review-name">${escapeHtml(review.name)}</span>${renderStars(review.rating)}<span class="review-meta">${escapeHtml([formatReviewDate(review.date), `Nguồn: ${review.source}`].filter(Boolean).join(' · '))}</span></div>
-          <p class="review-comment">${escapeHtml(review.comment)}</p>
+          <p class="review-comment">${escapeHtml(review.comment)}</p>${review.images?.length ? `<div class="review-photos">${review.images.map((src) => `<a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="Ảnh khách hàng đã mua ${escapeHtml(review.name)}" width="88" height="88" loading="lazy"></a>`).join("")}</div>` : ''}
         </article>`).join('\n        ');
   return `<section class="content product-reviews" id="product-reviews" aria-labelledby="product-reviews-title"><h2 id="product-reviews-title">Đánh giá từ khách hàng</h2>
         <div class="review-summary"><strong>${String(average).replace('.', ',')}</strong>${renderStars(starsForAverage(average))}<span>${count} đánh giá</span></div>

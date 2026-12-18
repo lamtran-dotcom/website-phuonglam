@@ -2,6 +2,9 @@
 // Placeholder rows without a source (left from the original template) are ignored.
 const REVIEW_SOURCES = ['Shopee', 'Zalo', 'Facebook', 'Google', 'Website'];
 
+// Customer photos live outside assets/products/ so they get no responsive copies.
+const REVIEW_IMAGE_PATH = /^\/assets\/reviews\/[\w-]+\.webp$/;
+
 const cleanReviewText = (value) => String(value || '').replace(/\s+/g, ' ').trim();
 
 const normalizeReview = (review) => {
@@ -12,7 +15,8 @@ const normalizeReview = (review) => {
   const source = REVIEW_SOURCES.find((item) => item.toLowerCase() === String(review.source || '').trim().toLowerCase());
   if (!source || !name || comment.length < 5 || !Number.isInteger(rating) || rating < 1 || rating > 5) return null;
   const date = /^\d{4}-\d{2}-\d{2}$/.test(String(review.date || '')) ? String(review.date) : '';
-  return { name, rating, comment, source, date };
+  const images = (Array.isArray(review.images) ? review.images : []).map(String).filter((src) => REVIEW_IMAGE_PATH.test(src)).slice(0, 3);
+  return { name, rating, comment, source, date, ...(images.length ? { images } : {}) };
 };
 
 const getGenuineReviews = (product) => (Array.isArray(product?.reviews) ? product.reviews : [])

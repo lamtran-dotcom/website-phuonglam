@@ -54,3 +54,10 @@ test('add_reviews adds valid reviews, skips duplicates, bad entries and unmasked
   assert.equal(cleaned.products[0].reviews.length, 0);
   assert.match(cleaned.report.removed[0], /p1: 1 đánh giá không có nguồn/);
 });
+
+test('review photos keep only local /assets/reviews/*.webp paths, at most 3', () => {
+  const base = { name: 'a***b', rating: 5, comment: 'Nến cháy rất tốt', source: 'Shopee' };
+  const kept = normalizeReview({ ...base, images: ['/assets/reviews/a-1.webp', 'https://x.com/a.jpg', '/assets/products/b.webp', '/assets/reviews/a-2.webp', '/assets/reviews/a-3.webp', '/assets/reviews/a-4.webp'] });
+  assert.deepEqual(kept.images, ['/assets/reviews/a-1.webp', '/assets/reviews/a-2.webp', '/assets/reviews/a-3.webp']);
+  assert.equal('images' in normalizeReview(base), false);
+});
