@@ -172,3 +172,8 @@ test('product page has the trust row, sticky buy bar and a "Quy cách" label for
   assert.match(html, /<div class="variant-label">Quy cách<\/div>/);
   assert.doesNotMatch(html, /<div class="variant-label">Số lượng<\/div>/);
 });
+
+test('products retired through legacyRedirects count as hidden', () => {
+  assert.equal(isHiddenProduct(product({ slug: 'la-khuynh-diep-kho-xong-nha-phuong-lam' })), true);
+  assert.equal(isHiddenProduct(product({ slug: 'san-pham-a' })), false);
+});

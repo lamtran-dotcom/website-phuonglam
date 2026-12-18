@@ -923,7 +923,10 @@ const renderStaticRuntimeScript = () => `<script>
 
 // Hidden products keep their page so existing links and indexed URLs do not 404, but they
 // should drop out of search results and the sitemap.
-const isHiddenProduct = (product) => product.hidden === true || product.hidden === 'true';
+// Retired products (see legacyRedirects) are only redirect pages now, so they count as hidden: no card,
+// no "same category" link, no catalog entry pointing at a redirect.
+const isRetiredProduct = (product) => Boolean(product.slug) && isRedirectedUrl(`/san-pham/${product.slug}/`);
+const isHiddenProduct = (product) => product.hidden === true || product.hidden === 'true' || isRetiredProduct(product);
 
 const productSitemapUrls = (products) => products
   .filter((product) => !isHiddenProduct(product))

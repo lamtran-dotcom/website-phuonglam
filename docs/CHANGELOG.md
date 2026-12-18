@@ -269,3 +269,4 @@
 - Removed the HCMC-only checkout block and made district optional for nến ly. Standard delivery now accepts nationwide addresses; express remains limited to inner TP.HCM.
 - Updated both candle-cup source descriptions and static product pages to say they ship nationwide.
 - Local checkout for a Hanoi address advanced to order review without a district; no order was submitted.
+- 2026-12-18: internal links no longer point at the 16 retired URLs (`legacyRedirects`): `isHiddenProduct` now also true for retired products (no category card, related link or storefront catalog entry), 24 in-article links in `blog/` + `scheduled-posts/` rewritten to the target page, 2 self-links removed (phan-biet-nen-tealight-2h-4h-8h, bo-xong-thao-moc-bao-gom-nhung-gi). Source: SEO audit `Content AI Studio/docs/seo-audit-2026-12-18.md`. Built + 100 tests pass; NOT committed/pushed yet. New articles must not link to retired URLs.
