@@ -16,10 +16,10 @@ const PRODUCTS = [
     "id": "shopee_55553449576",
     "sku": "SP-55553449576",
     "categoryId": "combo",
-    "name": "Bộ bếp xông thảo mộc cao cấp Phương Lâm",
-    "price": 169000,
-    "originalPrice": 250000,
-    "shortDesc": "Bộ xông nhà 5 món: bếp niêu đất nung, dĩa lót, đế nến có tay cầm, 10 viên nến tealight 4 giờ và gói thảo mộc. Chọn bếp 13 cm hoặc 16 cm.",
+    "name": "Bộ bếp xông nhà thảo mộc đầy đủ Phương Lâm",
+    "price": 133000,
+    "originalPrice": 0,
+    "shortDesc": "Bếp niêu đất nung, đế nến có tay cầm, 10 nến tealight 4 giờ và gói thảo mộc tự chọn. Chọn bộ có rế lót (5 món) hoặc không rế (4 món), bếp 10, 13 hoặc 16 cm.",
     "tag": "",
     "weight": 2000,
     "hidden": false,
@@ -27,535 +27,728 @@ const PRODUCTS = [
       {
         "name": "Kích Thước",
         "values": [
-          "13cm",
-          "16cm"
+          "10cm - có rế",
+          "13cm - có rế",
+          "16cm - có rế",
+          "10cm - không rế",
+          "13cm - không rế",
+          "16cm - không rế"
         ]
       },
       {
-        "name": "Bộ Thảo mộc",
+        "name": "Thảo mộc kèm",
         "values": [
-          "BỘ XÔNG XUA MUỖI CAO CẤP 13CM",
-          "BỘ XÔNG GIẢI CẢM CAO CẤP 13CM",
-          "BỘ XÔNG THƯ GIÃN CAO CẤP 13CM",
-          "BỘ XÔNG NHÀ MỚI CAO CẤP 13CM",
-          "BỘ XÔNG KHỬ MÙI CAO CẤP 13CM",
-          "BỘ XÔNG TẨY UẾ CAO CẤP 13CM",
-          "BỘ XÔNG 12 VỊ CAO CẤP 13CM",
-          "BỘ THANH LỌC KHÔNG KHÍ CAO CẤP 13CM",
-          "BỘ XÔNG XUA MUỖI CAO CẤP 16CM",
-          "BỘ XÔNG GIẢI CẢM CAO CẤP 16CM",
-          "BỘ XÔNG THƯ GIÃN CAO CẤP 16CM",
-          "BỘ XÔNG NHÀ MỚI CAO CẤP 16CM",
-          "BỘ XÔNG KHỬ MÙI CAO CẤP 16CM",
-          "BỘ XÔNG TẨY UẾ CAO CẤP 16CM",
-          "BỘ XÔNG 12 VỊ CAO CẤP 16CM",
-          "BỘ THANH LỌC KHÔNG KHÍ CAO CẤP 16CM"
+          "Mix 12 loại",
+          "Tẩy uế",
+          "Giải cảm",
+          "Thanh lọc không khí",
+          "Nhà mới - Khai trương",
+          "Khử mùi",
+          "Xua muỗi",
+          "Thư giãn"
         ]
       }
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791427812326-13-2.webp",
-      "/assets/products/uploads/1791427842592-chatgpt-image-10-17-48-7-thg-8-2026.webp",
-      "/assets/products/uploads/1791427889550-gemini-generated-image-mrvqjsmrvqjsmrvq.webp",
-      "/assets/products/uploads/1791427893648-gemini-generated-image-ktoo6rktoo6rktoo.webp",
-      "/assets/products/uploads/1791427902021-chatgpt-image-20-59-27-18-thg-5-2026.webp",
-      "/assets/products/uploads/1791428229019-chatgpt-image-10-21-41-7-thg-8-2026.webp"
+      "/assets/products/uploads/bo-bep-xong-kem-re-1.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+      "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-3.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-4.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-5.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-6.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-8.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-9.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_405332605549",
-        "name": "BỘ XÔNG XUA MUỖI CAO CẤP 13CM",
+        "id": "bbx_10cm_0",
+        "name": "10cm - có rế · Mix 12 loại",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 179000,
+        "originalPrice": 255000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG XUA MUỖI CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Mix 12 loại"
         }
       },
       {
-        "id": "shopee_variant_405332605553",
-        "name": "BỘ XÔNG GIẢI CẢM CAO CẤP 13CM",
+        "id": "bbx_10cm_1",
+        "name": "10cm - có rế · Tẩy uế",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG GIẢI CẢM CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Tẩy uế"
         }
       },
       {
-        "id": "shopee_variant_405332605548",
-        "name": "BỘ XÔNG THƯ GIÃN CAO CẤP 13CM",
+        "id": "bbx_10cm_2",
+        "name": "10cm - có rế · Giải cảm",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG THƯ GIÃN CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Giải cảm"
         }
       },
       {
-        "id": "shopee_variant_405332605550",
-        "name": "BỘ XÔNG NHÀ MỚI CAO CẤP 13CM",
+        "id": "bbx_10cm_3",
+        "name": "10cm - có rế · Thanh lọc không khí",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG NHÀ MỚI CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
         }
       },
       {
-        "id": "shopee_variant_405332605551",
-        "name": "BỘ XÔNG KHỬ MÙI CAO CẤP 13CM",
+        "id": "bbx_10cm_4",
+        "name": "10cm - có rế · Nhà mới - Khai trương",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG KHỬ MÙI CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
         }
       },
       {
-        "id": "shopee_variant_405332605547",
-        "name": "BỘ XÔNG TẨY UẾ CAO CẤP 13CM",
+        "id": "bbx_10cm_5",
+        "name": "10cm - có rế · Khử mùi",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG TẨY UẾ CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Khử mùi"
         }
       },
       {
-        "id": "shopee_variant_405332605552",
-        "name": "BỘ THANH LỌC KHÔNG KHÍ CAO CẤP 13CM",
+        "id": "bbx_10cm_6",
+        "name": "10cm - có rế · Xua muỗi",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ THANH LỌC KHÔNG KHÍ CAO CẤP 13CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Xua muỗi"
         }
       },
       {
-        "id": "shopee_variant_405332605556",
-        "name": "BỘ XÔNG XUA MUỖI CAO CẤP 16CM",
+        "id": "bbx_10cm_7",
+        "name": "10cm - có rế · Thư giãn",
         "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
+        "price": 158000,
+        "originalPrice": 225000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG XUA MUỖI CAO CẤP 16CM"
-        }
-      },
-      {
-        "id": "shopee_variant_405332605560",
-        "name": "BỘ XÔNG GIẢI CẢM CAO CẤP 16CM",
-        "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG GIẢI CẢM CAO CẤP 16CM"
-        }
-      },
-      {
-        "id": "shopee_variant_405332605555",
-        "name": "BỘ XÔNG THƯ GIÃN CAO CẤP 16CM",
-        "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG THƯ GIÃN CAO CẤP 16CM"
-        }
-      },
-      {
-        "id": "shopee_variant_405332605557",
-        "name": "BỘ XÔNG NHÀ MỚI CAO CẤP 16CM",
-        "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG NHÀ MỚI CAO CẤP 16CM"
-        }
-      },
-      {
-        "id": "shopee_variant_405332605558",
-        "name": "BỘ XÔNG KHỬ MÙI CAO CẤP 16CM",
-        "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG KHỬ MÙI CAO CẤP 16CM"
-        }
-      },
-      {
-        "id": "shopee_variant_405332605554",
-        "name": "BỘ XÔNG TẨY UẾ CAO CẤP 16CM",
-        "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG TẨY UẾ CAO CẤP 16CM"
-        }
-      },
-      {
-        "id": "shopee_variant_405332605559",
-        "name": "BỘ THANH LỌC KHÔNG KHÍ CAO CẤP 16CM",
-        "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ THANH LỌC KHÔNG KHÍ CAO CẤP 16CM"
+          "Kích Thước": "10cm - có rế",
+          "Thảo mộc kèm": "Thư giãn"
         }
       },
       {
         "id": "sp555_bo_xong_12_vi_cao_cap_13",
-        "name": "BỘ XÔNG 12 VỊ CAO CẤP 13CM",
+        "name": "13cm - có rế · Mix 12 loại",
         "sku": "",
-        "price": 169000,
-        "originalPrice": 250000,
+        "price": 200000,
+        "originalPrice": 285000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG 12 VỊ CAO CẤP 13CM"
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605547",
+        "name": "13cm - có rế · Tẩy uế",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605553",
+        "name": "13cm - có rế · Giải cảm",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Giải cảm"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605552",
+        "name": "13cm - có rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605550",
+        "name": "13cm - có rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605551",
+        "name": "13cm - có rế · Khử mùi",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605549",
+        "name": "13cm - có rế · Xua muỗi",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605548",
+        "name": "13cm - có rế · Thư giãn",
+        "sku": "",
+        "price": 179000,
+        "originalPrice": 255000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "13cm - có rế",
+          "Thảo mộc kèm": "Thư giãn"
         }
       },
       {
         "id": "sp555_bo_xong_12_vi_cao_cap_16",
-        "name": "BỘ XÔNG 12 VỊ CAO CẤP 16CM",
+        "name": "16cm - có rế · Mix 12 loại",
         "sku": "",
-        "price": 185000,
-        "originalPrice": 280000,
+        "price": 217000,
+        "originalPrice": 310000,
         "weight": 2000,
-        "image": "",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
         "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG 12 VỊ CAO CẤP 16CM"
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605554",
+        "name": "16cm - có rế · Tẩy uế",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605560",
+        "name": "16cm - có rế · Giải cảm",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Giải cảm"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605559",
+        "name": "16cm - có rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605557",
+        "name": "16cm - có rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605558",
+        "name": "16cm - có rế · Khử mùi",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605556",
+        "name": "16cm - có rế · Xua muỗi",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605555",
+        "name": "16cm - có rế · Thư giãn",
+        "sku": "",
+        "price": 200000,
+        "originalPrice": 285000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-2.webp",
+        "options": {
+          "Kích Thước": "16cm - có rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "bbx_10cm_0_kr",
+        "name": "10cm - không rế · Mix 12 loại",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "bbx_10cm_1_kr",
+        "name": "10cm - không rế · Tẩy uế",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "bbx_10cm_2_kr",
+        "name": "10cm - không rế · Giải cảm",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Giải cảm"
+        }
+      },
+      {
+        "id": "bbx_10cm_3_kr",
+        "name": "10cm - không rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "bbx_10cm_4_kr",
+        "name": "10cm - không rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "bbx_10cm_5_kr",
+        "name": "10cm - không rế · Khử mùi",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "bbx_10cm_6_kr",
+        "name": "10cm - không rế · Xua muỗi",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "bbx_10cm_7_kr",
+        "name": "10cm - không rế · Thư giãn",
+        "sku": "",
+        "price": 133000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "10cm - không rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "sp555_bo_xong_12_vi_cao_cap_13_kr",
+        "name": "13cm - không rế · Mix 12 loại",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605547_kr",
+        "name": "13cm - không rế · Tẩy uế",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605553_kr",
+        "name": "13cm - không rế · Giải cảm",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Giải cảm"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605552_kr",
+        "name": "13cm - không rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605550_kr",
+        "name": "13cm - không rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605551_kr",
+        "name": "13cm - không rế · Khử mùi",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605549_kr",
+        "name": "13cm - không rế · Xua muỗi",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605548_kr",
+        "name": "13cm - không rế · Thư giãn",
+        "sku": "",
+        "price": 154000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "13cm - không rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "sp555_bo_xong_12_vi_cao_cap_16_kr",
+        "name": "16cm - không rế · Mix 12 loại",
+        "sku": "",
+        "price": 192000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605554_kr",
+        "name": "16cm - không rế · Tẩy uế",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605560_kr",
+        "name": "16cm - không rế · Giải cảm",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Giải cảm"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605559_kr",
+        "name": "16cm - không rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605557_kr",
+        "name": "16cm - không rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605558_kr",
+        "name": "16cm - không rế · Khử mùi",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605556_kr",
+        "name": "16cm - không rế · Xua muỗi",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "shopee_variant_405332605555_kr",
+        "name": "16cm - không rế · Thư giãn",
+        "sku": "",
+        "price": 175000,
+        "originalPrice": 0,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bo-bep-xong-khong-re.webp",
+        "options": {
+          "Kích Thước": "16cm - không rế",
+          "Thảo mộc kèm": "Thư giãn"
         }
       }
     ],
     "slug": "bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du",
-    "seoTitle": "Bộ bếp xông nhà thảo mộc cao cấp 5 món | Phương Lâm",
-    "seoDescription": "Bộ xông nhà cao cấp 5 món: bếp niêu đất nung, dĩa lót, đế nến có tay cầm, 10 nến tealight 4 giờ và thảo mộc. Bếp 13 cm hoặc 16 cm, dùng được ngay.",
-    "code": "S10"
-  },
-  {
-    "id": "shopee_28991652145",
-    "sku": "SP-28991652145",
-    "categoryId": "combo",
-    "name": "Bộ xông nhà thảo mộc Phương Lâm",
-    "price": 150000,
-    "originalPrice": 220000,
-    "shortDesc": "Bộ xông nhà gồm bếp niêu đất nung, nến tealight, đế đựng nến và gói thảo mộc. Chọn cỡ bếp và gói thảo mộc theo phân loại.",
-    "tag": "",
-    "weight": 2000,
-    "hidden": false,
-    "optionGroups": [
+    "seoTitle": "Bộ bếp xông nhà đầy đủ, có hoặc không rế | Phương Lâm",
+    "seoDescription": "Bộ xông nhà: bếp niêu đất nung, đế nến, 10 nến tealight 4 giờ, thảo mộc tự chọn, thêm rế lót nếu muốn. Bếp 10, 13 hoặc 16 cm.",
+    "code": "S10",
+    "herbGuide": [
       {
-        "name": "Kích Thước",
-        "values": [
-          "13cm",
-          "16cm"
-        ]
+        "name": "Mix 12 loại",
+        "weight": "180 g",
+        "items": "Sả, bưởi, cam, hương nhu, bồ kết, bạc hà, khuynh diệp, gừng, hương thảo, oải hương, quế, hoa hồi",
+        "use": "Chưa biết chọn gì, muốn đủ hương"
       },
       {
-        "name": "Bộ Thảo mộc",
-        "values": [
-          "BỘ XÔNG XUA MUỖI 13CM",
-          "BỘ XÔNG GIẢI CẢM 13CM",
-          "BỘ XÔNG THƯ GIÃN 13CM",
-          "BỘ XÔNG NHÀ MỚI 13CM",
-          "BỘ XÔNG KHỬ MÙI 13CM",
-          "BỘ XÔNG TẨY UẾ 13CM",
-          "BỘ XÔNG 12 VỊ 13CM",
-          "BỘ THANH LỌC KK 13CM",
-          "BỘ TIẾT KIỆM 13CM",
-          "BỘ XÔNG CAO CẤP 13CM",
-          "BỘ BẾP 13CM",
-          "BỘ XÔNG XUA MUỖI 16CM",
-          "BỘ XÔNG GIẢI CẢM 16CM",
-          "BỘ XÔNG THƯ GIÃN 16CM",
-          "BỘ XÔNG NHÀ MỚI 16CM",
-          "BỘ XÔNG KHỬ MÙI 16CM",
-          "BỘ XÔNG TẨY UẾ 16CM",
-          "BỘ XÔNG 12 VỊ 16CM",
-          "BỘ THANH LỌC KK 16CM",
-          "BỘ TIẾT KIỆM 16CM",
-          "BỘ XÔNG CAO CẤP 16CM",
-          "BỘ BẾP 16CM"
-        ]
+        "name": "Tẩy uế",
+        "weight": "100 g",
+        "items": "Bồ kết, bưởi, quế, gừng, hoa hồi",
+        "use": "Đầu tháng, ngày rằm, cuối năm"
+      },
+      {
+        "name": "Giải cảm",
+        "weight": "100 g",
+        "items": "Khuynh diệp, bưởi, gừng, sả",
+        "use": "Ngày se lạnh, thích mùi ấm"
+      },
+      {
+        "name": "Thanh lọc không khí",
+        "weight": "100 g",
+        "items": "Khuynh diệp, cam, nguyệt quế, hương nhu",
+        "use": "Phòng bí, muốn thoáng mùi"
+      },
+      {
+        "name": "Nhà mới - Khai trương",
+        "weight": "100 g",
+        "items": "Bồ kết, quế, hoa hồi, gừng",
+        "use": "Tân gia, khai trương"
+      },
+      {
+        "name": "Khử mùi",
+        "weight": "100 g",
+        "items": "Bạc hà, bưởi, quế, gừng",
+        "use": "Nhà ẩm, ám mùi thức ăn"
+      },
+      {
+        "name": "Xua muỗi",
+        "weight": "100 g",
+        "items": "Sả, hương thảo, bạc hà, hương nhu",
+        "use": "Chiều tối, mùa mưa"
+      },
+      {
+        "name": "Thư giãn",
+        "weight": "100 g",
+        "items": "Oải hương, nguyệt quế, cam, hoa hồi",
+        "use": "Buổi tối nghỉ ngơi"
       }
-    ],
-    "optionImages": {},
-    "images": [
-      "/assets/products/uploads/1791428424591-image.webp",
-      "/assets/products/uploads/1791428490629-sds.webp",
-      "/assets/products/mirrored/285e6501.webp",
-      "/assets/products/mirrored/e69cf290.webp",
-      "/assets/products/mirrored/ecdbb39a.webp",
-      "/assets/products/mirrored/9d9c0fae.webp",
-      "/assets/products/mirrored/8f7a08e9.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_276593039600",
-        "name": "BỘ XÔNG XUA MUỖI 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG XUA MUỖI 13CM"
-        }
-      },
-      {
-        "id": "shopee_variant_276593039603",
-        "name": "BỘ XÔNG GIẢI CẢM 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG GIẢI CẢM 13CM"
-        }
-      },
-      {
-        "id": "shopee_variant_276593039597",
-        "name": "BỘ XÔNG THƯ GIÃN 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG THƯ GIÃN 13CM"
-        }
-      },
-      {
-        "id": "shopee_variant_276593039601",
-        "name": "BỘ XÔNG NHÀ MỚI 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG NHÀ MỚI 13CM"
-        }
-      },
-      {
-        "id": "shopee_variant_276593039599",
-        "name": "BỘ XÔNG KHỬ MÙI 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG KHỬ MÙI 13CM"
-        }
-      },
-      {
-        "id": "shopee_variant_276593039598",
-        "name": "BỘ XÔNG TẨY UẾ 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG TẨY UẾ 13CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_12_vi_13",
-        "name": "BỘ XÔNG 12 VỊ 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ XÔNG 12 VỊ 13CM"
-        }
-      },
-      {
-        "id": "sp289_bo_thanh_loc_kk_13",
-        "name": "BỘ THANH LỌC KK 13CM",
-        "sku": "",
-        "price": 150000,
-        "originalPrice": 220000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "13cm",
-          "Bộ Thảo mộc": "BỘ THANH LỌC KK 13CM"
-        }
-      },
-      {
-        "id": "shopee_variant_276593039596",
-        "name": "BỘ XÔNG XUA MUỖI 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG XUA MUỖI 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_giai_cam_16",
-        "name": "BỘ XÔNG GIẢI CẢM 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG GIẢI CẢM 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_thu_gian_16",
-        "name": "BỘ XÔNG THƯ GIÃN 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG THƯ GIÃN 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_nha_moi_16",
-        "name": "BỘ XÔNG NHÀ MỚI 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG NHÀ MỚI 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_khu_mui_16",
-        "name": "BỘ XÔNG KHỬ MÙI 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG KHỬ MÙI 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_tay_ue_16",
-        "name": "BỘ XÔNG TẨY UẾ 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG TẨY UẾ 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_xong_12_vi_16",
-        "name": "BỘ XÔNG 12 VỊ 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ XÔNG 12 VỊ 16CM"
-        }
-      },
-      {
-        "id": "sp289_bo_thanh_loc_kk_16",
-        "name": "BỘ THANH LỌC KK 16CM",
-        "sku": "",
-        "price": 165000,
-        "originalPrice": 250000,
-        "weight": 2000,
-        "image": "",
-        "options": {
-          "Kích Thước": "16cm",
-          "Bộ Thảo mộc": "BỘ THANH LỌC KK 16CM"
-        }
-      }
-    ],
-    "slug": "bo-xong-nha-tay-ue-thao-moc-khu-mui-thu-hut-may-man",
-    "seoTitle": "Bộ xông nhà thảo mộc bếp niêu đất nung | Phương Lâm",
-    "seoDescription": "Bộ xông nhà thảo mộc Phương Lâm gồm bếp niêu đất nung, nến tealight, đế nến và gói thảo mộc phối sẵn. Chọn bếp 13 cm hoặc 16 cm theo phân loại.",
-    "code": "S22"
+    ]
   },
   {
     "id": "p_1777474804043_1b5kn",
     "sku": "SP-17395821075",
     "categoryId": "combo",
     "name": "Bộ xông nhà trải nghiệm Phương Lâm",
-    "price": 100000,
-    "originalPrice": null,
+    "price": 88000,
+    "originalPrice": 125000,
     "shortDesc": "Bộ trải nghiệm gồm 1 bếp niêu đất nung, 30 g thảo mộc và 1 viên nến tealight 4 giờ. Chọn bếp 13 cm hoặc 16 cm.",
     "tag": "Nổi bật",
     "weight": 1300,
@@ -563,31 +756,29 @@ const PRODUCTS = [
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1777474892958-13-2.webp",
-      "/assets/products/uploads/1777537822959-chatgpt-image-15-29-01-30-thg-4-2026.webp",
-      "/assets/products/uploads/1777474979611-bo-ket-xong-nha-phuong-lam-202604280416-luu-y-an-toan-xong-nha-bo-ket.webp",
-      "/assets/products/uploads/1777474990210-1777472599128-39266f4f-instagram-square-1080x1080.webp",
-      "/assets/products/uploads/1777537962060-chatgpt-image-15-31-45-30-thg-4-2026.webp"
+      "/assets/products/uploads/bo-xong-tiet-kiem.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-4.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-3.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_194717189919",
-        "name": "BỘ THỬ 13CM",
+        "name": "13cm - trải nghiệm",
         "sku": "",
-        "price": 72000,
-        "originalPrice": 90000,
+        "price": 88000,
+        "originalPrice": 125000,
         "weight": 1300,
-        "image": "",
+        "image": "/assets/products/uploads/bo-xong-tiet-kiem.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_194717189920",
-        "name": "BỘ THỬ 16CM",
+        "name": "16cm - trải nghiệm",
         "sku": "",
-        "price": 82000,
-        "originalPrice": 100000,
+        "price": 98000,
+        "originalPrice": 140000,
         "weight": 1300,
-        "image": "",
+        "image": "/assets/products/uploads/bo-xong-tiet-kiem.webp",
         "options": {}
       }
     ],
@@ -600,9 +791,9 @@ const PRODUCTS = [
     "sku": "SP-17395821074",
     "categoryId": "combo",
     "name": "Bếp xông thảo mộc đất nung bán lẻ",
-    "price": 100000,
-    "originalPrice": null,
-    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm nến và thảo mộc. Chọn cỡ 13 cm hoặc 16 cm.",
+    "price": 74000,
+    "originalPrice": 105000,
+    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm nến và thảo mộc. Chọn cỡ 10, 13 hoặc 16 cm.",
     "tag": "Nổi bật",
     "weight": 1300,
     "hidden": false,
@@ -610,36 +801,45 @@ const PRODUCTS = [
     "optionImages": {},
     "images": [
       "/assets/products/uploads/1791428815270-chatgpt-image-20-06-12-11-thg-5-2026.webp",
-      "/assets/products/uploads/1791428881848-sds.webp",
-      "/assets/products/uploads/1791428804512-chatgpt-image-19-51-43-11-thg-5-2026.webp",
-      "/assets/products/uploads/1791428821515-chatgpt-image-20-00-18-11-thg-5-2026.webp",
-      "/assets/products/uploads/1791428838240-chatgpt-image-21-10-21-11-thg-5-2026.webp"
+      "/assets/products/uploads/bo-bep-xong-kem-re-5.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-4.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-3.webp"
     ],
     "variants": [
       {
-        "id": "shopee_17395821074__shopee_variant_194717189919",
-        "name": "Bếp Xông 13cm (Lẻ)",
+        "id": "shopee_17395821074__10cm",
+        "name": "10cm - bếp lẻ",
         "sku": "",
-        "price": 70000,
-        "originalPrice": 90000,
+        "price": 74000,
+        "originalPrice": 105000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791428912426-chatgpt-image-20-06-12-11-thg-5-2026.webp",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-5.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_17395821074__shopee_variant_194717189919",
+        "name": "13cm - bếp lẻ",
+        "sku": "",
+        "price": 81000,
+        "originalPrice": 115000,
+        "weight": 1300,
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-4.webp",
         "options": {}
       },
       {
         "id": "shopee_17395821074__shopee_variant_194717189920",
-        "name": "Bếp xông 16cm (Lẻ)",
+        "name": "16cm - bếp lẻ",
         "sku": "",
-        "price": 85000,
-        "originalPrice": 100000,
+        "price": 91000,
+        "originalPrice": 130000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791428915512-chatgpt-image-20-06-12-11-thg-5-2026.webp",
+        "image": "/assets/products/uploads/bo-bep-xong-kem-re-3.webp",
         "options": {}
       }
     ],
     "slug": "bep-xong-le-xong-thao-moc-bo-ket-khu-mui-thom-nha",
     "seoTitle": "Bếp xông thảo mộc đất nung bán lẻ | Phương Lâm",
-    "seoDescription": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, cỡ 13 cm hoặc 16 cm. Dùng với nến tealight để làm nóng thảo mộc khô khi xông nhà.",
+    "seoDescription": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, cỡ 10, 13 hoặc 16 cm. Dùng với nến tealight để làm nóng thảo mộc khô khi xông nhà.",
     "code": "S04"
   },
   {
@@ -673,13 +873,13 @@ const PRODUCTS = [
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1794453501545-nen-tea-lights-apollo-imex-am-ap.webp",
       "/assets/products/uploads/1777435799447-chatgpt-image-14-52-27-22-thg-4-2026.webp",
       "/assets/products/uploads/1777435820024-image.webp",
-      "/assets/products/uploads/1777455636813-chatgpt-image-16-12-04-29-thg-4-2026.webp",
       "/assets/products/uploads/1777455528964-chatgpt-image-16-31-23-29-thg-4-2026.webp",
-      "/assets/products/uploads/1777435866129-nen-tealight-ban-tho-gia-dinh.webp",
+      "/assets/products/uploads/1794453501545-nen-tea-lights-apollo-imex-am-ap.webp",
       "/assets/products/uploads/1791376424822-image.webp",
+      "/assets/products/uploads/1777455636813-chatgpt-image-16-12-04-29-thg-4-2026.webp",
+      "/assets/products/uploads/1777435866129-nen-tealight-ban-tho-gia-dinh.webp",
       "/assets/products/uploads/1794453528407-lo-dat-thao-moc-ben-hoa-mai-2.webp",
       "/assets/products/uploads/1794453534297-chatgpt-image-11-00-19-18-thg-5-2026.webp"
     ],
@@ -714,7 +914,7 @@ const PRODUCTS = [
         "price": 38000,
         "originalPrice": 60000,
         "weight": 200,
-        "image": "/assets/products/uploads/1777346963502-12.webp",
+        "image": "/assets/products/uploads/1797433608401-hop-nen-tealight-apollo-trueliving-2.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "2 Vỉ 4h = 20 viên"
@@ -740,7 +940,7 @@ const PRODUCTS = [
         "price": 140000,
         "originalPrice": 180000,
         "weight": 1300,
-        "image": "/assets/products/generated/product-002.jpg",
+        "image": "/assets/products/uploads/1797433625816-hop-nen-tea-lights-phuonglam.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "Hộp 100 Viên 4h"
@@ -753,7 +953,7 @@ const PRODUCTS = [
         "price": 38000,
         "originalPrice": 60000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791376296007-vi-4h-vang.webp",
+        "image": "/assets/products/uploads/1797433798651-hop-nen-tealight-xanh-apollo-imex.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "2 Vỉ 4h = 20 viên"
@@ -779,7 +979,7 @@ const PRODUCTS = [
         "price": 140000,
         "originalPrice": 180000,
         "weight": 1300,
-        "image": "/assets/products/generated/product-001.jpg",
+        "image": "/assets/products/uploads/1797433729163-hop-100-nen-tealight-vang-tuoi.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "Hộp 100 Viên 4h"
@@ -792,7 +992,7 @@ const PRODUCTS = [
         "price": 38000,
         "originalPrice": 60000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791376307634-vi-4h-do.webp",
+        "image": "/assets/products/uploads/1797433788947-hop-nen-tealight-do-apollo-imex.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "2 Vỉ 4h = 20 viên"
@@ -818,7 +1018,7 @@ const PRODUCTS = [
         "price": 140000,
         "originalPrice": 180000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791376327010-15.webp",
+        "image": "/assets/products/uploads/1797433755709-quang-cao-nen-do-phuong-lam.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "Hộp 100 Viên 4h"
@@ -834,8 +1034,8 @@ const PRODUCTS = [
     "sku": "SP-12551285956",
     "categoryId": "nen-thom",
     "name": "Nến tealight 2 giờ loại Mai Phương Lâm",
-    "price": 55000,
-    "originalPrice": null,
+    "price": 49000,
+    "originalPrice": 70000,
     "shortDesc": "Nến tealight loại Mai, vỏ nhôm, cháy thực tế khoảng 1 giờ 35–50 phút mỗi viên. Chọn màu và quy cách 20, 50 hoặc 100 viên.",
     "tag": "Nổi bật",
     "weight": 200,
@@ -860,22 +1060,21 @@ const PRODUCTS = [
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1777468243866-chatgpt-image-19-49-49-29-thg-4-2026.webp",
+      "/assets/products/uploads/1797509623369-hop-100-vien-2h.webp",
       "/assets/products/uploads/1791377316179-image.webp",
-      "/assets/products/uploads/1777468252141-bo-ket-xong-nha-phuong-lam-202604280416-bep-xong-thao-moc-bo-ket-nen-tealight.webp",
-      "/assets/products/uploads/1777468254549-nen-tealight-ban-tho-gia-dinh.webp",
-      "/assets/products/uploads/1777468258852-luu-y-an-toan-bep-xong-thao-moc.webp",
-      "/assets/products/uploads/1791377261728-chatgpt-image-10-05-40-18-thg-5-2026.webp"
+      "/assets/products/uploads/1797509663799-chatgpt-image-12-45-26-12-thg-5-2026.webp",
+      "/assets/products/uploads/1797509664010-chatgpt-image-12-47-52-12-thg-5-2026.webp",
+      "/assets/products/uploads/1797509673629-bep-huong-thao-moc-dat-nung-am-cung.webp"
     ],
     "variants": [
       {
         "id": "p_1777468148980_4ztop__pl001_trang_20v",
         "name": "Trắng - 2 Vỉ 2h = 20 viên",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 40000,
+        "price": 49000,
+        "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791377163583-10.webp",
+        "image": "/assets/products/uploads/1797509706669-hop-nen-tealight-apollo-trueliving-2.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "2 Vỉ 2h = 20 viên"
@@ -885,10 +1084,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_trang_50v",
         "name": "Trắng - 50 Viên 2h",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 80000,
+        "price": 69000,
+        "originalPrice": 99000,
         "weight": 700,
-        "image": "/assets/products/uploads/1791377078398-qeqwe.webp",
+        "image": "/assets/products/uploads/nen-2h-50-trang.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "50 Viên 2h"
@@ -898,10 +1097,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_trang_100v",
         "name": "Trắng - Hộp 100 Viên 2h",
         "sku": "",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 129000,
+        "originalPrice": 185000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791377096390-chatgpt-image-18-38-32-23-thg-5-2026.webp",
+        "image": "/assets/products/uploads/nen-2h-100-trang.webp",
         "options": {
           "Màu": "Trắng",
           "Số lượng": "Hộp 100 Viên 2h"
@@ -911,10 +1110,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_vang_20v",
         "name": "Vàng - 2 Vỉ 2h = 20 viên",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 40000,
+        "price": 49000,
+        "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791377150670-vi-2h-vang.webp",
+        "image": "/assets/products/uploads/1797509710744-hop-nen-tealight-xanh-apollo-imex.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "2 Vỉ 2h = 20 viên"
@@ -924,10 +1123,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_vang_50v",
         "name": "Vàng - 50 Viên 2h",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 80000,
+        "price": 69000,
+        "originalPrice": 99000,
         "weight": 700,
-        "image": "/assets/products/uploads/1791377120400-wer.webp",
+        "image": "/assets/products/uploads/nen-2h-50-vang.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "50 Viên 2h"
@@ -937,10 +1136,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_vang_100v",
         "name": "Vàng - Hộp 100 Viên 2h",
         "sku": "",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 129000,
+        "originalPrice": 185000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1791377102710-chatgpt-image-18-44-10-23-thg-5-2026.webp",
+        "image": "/assets/products/uploads/nen-2h-100-vang.webp",
         "options": {
           "Màu": "Vàng",
           "Số lượng": "Hộp 100 Viên 2h"
@@ -950,10 +1149,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_do_20v",
         "name": "Đỏ - 2 Vỉ 2h = 20 viên",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 40000,
+        "price": 49000,
+        "originalPrice": 70000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791377157521-vi-2h-do.webp",
+        "image": "/assets/products/uploads/1797509714217-hop-nen-tealight-do-apollo-imex.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "2 Vỉ 2h = 20 viên"
@@ -963,10 +1162,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_do_50v",
         "name": "Đỏ - 50 Viên 2h",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 80000,
+        "price": 69000,
+        "originalPrice": 99000,
         "weight": 700,
-        "image": "/assets/products/uploads/1791377115190-qwe.webp",
+        "image": "/assets/products/uploads/nen-2h-50-do.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "50 Viên 2h"
@@ -976,10 +1175,10 @@ const PRODUCTS = [
         "id": "p_1777468148980_4ztop__pl001_do_100v",
         "name": "Đỏ - Hộp 100 Viên 2h",
         "sku": "",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 129000,
+        "originalPrice": 185000,
         "weight": 1000,
-        "image": "/assets/products/uploads/1791377108104-chatgpt-image-18-42-53-23-thg-5-2026.webp",
+        "image": "/assets/products/uploads/nen-2h-100-do.webp",
         "options": {
           "Màu": "Đỏ",
           "Số lượng": "Hộp 100 Viên 2h"
@@ -995,19 +1194,13 @@ const PRODUCTS = [
     "sku": "PL-002",
     "categoryId": "nen-thom",
     "name": "Nến tealight 4 giờ loại Trơn Phương Lâm",
-    "price": 55000,
-    "originalPrice": null,
+    "price": 53000,
+    "originalPrice": 75000,
     "shortDesc": "Nến tealight loại Trơn, vỏ nhôm, cháy khoảng 4 giờ mỗi viên, không khói, không mùi. Dùng cho bếp xông, đèn xông, hâm trà hoặc trang trí.",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
     "optionGroups": [
-      {
-        "name": "Màu",
-        "values": [
-          "Trắng"
-        ]
-      },
       {
         "name": "Số lượng",
         "values": [
@@ -1024,126 +1217,42 @@ const PRODUCTS = [
       "/assets/products/uploads/1777455426597-chatgpt-image-16-13-51-29-thg-4-2026.webp",
       "/assets/products/uploads/1777455435623-chatgpt-image-16-18-14-29-thg-4-2026.webp",
       "/assets/products/uploads/1777435866129-nen-tealight-ban-tho-gia-dinh.webp",
-      "/assets/products/uploads/1777435871149-bo-ket-xong-nha-phuong-lam-202604280416-luu-y-an-toan-xong-nha-bo-ket.webp",
-      "/assets/products/uploads/1777455438162-chatgpt-image-16-16-54-29-thg-4-2026.webp",
-      "/assets/products/uploads/1777455472866-bo-ket-xong-nha-phuong-lam-202604280416-bep-xong-thao-moc-bo-ket-nen-tealight.webp",
-      "/assets/products/uploads/1777455477308-bep-xong-thao-moc-san-pham-chinh.webp"
+      "/assets/products/uploads/1797509789050-chatgpt-image-10-05-40-18-thg-5-2026.webp"
     ],
     "variants": [
       {
         "id": "p_1777435996053_fbofd__pl001_trang_20v",
-        "name": "Trắng - 2 Vỉ 4h = 20 viên",
+        "name": "2 Vỉ 4h = 20 viên",
         "sku": "PL-001-TRANG-20V",
-        "price": 38000,
-        "originalPrice": 50000,
+        "price": 53000,
+        "originalPrice": 75000,
         "weight": 200,
-        "image": "/assets/products/uploads/1777436104847-11.webp",
+        "image": "/assets/products/uploads/1797509797433-hai-hop-nen-tra-xanh-tuoi.webp",
         "options": {
-          "Màu": "Trắng",
           "Số lượng": "2 Vỉ 4h = 20 viên"
         }
       },
       {
         "id": "p_1777435996053_fbofd__pl001_trang_50v",
-        "name": "Trắng - 50 Viên 4h",
+        "name": "50 Viên 4h",
         "sku": "PL-001-TRANG-50V",
-        "price": 78000,
-        "originalPrice": 100000,
+        "price": 81000,
+        "originalPrice": 115000,
         "weight": 700,
-        "image": "/assets/products/uploads/1777436122417-10.webp",
+        "image": "/assets/products/uploads/nen-4h-50-tron.webp",
         "options": {
-          "Màu": "Trắng",
           "Số lượng": "50 Viên 4h"
         }
       },
       {
         "id": "p_1777435996053_fbofd__pl001_trang_100v",
-        "name": "Trắng - Hộp 100 Viên 4h",
+        "name": "Hộp 100 Viên 4h",
         "sku": "PL-001-TRANG-100V",
-        "price": 150000,
-        "originalPrice": 200000,
+        "price": 151000,
+        "originalPrice": 215000,
         "weight": 1300,
-        "image": "/assets/products/uploads/1777436090522-nen-4h-tron-100v.webp",
+        "image": "/assets/products/uploads/1797509807206-hop-100-vien-4h-tron-2.webp",
         "options": {
-          "Màu": "Trắng",
-          "Số lượng": "Hộp 100 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_vang_20v",
-        "name": "Vàng - 2 Vỉ 4h = 20 viên",
-        "sku": "PL-001-VANG-20V",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": 200,
-        "image": "",
-        "options": {
-          "Màu": "Vàng",
-          "Số lượng": "2 Vỉ 4h = 20 viên"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_vang_50v",
-        "name": "Vàng - 50 Viên 4h",
-        "sku": "PL-001-VANG-50V",
-        "price": 95000,
-        "originalPrice": null,
-        "weight": 700,
-        "image": "/assets/products/uploads/1777435902832-8.webp",
-        "options": {
-          "Màu": "Vàng",
-          "Số lượng": "50 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_vang_100v",
-        "name": "Vàng - Hộp 100 Viên 4h",
-        "sku": "PL-001-VANG-100V",
-        "price": 175000,
-        "originalPrice": null,
-        "weight": 1300,
-        "image": "/assets/products/generated/product-001.jpg",
-        "options": {
-          "Màu": "Vàng",
-          "Số lượng": "Hộp 100 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_do_20v",
-        "name": "Đỏ - 2 Vỉ 4h = 20 viên",
-        "sku": "PL-001-DO-20V",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": 200,
-        "image": "",
-        "options": {
-          "Màu": "Đỏ",
-          "Số lượng": "2 Vỉ 4h = 20 viên"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_do_50v",
-        "name": "Đỏ - 50 Viên 4h",
-        "sku": "PL-001-DO-50V",
-        "price": 95000,
-        "originalPrice": null,
-        "weight": 700,
-        "image": "/assets/products/uploads/1777435920684-11.webp",
-        "options": {
-          "Màu": "Đỏ",
-          "Số lượng": "50 Viên 4h"
-        }
-      },
-      {
-        "id": "p_1777435996053_fbofd__pl001_do_100v",
-        "name": "Đỏ - Hộp 100 Viên 4h",
-        "sku": "PL-001-DO-100V",
-        "price": 175000,
-        "originalPrice": null,
-        "weight": 1300,
-        "image": "/assets/products/generated/product-003.jpg",
-        "options": {
-          "Màu": "Đỏ",
           "Số lượng": "Hộp 100 Viên 4h"
         }
       }
@@ -1218,8 +1327,25 @@ const PRODUCTS = [
     "tag": "Mới",
     "weight": 2000,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Phân loại",
+        "values": [
+          "50 Viên",
+          "20 Viên",
+          "10 Viên",
+          "5 Viên"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Phân loại": {
+        "50 Viên": "/assets/products/uploads/1777456336392-gemini-generated-image-17lmfa17lmfa17lm.webp",
+        "20 Viên": "/assets/products/uploads/1797509851768-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "10 Viên": "/assets/products/uploads/1797509855629-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "5 Viên": "/assets/products/uploads/1797509846885-nen-trang-tri-trong-suot-chay-8-tieng.webp"
+      }
+    },
     "images": [
       "/assets/products/uploads/1777463252181-chatgpt-image-16-52-36-29-thg-4-2026.webp",
       "/assets/products/mirrored/1cde6bc9.webp",
@@ -1238,7 +1364,9 @@ const PRODUCTS = [
         "originalPrice": 550000,
         "weight": 2000,
         "image": "/assets/products/uploads/1777456336392-gemini-generated-image-17lmfa17lmfa17lm.webp",
-        "options": {}
+        "options": {
+          "Phân loại": "50 Viên"
+        }
       },
       {
         "id": "p_1777455989449_h4bxv",
@@ -1247,8 +1375,10 @@ const PRODUCTS = [
         "price": 145000,
         "originalPrice": 220000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777456986752-chatgpt-image-16-52-36-29-thg-4-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/1797509851768-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "options": {
+          "Phân loại": "20 Viên"
+        }
       },
       {
         "id": "p_1777455991092_3eay7",
@@ -1257,8 +1387,10 @@ const PRODUCTS = [
         "price": 75000,
         "originalPrice": 110000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777456985099-chatgpt-image-16-52-36-29-thg-4-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/1797509855629-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "options": {
+          "Phân loại": "10 Viên"
+        }
       },
       {
         "id": "p_1777456018392_mnrfv",
@@ -1267,8 +1399,10 @@ const PRODUCTS = [
         "price": 38000,
         "originalPrice": 55000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777456983322-chatgpt-image-16-52-36-29-thg-4-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/1797509846885-nen-trang-tri-trong-suot-chay-8-tieng.webp",
+        "options": {
+          "Phân loại": "5 Viên"
+        }
       }
     ],
     "slug": "nen-tealight-8-gio-trang-tri-tiec-anh-sang-am-chay-on-dinh-l-phuong-lam",
@@ -1335,93 +1469,195 @@ const PRODUCTS = [
     "code": "S07"
   },
   {
-    "id": "shopee_48452789252",
-    "sku": "470514_mod470514",
-    "categoryId": "phu-kien",
-    "name": "Ly đựng nến đất nung có tay cầm",
-    "price": 25000,
-    "originalPrice": 35000,
-    "shortDesc": "Ly đất nung có tay cầm để đựng nến tealight trong bếp xông. Bán lẻ 1 ly, không kèm bếp và nến.",
-    "tag": "Sale",
-    "weight": 200,
-    "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
-    "images": [
-      "/assets/products/uploads/1791516822646-chatgpt-image-18-20-21-10-thg-8-2026.webp"
-    ],
-    "variants": [],
-    "slug": "ly-dung-nen-dat-nung-dung-bep-xong-an-toan-tien-cam",
-    "seoTitle": "Ly đựng nến đất nung có tay cầm | Phương Lâm",
-    "seoDescription": "Ly đất nung có tay cầm để đặt nến tealight vào bếp xông thảo mộc, bếp bồ kết, đèn xông và lấy ra dễ dàng, hứng sáp giữ bếp sạch. Bán lẻ 1 ly.",
-    "code": "S53"
-  },
-  {
     "id": "shopee_41330081336",
     "sku": "SP-41330081336",
     "categoryId": "phu-kien",
-    "name": "Bộ phụ kiện xông nhà đất nung",
-    "price": 40000,
-    "originalPrice": null,
-    "shortDesc": "Phụ kiện thay thế cho bếp xông niêu: nắp đất nung cỡ 13 cm hoặc 16 cm, đế nến và rế lót. Bán lẻ từng món.",
+    "name": "Phụ kiện xông nhà Phương Lâm – đủ món",
+    "price": 18000,
+    "originalPrice": 25000,
+    "shortDesc": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Phân loại",
+        "values": [
+          "Nắp bếp 13cm",
+          "Nắp bếp 15cm",
+          "Rế lót 10-13cm",
+          "Rế lót 16cm",
+          "Đế nến đất nung",
+          "Đế gốm trắng",
+          "Đế gốm đen",
+          "Đế nhôm trắng",
+          "Đế nhôm đen",
+          "Khay đốt gỗ trắng",
+          "Khay đốt gỗ trắng đốm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Phân loại": {
+        "Nắp bếp 13cm": "/assets/products/uploads/pl-v-nap.webp",
+        "Nắp bếp 15cm": "/assets/products/uploads/pl-v-nap.webp",
+        "Rế lót 10-13cm": "/assets/products/uploads/pl-v-re.webp",
+        "Rế lót 16cm": "/assets/products/uploads/pl-v-re.webp",
+        "Đế nến đất nung": "/assets/products/uploads/pl-v-de-nieu.webp",
+        "Đế gốm trắng": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "Đế gốm đen": "/assets/products/uploads/pl-v-gom-den.webp",
+        "Đế nhôm trắng": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "Đế nhôm đen": "/assets/products/uploads/pl-v-nhom-den.webp",
+        "Khay đốt gỗ trắng": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "Khay đốt gỗ trắng đốm": "/assets/products/uploads/pl-v-khay-nau.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791516212794-chatgpt-image-18-29-21-10-thg-8-2026.webp",
-      "/assets/products/uploads/1784261051269-image.webp",
-      "/assets/products/mirrored/3f070c64.webp",
-      "/assets/products/uploads/1791516216549-chatgpt-image-18-32-00-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791516220559-chatgpt-image-18-32-04-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791516233992-chatgpt-image-18-20-21-10-thg-8-2026.webp"
+      "/assets/products/uploads/phu-kien-bo-2.webp",
+      "/assets/products/uploads/phu-kien-bo-3.webp",
+      "/assets/products/uploads/phu-kien-bo-4.webp",
+      "/assets/products/uploads/phu-kien-bo-1.webp",
+      "/assets/products/uploads/phu-kien-bo-5.webp",
+      "/assets/products/uploads/phu-kien-bo-6.webp",
+      "/assets/products/uploads/phu-kien-bo-7.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_335787476785",
-        "name": "Nắp lẻ sz 16",
+        "id": "shopee_variant_335787476784",
+        "name": "Nắp bếp 13cm",
         "sku": "",
-        "price": 22000,
-        "originalPrice": 30000,
+        "price": 18000,
+        "originalPrice": 25000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791516204058-chatgpt-image-18-32-04-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Phân loại": "Nắp bếp 13cm"
+        }
       },
       {
-        "id": "shopee_variant_335787476782",
-        "name": "Đế Nến",
+        "id": "shopee_variant_335787476785",
+        "name": "Nắp bếp 15cm",
         "sku": "",
-        "price": 25000,
-        "originalPrice": 35000,
+        "price": 21000,
+        "originalPrice": 30000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791516229285-chatgpt-image-18-20-21-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Phân loại": "Nắp bếp 15cm"
+        }
       },
       {
         "id": "shopee_variant_335787476783",
-        "name": "Rế lót",
-        "sku": "",
-        "price": 25000,
-        "originalPrice": 30000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791516195397-chatgpt-image-18-32-00-10-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_335787476784",
-        "name": "Nắp lẻ sz 13",
+        "name": "Rế lót 10-13cm",
         "sku": "",
         "price": 20000,
-        "originalPrice": 34000,
+        "originalPrice": 28000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791516206627-chatgpt-image-18-32-04-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-re.webp",
+        "options": {
+          "Phân loại": "Rế lót 10-13cm"
+        }
+      },
+      {
+        "id": "shopee_41330081336__4",
+        "name": "Rế lót 16cm",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 31500,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-re.webp",
+        "options": {
+          "Phân loại": "Rế lót 16cm"
+        }
+      },
+      {
+        "id": "shopee_variant_335787476782",
+        "name": "Đế nến đất nung",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 29000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-de-nieu.webp",
+        "options": {
+          "Phân loại": "Đế nến đất nung"
+        }
+      },
+      {
+        "id": "shopee_41330081336__6",
+        "name": "Đế gốm trắng",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 28000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "options": {
+          "Phân loại": "Đế gốm trắng"
+        }
+      },
+      {
+        "id": "shopee_41330081336__7",
+        "name": "Đế gốm đen",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 28000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-gom-den.webp",
+        "options": {
+          "Phân loại": "Đế gốm đen"
+        }
+      },
+      {
+        "id": "shopee_41330081336__8",
+        "name": "Đế nhôm trắng",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "options": {
+          "Phân loại": "Đế nhôm trắng"
+        }
+      },
+      {
+        "id": "shopee_41330081336__9",
+        "name": "Đế nhôm đen",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-den.webp",
+        "options": {
+          "Phân loại": "Đế nhôm đen"
+        }
+      },
+      {
+        "id": "shopee_41330081336__10",
+        "name": "Khay đốt gỗ trắng",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "options": {
+          "Phân loại": "Khay đốt gỗ trắng"
+        }
+      },
+      {
+        "id": "shopee_41330081336__11",
+        "name": "Khay đốt gỗ trắng đốm",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-nau.webp",
+        "options": {
+          "Phân loại": "Khay đốt gỗ trắng đốm"
+        }
       }
     ],
     "slug": "bo-phu-kien-xong-nha-dat-nung-dung-bep-nieu-tien-loi",
-    "seoTitle": "Phụ kiện bếp xông: nắp, đế nến, rế lót | Phương Lâm",
-    "seoDescription": "Phụ kiện thay thế cho bếp xông niêu: nắp đất nung cỡ 13 cm, 16 cm, đế đựng nến và rế lót. Bán lẻ từng món theo phân loại.",
+    "seoTitle": "Phụ kiện xông nhà: nắp, rế, đế nến, khay | Phương Lâm",
+    "seoDescription": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
     "code": "S38"
   },
   {
@@ -1480,19 +1716,13 @@ const PRODUCTS = [
     "sku": "PL-004",
     "categoryId": "nen-thom",
     "name": "Nến tealight 4 giờ hương lài",
-    "price": 55000,
-    "originalPrice": 72000,
+    "price": 62000,
+    "originalPrice": 89000,
     "shortDesc": "Nến tealight hương lài, vỏ nhôm, sáp cọ, cháy khoảng 4 giờ mỗi viên, không khói. Chọn 20, 50 hoặc 100 viên.",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
     "optionGroups": [
-      {
-        "name": "Màu",
-        "values": [
-          "Hương lài"
-        ]
-      },
       {
         "name": "Số lượng",
         "values": [
@@ -1502,13 +1732,7 @@ const PRODUCTS = [
         ]
       }
     ],
-    "optionImages": {
-      "Số lượng": {
-        "2 Vỉ 4h = 20 viên": "/assets/products/uploads/1795061555762-chatgpt-image-19-39-43-29-thg-4-2026.webp",
-        "50 Viên 4h": "/assets/products/uploads/1795061572266-q231.webp",
-        "Hộp 100 Viên 4h": "/assets/products/uploads/1795061576050-21312.webp"
-      }
-    },
+    "optionImages": {},
     "images": [
       "/assets/products/uploads/1777466312414-image.webp",
       "/assets/products/mirrored/5c62b76f.webp",
@@ -1524,12 +1748,11 @@ const PRODUCTS = [
         "id": "shopee_variant_185395649762",
         "name": "50 Viên 4h",
         "sku": "",
-        "price": 115000,
-        "originalPrice": 150000,
+        "price": 140000,
+        "originalPrice": 200000,
         "weight": 700,
-        "image": "/assets/products/mirrored/a11cc19a.webp",
+        "image": "/assets/products/uploads/nen-lai-50.webp",
         "options": {
-          "Màu": "Hương lài",
           "Số lượng": "50 Viên 4h"
         }
       },
@@ -1537,12 +1760,11 @@ const PRODUCTS = [
         "id": "shopee_variant_185395649763",
         "name": "2 Vỉ 4h = 20 viên",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 72000,
+        "price": 62000,
+        "originalPrice": 89000,
         "weight": 200,
-        "image": "/assets/products/mirrored/de9ea08a.webp",
+        "image": "/assets/products/uploads/nen-lai-20.webp",
         "options": {
-          "Màu": "Hương lài",
           "Số lượng": "2 Vỉ 4h = 20 viên"
         }
       },
@@ -1550,12 +1772,11 @@ const PRODUCTS = [
         "id": "shopee_variant_185395649761",
         "name": "Hộp 100 Viên 4h",
         "sku": "",
-        "price": 220000,
-        "originalPrice": 286000,
+        "price": 245000,
+        "originalPrice": 350000,
         "weight": 1500,
-        "image": "/assets/products/mirrored/42235667.webp",
+        "image": "/assets/products/uploads/nen-lai-100.webp",
         "options": {
-          "Màu": "Hương lài",
           "Số lượng": "Hộp 100 Viên 4h"
         }
       }
@@ -1570,37 +1791,54 @@ const PRODUCTS = [
     "sku": "SP-28422178672",
     "categoryId": "phu-kien",
     "name": "Nắp đất nung cho bếp niêu xông thảo mộc",
-    "price": 25000,
-    "originalPrice": null,
+    "price": 18000,
+    "originalPrice": 25000,
     "shortDesc": "Nắp đất nung thay thế cho bếp niêu xông thảo mộc, đường kính 13 cm hoặc 15 cm.",
     "tag": "Sale",
     "weight": 300,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Kích cỡ",
+        "values": [
+          "Nắp Size 13cm",
+          "Nắp Size 15cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Kích cỡ": {
+        "Nắp Size 13cm": "/assets/products/uploads/pl-v-nap.webp",
+        "Nắp Size 15cm": "/assets/products/uploads/pl-v-nap.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791516880954-chatgpt-image-18-32-04-10-thg-8-2026.webp"
+      "/assets/products/uploads/phu-kien-nap-1.webp"
     ],
     "variants": [
-      {
-        "id": "shopee_variant_247374495675",
-        "name": "Nắp Size 15cm",
-        "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
-        "weight": 300,
-        "image": "",
-        "options": {}
-      },
       {
         "id": "shopee_variant_247374495674",
         "name": "Nắp Size 13cm",
         "sku": "",
-        "price": 25000,
+        "price": 18000,
+        "originalPrice": 25000,
+        "weight": 300,
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Kích cỡ": "Nắp Size 13cm"
+        }
+      },
+      {
+        "id": "shopee_variant_247374495675",
+        "name": "Nắp Size 15cm",
+        "sku": "",
+        "price": 21000,
         "originalPrice": 30000,
         "weight": 300,
-        "image": "",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-nap.webp",
+        "options": {
+          "Kích cỡ": "Nắp Size 15cm"
+        }
       }
     ],
     "slug": "nap-bep-nieu-xong-thao-moc-dat-nung-chiunhiet",
@@ -1622,7 +1860,7 @@ const PRODUCTS = [
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1777462920577-chatgpt-image-17-20-00-29-thg-4-2026.webp",
+      "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
       "/assets/products/mirrored/40197b9f.webp",
       "/assets/products/mirrored/552f7f4e.webp",
       "/assets/products/mirrored/b4b92d7d.webp",
@@ -1638,7 +1876,7 @@ const PRODUCTS = [
         "price": 325000,
         "originalPrice": 450000,
         "weight": 2000,
-        "image": "/assets/products/uploads/1777462967683-gemini-generated-image-17lmfa17lmfa17lm.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       },
       {
@@ -1648,7 +1886,7 @@ const PRODUCTS = [
         "price": 135000,
         "originalPrice": 180000,
         "weight": 500,
-        "image": "/assets/products/uploads/1777463014205-chatgpt-image-18-43-20-29-thg-4-2026.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       },
       {
@@ -1658,7 +1896,7 @@ const PRODUCTS = [
         "price": 69000,
         "originalPrice": 90000,
         "weight": 200,
-        "image": "/assets/products/uploads/1777463015691-chatgpt-image-18-43-20-29-thg-4-2026.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       },
       {
@@ -1668,7 +1906,7 @@ const PRODUCTS = [
         "price": 35000,
         "originalPrice": 45000,
         "weight": 100,
-        "image": "/assets/products/uploads/1777463017288-chatgpt-image-18-43-20-29-thg-4-2026.webp",
+        "image": "/assets/products/uploads/nen-8h-vo-nhom-bia.webp",
         "options": {}
       }
     ],
@@ -1678,187 +1916,545 @@ const PRODUCTS = [
     "code": "S40"
   },
   {
+    "id": "p_vi10_8h_vo_nhom",
+    "sku": "PL-VI10-8H",
+    "categoryId": "nen-thom",
+    "name": "Vỉ 10 nến tealight 8 giờ vỏ nhôm",
+    "price": 60000,
+    "originalPrice": 85000,
+    "shortDesc": "Vỉ 10 viên nến tealight vỏ nhôm, cháy khoảng 8 tiếng mỗi viên, không khói, không mùi. Chọn 1 đến 5 vỉ.",
+    "tag": "",
+    "weight": 250,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "1 vỉ (10 viên)",
+          "2 vỉ (20 viên)",
+          "3 vỉ (30 viên)",
+          "4 vỉ (40 viên)",
+          "5 vỉ (50 viên)"
+        ]
+      }
+    ],
+    "optionImages": {},
+    "images": [
+      "/assets/products/uploads/nen-8h-vi-10-1.webp",
+      "/assets/products/uploads/nen-8h-vi-10-2.webp",
+      "/assets/products/uploads/nen-8h-vi-10-3.webp",
+      "/assets/products/uploads/nen-8h-vi-10-4.webp",
+      "/assets/products/uploads/nen-8h-vi-10-5.webp",
+      "/assets/products/uploads/nen-8h-vi-10-6.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_vi10_8h_vo_nhom__1",
+        "name": "1 vỉ (10 viên)",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": 85000,
+        "weight": 250,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "1 vỉ (10 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__2",
+        "name": "2 vỉ (20 viên)",
+        "sku": "",
+        "price": 120000,
+        "originalPrice": 170000,
+        "weight": 500,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "2 vỉ (20 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__3",
+        "name": "3 vỉ (30 viên)",
+        "sku": "",
+        "price": 180000,
+        "originalPrice": 255000,
+        "weight": 750,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "3 vỉ (30 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__4",
+        "name": "4 vỉ (40 viên)",
+        "sku": "",
+        "price": 240000,
+        "originalPrice": 340000,
+        "weight": 1000,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "4 vỉ (40 viên)"
+        }
+      },
+      {
+        "id": "p_vi10_8h_vo_nhom__5",
+        "name": "5 vỉ (50 viên)",
+        "sku": "",
+        "price": 300000,
+        "originalPrice": 425000,
+        "weight": 1250,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Quy cách": "5 vỉ (50 viên)"
+        }
+      }
+    ],
+    "slug": "vi-10-nen-tealight-8-gio-vo-nhom",
+    "seoTitle": "Vỉ 10 nến tealight 8 giờ vỏ nhôm | Phương Lâm",
+    "seoDescription": "Vỉ 10 nến tealight 8 tiếng vỏ nhôm, không khói, không mùi. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc, trang trí. Chọn 1–5 vỉ.",
+    "code": "S59"
+  },
+  {
     "id": "shopee_26007254880",
     "sku": "SP-26007254880",
     "categoryId": "thao-moc-xong",
     "name": "Thảo mộc khô xông nhà nhiều loại tự chọn",
-    "price": 33000,
-    "originalPrice": null,
-    "shortDesc": "Thảo mộc khô xông nhà bán lẻ từng loại để tự phối: quế, bồ kết, vỏ bưởi, sả, bạc hà, oải hương, lát cam, gừng và nhiều loại khác.",
+    "price": 15000,
+    "originalPrice": 21000,
+    "shortDesc": "Thảo mộc khô xông nhà bán lẻ từng loại để tự phối: 15 loại, gói 50g hoặc 100g.",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
-    "optionGroups": [],
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "50g",
+          "100g"
+        ]
+      },
+      {
+        "name": "Loại thảo mộc",
+        "values": [
+          "Quế",
+          "Quế cao cấp",
+          "Bồ kết",
+          "Vỏ bưởi",
+          "Sả",
+          "Gừng",
+          "Lá khuynh diệp",
+          "Lá nguyệt quế",
+          "Hoa đại hồi",
+          "Lát cam",
+          "Bạc hà",
+          "Hương nhu",
+          "Lá dứa",
+          "Hương thảo",
+          "Oải hương"
+        ]
+      }
+    ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791429666934-chatgpt-image-18-52-30-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791429201367-chatgpt-image-18-45-16-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791429204596-chatgpt-image-19-23-34-12-thg-8-2026.webp",
-      "/assets/products/uploads/1791429208130-chatgpt-image-18-56-22-12-thg-8-2026.webp",
-      "/assets/products/uploads/1791429216246-chatgpt-image-10-38-44-13-thg-8-2026.webp",
-      "/assets/products/uploads/1791429218633-chatgpt-image-10-31-41-13-thg-8-2026.webp",
-      "/assets/products/uploads/1791429224067-chatgpt-image-19-14-43-12-thg-8-2026.webp"
+      "/assets/products/uploads/thao-moc-le-bia-1.webp",
+      "/assets/products/uploads/thao-moc-le-bia-2.webp",
+      "/assets/products/uploads/thao-moc-le-bia-3.webp",
+      "/assets/products/uploads/thao-moc-le-bia-4.webp",
+      "/assets/products/uploads/thao-moc-le-bia-5.webp",
+      "/assets/products/uploads/thao-moc-le-bia-6.webp",
+      "/assets/products/uploads/thao-moc-le-bia-7.webp",
+      "/assets/products/uploads/thao-moc-le-bia-8.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_236618207002",
-        "name": "50g Lá Nguyệt Quế",
+        "id": "tm_que_50",
+        "name": "50g Quế",
         "sku": "",
-        "price": 43000,
-        "originalPrice": 63000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429259061-chatgpt-image-19-35-57-12-thg-8-2026.webp",
-        "options": {}
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-que.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Quế"
+        }
       },
       {
         "id": "shopee_variant_236618207000",
         "name": "100g Quế",
         "sku": "",
-        "price": 33000,
+        "price": 25000,
         "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429265462-chatgpt-image-19-07-44-12-thg-8-2026.webp",
-        "options": {}
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-que.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Quế"
+        }
       },
       {
-        "id": "shopee_variant_236618206998",
-        "name": "100g Bồ Kết",
+        "id": "tm_que-cao-cap_50",
+        "name": "50g Quế cao cấp",
         "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429269025-chatgpt-image-18-46-49-10-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207004",
-        "name": "100g Lá Khuynh Diệp",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429274029-chatgpt-image-19-23-34-12-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207001",
-        "name": "100g Bưởi",
-        "sku": "",
-        "price": 23000,
-        "originalPrice": 28000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429282193-chatgpt-image-10-27-03-13-thg-8-2026-2.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_139440748579",
-        "name": "30g Hương Thảo",
-        "sku": "",
-        "price": 43000,
-        "originalPrice": 52000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429290080-chatgpt-image-10-33-52-13-thg-8-2026-2.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207006",
-        "name": "50g Hoa Đại Hồi",
-        "sku": "",
-        "price": 43000,
-        "originalPrice": 46000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429299592-chatgpt-image-19-21-58-12-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207005",
-        "name": "100g Sả Khô",
-        "sku": "",
-        "price": 23000,
-        "originalPrice": 29000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429310418-chatgpt-image-10-30-08-13-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_139440748580",
-        "name": "50g Hương Nhu",
-        "sku": "",
-        "price": 23000,
-        "originalPrice": 29000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429318094-chatgpt-image-10-31-41-13-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618206999",
-        "name": "100g Bạc Hà",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 40000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429324560-chatgpt-image-18-56-22-12-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_128408384523",
-        "name": "30g Oải Hương",
-        "sku": "",
-        "price": 43000,
-        "originalPrice": 63000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429331755-chatgpt-image-10-36-39-13-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_236618207003",
-        "name": "50g Lát Cam Khô",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429336067-chatgpt-image-10-23-15-13-thg-8-2026-3.webp",
-        "options": {}
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-que-cao-cap.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Quế cao cấp"
+        }
       },
       {
         "id": "shopee_variant_272257427124",
-        "name": "100gVỏ Quế Cao Cấp🔥",
+        "name": "100g Quế cao cấp",
         "sku": "",
-        "price": 38000,
-        "originalPrice": 40000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429343922-chatgpt-image-19-14-43-12-thg-8-2026.webp",
-        "options": {}
+        "price": 53000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-que-cao-cap.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Quế cao cấp"
+        }
+      },
+      {
+        "id": "tm_bo-ket_50",
+        "name": "50g Bồ kết",
+        "sku": "",
+        "price": 18000,
+        "originalPrice": 25000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-bo-ket.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Bồ kết"
+        }
+      },
+      {
+        "id": "shopee_variant_236618206998",
+        "name": "100g Bồ kết",
+        "sku": "",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-bo-ket.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Bồ kết"
+        }
+      },
+      {
+        "id": "tm_buoi_50",
+        "name": "50g Vỏ bưởi",
+        "sku": "",
+        "price": 19000,
+        "originalPrice": 27000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-buoi.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Vỏ bưởi"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207001",
+        "name": "100g Vỏ bưởi",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-buoi.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Vỏ bưởi"
+        }
+      },
+      {
+        "id": "tm_sa_50",
+        "name": "50g Sả",
+        "sku": "",
+        "price": 15000,
+        "originalPrice": 21000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-sa.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Sả"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207005",
+        "name": "100g Sả",
+        "sku": "",
+        "price": 25000,
+        "originalPrice": 35000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-sa.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Sả"
+        }
+      },
+      {
+        "id": "tm_gung_50",
+        "name": "50g Gừng",
+        "sku": "",
+        "price": 23000,
+        "originalPrice": 33000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-gung.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Gừng"
+        }
       },
       {
         "id": "shopee_variant_236618207007",
-        "name": "100g Gừng Lát Sấy",
+        "name": "100g Gừng",
         "sku": "",
-        "price": 33000,
-        "originalPrice": 35000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429351554-chatgpt-image-19-14-43-12-thg-8-2026.webp",
-        "options": {}
+        "price": 39000,
+        "originalPrice": 55000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-gung.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Gừng"
+        }
       },
       {
-        "id": "shopee_variant_128408384522",
-        "name": "50g Hạt Cà Phê Rang",
+        "id": "tm_khuynh-diep_50",
+        "name": "50g Lá khuynh diệp",
+        "sku": "",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-khuynh-diep.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lá khuynh diệp"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207004",
+        "name": "100g Lá khuynh diệp",
         "sku": "",
         "price": 28000,
-        "originalPrice": 29000,
-        "weight": 200,
-        "image": "",
-        "options": {}
+        "originalPrice": 40000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-khuynh-diep.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lá khuynh diệp"
+        }
       },
       {
-        "id": "p_1777469278759_8nd7g",
-        "name": "50g Lá Dứa",
+        "id": "shopee_variant_236618207002",
+        "name": "50g Lá nguyệt quế",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-nguyet-que.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lá nguyệt quế"
+        }
+      },
+      {
+        "id": "tm_nguyet-que_100",
+        "name": "100g Lá nguyệt quế",
+        "sku": "",
+        "price": 63000,
+        "originalPrice": 90000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-nguyet-que.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lá nguyệt quế"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207006",
+        "name": "50g Hoa đại hồi",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-hoa-hoi.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Hoa đại hồi"
+        }
+      },
+      {
+        "id": "tm_hoa-hoi_100",
+        "name": "100g Hoa đại hồi",
+        "sku": "",
+        "price": 53000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-hoa-hoi.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Hoa đại hồi"
+        }
+      },
+      {
+        "id": "shopee_variant_236618207003",
+        "name": "50g Lát cam",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-cam.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lát cam"
+        }
+      },
+      {
+        "id": "tm_cam_100",
+        "name": "100g Lát cam",
+        "sku": "",
+        "price": 53000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-cam.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lát cam"
+        }
+      },
+      {
+        "id": "tm_bac-ha_50",
+        "name": "50g Bạc hà",
         "sku": "",
         "price": 23000,
-        "originalPrice": 26000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429408809-chatgpt-image-10-47-56-13-thg-8-2026.webp",
-        "options": {}
+        "originalPrice": 33000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-bac-ha.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Bạc hà"
+        }
+      },
+      {
+        "id": "shopee_variant_236618206999",
+        "name": "100g Bạc hà",
+        "sku": "",
+        "price": 39000,
+        "originalPrice": 55000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-bac-ha.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Bạc hà"
+        }
+      },
+      {
+        "id": "shopee_variant_139440748580",
+        "name": "50g Hương nhu",
+        "sku": "",
+        "price": 26000,
+        "originalPrice": 37000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-huong-nhu.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Hương nhu"
+        }
+      },
+      {
+        "id": "tm_huong-nhu_100",
+        "name": "100g Hương nhu",
+        "sku": "",
+        "price": 43000,
+        "originalPrice": 62000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-huong-nhu.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Hương nhu"
+        }
+      },
+      {
+        "id": "tm_la-dua_50",
+        "name": "50g Lá dứa",
+        "sku": "",
+        "price": 19000,
+        "originalPrice": 27000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-la-dua.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Lá dứa"
+        }
+      },
+      {
+        "id": "tm_la-dua_100",
+        "name": "100g Lá dứa",
+        "sku": "",
+        "price": 32000,
+        "originalPrice": 45000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-la-dua.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Lá dứa"
+        }
+      },
+      {
+        "id": "tm_huong-thao_50",
+        "name": "50g Hương thảo",
+        "sku": "",
+        "price": 25000,
+        "originalPrice": 35000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-huong-thao.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Hương thảo"
+        }
+      },
+      {
+        "id": "tm_huong-thao_100",
+        "name": "100g Hương thảo",
+        "sku": "",
+        "price": 41000,
+        "originalPrice": 58000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-huong-thao.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Hương thảo"
+        }
+      },
+      {
+        "id": "tm_oai-huong_50",
+        "name": "50g Oải hương",
+        "sku": "",
+        "price": 36000,
+        "originalPrice": 51000,
+        "weight": 50,
+        "image": "/assets/products/uploads/thao-moc-oai-huong.webp",
+        "options": {
+          "Quy cách": "50g",
+          "Loại thảo mộc": "Oải hương"
+        }
+      },
+      {
+        "id": "tm_oai-huong_100",
+        "name": "100g Oải hương",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": 85000,
+        "weight": 100,
+        "image": "/assets/products/uploads/thao-moc-oai-huong.webp",
+        "options": {
+          "Quy cách": "100g",
+          "Loại thảo mộc": "Oải hương"
+        }
       }
     ],
     "slug": "thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon",
@@ -1869,61 +2465,66 @@ const PRODUCTS = [
   {
     "id": "shopee_23752423694",
     "sku": "SP-23752423694",
-    "categoryId": "bep-xong",
+    "categoryId": "phu-kien",
     "name": "Đế gốm đựng nến tealight",
-    "price": 30000,
-    "originalPrice": null,
-    "shortDesc": "Đế gốm có cán dài để đựng nến tealight cho đèn xông và bếp xông. Màu trắng, đen hoặc ly đựng nến niêu đất.",
+    "price": 20000,
+    "originalPrice": 28000,
+    "shortDesc": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
     "tag": "Sale",
     "weight": 50,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Đế gốm trắng",
+          "Đế gốm đen"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Đế gốm trắng": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "Đế gốm đen": "/assets/products/uploads/pl-v-gom-den.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791517083602-chatgpt-image-18-17-03-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791517088991-chatgpt-image-18-19-13-10-thg-8-2026.webp",
-      "/assets/products/mirrored/12a70968.webp",
-      "/assets/products/mirrored/dd1d28f0.webp",
-      "/assets/products/mirrored/5109856e.webp",
-      "/assets/products/mirrored/4a022e45.webp",
-      "/assets/products/mirrored/47339075.webp",
-      "/assets/products/mirrored/0ed3b822.webp"
+      "/assets/products/uploads/phu-kien-gom-1.webp",
+      "/assets/products/uploads/phu-kien-gom-2.webp",
+      "/assets/products/uploads/phu-kien-gom-3.webp",
+      "/assets/products/uploads/phu-kien-gom-4.webp",
+      "/assets/products/uploads/phu-kien-gom-5.webp",
+      "/assets/products/uploads/phu-kien-gom-6.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_221952128688",
-        "name": "Đế Trắng - gốm",
+        "name": "Đế gốm trắng",
         "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 50,
-        "image": "/assets/products/mirrored/130a52de.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_320267970308",
-        "name": "Ly đựng Nến niêu đất",
-        "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
-        "weight": 50,
-        "image": "/assets/products/uploads/1791517097288-chatgpt-image-18-20-21-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-gom-trang.webp",
+        "options": {
+          "Màu": "Đế gốm trắng"
+        }
       },
       {
         "id": "shopee_variant_221952128687",
-        "name": "Đế Đen - gốm",
+        "name": "Đế gốm đen",
         "sku": "",
-        "price": 22000,
-        "originalPrice": 35000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 50,
-        "image": "/assets/products/mirrored/5623155a.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-gom-den.webp",
+        "options": {
+          "Màu": "Đế gốm đen"
+        }
       }
     ],
     "slug": "de-dung-nen-tealight-dung-xong-tinh-dau-thao-moc",
     "seoTitle": "Đế gốm đựng nến tealight có cán dài | Phương Lâm",
-    "seoDescription": "Đế gốm sứ trắng hoặc đen có cán dài, đựng nến tealight cho đèn xông tinh dầu và bếp xông, đặt và thay nến không chạm tay vào chỗ nóng. Dài 8,3 cm.",
+    "seoDescription": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
     "code": "S15"
   },
   {
@@ -1987,8 +2588,8 @@ const PRODUCTS = [
     "sku": "SP-22353875434",
     "categoryId": "thao-moc-xong",
     "name": "Combo thảo mộc khô xông nhà Phương Lâm",
-    "price": 58000,
-    "originalPrice": null,
+    "price": 46000,
+    "originalPrice": 65000,
     "shortDesc": "Combo thảo mộc khô phối sẵn theo gói, dùng với bếp xông. Thành phần ghi trên bao bì từng gói.",
     "tag": "Bán chạy",
     "weight": 200,
@@ -1996,90 +2597,94 @@ const PRODUCTS = [
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791429700763-chatgpt-image-18-33-30-13-thg-8-2026.webp",
-      "/assets/products/uploads/1791429688559-chatgpt-image-18-45-14-13-thg-8-2026-2.webp",
-      "/assets/products/uploads/1791429705054-sds.webp",
-      "/assets/products/uploads/1791429710930-chatgpt-image-18-52-30-10-thg-8-2026.webp"
+      "/assets/products/uploads/combo-thao-moc-bia-1.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-2.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-3.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-4.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-5.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-6.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-7.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-8.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_238169116862",
         "name": "GÓI THANH LỌC KO KHÍ",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429747968-chatgpt-image-19-21-41-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-thanh-loc.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116864",
         "name": "GÓI XÔNG XUA MUỖI",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429753567-chatgpt-image-19-24-56-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-xua-muoi.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116859",
         "name": "GÓI XÔNG NHÀ MỚI",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429764780-chatgpt-image-19-28-36-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-nha-moi.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116861",
         "name": "GÓI XÔNG THƯ GIÃN",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429768226-chatgpt-image-19-04-53-10-thg-8-2026-2-2.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-thu-gian.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_355817710874",
         "name": "GÓI COMBO 12 LOẠI",
         "sku": "",
-        "price": 60000,
-        "originalPrice": 103000,
+        "price": 69000,
+        "originalPrice": 98000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429773228-chatgpt-image-19-34-28-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-mix12.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116860",
         "name": "GÓI XÔNG KHỬ MÙI",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429779036-chatgpt-image-19-35-48-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-khu-mui.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_238169116863",
         "name": "GÓI XÔNG GIẢI CẢM",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429781578-chatgpt-image-19-37-19-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-giai-cam.webp",
         "options": {}
       },
       {
         "id": "shopee_variant_286959241893",
         "name": "GÓI XÔNG TẨY UẾ",
         "sku": "",
-        "price": 47000,
-        "originalPrice": 81000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791429786147-chatgpt-image-19-09-40-10-thg-8-2026.webp",
+        "image": "/assets/products/uploads/combo-thao-moc-nong-am.webp",
         "options": {}
       }
     ],
@@ -2093,8 +2698,8 @@ const PRODUCTS = [
     "sku": "SP-22080262041",
     "categoryId": "bep-xong",
     "name": "Đèn xông tinh dầu bằng gốm dùng nến tealight",
-    "price": 89000,
-    "originalPrice": null,
+    "price": 62000,
+    "originalPrice": 89000,
     "shortDesc": "Đèn xông tinh dầu gốm sứ dùng nến tealight, nhiều mẫu hoa trắng, búp sen, đài sen; có lựa chọn kèm đế trắng.",
     "tag": "Nổi bật",
     "weight": 333,
@@ -2110,28 +2715,22 @@ const PRODUCTS = [
       {
         "name": "Kiểu dáng",
         "values": [
-          "BÚP SEN + ĐẾ TRẮNG",
-          "ĐÈN TO + ĐẾ TRẮNG",
-          "ĐÈN NHỎ + ĐẾ TRẮNG",
-          "ĐÀI SEN + ĐẾ TRẮNG",
-          "HOA TRẮNG NHỎ",
-          "BÚP SEN",
-          "ĐÀI SEN",
-          "HOA TRẮNG TO"
+          "Hoa trắng nhỏ",
+          "Hoa trắng to",
+          "Búp sen",
+          "Đài sen"
         ]
       }
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/1791517127355-chatgpt-image-18-39-38-10-thg-8-2026.webp",
-      "/assets/products/mirrored/35bad26e.webp",
-      "/assets/products/mirrored/c8b1c450.webp",
-      "/assets/products/mirrored/dc290562.webp",
-      "/assets/products/mirrored/1af6be42.webp",
-      "/assets/products/mirrored/337d4903.webp",
-      "/assets/products/mirrored/d6af1029.webp",
-      "/assets/products/mirrored/950d8fc2.webp",
-      "/assets/products/mirrored/262cd1a5.webp"
+      "/assets/products/uploads/den-xong-1.webp",
+      "/assets/products/uploads/den-xong-2.webp",
+      "/assets/products/uploads/den-xong-3.webp",
+      "/assets/products/uploads/den-xong-4.webp",
+      "/assets/products/uploads/den-xong-5.webp",
+      "/assets/products/uploads/den-xong-6.webp",
+      "/assets/products/uploads/den-xong-7.webp"
     ],
     "variants": [
       {
@@ -2141,36 +2740,36 @@ const PRODUCTS = [
         "price": 95000,
         "originalPrice": 150000,
         "weight": 400,
-        "image": "/assets/products/mirrored/cc48756e.webp",
+        "image": "/assets/products/uploads/pl-v-den-bupsende.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "BÚP SEN + ĐẾ TRẮNG"
+          "Kiểu dáng": "Búp sen"
         }
       },
       {
         "id": "shopee_variant_214581260520",
         "name": "HOA TRẮNG NHỎ",
         "sku": "2",
-        "price": 65000,
-        "originalPrice": 110000,
+        "price": 62000,
+        "originalPrice": 89000,
         "weight": 400,
-        "image": "/assets/products/mirrored/805754e1.webp",
+        "image": "/assets/products/uploads/pl-v-den-hoanho.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "HOA TRẮNG NHỎ"
+          "Kiểu dáng": "Hoa trắng nhỏ"
         }
       },
       {
         "id": "shopee_variant_49699073016",
         "name": "ĐÈN TO + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 115000,
-        "originalPrice": 170000,
+        "price": 102000,
+        "originalPrice": 145000,
         "weight": 400,
-        "image": "/assets/products/mirrored/9484b668.webp",
+        "image": "/assets/products/uploads/pl-v-den-tode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "ĐÈN TO + ĐẾ TRẮNG"
+          "Kiểu dáng": "Hoa trắng to"
         }
       },
       {
@@ -2180,62 +2779,62 @@ const PRODUCTS = [
         "price": 75000,
         "originalPrice": 120000,
         "weight": 400,
-        "image": "/assets/products/mirrored/2712a0ba.webp",
+        "image": "/assets/products/uploads/pl-v-den-bupsen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "BÚP SEN"
+          "Kiểu dáng": "Búp sen"
         }
       },
       {
         "id": "shopee_variant_385209422961",
         "name": "ĐÀI SEN",
         "sku": "2",
-        "price": 79000,
-        "originalPrice": 150000,
+        "price": 67000,
+        "originalPrice": 95000,
         "weight": 500,
-        "image": "/assets/products/mirrored/de42a70b.webp",
+        "image": "/assets/products/uploads/pl-v-den-daisen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "ĐÀI SEN"
+          "Kiểu dáng": "Đài sen"
         }
       },
       {
         "id": "shopee_variant_49699073015",
         "name": "ĐÈN NHỎ + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 79000,
-        "originalPrice": 120000,
+        "price": 74000,
+        "originalPrice": 105000,
         "weight": 400,
-        "image": "/assets/products/mirrored/eb23643c.webp",
+        "image": "/assets/products/uploads/pl-v-den-nhode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "ĐÈN NHỎ + ĐẾ TRẮNG"
+          "Kiểu dáng": "Hoa trắng nhỏ"
         }
       },
       {
         "id": "shopee_variant_385209422962",
         "name": "ĐÀI SEN + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 95000,
-        "originalPrice": 150000,
+        "price": 83000,
+        "originalPrice": 119000,
         "weight": 500,
-        "image": "/assets/products/mirrored/5301d87f.webp",
+        "image": "/assets/products/uploads/pl-v-den-daisende.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "ĐÀI SEN + ĐẾ TRẮNG"
+          "Kiểu dáng": "Đài sen"
         }
       },
       {
         "id": "shopee_variant_214581260521",
         "name": "HOA TRẮNG TO",
         "sku": "2",
-        "price": 99000,
-        "originalPrice": 150000,
+        "price": 90000,
+        "originalPrice": 129000,
         "weight": 600,
-        "image": "/assets/products/mirrored/aa457a01.webp",
+        "image": "/assets/products/uploads/pl-v-den-hoato.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "HOA TRẮNG TO"
+          "Kiểu dáng": "Hoa trắng to"
         }
       }
     ],
@@ -2248,10 +2847,10 @@ const PRODUCTS = [
     "id": "shopee_19636361517",
     "sku": "SP-19636361517",
     "categoryId": "nen-thom",
-    "name": "Vỉ 10 nến tealight loại 2 giờ hoặc 4 giờ",
-    "price": 40000,
-    "originalPrice": null,
-    "shortDesc": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2 giờ hoặc 4 giờ, trắng, trơn hoặc hương lài.",
+    "name": "Vỉ 10 nến tealight loại 2, 4 hoặc 8 giờ",
+    "price": 22000,
+    "originalPrice": 32000,
+    "shortDesc": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài.",
     "tag": "Sale",
     "weight": 100,
     "hidden": false,
@@ -2262,20 +2861,15 @@ const PRODUCTS = [
           "4 Giờ Mai",
           "4 Giờ Trơn",
           "4 Giờ Lài",
-          "2h Giờ"
+          "2h Giờ",
+          "8 Giờ"
         ]
       },
       {
         "name": "Số lượng",
         "values": [
-          "2 hộp / 20V - Trơn",
-          "Hộp 10V - Trơn",
-          "Hộp 10V - Trắng",
-          "2 hộp / 20V - Đỏ",
-          "2 hộp / 20V - Vàng",
-          "2 hộp / 20V - Trắng",
-          "Hộp 10V - Lài",
-          "2 hộp / 20V - Lài"
+          "Hộp 10V",
+          "2 hộp / 20V"
         ]
       }
     ],
@@ -2283,117 +2877,132 @@ const PRODUCTS = [
     "images": [
       "/assets/products/uploads/1777466149628-chatgpt-image-19-34-30-29-thg-4-2026.webp",
       "/assets/products/uploads/1777466421671-chatgpt-image-19-36-10-29-thg-4-2026.webp",
-      "/assets/products/uploads/1777466423224-chatgpt-image-19-39-43-29-thg-4-2026.webp"
+      "/assets/products/uploads/1777466423224-chatgpt-image-19-39-43-29-thg-4-2026.webp",
+      "/assets/products/uploads/1797510022941-anh-chatgpt-10-13-00-25-thg-11-2026-1.webp",
+      "/assets/products/uploads/1797510023184-anh-chatgpt-10-13-02-25-thg-11-2026-3.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_181860225801",
         "name": "2 HỘP/ 20V 4H TRƠN🤍",
         "sku": "",
-        "price": 38000,
-        "originalPrice": 55000,
+        "price": 53000,
+        "originalPrice": 75000,
         "weight": 100,
-        "image": "/assets/products/mirrored/fb091dc4.webp",
+        "image": "/assets/products/uploads/nen-20v-tron.webp",
         "options": {
           "Loại": "4 Giờ Trơn",
-          "Số lượng": "2 hộp / 20V - Trơn"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
         "id": "shopee_variant_281265692611",
         "name": "HỘP 10V TRƠN 4H🤍",
         "sku": "",
-        "price": 19000,
-        "originalPrice": 25000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 100,
-        "image": "/assets/products/mirrored/7b5113de.webp",
+        "image": "/assets/products/uploads/nen-10v-tron.webp",
         "options": {
           "Loại": "4 Giờ Trơn",
-          "Số lượng": "Hộp 10V - Trơn"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
         "id": "shopee_variant_281265692609",
         "name": "HỘP 10V TRẮNG 4H🤍",
         "sku": "",
-        "price": 16000,
-        "originalPrice": 22000,
+        "price": 27000,
+        "originalPrice": 39000,
         "weight": 100,
-        "image": "/assets/products/mirrored/720aea9f.webp",
+        "image": "/assets/products/uploads/nen-10v-trang.webp",
         "options": {
           "Loại": "4 Giờ Mai",
-          "Số lượng": "Hộp 10V - Trắng"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
         "id": "shopee_variant_281265692610",
         "name": "HỘP 10V TRẮNG 2H🤍",
         "sku": "",
-        "price": 14000,
-        "originalPrice": 20000,
+        "price": 22000,
+        "originalPrice": 32000,
         "weight": 100,
-        "image": "/assets/products/mirrored/55ec03bd.webp",
+        "image": "/assets/products/uploads/nen-10v-trang.webp",
         "options": {
           "Loại": "2h Giờ",
-          "Số lượng": "Hộp 10V - Trắng"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
         "id": "shopee_variant_220387704321",
         "name": "2 HỘP/ 20V 4H🤍",
         "sku": "",
-        "price": 32000,
-        "originalPrice": 45000,
+        "price": 50000,
+        "originalPrice": 72000,
         "weight": 100,
-        "image": "/assets/products/mirrored/84610ca8.webp",
+        "image": "/assets/products/uploads/nen-20v-trang.webp",
         "options": {
           "Loại": "4 Giờ Mai",
-          "Số lượng": "2 hộp / 20V - Trắng"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
         "id": "shopee_variant_291432885081",
         "name": "HỘP 10V LÀI 4H💛",
         "sku": "",
-        "price": 25000,
-        "originalPrice": 30000,
+        "price": 34000,
+        "originalPrice": 49000,
         "weight": 100,
-        "image": "/assets/products/mirrored/c5d70fd1.webp",
+        "image": "/assets/products/uploads/1797509911127-vi-10-vien-4h-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
-          "Số lượng": "Hộp 10V - Lài"
+          "Số lượng": "Hộp 10V"
         }
       },
       {
         "id": "shopee_variant_272429767579",
         "name": "2 HỘP/ 20V 4H - LÀI🔥",
         "sku": "",
-        "price": 55000,
-        "originalPrice": 70000,
+        "price": 62000,
+        "originalPrice": 89000,
         "weight": 100,
-        "image": "/assets/products/mirrored/4283a5c2.webp",
+        "image": "/assets/products/uploads/nen-20v-lai.webp",
         "options": {
           "Loại": "4 Giờ Lài",
-          "Số lượng": "2 hộp / 20V - Lài"
+          "Số lượng": "2 hộp / 20V"
         }
       },
       {
         "id": "shopee_variant_240485670557",
         "name": "2 HỘP/ 20V 2H🤍",
         "sku": "",
-        "price": 28000,
-        "originalPrice": 35000,
+        "price": 48000,
+        "originalPrice": 69000,
         "weight": 100,
-        "image": "/assets/products/mirrored/099fcfd4.webp",
+        "image": "/assets/products/uploads/nen-20v-trang.webp",
         "options": {
           "Loại": "2h Giờ",
-          "Số lượng": "2 hộp / 20V - Trắng"
+          "Số lượng": "2 hộp / 20V"
+        }
+      },
+      {
+        "id": "vi10_8h_trang",
+        "name": "HỘP 10V TRẮNG 8H",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": 85000,
+        "weight": 250,
+        "image": "/assets/products/uploads/nen-8h-vi-10-1.webp",
+        "options": {
+          "Loại": "8 Giờ",
+          "Số lượng": "Hộp 10V"
         }
       }
     ],
     "slug": "vi-nen-tealight-2h-4h-khong-khoi-khong-mui-10-vien-vi",
-    "seoTitle": "Hộp 10 nến tealight 2 giờ, 4 giờ | Phương Lâm",
-    "seoDescription": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2 giờ hoặc 4 giờ, trắng, trơn hoặc hương lài. Dùng cho đèn xông, bếp xông, hâm trà, trang trí.",
+    "seoTitle": "Hộp 10 nến tealight 2, 4, 8 giờ | Phương Lâm",
+    "seoDescription": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài. Dùng cho đèn xông, bếp xông, hâm trà, trang trí.",
     "code": "S05"
   },
   {
@@ -2401,21 +3010,34 @@ const PRODUCTS = [
     "sku": "SP-6203380691",
     "categoryId": "nen-ly",
     "name": "Nến ly nơ lớn dùng thờ cúng",
-    "price": 195000,
-    "originalPrice": null,
+    "price": 175000,
+    "originalPrice": 250000,
     "shortDesc": "Nến ly nơ lớn thờ cúng, mỗi ly cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly.",
     "tag": "Mới",
     "weight": 1000,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Màu Sắc",
+        "values": [
+          "Vàng",
+          "Đỏ"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu Sắc": {
+        "Vàng": "/assets/products/uploads/pl-v-ly-vang.webp",
+        "Đỏ": "/assets/products/uploads/pl-v-ly-do.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791535376696-chatgpt-image-16-33-52-19-thg-7-2026.webp",
-      "/assets/products/mirrored/9719b9db.webp",
-      "/assets/products/mirrored/db423a79.webp",
-      "/assets/products/mirrored/f63537e2.webp",
-      "/assets/products/mirrored/1fcc64b4.webp",
-      "/assets/products/mirrored/32fa3b73.webp"
+      "/assets/products/uploads/nen-ly-no-lon-1.webp",
+      "/assets/products/uploads/nen-ly-no-lon-2.webp",
+      "/assets/products/uploads/nen-ly-no-lon-3.webp",
+      "/assets/products/uploads/nen-ly-no-lon-4.webp",
+      "/assets/products/uploads/nen-ly-no-lon-5.webp",
+      "/assets/products/uploads/nen-ly-no-lon-6.webp"
     ],
     "variants": [
       {
@@ -2423,35 +3045,29 @@ const PRODUCTS = [
         "name": "Vàng",
         "sku": "",
         "price": 175000,
-        "originalPrice": 195000,
+        "originalPrice": 250000,
         "weight": 2000,
-        "image": "/assets/products/mirrored/b0948bfb.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-ly-vang.webp",
+        "options": {
+          "Màu Sắc": "Vàng"
+        }
       },
       {
         "id": "shopee_variant_8641104010",
         "name": "Đỏ",
         "sku": "",
         "price": 175000,
-        "originalPrice": 195000,
+        "originalPrice": 250000,
         "weight": 2000,
-        "image": "/assets/products/mirrored/79fab2eb.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_8641104011",
-        "name": "Trắng(Thánh Giá)",
-        "sku": "",
-        "price": 175000,
-        "originalPrice": 195000,
-        "weight": 2000,
-        "image": "/assets/products/mirrored/746ae758.webp",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-ly-do.webp",
+        "options": {
+          "Màu Sắc": "Đỏ"
+        }
       }
     ],
     "slug": "nen-ly-72h-no-lon-tho-cung-khong-khoi-phuong-lam",
     "seoTitle": "Nến ly nơ lớn thờ cúng cháy 3–4 ngày | Phương Lâm",
-    "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu vàng, đỏ hoặc trắng (Thánh Giá).",
+    "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu vàng hoặc đỏ.",
     "code": "S55"
   },
   {
@@ -2459,68 +3075,75 @@ const PRODUCTS = [
     "sku": "SP-4903385000",
     "categoryId": "nen-ly",
     "name": "Nến ly nơ đại 120 giờ dùng thờ cúng",
-    "price": 190000,
-    "originalPrice": null,
+    "price": 259000,
+    "originalPrice": 370000,
     "shortDesc": "Nến ly nơ đại thờ cúng cao 22 cm, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly.",
     "tag": "",
     "weight": 1000,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Hộp Nơ Đại (Vàng)",
+          "Hộp Nơ Đại (Đỏ)"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Hộp Nơ Đại (Vàng)": "/assets/products/uploads/pl-v-dai-vang.webp",
+        "Hộp Nơ Đại (Đỏ)": "/assets/products/uploads/pl-v-dai-do.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791536300504-chatgpt-image-16-35-44-19-thg-7-2026.webp",
-      "/assets/products/mirrored/5dccccf3.webp",
-      "/assets/products/mirrored/eeaa83a2.webp",
-      "/assets/products/mirrored/fc1c4310.webp"
+      "/assets/products/uploads/nen-ly-no-dai-1.webp",
+      "/assets/products/uploads/nen-ly-no-dai-2.webp",
+      "/assets/products/uploads/nen-ly-no-dai-3.webp",
+      "/assets/products/uploads/nen-ly-no-dai-4.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_8642375206",
         "name": "Hộp Nơ Đại (Vàng)",
         "sku": "",
-        "price": 230000,
-        "originalPrice": 320000,
+        "price": 259000,
+        "originalPrice": 370000,
         "weight": 2000,
-        "image": "",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_77432782821",
-        "name": "Hộp Nơ Đại (Trắng)",
-        "sku": "",
-        "price": 230000,
-        "originalPrice": 320000,
-        "weight": 2000,
-        "image": "",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-dai-vang.webp",
+        "options": {
+          "Màu": "Hộp Nơ Đại (Vàng)"
+        }
       },
       {
         "id": "shopee_variant_8642375205",
         "name": "Hộp Nơ Đại (Đỏ)",
         "sku": "",
-        "price": 230000,
-        "originalPrice": 320000,
+        "price": 259000,
+        "originalPrice": 370000,
         "weight": 2000,
-        "image": "",
-        "options": {}
+        "image": "/assets/products/uploads/pl-v-dai-do.webp",
+        "options": {
+          "Màu": "Hộp Nơ Đại (Đỏ)"
+        }
       }
     ],
     "slug": "nen-ly-no-dai-120h-tho-cung-no-dai-khong-khoi-trang-nghiem",
     "seoTitle": "Nến ly nơ đại thờ cúng cháy 120 giờ | Phương Lâm",
-    "seoDescription": "Nến ly nơ đại thờ cúng cao 22 cm, cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly (3 cặp), chọn màu vàng, đỏ hoặc trắng.",
+    "seoDescription": "Nến ly nơ đại thờ cúng cao 22 cm, cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly (3 cặp), chọn màu vàng hoặc đỏ.",
     "code": "S54"
   },
   {
     "id": "shopee_54367578815",
     "sku": "",
     "categoryId": "tui-thom",
-    "name": "Túi Thơm Treo Xe, Treo Phòng, Tủ Quần Áo PHUONGLAM – Ngọc Am, Xá Xị Đỏ, Hoa Đại Hồi, Cà Phê Rang",
+    "name": "Túi thơm vải treo xe, tủ quần áo – Phương Lâm",
     "slug": "tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang",
-    "price": 32000,
-    "originalPrice": null,
-    "shortDesc": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày; mùi ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang. Có ruột thay thế.",
-    "seoTitle": "Túi thơm treo xe, tủ quần áo gỗ và thảo mộc | Phương Lâm",
-    "seoDescription": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày: mùi ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang. Khoảng 70 g, có ruột thay thế.",
+    "price": 17000,
+    "originalPrice": 24000,
+    "shortDesc": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày; mùi ngọc am, xá xị đỏ, cà phê rang. Có ruột thay thế.",
+    "seoTitle": "Túi thơm vải treo xe, tủ quần áo | Phương Lâm",
+    "seoDescription": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày: mùi ngọc am, xá xị đỏ, cà phê rang. Khoảng 70 g, có ruột thay thế.",
     "tag": "Bán chạy",
     "weight": null,
     "hidden": false,
@@ -2528,433 +3151,132 @@ const PRODUCTS = [
       {
         "name": "PHÂN LOẠI",
         "values": [
-          "Túi thơm hoa hồi🔥",
-          "Túi thơm hạt cà phê🔥",
-          "Túi thơm ngọc am🔥",
-          "Hạt cà phê thay thế",
-          "Ngọc am thay thế",
-          "Xá xị thay thế",
           "Túi thơm xá xị🔥",
-          "2 Thanh Gỗ Treo🔥",
-          "Hoa đại hồi thay thế"
+          "Túi thơm ngọc am🔥",
+          "Túi thơm hạt cà phê🔥",
+          "Xá xị thay thế",
+          "Ngọc am thay thế",
+          "Hạt cà phê thay thế",
+          "2 Thanh Gỗ Treo🔥"
         ]
       }
     ],
     "optionImages": {
       "PHÂN LOẠI": {
-        "Túi thơm xá xị🔥": "/assets/products/mirrored/1b9465fecc41.webp",
-        "Túi thơm ngọc am🔥": "/assets/products/mirrored/a75d25964b80.webp",
-        "Túi thơm hoa hồi🔥": "/assets/products/mirrored/eeeb7142d423.webp",
-        "Túi thơm hạt cà phê🔥": "/assets/products/mirrored/bc6cb6cd14fc.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/mirrored/6f19f1ebfbbc.webp",
-        "Xá xị thay thế": "/assets/products/mirrored/f8324fd965b6.webp",
-        "Ngọc am thay thế": "/assets/products/mirrored/fcc9ec4ce015.webp",
-        "Hoa đại hồi thay thế": "/assets/products/mirrored/3dfb95263707.webp",
-        "Hạt cà phê thay thế": "/assets/products/mirrored/d72ac491ff76.webp"
+        "Túi thơm xá xị🔥": "/assets/products/uploads/pl-v-tui-xaxi.webp",
+        "Túi thơm ngọc am🔥": "/assets/products/uploads/pl-v-tui-ngocam.webp",
+        "Túi thơm hạt cà phê🔥": "/assets/products/uploads/pl-v-tui-cafe.webp",
+        "Xá xị thay thế": "/assets/products/uploads/pl-v-tt-xaxi.webp",
+        "Ngọc am thay thế": "/assets/products/uploads/pl-v-tt-ngocam.webp",
+        "Hạt cà phê thay thế": "/assets/products/uploads/pl-v-tt-cafe.webp",
+        "2 Thanh Gỗ Treo🔥": "/assets/products/uploads/pl-v-tui-thanh.webp"
       }
     },
     "images": [
-      "/assets/products/mirrored/a9132335caa7.webp",
-      "/assets/products/mirrored/b272b04e9c23.webp",
-      "/assets/products/mirrored/98b14de57344.webp",
-      "/assets/products/mirrored/186777c7d5cd.webp",
-      "/assets/products/mirrored/9ea6ace4d46e.webp",
-      "/assets/products/mirrored/3efa66f186f6.webp",
-      "/assets/products/mirrored/bb60e3de852c.webp",
-      "/assets/products/mirrored/840a260c5918.webp"
+      "/assets/products/uploads/tui-vai-1.webp",
+      "/assets/products/uploads/tui-vai-2.webp",
+      "/assets/products/uploads/tui-vai-3.webp",
+      "/assets/products/uploads/tui-vai-4.webp",
+      "/assets/products/uploads/tui-vai-5.webp",
+      "/assets/products/uploads/tui-vai-6.webp",
+      "/assets/products/uploads/tui-vai-7.webp",
+      "/assets/products/uploads/tui-vai-8.webp"
     ],
     "variants": [
       {
-        "id": "361488526196",
-        "name": "Túi thơm hoa hồi🔥",
-        "sku": "720860_tui_thom_hoa_hoi",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/eeeb7142d423.webp",
+        "id": "361488526194",
+        "name": "Túi thơm xá xị🔥",
+        "sku": "720860_tui_thom_xa_xi",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-xaxi.webp",
         "options": {
-          "PHÂN LOẠI": "Túi thơm hoa hồi🔥"
-        }
-      },
-      {
-        "id": "361488526197",
-        "name": "Túi thơm hạt cà phê🔥",
-        "sku": "720860_tui_thom_hat_ca_phe",
-        "price": 62000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/bc6cb6cd14fc.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi thơm hạt cà phê🔥"
+          "PHÂN LOẠI": "Túi thơm xá xị🔥"
         }
       },
       {
         "id": "361488526195",
         "name": "Túi thơm ngọc am🔥",
         "sku": "720860_tui_thom_ngoc_am",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/a75d25964b80.webp",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-ngocam.webp",
         "options": {
           "PHÂN LOẠI": "Túi thơm ngọc am🔥"
         }
       },
       {
-        "id": "361488526201",
-        "name": "Hạt cà phê thay thế",
-        "sku": "720860_hat_ca_phe_thay_the",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/d72ac491ff76.webp",
+        "id": "361488526197",
+        "name": "Túi thơm hạt cà phê🔥",
+        "sku": "720860_tui_thom_hat_ca_phe",
+        "price": 35000,
+        "originalPrice": 49600,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-cafe.webp",
         "options": {
-          "PHÂN LOẠI": "Hạt cà phê thay thế"
-        }
-      },
-      {
-        "id": "361488526199",
-        "name": "Ngọc am thay thế",
-        "sku": "720860_ngoc_am_thay_the",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/fcc9ec4ce015.webp",
-        "options": {
-          "PHÂN LOẠI": "Ngọc am thay thế"
+          "PHÂN LOẠI": "Túi thơm hạt cà phê🔥"
         }
       },
       {
         "id": "361488526198",
         "name": "Xá xị thay thế",
         "sku": "720860_xa_xi_thay_the",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/f8324fd965b6.webp",
+        "price": 18000,
+        "originalPrice": 25600,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-xaxi.webp",
         "options": {
           "PHÂN LOẠI": "Xá xị thay thế"
         }
       },
       {
-        "id": "361488526194",
-        "name": "Túi thơm xá xị🔥",
-        "sku": "720860_tui_thom_xa_xi",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/1b9465fecc41.webp",
+        "id": "361488526199",
+        "name": "Ngọc am thay thế",
+        "sku": "720860_ngoc_am_thay_the",
+        "price": 18000,
+        "originalPrice": 25600,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-ngocam.webp",
         "options": {
-          "PHÂN LOẠI": "Túi thơm xá xị🔥"
+          "PHÂN LOẠI": "Ngọc am thay thế"
+        }
+      },
+      {
+        "id": "361488526201",
+        "name": "Hạt cà phê thay thế",
+        "sku": "720860_hat_ca_phe_thay_the",
+        "price": 27000,
+        "originalPrice": 39200,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tt-cafe.webp",
+        "options": {
+          "PHÂN LOẠI": "Hạt cà phê thay thế"
         }
       },
       {
         "id": "326512681886",
         "name": "2 Thanh Gỗ Treo🔥",
         "sku": "720860_2_thanh_go_treo",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/6f19f1ebfbbc.webp",
+        "price": 17000,
+        "originalPrice": 24000,
+        "weight": 100,
+        "image": "/assets/products/uploads/pl-v-tui-thanh.webp",
         "options": {
           "PHÂN LOẠI": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "361488526200",
-        "name": "Hoa đại hồi thay thế",
-        "sku": "720860_hoa_dai_hoi_thay_the",
-        "price": 38000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/3dfb95263707.webp",
-        "options": {
-          "PHÂN LOẠI": "Hoa đại hồi thay thế"
         }
       }
     ],
     "code": "S30"
   },
   {
-    "id": "p_1791429972397_g7kgf",
-    "slug": "tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang-ban-sao",
-    "sku": "",
-    "categoryId": "thao-moc-xong",
-    "name": "Túi Thơm Treo Xe, Treo Phòng, Tủ Quần Áo PHUONGLAM – Ngọc Am, Xá Xị Đỏ, Hoa Đại Hồi, Cà Phê Rang - bản sao",
-    "price": 32000,
-    "originalPrice": null,
-    "shortDesc": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày; mùi ngọc am, xá xị đỏ, hoa đại hồi, cà phê rang. Có ruột thay thế.",
-    "seoTitle": "",
-    "seoDescription": "",
-    "tag": "Bán chạy",
-    "weight": null,
-    "hidden": true,
-    "optionGroups": [
-      {
-        "name": "PHÂN LOẠI",
-        "values": [
-          "Túi thơm hoa hồi🔥",
-          "Túi thơm hạt cà phê🔥",
-          "Túi thơm ngọc am🔥",
-          "Hạt cà phê thay thế",
-          "Ngọc am thay thế",
-          "Xá xị thay thế",
-          "Túi thơm xá xị🔥",
-          "2 Thanh Gỗ Treo🔥",
-          "Hoa đại hồi thay thế"
-        ]
-      }
-    ],
-    "optionImages": {
-      "PHÂN LOẠI": {
-        "Túi thơm xá xị🔥": "/assets/products/mirrored/1b9465fecc41.webp",
-        "Túi thơm ngọc am🔥": "/assets/products/mirrored/a75d25964b80.webp",
-        "Túi thơm hoa hồi🔥": "/assets/products/mirrored/eeeb7142d423.webp",
-        "Túi thơm hạt cà phê🔥": "/assets/products/mirrored/bc6cb6cd14fc.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/mirrored/6f19f1ebfbbc.webp",
-        "Xá xị thay thế": "/assets/products/mirrored/f8324fd965b6.webp",
-        "Ngọc am thay thế": "/assets/products/mirrored/fcc9ec4ce015.webp",
-        "Hoa đại hồi thay thế": "/assets/products/mirrored/3dfb95263707.webp",
-        "Hạt cà phê thay thế": "/assets/products/mirrored/d72ac491ff76.webp"
-      }
-    },
-    "images": [
-      "/assets/products/mirrored/a9132335caa7.webp",
-      "/assets/products/mirrored/b272b04e9c23.webp",
-      "/assets/products/mirrored/98b14de57344.webp",
-      "/assets/products/mirrored/186777c7d5cd.webp",
-      "/assets/products/mirrored/9ea6ace4d46e.webp",
-      "/assets/products/mirrored/3efa66f186f6.webp",
-      "/assets/products/mirrored/bb60e3de852c.webp",
-      "/assets/products/mirrored/840a260c5918.webp"
-    ],
-    "variants": [
-      {
-        "id": "p_1791429972397_ig1u8",
-        "name": "Túi thơm hoa hồi🔥",
-        "sku": "",
-        "price": 55000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/eeeb7142d423.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi thơm hoa hồi🔥"
-        }
-      },
-      {
-        "id": "p_1791429972397_4o1ux",
-        "name": "Túi thơm hạt cà phê🔥",
-        "sku": "",
-        "price": 62000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/bc6cb6cd14fc.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi thơm hạt cà phê🔥"
-        }
-      },
-      {
-        "id": "p_1791429972397_gzdwl",
-        "name": "Túi thơm ngọc am🔥",
-        "sku": "",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/a75d25964b80.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi thơm ngọc am🔥"
-        }
-      },
-      {
-        "id": "p_1791429972397_tdp8q",
-        "name": "Hạt cà phê thay thế",
-        "sku": "",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/d72ac491ff76.webp",
-        "options": {
-          "PHÂN LOẠI": "Hạt cà phê thay thế"
-        }
-      },
-      {
-        "id": "p_1791429972397_r5r1b",
-        "name": "Ngọc am thay thế",
-        "sku": "",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/fcc9ec4ce015.webp",
-        "options": {
-          "PHÂN LOẠI": "Ngọc am thay thế"
-        }
-      },
-      {
-        "id": "p_1791429972397_2fuqj",
-        "name": "Xá xị thay thế",
-        "sku": "",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/f8324fd965b6.webp",
-        "options": {
-          "PHÂN LOẠI": "Xá xị thay thế"
-        }
-      },
-      {
-        "id": "p_1791429972397_ut4pi",
-        "name": "Túi thơm xá xị🔥",
-        "sku": "",
-        "price": 49000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/1b9465fecc41.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi thơm xá xị🔥"
-        }
-      },
-      {
-        "id": "p_1791429972397_8pr8e",
-        "name": "2 Thanh Gỗ Treo🔥",
-        "sku": "",
-        "price": 32000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/6f19f1ebfbbc.webp",
-        "options": {
-          "PHÂN LOẠI": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "p_1791429972397_kg2iv",
-        "name": "Hoa đại hồi thay thế",
-        "sku": "",
-        "price": 38000,
-        "originalPrice": null,
-        "weight": null,
-        "image": "/assets/products/mirrored/3dfb95263707.webp",
-        "options": {
-          "PHÂN LOẠI": "Hoa đại hồi thay thế"
-        }
-      }
-    ]
-  },
-  {
-    "id": "shopee_57367595064",
-    "slug": "go-xong-nha-phuong-lam-ngoc-am-xa-xi-do-palo-santo",
-    "sku": "SP-57367595064",
-    "categoryId": "go-thom",
-    "name": "Gỗ xông nhà Phương Lâm – Ngọc am, xá xị đỏ, Palo Santo",
-    "price": 19200,
-    "originalPrice": 32000,
-    "shortDesc": "Gỗ ngọc am, xá xị đỏ dạng băm và thanh Palo Santo, dùng đốt xông hoặc xông với bếp để làm thơm và khử mùi phòng.",
-    "seoTitle": "Gỗ xông nhà Ngọc Am, Xá Xị Đỏ, Palo Santo | Phương Lâm",
-    "seoDescription": "Gỗ xông nhà Phương Lâm gồm ngọc am, xá xị đỏ và Palo Santo. Đốt xông hoặc dùng với bếp xông để làm thơm, khử mùi phòng. Xem phân loại và giá.",
-    "tag": "Bán chạy",
-    "weight": null,
-    "hidden": false,
-    "optionGroups": [
-      {
-        "name": "Phân Loại",
-        "values": [
-          "Gỗ băm xá xị 50g",
-          "Gỗ băm ngọc am 50g",
-          "2 Thanh Gỗ Treo🔥",
-          "Thanh Gỗ Palo 10g",
-          "Thanh Gỗ Palo 4g"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Phân Loại": {
-        "Gỗ băm xá xị 50g": "/assets/products/uploads/1791517946489-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "Gỗ băm ngọc am 50g": "/assets/products/uploads/1791517947332-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/uploads/1791517948127-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "Thanh Gỗ Palo 10g": "/assets/products/uploads/1791517949259-shopee-vn-11134207-81ztc-mtdmap9vc8aud3.webp",
-        "Thanh Gỗ Palo 4g": "/assets/products/uploads/1791517950234-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/1791517938697-shopee-vn-11134207-81ztc-msvef7wekdmx33.webp",
-      "/assets/products/uploads/1791517939681-shopee-vn-11134207-81ztc-msw6q6b67htsc8.webp",
-      "/assets/products/uploads/1791517940555-shopee-vn-11134207-81ztc-msw6rayfpwjr24.webp",
-      "/assets/products/uploads/1791517941409-shopee-vn-11134207-81ztc-msw6q9c1lzi918.webp",
-      "/assets/products/uploads/1791517942292-shopee-vn-11134207-81ztc-msveazpfdurq33.webp",
-      "/assets/products/uploads/1791517943195-shopee-vn-11134207-81ztc-msw6pzvdrh1m01.webp",
-      "/assets/products/uploads/1791517944032-shopee-vn-11134207-81ztc-msw6q43cm7lt2e.webp",
-      "/assets/products/uploads/1791517945713-shopee-vn-11134207-81ztc-mtdma8w5znr9c8.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_401488979745",
-        "name": "Gỗ băm xá xị 50g",
-        "sku": "720859_go_bam_xa_xi_50g",
-        "price": 41400,
-        "originalPrice": 69000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517946489-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "options": {
-          "Phân Loại": "Gỗ băm xá xị 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_401488979746",
-        "name": "Gỗ băm ngọc am 50g",
-        "sku": "720859_go_bam_ngoc_am_50g",
-        "price": 41400,
-        "originalPrice": 69000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517947332-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
-        "options": {
-          "Phân Loại": "Gỗ băm ngọc am 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_406512678476",
-        "name": "2 Thanh Gỗ Treo🔥",
-        "sku": "720859_2_thanh_go_treo",
-        "price": 19200,
-        "originalPrice": 32000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517948127-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "options": {
-          "Phân Loại": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_401488979743",
-        "name": "Thanh Gỗ Palo 10g",
-        "sku": "720859_thanh_go_palo_10g",
-        "price": 36000,
-        "originalPrice": 60000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517949259-shopee-vn-11134207-81ztc-mtdmap9vc8aud3.webp",
-        "options": {
-          "Phân Loại": "Thanh Gỗ Palo 10g"
-        }
-      },
-      {
-        "id": "shopee_variant_401488979744",
-        "name": "Thanh Gỗ Palo 4g",
-        "sku": "720859_thanh_go_palo_4g",
-        "price": 30000,
-        "originalPrice": 50000,
-        "weight": null,
-        "image": "/assets/products/uploads/1791517950234-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp",
-        "options": {
-          "Phân Loại": "Thanh Gỗ Palo 4g"
-        }
-      }
-    ],
-    "code": "S33"
-  },
-  {
     "id": "shopee_56102764086",
     "sku": "SP-56102764086",
     "categoryId": "phu-kien",
     "name": "Rế lót bếp xông thảo mộc đan thủ công – Phương Lâm",
-    "price": 24000,
-    "originalPrice": 40000,
+    "price": 20000,
+    "originalPrice": 28000,
     "shortDesc": "Rế lót đan thủ công từ sợi tự nhiên, đặt dưới bếp xông thảo mộc hoặc bếp xông tinh dầu để bếp đứng chắc và gọn gàng.",
     "seoTitle": "Rế lót bếp xông thảo mộc đan thủ công | Phương Lâm",
     "seoDescription": "Rế lót bếp xông Phương Lâm đan thủ công từ sợi tự nhiên, đặt dưới bếp xông thảo mộc, bếp xông tinh dầu. Có 2 kích thước: 10-13cm và 16cm.",
@@ -2972,22 +3294,22 @@ const PRODUCTS = [
     ],
     "optionImages": {
       "SIZE": {
-        "Rế 10-13cm": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp",
-        "Rế 16cm": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp"
+        "Rế 10-13cm": "/assets/products/uploads/pl-v-re.webp",
+        "Rế 16cm": "/assets/products/uploads/pl-v-re.webp"
       }
     },
     "images": [
-      "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp"
+      "/assets/products/uploads/phu-kien-re-1.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_386131497296",
         "name": "Rế 10-13cm",
         "sku": "635173_re_10_13cm",
-        "price": 24000,
-        "originalPrice": 40000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 111,
-        "image": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp",
+        "image": "/assets/products/uploads/pl-v-re.webp",
         "options": {
           "SIZE": "Rế 10-13cm"
         }
@@ -2996,10 +3318,10 @@ const PRODUCTS = [
         "id": "shopee_variant_386131497297",
         "name": "Rế 16cm",
         "sku": "635173_re_16cm",
-        "price": 27000,
-        "originalPrice": 45000,
+        "price": 22000,
+        "originalPrice": 31500,
         "weight": 111,
-        "image": "/assets/products/uploads/1791518803336-shopee-vn-11134207-81ztc-mrpu02gsjqbsc2.webp",
+        "image": "/assets/products/uploads/pl-v-re.webp",
         "options": {
           "SIZE": "Rế 16cm"
         }
@@ -3009,42 +3331,12 @@ const PRODUCTS = [
     "code": "S25"
   },
   {
-    "id": "shopee_53859220256",
-    "sku": "SP-53859220256",
-    "categoryId": "thao-moc-xong",
-    "name": "Lá dứa khô tự nhiên 100g – Phương Lâm",
-    "price": 41000,
-    "originalPrice": 63000,
-    "shortDesc": "Lá dứa khô dạng lá cắt, gói 100g, hương thơm dịu nhẹ; dùng để xông nhà, nấu nước hoặc làm nguyên liệu nấu ăn.",
-    "seoTitle": "Lá dứa khô tự nhiên 100g xông nhà | Phương Lâm",
-    "seoDescription": "Lá dứa khô 100% lá dứa, gói 100g, hương thơm dịu nhẹ. Dùng xông nhà, nấu nước hoặc làm nguyên liệu nấu ăn. Xem hướng dẫn sử dụng và bảo quản.",
-    "tag": "Sale",
-    "weight": null,
-    "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
-    "images": [
-      "/assets/products/uploads/1791518804158-shopee-vn-11134207-81ztc-mru3e3z89mv900.webp",
-      "/assets/products/uploads/1791518805032-shopee-vn-11134207-81ztc-mru3e5jma32954.webp",
-      "/assets/products/uploads/1791518805971-shopee-vn-11134207-81ztc-mrsqpdzmq8lja0.webp",
-      "/assets/products/uploads/1791518806741-shopee-vn-11134207-81ztc-mrsqp0wa8dfq70.webp",
-      "/assets/products/uploads/1791518807692-shopee-vn-11134207-81ztc-mnazm74o66tk75.webp",
-      "/assets/products/uploads/1791518808447-shopee-vn-11134207-81ztc-mnazn33ab2mgd6.webp",
-      "/assets/products/uploads/1791518809450-shopee-vn-11134207-81ztc-mndsbiv96igy8a.webp",
-      "/assets/products/uploads/1791518810563-shopee-vn-11134207-81ztc-mndsbn3pjy1486.webp",
-      "/assets/products/uploads/1791518811639-shopee-vn-11134207-81ztc-mndsc29a9mh05b.webp"
-    ],
-    "variants": [],
-    "slug": "la-dua-kho-tu-nhien-100g-phuong-lam",
-    "code": "S37"
-  },
-  {
     "id": "shopee_50267690045",
     "sku": "SP-50267690045",
     "categoryId": "go-thom",
-    "name": "Gỗ xá xị đỏ dăm bào xông nhà – Phương Lâm",
-    "price": 19200,
-    "originalPrice": 32000,
+    "name": "Gỗ xá xị đỏ xông nhà – Phương Lâm",
+    "price": 17000,
+    "originalPrice": 24000,
     "shortDesc": "Gỗ xá xị đỏ tự nhiên dạng dăm bào, hương gỗ ấm ngọt dịu; dùng với bếp xông để làm thơm và giảm cảm giác mùi ẩm, mùi bí trong phòng.",
     "seoTitle": "Gỗ xá xị đỏ dăm bào xông nhà | Phương Lâm",
     "seoDescription": "Gỗ xá xị đỏ tự nhiên dạng dăm bào, hương gỗ ấm ngọt dịu. Dùng với bếp xông để làm thơm, giảm cảm giác mùi ẩm bí. Có gói 50g, 100g và túi treo.",
@@ -3073,6 +3365,7 @@ const PRODUCTS = [
       }
     },
     "images": [
+      "/assets/products/uploads/1797435717736-go-xa-xi.webp",
       "/assets/products/uploads/1791518812525-shopee-vn-11134207-81ztc-msvevl9zsbggff.webp",
       "/assets/products/uploads/1791518813463-shopee-vn-11134207-81ztc-msy53b7j8nih7e.webp",
       "/assets/products/uploads/1791518814365-shopee-vn-11134207-81ztc-msve8k188jd2ff.webp",
@@ -3086,8 +3379,8 @@ const PRODUCTS = [
         "id": "shopee_variant_331496897599",
         "name": "Gỗ Xá Xị 50g",
         "sku": "720861_go_xa_xi_50g",
-        "price": 41400,
-        "originalPrice": 69000,
+        "price": 24000,
+        "originalPrice": 34500,
         "weight": 100,
         "image": "/assets/products/uploads/1791518818721-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
         "options": {
@@ -3098,8 +3391,8 @@ const PRODUCTS = [
         "id": "shopee_variant_331496897600",
         "name": "Gỗ Xá Xị 100g",
         "sku": "720861_go_xa_xi_100g",
-        "price": 59400,
-        "originalPrice": 99000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518819674-shopee-vn-11134207-81ztc-msy5c1151nuo83.webp",
         "options": {
@@ -3110,8 +3403,8 @@ const PRODUCTS = [
         "id": "shopee_variant_331496897601",
         "name": "Túi Treo Thơm🔥",
         "sku": "720861_tui_treo_thom",
-        "price": 37200,
-        "originalPrice": 62000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518820489-shopee-vn-11134207-81ztc-msw6wb383cw24f.webp",
         "options": {
@@ -3122,8 +3415,8 @@ const PRODUCTS = [
         "id": "shopee_variant_331496897602",
         "name": "Gói thay thế",
         "sku": "720861_goi_thay_the",
-        "price": 19200,
-        "originalPrice": 32000,
+        "price": 18000,
+        "originalPrice": 25600,
         "weight": 100,
         "image": "/assets/products/uploads/1791518821443-shopee-vn-11134207-81ztc-msvediv6e1add7.webp",
         "options": {
@@ -3134,8 +3427,8 @@ const PRODUCTS = [
         "id": "shopee_variant_396512673503",
         "name": "2 Thanh Gỗ Treo🔥",
         "sku": "720861_2_thanh_go_treo",
-        "price": 19200,
-        "originalPrice": 32000,
+        "price": 17000,
+        "originalPrice": 24000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518822341-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
         "options": {
@@ -3151,11 +3444,11 @@ const PRODUCTS = [
     "sku": "SP-48864137960",
     "categoryId": "go-thom",
     "name": "Thanh gỗ Palo Santo tự nhiên 10cm – Phương Lâm",
-    "price": 21000,
-    "originalPrice": 35000,
+    "price": 20000,
+    "originalPrice": 28000,
     "shortDesc": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương gỗ dịu nhẹ. Chọn loại 3–4,5 g hoặc 6–10 g.",
     "seoTitle": "Thanh gỗ Palo Santo tự nhiên 10cm | Phương Lâm",
-    "seoDescription": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương dịu nhẹ, không tẩm hương liệu. Loại 3–4,5 g hoặc 6–10 g; mua 1, 2 hoặc 5 thanh.",
+    "seoDescription": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương dịu nhẹ, không tẩm hương liệu. Loại 3–4,5 g hoặc 6–10 g.",
     "tag": "Nổi bật",
     "weight": null,
     "hidden": false,
@@ -3165,14 +3458,6 @@ const PRODUCTS = [
         "values": [
           "6 - 10gram / 10cm",
           "3 - 4,5gram / 10cm"
-        ]
-      },
-      {
-        "name": "Số Lượng",
-        "values": [
-          "1 Cây",
-          "2 Cây",
-          "5 cây tặng 1"
         ]
       }
     ],
@@ -3194,81 +3479,27 @@ const PRODUCTS = [
     ],
     "variants": [
       {
-        "id": "shopee_variant_341347354050",
+        "id": "p_1791535619569_pgikz",
         "name": "6 - 10gram / 10cm",
-        "sku": "720865_6_10gram_10cm",
-        "price": 36000,
-        "originalPrice": 60000,
+        "sku": "",
+        "price": 25000,
+        "originalPrice": 35000,
         "weight": 100,
         "image": "/assets/products/uploads/1791518840393-shopee-vn-11134207-81ztc-mtdmap9vc8aud3.webp",
         "options": {
-          "Phân loại": "6 - 10gram / 10cm",
-          "Số Lượng": "1 Cây"
-        }
-      },
-      {
-        "id": "shopee_variant_341347354049",
-        "name": "3 - 4,5gram / 10cm",
-        "sku": "720865_3_4d5gram_10cm",
-        "price": 30000,
-        "originalPrice": 50000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791518841935-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp",
-        "options": {
-          "Phân loại": "3 - 4,5gram / 10cm",
-          "Số Lượng": "1 Cây"
-        }
-      },
-      {
-        "id": "p_1791535619569_8vu9u",
-        "name": "6 - 10gram / 10cm / 2 Cây",
-        "sku": "",
-        "price": 60000,
-        "originalPrice": 90000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791535661722-chatgpt-image-15-43-53-21-thg-9-2026.webp",
-        "options": {
-          "Phân loại": "6 - 10gram / 10cm",
-          "Số Lượng": "2 Cây"
-        }
-      },
-      {
-        "id": "p_1791535619569_pgikz",
-        "name": "6 - 10gram / 10cm / 5 cây tặng 1",
-        "sku": "",
-        "price": 149000,
-        "originalPrice": 200000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791535673753-chatgpt-image-15-43-53-21-thg-9-2026.webp",
-        "options": {
-          "Phân loại": "6 - 10gram / 10cm",
-          "Số Lượng": "5 cây tặng 1"
-        }
-      },
-      {
-        "id": "p_1791535619569_dw7c1",
-        "name": "3 - 4,5gram / 10cm / 2 Cây",
-        "sku": "",
-        "price": 55000,
-        "originalPrice": 70000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791535678335-chatgpt-image-15-43-53-21-thg-9-2026.webp",
-        "options": {
-          "Phân loại": "3 - 4,5gram / 10cm",
-          "Số Lượng": "2 Cây"
+          "Phân loại": "6 - 10gram / 10cm"
         }
       },
       {
         "id": "p_1791535619569_5zkny",
-        "name": "3 - 4,5gram / 10cm / 5 cây tặng 1",
+        "name": "3 - 4,5gram / 10cm",
         "sku": "",
-        "price": 135000,
-        "originalPrice": 160000,
+        "price": 20000,
+        "originalPrice": 28000,
         "weight": 100,
-        "image": "/assets/products/uploads/1791535681124-chatgpt-image-15-43-53-21-thg-9-2026.webp",
+        "image": "/assets/products/uploads/1791518841935-shopee-vn-11134207-81ztc-mtdmar89xslc80.webp",
         "options": {
-          "Phân loại": "3 - 4,5gram / 10cm",
-          "Số Lượng": "5 cây tặng 1"
+          "Phân loại": "3 - 4,5gram / 10cm"
         }
       }
     ],
@@ -3286,29 +3517,10 @@ const PRODUCTS = [
     "seoTitle": "Thanh gỗ xá xị đỏ 10cm để bàn, treo tủ | Phương Lâm",
     "seoDescription": "Bộ 2 thanh gỗ xá xị đỏ tự nhiên dài khoảng 10cm, hương gỗ dịu nhẹ, có dây treo. Đặt bàn hoặc treo tủ, phòng, nhà tắm. Không cần đốt hay dùng điện.",
     "tag": "Nổi bật",
-    "weight": null,
+    "weight": 111,
     "hidden": false,
-    "optionGroups": [
-      {
-        "name": "PHÂN LOẠI",
-        "values": [
-          "Gỗ Xá Xị 50g",
-          "Gỗ Xá Xị 100g",
-          "Gói thay thế",
-          "2 Thanh Gỗ Treo🔥",
-          "Túi Treo Thơm🔥"
-        ]
-      }
-    ],
-    "optionImages": {
-      "PHÂN LOẠI": {
-        "Gỗ Xá Xị 50g": "/assets/products/uploads/1791518846988-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "Gỗ Xá Xị 100g": "/assets/products/uploads/1791518847878-shopee-vn-11134207-81ztc-msy5c1151nuo83.webp",
-        "Gói thay thế": "/assets/products/uploads/1791518848725-shopee-vn-11134207-81ztc-msvediv6e1add7.webp",
-        "2 Thanh Gỗ Treo🔥": "/assets/products/uploads/1791518849576-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "Túi Treo Thơm🔥": "/assets/products/uploads/1791518850379-shopee-vn-11134207-81ztc-msw6wb383cw24f.webp"
-      }
-    },
+    "optionGroups": [],
+    "optionImages": {},
     "images": [
       "/assets/products/uploads/1791518842671-shopee-vn-11134207-81ztc-mt5at8jw8d1k87.webp",
       "/assets/products/uploads/1791518843527-shopee-vn-11134207-81ztc-mt5atawlbtoocd.webp",
@@ -3316,68 +3528,7 @@ const PRODUCTS = [
       "/assets/products/uploads/1791518845304-shopee-vn-11134207-81ztc-mt65yojihm2y74.webp",
       "/assets/products/uploads/1791518846258-shopee-vn-11134207-81ztc-mt65z6lrvkeh17.webp"
     ],
-    "variants": [
-      {
-        "id": "shopee_variant_356512672788",
-        "name": "Gỗ Xá Xị 50g",
-        "sku": "720862_go_xa_xi_50g",
-        "price": 41400,
-        "originalPrice": 69000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518846988-shopee-vn-11134207-81ztc-msw6z0zlq77t4b.webp",
-        "options": {
-          "PHÂN LOẠI": "Gỗ Xá Xị 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672789",
-        "name": "Gỗ Xá Xị 100g",
-        "sku": "720862_go_xa_xi_100g",
-        "price": 72000,
-        "originalPrice": 120000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518847878-shopee-vn-11134207-81ztc-msy5c1151nuo83.webp",
-        "options": {
-          "PHÂN LOẠI": "Gỗ Xá Xị 100g"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672790",
-        "name": "Gói thay thế",
-        "sku": "720862_goi_thay_the",
-        "price": 19200,
-        "originalPrice": 32000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518848725-shopee-vn-11134207-81ztc-msvediv6e1add7.webp",
-        "options": {
-          "PHÂN LOẠI": "Gói thay thế"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672786",
-        "name": "2 Thanh Gỗ Treo🔥",
-        "sku": "720862_2_thanh_go_treo",
-        "price": 21000,
-        "originalPrice": 35000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518849576-shopee-vn-11134207-81ztc-mt65yl3e23gh71.webp",
-        "options": {
-          "PHÂN LOẠI": "2 Thanh Gỗ Treo🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_356512672787",
-        "name": "Túi Treo Thơm🔥",
-        "sku": "720862_tui_treo_thom",
-        "price": 29400,
-        "originalPrice": 49000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518850379-shopee-vn-11134207-81ztc-msw6wb383cw24f.webp",
-        "options": {
-          "PHÂN LOẠI": "Túi Treo Thơm🔥"
-        }
-      }
-    ],
+    "variants": [],
     "slug": "thanh-go-xa-xi-do-10cm-de-ban-treo-phong-phuong-lam",
     "code": "S35"
   },
@@ -3386,8 +3537,8 @@ const PRODUCTS = [
     "sku": "SP-46517698279",
     "categoryId": "go-thom",
     "name": "Gỗ ngọc am (hoàng đàn) dăm gỗ xông nhà – Phương Lâm",
-    "price": 19200,
-    "originalPrice": 32000,
+    "price": 18000,
+    "originalPrice": 25600,
     "shortDesc": "Gỗ ngọc am (hoàng đàn) dạng dăm, miếng nhỏ dùng với bếp xông; hương gỗ ấm dịu, thanh nhẹ, làm thơm không gian.",
     "seoTitle": "Gỗ ngọc am (hoàng đàn) xông nhà dùng bếp xông | Phương Lâm",
     "seoDescription": "Gỗ ngọc am (hoàng đàn) dạng dăm nhỏ dùng với bếp xông, hương gỗ ấm dịu, thanh nhẹ. Làm thơm phòng khách, phòng ngủ. Có gói 50g, 100g và túi treo.",
@@ -3398,49 +3549,36 @@ const PRODUCTS = [
       {
         "name": "PHÂN LOẠI",
         "values": [
-          "Gói thay thế",
           "Gỗ Ngọc am 50g🔥",
           "Gỗ Ngọc am 100g🔥",
-          "Túi Treo Thơm"
+          "Túi Treo Thơm",
+          "Gói thay thế"
         ]
       }
     ],
     "optionImages": {
       "PHÂN LOẠI": {
-        "Gói thay thế": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp",
         "Gỗ Ngọc am 50g🔥": "/assets/products/uploads/1791518858174-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
         "Gỗ Ngọc am 100g🔥": "/assets/products/uploads/1791518859006-shopee-vn-11134207-81ztc-msy3ot0nt5hg82.webp",
-        "Túi Treo Thơm": "/assets/products/uploads/1791518859864-shopee-vn-11134207-81ztc-msw6vv84ngne1d.webp"
+        "Túi Treo Thơm": "/assets/products/uploads/1791518859864-shopee-vn-11134207-81ztc-msw6vv84ngne1d.webp",
+        "Gói thay thế": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp"
       }
     },
     "images": [
-      "/assets/products/uploads/1791518851172-shopee-vn-11134207-81ztc-msy3ijquaxvud9.webp",
+      "/assets/products/uploads/1797435734804-go-ngoc-am.webp",
       "/assets/products/uploads/1791518851997-shopee-vn-11134207-81ztc-msw6rayfpwjr24.webp",
       "/assets/products/uploads/1791518852950-shopee-vn-11134207-81ztc-msw6q43cm7lt2e.webp",
       "/assets/products/uploads/1791518853801-shopee-vn-11134207-81ztc-msw6pzvdrh1m01.webp",
       "/assets/products/uploads/1791518854675-shopee-vn-11134207-81ztc-msw6q6b67htsc8.webp",
-      "/assets/products/uploads/1791518855514-shopee-vn-11134207-81ztc-msw6q9c1lzi918.webp",
-      "/assets/products/uploads/1791518856421-shopee-vn-11134207-81ztc-msy3jevtbmko11.webp"
+      "/assets/products/uploads/1791518855514-shopee-vn-11134207-81ztc-msw6q9c1lzi918.webp"
     ],
     "variants": [
-      {
-        "id": "shopee_variant_401496769490",
-        "name": "Gói thay thế",
-        "sku": "720863_goi_thay_the",
-        "price": 19200,
-        "originalPrice": 32000,
-        "weight": 222,
-        "image": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp",
-        "options": {
-          "PHÂN LOẠI": "Gói thay thế"
-        }
-      },
       {
         "id": "shopee_variant_401496769487",
         "name": "Gỗ Ngọc am 50g🔥",
         "sku": "720863_go_ngoc_am_50g",
-        "price": 41400,
-        "originalPrice": 69000,
+        "price": 24000,
+        "originalPrice": 34500,
         "weight": 222,
         "image": "/assets/products/uploads/1791518858174-shopee-vn-11134207-81ztc-msw6z4f7mi2w7d.webp",
         "options": {
@@ -3451,8 +3589,8 @@ const PRODUCTS = [
         "id": "shopee_variant_401496769488",
         "name": "Gỗ Ngọc am 100g🔥",
         "sku": "720863_go_ngoc_am_100g",
-        "price": 59400,
-        "originalPrice": 99000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 222,
         "image": "/assets/products/uploads/1791518859006-shopee-vn-11134207-81ztc-msy3ot0nt5hg82.webp",
         "options": {
@@ -3463,12 +3601,24 @@ const PRODUCTS = [
         "id": "shopee_variant_401496769489",
         "name": "Túi Treo Thơm",
         "sku": "720863_tui_treo_thom",
-        "price": 29400,
-        "originalPrice": 49000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 222,
         "image": "/assets/products/uploads/1791518859864-shopee-vn-11134207-81ztc-msw6vv84ngne1d.webp",
         "options": {
           "PHÂN LOẠI": "Túi Treo Thơm"
+        }
+      },
+      {
+        "id": "shopee_variant_401496769490",
+        "name": "Gói thay thế",
+        "sku": "720863_goi_thay_the",
+        "price": 18000,
+        "originalPrice": 25600,
+        "weight": 222,
+        "image": "/assets/products/uploads/1791518857327-shopee-vn-11134207-81ztc-msvedmswehhl05.webp",
+        "options": {
+          "PHÂN LOẠI": "Gói thay thế"
         }
       }
     ],
@@ -3476,354 +3626,13 @@ const PRODUCTS = [
     "code": "S36"
   },
   {
-    "id": "shopee_25659397266",
-    "sku": "SP-25659397266",
-    "categoryId": "thao-moc-xong",
-    "name": "Lá khuynh diệp khô xông nhà – Phương Lâm",
-    "price": 27200,
-    "originalPrice": 37000,
-    "shortDesc": "Lá khuynh diệp (bạch đàn) khô 100%, đóng túi zip 50g, 100g, 200g; dùng với bếp xông thảo mộc, có thể kết hợp bồ kết, vỏ bưởi, quế, hoa hồi.",
-    "seoTitle": "Lá khuynh diệp khô xông nhà 50g, 100g, 200g | Phương Lâm",
-    "seoDescription": "Lá khuynh diệp (bạch đàn) khô 100%, túi zip 50g, 100g, 200g. Dùng với bếp xông thảo mộc, kết hợp bồ kết, vỏ bưởi, quế, hoa hồi. Xuất xứ Yên Bái.",
-    "tag": "Nổi bật",
-    "weight": null,
-    "hidden": false,
-    "optionGroups": [
-      {
-        "name": "Quy Cách",
-        "values": [
-          "100g Lá Khuynh Diệp",
-          "200g Lá Khuynh Diệp",
-          "50g Lá Khuynh Diệp"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Quy Cách": {
-        "100g Lá Khuynh Diệp": "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp",
-        "200g Lá Khuynh Diệp": "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp",
-        "50g Lá Khuynh Diệp": "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/1791518860804-shopee-vn-11134207-81ztc-mrsqltq3k9hd39.webp",
-      "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp",
-      "/assets/products/uploads/1791518862628-shopee-vn-11134207-820l4-me81yjdhmxhhe4.webp",
-      "/assets/products/uploads/1791518863494-shopee-vn-11134207-820l4-me81slwur4zme9.webp",
-      "/assets/products/uploads/1791518864420-shopee-vn-11134207-820l4-me9j8ye3b9j9ba.webp",
-      "/assets/products/uploads/1791518865292-shopee-vn-11134207-820l4-me9jlzvew5xcc9.webp",
-      "/assets/products/uploads/1791518866034-shopee-vn-11134207-7r98o-lqos9xwinp3mb6.webp",
-      "/assets/products/uploads/1791518866841-shopee-vn-11134207-7r98o-lqos9xwip3o2ef.webp",
-      "/assets/products/uploads/1791518867566-shopee-vn-11134207-7r98o-lqos9xwiqi8i60.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_187280785913",
-        "name": "100g Lá Khuynh Diệp",
-        "sku": "470546_100g_la_khuynh_diep",
-        "price": 32000,
-        "originalPrice": 46000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp",
-        "options": {
-          "Quy Cách": "100g Lá Khuynh Diệp"
-        }
-      },
-      {
-        "id": "shopee_variant_187280785914",
-        "name": "200g Lá Khuynh Diệp",
-        "sku": "470546_200g_la_khuynh_diep",
-        "price": 53000,
-        "originalPrice": 86000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp",
-        "options": {
-          "Quy Cách": "200g Lá Khuynh Diệp"
-        }
-      },
-      {
-        "id": "shopee_variant_187280785912",
-        "name": "50g Lá Khuynh Diệp",
-        "sku": "470546_50g_la_khuynh_diep",
-        "price": 27200,
-        "originalPrice": 37000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791518861739-shopee-vn-11134207-81ztc-mrsqmr799d6vd4.webp",
-        "options": {
-          "Quy Cách": "50g Lá Khuynh Diệp"
-        }
-      }
-    ],
-    "slug": "la-khuynh-diep-kho-xong-nha-phuong-lam",
-    "code": "S42"
-  },
-  {
-    "id": "shopee_25314272283",
-    "sku": "SP-25314272283",
-    "categoryId": "thao-moc-xong",
-    "name": "Hoa đại hồi khô xông nhà, nấu ăn – Phương Lâm",
-    "price": 23000,
-    "originalPrice": 29000,
-    "shortDesc": "Hoa hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, cũng có thể dùng làm gia vị nấu ăn như nước dùng phở, món kho.",
-    "seoTitle": "Hoa đại hồi khô xông nhà, nấu ăn | Phương Lâm",
-    "seoDescription": "Hoa đại hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, hoặc làm gia vị nấu phở, món kho. Có túi 10g, 50g, 100g và túi treo hoa hồi.",
-    "tag": "Bán chạy",
-    "weight": null,
-    "hidden": false,
-    "optionGroups": [
-      {
-        "name": "Phân Loại",
-        "values": [
-          "Túi 50g",
-          "Túi 100g",
-          "Túi Treo Hoa Hồi🔥",
-          "Túi 10g"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Phân Loại": {
-        "Túi 50g": "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp",
-        "Túi 100g": "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp",
-        "Túi Treo Hoa Hồi🔥": "/assets/products/uploads/1791518875555-shopee-vn-11134207-81ztc-msw6vyjhvbba88.webp",
-        "Túi 10g": "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/1791518868375-shopee-vn-11134207-81ztc-mrsqjuw5dpmq8b.webp",
-      "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp",
-      "/assets/products/uploads/1791518870062-shopee-vn-11134207-820l4-me83ehkpjklg65.webp",
-      "/assets/products/uploads/1791518870837-shopee-vn-11134207-820l4-me81slwur4zme9.webp",
-      "/assets/products/uploads/1791518871816-shopee-vn-11134207-820l4-me9j97x7xdza26.webp",
-      "/assets/products/uploads/1791518872506-shopee-vn-11134201-81ztc-mrfif1h6x1jg01.webp",
-      "/assets/products/uploads/1791518873159-shopee-vn-11134207-7r98o-lry9gjnkn6isf8.webp",
-      "/assets/products/uploads/1791518873949-shopee-vn-11134207-7r98o-lry9gjnkol38f6.webp",
-      "/assets/products/uploads/1791518874722-shopee-vn-11134207-7r98o-lryao6hbktcpbd.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_168071517048",
-        "name": "Túi 50g",
-        "sku": "720856_tui_50g",
-        "price": 35000,
-        "originalPrice": 52000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp",
-        "options": {
-          "Phân Loại": "Túi 50g"
-        }
-      },
-      {
-        "id": "shopee_variant_168071517049",
-        "name": "Túi 100g",
-        "sku": "720856_tui_100g",
-        "price": 53000,
-        "originalPrice": 86000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp",
-        "options": {
-          "Phân Loại": "Túi 100g"
-        }
-      },
-      {
-        "id": "shopee_variant_336512708854",
-        "name": "Túi Treo Hoa Hồi🔥",
-        "sku": "720856_tui_treo_hoa_hoi",
-        "price": 41000,
-        "originalPrice": 63000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518875555-shopee-vn-11134207-81ztc-msw6vyjhvbba88.webp",
-        "options": {
-          "Phân Loại": "Túi Treo Hoa Hồi🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_168071517047",
-        "name": "Túi 10g",
-        "sku": "720856_tui_10g",
-        "price": 23000,
-        "originalPrice": 29000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518869237-shopee-vn-11134207-81ztc-mrsqjwu308w525.webp",
-        "options": {
-          "Phân Loại": "Túi 10g"
-        }
-      }
-    ],
-    "slug": "hoa-dai-hoi-kho-xong-nha-nau-an-phuong-lam",
-    "code": "S27"
-  },
-  {
-    "id": "shopee_25158793608",
-    "sku": "SP-25158793608",
-    "categoryId": "thao-moc-xong",
-    "name": "Lát cam vàng sấy khô xông nhà, pha trà – Phương Lâm",
-    "price": 23000,
-    "originalPrice": 29000,
-    "shortDesc": "Lát cam vàng sấy khô 100%, đặt lên bếp xông cùng thảo mộc để xông nhà, hoặc dùng pha trà, trang trí; có túi 20g, 50g, 100g.",
-    "seoTitle": "Lát cam vàng sấy khô xông nhà, pha trà | Phương Lâm",
-    "seoDescription": "Lát cam vàng sấy khô 100%, túi 20g, 50g, 100g. Đặt lên bếp xông cùng thảo mộc để xông nhà, hoặc pha trà, trang trí. Xuất xứ Việt Nam.",
-    "tag": "Nổi bật",
-    "weight": null,
-    "hidden": false,
-    "optionGroups": [
-      {
-        "name": "PHÂN LOẠI",
-        "values": [
-          "50g Lát Cam Khô",
-          "20g Lát Cam Khô",
-          "100g Lát Cam Khô"
-        ]
-      }
-    ],
-    "optionImages": {
-      "PHÂN LOẠI": {
-        "50g Lát Cam Khô": "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp",
-        "20g Lát Cam Khô": "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp",
-        "100g Lát Cam Khô": "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/1791518876384-shopee-vn-11134207-81ztc-mru3c8l1r9xea7.webp",
-      "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp",
-      "/assets/products/uploads/1791518878110-shopee-vn-11134207-81ztc-mrsqpdzmq8lja0.webp",
-      "/assets/products/uploads/1791518878916-shopee-vn-11134207-81ztc-mrsqp0wa8dfq70.webp",
-      "/assets/products/uploads/1791518879824-shopee-vn-11134201-81ztc-mrfggpaguux237.webp",
-      "/assets/products/uploads/1791518880572-shopee-vn-11134207-7r98o-lqko3xgn93qv8f.webp",
-      "/assets/products/uploads/1791518881690-shopee-vn-11134207-7r98o-lqko3xgnbwvr43.webp",
-      "/assets/products/uploads/1791518882543-shopee-vn-11134207-7r98o-lqko3xgnaibb79.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_214875378542",
-        "name": "50g Lát Cam Khô",
-        "sku": "470545_50g_lat_cam_kho",
-        "price": 35000,
-        "originalPrice": 52000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp",
-        "options": {
-          "PHÂN LOẠI": "50g Lát Cam Khô"
-        }
-      },
-      {
-        "id": "shopee_variant_214875378543",
-        "name": "20g Lát Cam Khô",
-        "sku": "470545_20g_lat_cam_kho",
-        "price": 23000,
-        "originalPrice": 29000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp",
-        "options": {
-          "PHÂN LOẠI": "20g Lát Cam Khô"
-        }
-      },
-      {
-        "id": "shopee_variant_214875378541",
-        "name": "100g Lát Cam Khô",
-        "sku": "470545_100g_lat_cam_kho",
-        "price": 53000,
-        "originalPrice": 86000,
-        "weight": 111,
-        "image": "/assets/products/uploads/1791518877273-shopee-vn-11134207-81ztc-mru3cal06ww274.webp",
-        "options": {
-          "PHÂN LOẠI": "100g Lát Cam Khô"
-        }
-      }
-    ],
-    "slug": "lat-cam-vang-say-kho-xong-nha-pha-tra-phuong-lam",
-    "code": "S23"
-  },
-  {
-    "id": "shopee_24656264608",
-    "sku": "SP-24656264608",
-    "categoryId": "thao-moc-xong",
-    "name": "Lá nguyệt quế khô xông nhà, làm gia vị – Phương Lâm",
-    "price": 47000,
-    "originalPrice": 75000,
-    "shortDesc": "Lá nguyệt quế (bay leaves) khô 100%, túi zip 50g, 100g, 200g; dùng xông nhà cùng bồ kết, vỏ bưởi hoặc làm gia vị món ăn.",
-    "seoTitle": "Lá nguyệt quế khô xông nhà, làm gia vị | Phương Lâm",
-    "seoDescription": "Lá nguyệt quế (bay leaves) khô 100%, túi zip 50g, 100g, 200g. Dùng xông nhà cùng bồ kết, vỏ bưởi hoặc làm gia vị món ăn. Xuất xứ Việt Nam.",
-    "tag": "Mới",
-    "weight": null,
-    "hidden": false,
-    "optionGroups": [
-      {
-        "name": "Phân Loại",
-        "values": [
-          "100g Lá Khô",
-          "200g Lá Khô",
-          "50g Lá Khô"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Phân Loại": {
-        "100g Lá Khô": "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp",
-        "200g Lá Khô": "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp",
-        "50g Lá Khô": "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp"
-      }
-    },
-    "images": [
-      "/assets/products/uploads/1791518883416-shopee-vn-11134207-81ztc-mrsr4n773sw130.webp",
-      "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp",
-      "/assets/products/uploads/1791518885105-shopee-vn-11134207-81ztc-mrsqpdzmq8lja0.webp",
-      "/assets/products/uploads/1791518885896-shopee-vn-11134207-81ztc-mrsqp0wa8dfq70.webp",
-      "/assets/products/uploads/1791518886801-shopee-vn-11134207-820l4-me81u0q9jx8m9e.webp",
-      "/assets/products/uploads/1791518888120-shopee-vn-11134207-7r98o-lx6xye72tck914.webp",
-      "/assets/products/uploads/1791518889105-shopee-vn-11134207-7r98o-lx6xye72qjfde4.webp",
-      "/assets/products/uploads/1791518889901-shopee-vn-11134207-7r98o-lx6xye72rxzte0.webp",
-      "/assets/products/uploads/1791518890691-shopee-vn-11134207-7r98o-lx6xye72ur4p68.webp"
-    ],
-    "variants": [
-      {
-        "id": "shopee_variant_246121016936",
-        "name": "100g Lá Khô",
-        "sku": "470547_100g_la_kho",
-        "price": 62000,
-        "originalPrice": 103000,
-        "weight": 100,
-        "image": "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp",
-        "options": {
-          "Phân Loại": "100g Lá Khô"
-        }
-      },
-      {
-        "id": "shopee_variant_246121016937",
-        "name": "200g Lá Khô",
-        "sku": "470547_200g_la_kho",
-        "price": 110000,
-        "originalPrice": 195000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp",
-        "options": {
-          "Phân Loại": "200g Lá Khô"
-        }
-      },
-      {
-        "id": "shopee_variant_250485627812",
-        "name": "50g Lá Khô",
-        "sku": "470547_50g_la_kho",
-        "price": 47000,
-        "originalPrice": 75000,
-        "weight": 50,
-        "image": "/assets/products/uploads/1791518884334-shopee-vn-11134207-81ztc-mrsr4l793m68ba.webp",
-        "options": {
-          "Phân Loại": "50g Lá Khô"
-        }
-      }
-    ],
-    "slug": "la-nguyet-que-kho-xong-nha-lam-gia-vi-phuong-lam",
-    "code": "S52"
-  },
-  {
     "id": "shopee_24604156053",
     "slug": "tinh-dau-thom-phong-khach-san-khu-mui-thu-gian-cao-cap",
     "sku": "SP-24604156053",
     "categoryId": "bep-xong",
     "name": "Tinh dầu thơm phòng hương khách sạn 10ml, 12 mùi – Phương Lâm",
-    "price": 36000,
-    "originalPrice": 60000,
+    "price": 21000,
+    "originalPrice": 30000,
     "shortDesc": "Tinh dầu thơm phòng chai 10ml với 12 mùi hương theo phong cách khách sạn và resort; nhỏ vào đèn xông hoặc máy khuếch tán.",
     "seoTitle": "Tinh dầu thơm phòng khách sạn 10ml, 12 mùi | Phương Lâm",
     "seoDescription": "Tinh dầu thơm phòng 10ml hương khách sạn, 12 mùi: Hilton, Sheraton, Coco, Holiday, oải hương, gỗ đàn hương… Nhỏ vào đèn xông hoặc máy khuếch tán. Xem giá.",
@@ -3843,9 +3652,7 @@ const PRODUCTS = [
           "Mộc Tê Trà Đào",
           "Oải Hương",
           "B Girl ( Hoa Hồng )",
-          "Xô Thơm & Muối Biển🔥",
-          "Gỗ Đàn Hương",
-          "Hoa Lê Anh"
+          "Xô Thơm & Muối Biển🔥"
         ]
       }
     ],
@@ -3860,9 +3667,7 @@ const PRODUCTS = [
         "Mộc Tê Trà Đào": "/assets/products/uploads/1791535186092-shopee-vn-11134207-81ztc-mtjc773j44qv19.webp",
         "Oải Hương": "/assets/products/uploads/1791535187028-shopee-vn-11134207-81ztc-mtp9dpu2kphfc1.webp",
         "B Girl ( Hoa Hồng )": "/assets/products/uploads/1791535187949-shopee-vn-11134207-81ztc-mlc53qh26adgec.webp",
-        "Xô Thơm & Muối Biển🔥": "/assets/products/uploads/1791535188768-shopee-vn-11134207-81ztc-mtp9dmtvvdage2.webp",
-        "Gỗ Đàn Hương": "/assets/products/uploads/1791535189708-shopee-vn-11134207-81ztc-mlc51x9162o8f7.webp",
-        "Hoa Lê Anh": "/assets/products/uploads/1791535190529-shopee-vn-11134207-81ztc-mtjc3y0zs93cc0.webp"
+        "Xô Thơm & Muối Biển🔥": "/assets/products/uploads/1791535188768-shopee-vn-11134207-81ztc-mtp9dmtvvdage2.webp"
       }
     },
     "images": [
@@ -3880,8 +3685,8 @@ const PRODUCTS = [
         "id": "shopee_variant_401559511963",
         "name": "Sả🔥",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535181500-shopee-vn-11134207-81ztc-mtp9ddo3rojr4f.webp",
         "options": {
@@ -3892,8 +3697,8 @@ const PRODUCTS = [
         "id": "shopee_variant_360296129288",
         "name": "Khách sạn Sheraton",
         "sku": "537671_resort_sheraton",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535182464-shopee-vn-11134207-81ztc-mlc575gudslf5a.webp",
         "options": {
@@ -3904,8 +3709,8 @@ const PRODUCTS = [
         "id": "shopee_variant_440296119909",
         "name": "Holiday🔥",
         "sku": "537671_am_ap_que_thong",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535183257-shopee-vn-11134207-81ztc-mtp9atlreg3sba.webp",
         "options": {
@@ -3916,8 +3721,8 @@ const PRODUCTS = [
         "id": "shopee_variant_250211429868",
         "name": "Khánh Sạn Hilton🔥",
         "sku": "537671_khanh_san_hilton",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 21000,
+        "originalPrice": 30000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535184186-shopee-vn-11134207-81ztc-mtp9ail1sjr711.webp",
         "options": {
@@ -3928,8 +3733,8 @@ const PRODUCTS = [
         "id": "shopee_variant_440296119910",
         "name": "Trà Trắng(Mùi Sang)🔥",
         "sku": "537671_tra_trang_mui_sang",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535185250-shopee-vn-11134207-81ztc-mtp9aqr8g9hmbe.webp",
         "options": {
@@ -3940,8 +3745,8 @@ const PRODUCTS = [
         "id": "shopee_variant_440296119908",
         "name": "Coco (Ngọt Ngào)",
         "sku": "537671_coco_ngot_ngao",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535179093-shopee-vn-11134207-820l4-mi8mwfaorh8m35.webp",
         "options": {
@@ -3952,8 +3757,8 @@ const PRODUCTS = [
         "id": "shopee_variant_361547868181",
         "name": "Mộc Tê Trà Đào",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535186092-shopee-vn-11134207-81ztc-mtjc773j44qv19.webp",
         "options": {
@@ -3964,8 +3769,8 @@ const PRODUCTS = [
         "id": "shopee_variant_401559511964",
         "name": "Oải Hương",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535187028-shopee-vn-11134207-81ztc-mtp9dpu2kphfc1.webp",
         "options": {
@@ -3976,8 +3781,8 @@ const PRODUCTS = [
         "id": "shopee_variant_440296119912",
         "name": "B Girl ( Hoa Hồng )",
         "sku": "537671_hoa_le_anh",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 21000,
+        "originalPrice": 30000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535187949-shopee-vn-11134207-81ztc-mlc53qh26adgec.webp",
         "options": {
@@ -3988,305 +3793,288 @@ const PRODUCTS = [
         "id": "shopee_variant_401559511962",
         "name": "Xô Thơm & Muối Biển🔥",
         "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
+        "price": 29000,
+        "originalPrice": 42000,
         "weight": 200,
         "image": "/assets/products/uploads/1791535188768-shopee-vn-11134207-81ztc-mtp9dmtvvdage2.webp",
         "options": {
           "Mùi Hương": "Xô Thơm & Muối Biển🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_440296119911",
-        "name": "Gỗ Đàn Hương",
-        "sku": "537671_go_dan_huong",
-        "price": 36000,
-        "originalPrice": 60000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535189708-shopee-vn-11134207-81ztc-mlc51x9162o8f7.webp",
-        "options": {
-          "Mùi Hương": "Gỗ Đàn Hương"
-        }
-      },
-      {
-        "id": "shopee_variant_421547859583",
-        "name": "Hoa Lê Anh",
-        "sku": "",
-        "price": 36000,
-        "originalPrice": 60000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535190529-shopee-vn-11134207-81ztc-mtjc3y0zs93cc0.webp",
-        "options": {
-          "Mùi Hương": "Hoa Lê Anh"
         }
       }
     ],
     "code": "S09"
   },
   {
-    "id": "shopee_53710267498",
-    "sku": "SP-53710267498",
-    "categoryId": "combo",
-    "name": "Bộ xông nhà thảo mộc mini 10 cm Phương Lâm",
-    "price": 130000,
-    "originalPrice": 169000,
-    "shortDesc": "Bộ xông nhà mini gồm bếp niêu đất nung 10 cm, gói thảo mộc, vỉ 10 nến tealight 4 giờ và đế đựng nến; bản FULL thêm dĩa lót bếp. Hợp phòng nhỏ, căn hộ, góc làm việc.",
-    "tag": "",
-    "weight": 1000,
+    "id": "p_de_nen_nhom",
+    "sku": "",
+    "categoryId": "phu-kien",
+    "name": "Đế đựng nến nhôm có tay cầm",
+    "price": 22000,
+    "originalPrice": 32000,
+    "shortDesc": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "tag": "Mới",
+    "weight": 200,
     "hidden": false,
-    "slug": "bo-xong-nha-thao-moc-mini-10cm-bep-nieu-dat-nung",
-    "seoTitle": "Bộ xông nhà thảo mộc mini 10 cm bếp đất nung | Phương Lâm",
-    "seoDescription": "Bộ xông nhà mini Phương Lâm: bếp niêu đất nung 10 cm, gói thảo mộc, 10 nến tealight 4 giờ và đế nến. Chọn bản thường hoặc FULL theo phân loại.",
     "optionGroups": [
       {
-        "name": "Tùy chọn",
+        "name": "Màu",
         "values": [
-          "Bộ Xông 10cm",
-          "Bộ Xông full 10cm"
-        ]
-      },
-      {
-        "name": "Loại",
-        "values": [
-          "Bộ Thư Giãn",
-          "Bộ Xông Tẩy Uế",
-          "Bộ Xông Xua Muỗi",
-          "Bộ Xông Nhà Mới",
-          "Bộ Xông 12 loại TM",
-          "Bộ Xông Khử Mùi",
-          "Bộ Xông Thanh Lọc kk",
-          "Bộ Xông Giải Cảm"
+          "Đế nhôm trắng",
+          "Đế nhôm đen"
         ]
       }
     ],
     "optionImages": {
-      "Tùy chọn": {
-        "Bộ Xông 10cm": "/assets/products/uploads/1795012108137-s44-5.webp",
-        "Bộ Xông full 10cm": "/assets/products/uploads/1795012106100-s44-1.webp"
+      "Màu": {
+        "Đế nhôm trắng": "/assets/products/uploads/pl-v-nhom-trang.webp",
+        "Đế nhôm đen": "/assets/products/uploads/pl-v-nhom-den.webp"
       }
     },
     "images": [
-      "/assets/products/uploads/1795012106100-s44-1.webp",
-      "/assets/products/uploads/1795012106712-s44-2.webp",
-      "/assets/products/uploads/1795012107160-s44-3.webp",
-      "/assets/products/uploads/1795012107695-s44-4.webp"
+      "/assets/products/uploads/phu-kien-nhom-1.webp",
+      "/assets/products/uploads/phu-kien-nhom-2.webp",
+      "/assets/products/uploads/phu-kien-nhom-3.webp"
     ],
     "variants": [
       {
-        "id": "shopee_s44_01",
-        "name": "Bộ Xông 10cm - Bộ Thư Giãn",
+        "id": "p_de_nen_nhom__1",
+        "name": "Đế nhôm trắng",
         "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014969889-bo-xong-anh-dai-dien.webp",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-trang.webp",
         "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Thư Giãn"
-        },
-        "originalPrice": 169000
+          "Màu": "Đế nhôm trắng"
+        }
       },
       {
-        "id": "shopee_s44_02",
-        "name": "Bộ Xông 10cm - Bộ Xông Tẩy Uế",
+        "id": "p_de_nen_nhom__2",
+        "name": "Đế nhôm đen",
         "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014984526-bo-xong-anh-dai-dien.webp",
+        "price": 22000,
+        "originalPrice": 32000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-nhom-den.webp",
         "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông Tẩy Uế"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_03",
-        "name": "Bộ Xông 10cm - Bộ Xông Xua Muỗi",
-        "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014987304-bo-xong-anh-dai-dien.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông Xua Muỗi"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_04",
-        "name": "Bộ Xông 10cm - Bộ Xông Nhà Mới",
-        "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014990059-bo-xong-anh-dai-dien.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông Nhà Mới"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_05",
-        "name": "Bộ Xông 10cm - Bộ Xông 12 loại TM",
-        "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014993078-bo-xong-anh-dai-dien.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông 12 loại TM"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_06",
-        "name": "Bộ Xông 10cm - Bộ Xông Khử Mùi",
-        "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014999316-bo-xong-anh-dai-dien.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông Khử Mùi"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_07",
-        "name": "Bộ Xông 10cm - Bộ Xông Thanh Lọc kk",
-        "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795014996231-bo-xong-anh-dai-dien.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông Thanh Lọc kk"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_08",
-        "name": "Bộ Xông 10cm - Bộ Xông Giải Cảm",
-        "sku": "",
-        "price": 130000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795015002169-bo-xong-anh-dai-dien.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông 10cm",
-          "Loại": "Bộ Xông Giải Cảm"
-        },
-        "originalPrice": 169000
-      },
-      {
-        "id": "shopee_s44_09",
-        "name": "Bộ Xông full 10cm - Bộ Thư Giãn",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Thư Giãn"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_10",
-        "name": "Bộ Xông full 10cm - Bộ Xông Tẩy Uế",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông Tẩy Uế"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_11",
-        "name": "Bộ Xông full 10cm - Bộ Xông Xua Muỗi",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông Xua Muỗi"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_12",
-        "name": "Bộ Xông full 10cm - Bộ Xông Nhà Mới",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông Nhà Mới"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_13",
-        "name": "Bộ Xông full 10cm - Bộ Xông 12 loại TM",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông 12 loại TM"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_14",
-        "name": "Bộ Xông full 10cm - Bộ Xông Khử Mùi",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông Khử Mùi"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_15",
-        "name": "Bộ Xông full 10cm - Bộ Xông Thanh Lọc kk",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông Thanh Lọc kk"
-        },
-        "originalPrice": 191000
-      },
-      {
-        "id": "shopee_s44_16",
-        "name": "Bộ Xông full 10cm - Bộ Xông Giải Cảm",
-        "sku": "",
-        "price": 147000,
-        "weight": 1000,
-        "image": "/assets/products/uploads/1795012106100-s44-1.webp",
-        "options": {
-          "Tùy chọn": "Bộ Xông full 10cm",
-          "Loại": "Bộ Xông Giải Cảm"
-        },
-        "originalPrice": 191000
+          "Màu": "Đế nhôm đen"
+        }
       }
     ],
-    "reviews": null,
-    "code": "S44"
+    "slug": "de-dung-nen-tealight-nhom-co-tay-cam",
+    "seoTitle": "Đế đựng nến tealight bằng nhôm | Phương Lâm",
+    "seoDescription": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "code": "S60"
+  },
+  {
+    "id": "p_khay_dot_go",
+    "sku": "",
+    "categoryId": "go-thom",
+    "name": "Khay đốt gỗ Palo Santo bằng gốm",
+    "price": 62000,
+    "originalPrice": 89000,
+    "shortDesc": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
+    "tag": "Mới",
+    "weight": 200,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Màu",
+        "values": [
+          "Khay trắng",
+          "Khay trắng đốm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Màu": {
+        "Khay trắng": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "Khay trắng đốm": "/assets/products/uploads/pl-v-khay-nau.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/phu-kien-khay-1.webp",
+      "/assets/products/uploads/phu-kien-khay-2.webp",
+      "/assets/products/uploads/phu-kien-khay-3.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_khay_dot_go__1",
+        "name": "Khay trắng",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-trang.webp",
+        "options": {
+          "Màu": "Khay trắng"
+        }
+      },
+      {
+        "id": "p_khay_dot_go__2",
+        "name": "Khay trắng đốm",
+        "sku": "",
+        "price": 62000,
+        "originalPrice": 89000,
+        "weight": 200,
+        "image": "/assets/products/uploads/pl-v-khay-nau.webp",
+        "options": {
+          "Màu": "Khay trắng đốm"
+        }
+      }
+    ],
+    "slug": "khay-dot-go-palo-santo-bang-gom",
+    "seoTitle": "Khay đốt gỗ Palo Santo bằng gốm | Phương Lâm",
+    "seoDescription": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
+    "code": "S61"
+  },
+  {
+    "id": "p_nen_ly_thanh_gia",
+    "sku": "",
+    "categoryId": "nen-ly",
+    "name": "Nến ly Thánh Giá thờ cúng 72 giờ – hộp 6 ly",
+    "price": 175000,
+    "originalPrice": 250000,
+    "shortDesc": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
+    "tag": "Mới",
+    "weight": 1000,
+    "hidden": false,
+    "optionGroups": [],
+    "optionImages": {},
+    "images": [
+      "/assets/products/uploads/nen-ly-thanh-gia-1.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-2.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-3.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-4.webp"
+    ],
+    "variants": [],
+    "slug": "nen-ly-thanh-gia-72h",
+    "seoTitle": "Nến ly Thánh Giá cháy 72 giờ, hộp 6 ly | Phương Lâm",
+    "seoDescription": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
+    "code": "S63"
+  },
+  {
+    "id": "p_tui_luoi_ca_phe",
+    "sku": "",
+    "categoryId": "tui-thom",
+    "name": "Túi lưới cà phê treo xe, tủ quần áo",
+    "slug": "tui-luoi-ca-phe-treo-xe-tu-quan-ao",
+    "price": 50000,
+    "originalPrice": null,
+    "shortDesc": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
+    "seoTitle": "Túi lưới cà phê treo xe, tủ quần áo",
+    "seoDescription": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
+    "tag": "Mới",
+    "weight": null,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Kích cỡ",
+        "values": [
+          "Nhỏ 7×9 cm",
+          "Lớn 9×12 cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Kích cỡ": {
+        "Nhỏ 7×9 cm": "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp",
+        "Lớn 9×12 cm": "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp",
+      "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_tui_luoi_ca_phe__1",
+        "name": "Nhỏ 7×9 cm",
+        "sku": "",
+        "price": 50000,
+        "originalPrice": null,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-luoi-ca-phe-7x9.webp",
+        "options": {
+          "Kích cỡ": "Nhỏ 7×9 cm"
+        }
+      },
+      {
+        "id": "p_tui_luoi_ca_phe__2",
+        "name": "Lớn 9×12 cm",
+        "sku": "",
+        "price": 60000,
+        "originalPrice": null,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-luoi-ca-phe-9x12.webp",
+        "options": {
+          "Kích cỡ": "Lớn 9×12 cm"
+        }
+      }
+    ],
+    "code": "S64"
+  },
+  {
+    "id": "p_tui_luoi_xa_xi",
+    "sku": "",
+    "categoryId": "tui-thom",
+    "name": "Túi lưới xá xị treo xe, tủ quần áo",
+    "slug": "tui-luoi-xa-xi-treo-xe-tu-quan-ao",
+    "price": 50000,
+    "originalPrice": null,
+    "shortDesc": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
+    "seoTitle": "Túi lưới xá xị treo xe, tủ quần áo",
+    "seoDescription": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
+    "tag": "Mới",
+    "weight": null,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Kích cỡ",
+        "values": [
+          "9×12 cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Kích cỡ": {
+        "9×12 cm": "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_tui_luoi_xa_xi__1",
+        "name": "9×12 cm",
+        "sku": "",
+        "price": 50000,
+        "originalPrice": null,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-luoi-xa-xi-9x12.webp",
+        "options": {
+          "Kích cỡ": "9×12 cm"
+        }
+      }
+    ],
+    "code": "S65"
   }
 ];
 
 const BLOG_POSTS = [
+  {
+    "id": 39,
+    "title": "Lá xông nhà: 10 loại thảo mộc, cách đốt và cách nấu",
+    "excerpt": "Lá xông nhà có những loại nào, mùi ra sao và nên đốt hay nấu? Xem bảng 10 nguyên liệu, cách phối và lưu ý an toàn trước khi dùng.",
+    "date": "18 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "la-xong-nha",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/la-xong-nha/",
+    "image": "/assets/blog/la-xong-nha-1796955297488-1-la-xong-nha-va-thao-moc-kho-gom-sa-khuynh-diep-vo-buoi-que-v.webp",
+    "coverImage": "/assets/blog/la-xong-nha-1796955297488-1-la-xong-nha-va-thao-moc-kho-gom-sa-khuynh-diep-vo-buoi-que-v.webp"
+  },
   {
     "id": 20,
     "title": "Nến tealight vỏ nhôm hay vỏ mica? | Phương Lâm",
