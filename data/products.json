@@ -773,6 +773,361 @@
     ]
   },
   {
+    "id": "shopee_57722987446",
+    "sku": "SP-57722987446",
+    "categoryId": "combo",
+    "name": "Bộ bếp xông thảo mộc đất nung màu socola",
+    "price": 161000,
+    "originalPrice": 0,
+    "shortDesc": "Bếp niêu đất nung màu socola 13 cm, đế nến có tay cầm, gói thảo mộc tự chọn và 10 nến tealight. Chọn bộ 4 món không rế hoặc 5 món có rế mây.",
+    "description": "Bộ bếp xông thảo mộc đất nung màu socola, đường kính miệng bếp 13 cm, đủ món để xông nhà ngay khi nhận hàng: bếp niêu, đế nến có tay cầm, gói thảo mộc và 10 viên nến tealight. Chọn bộ 4 món (không rế) hoặc bộ 5 món (thêm rế mây lót bếp). Bếp dùng nến tealight, không cần điện: nhiệt nến làm thảo mộc khô trên nắp bếp tỏa mùi nhẹ trong phòng.\n\nĐiểm nổi bật:\n- Thiết kế bếp niêu đất nung mộc mạc, màu socola tự nhiên, hợp phòng khách, phòng làm việc, spa, cửa hàng.\n- Mặt bếp có các lỗ để nhiệt từ nến truyền lên phần thảo mộc.\n- Khoang đặt nến rộng, đế nến có tay cầm giúp đưa nến vào và lấy ra dễ dàng.\n- Chọn gói thảo mộc theo nhu cầu: tẩy uế, nhà mới, thư giãn, thanh lọc không khí, khử mùi, xua muỗi, hương ấm hoặc mix 12 loại (180 g; các gói còn lại 100 g).\n- Hợp xông nhà dịp lễ Tết, tân gia hoặc thư giãn hằng ngày.\n\nThông số:\n- Bộ 4 món: bếp niêu, đế nến, gói thảo mộc, vỉ 10 viên nến tealight\n- Bộ 5 món: thêm rế mây lót bếp\n- Chất liệu bếp và đế nến: đất nung, màu socola\n- Bếp: đường kính miệng 13 cm, cao 8,5 cm, cửa bếp rộng 9 cm\n- Đế nến: dài 8,3 cm, đường kính lòng 4,1 cm, cao 1,6 cm\n\nCách dùng:\n1. Đặt bếp trên mặt phẳng chắc chắn, chịu nhiệt (lót rế nếu có).\n2. Cho một lượng thảo mộc vừa đủ lên mặt bếp.\n3. Đặt viên nến tealight vào đế nến rồi đưa đế vào khoang bếp.\n4. Thắp nến, xông 20–40 phút tùy diện tích phòng, sau đó mở cửa cho thông thoáng.\n\nLưu ý & bảo quản:\n- Đặt bếp xa rèm, giấy và vật dễ cháy; luôn có người trông khi nến còn cháy.\n- Bếp và rế rất nóng khi dùng; thao tác bằng tay cầm của đế nến.\n- Chờ bếp nguội hẳn rồi đổ thảo mộc đã xông và lau bằng khăn khô.",
+    "usage": "",
+    "tag": "",
+    "weight": 2000,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Bộ sản phẩm",
+        "values": [
+          "13cm - 4 món không rế",
+          "13cm - 5 món có rế"
+        ]
+      },
+      {
+        "name": "Thảo mộc kèm",
+        "values": [
+          "Tẩy uế",
+          "Mix 12 loại",
+          "Nhà mới - Khai trương",
+          "Thư giãn",
+          "Thanh lọc không khí",
+          "Khử mùi",
+          "Xua muỗi",
+          "Hương ấm"
+        ]
+      }
+    ],
+    "slug": "bo-bep-xong-thao-moc-dat-nung-mau-socola",
+    "seoTitle": "Bộ bếp xông thảo mộc đất nung màu socola | Phương Lâm",
+    "seoDescription": "Bếp niêu đất nung socola 13 cm, đế nến, thảo mộc tự chọn và 10 nến tealight. Bộ 4 món hoặc 5 món có rế mây.",
+    "code": "S66",
+    "optionImages": {},
+    "images": [
+      "/assets/products/uploads/bep-socola-bia.webp",
+      "/assets/products/uploads/bep-socola-huong-dan.webp",
+      "/assets/products/uploads/bep-socola-bep.webp",
+      "/assets/products/uploads/bep-socola-kich-thuoc.webp",
+      "/assets/products/uploads/bep-socola-de-nen.webp",
+      "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+      "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+      "/assets/products/uploads/bep-socola-goc-thu-gian.webp"
+    ],
+    "variants": [
+      {
+        "id": "sc_0_0",
+        "name": "13cm - 4 món không rế · Tẩy uế",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "sc_0_1",
+        "name": "13cm - 4 món không rế · Mix 12 loại",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "sc_0_2",
+        "name": "13cm - 4 món không rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "sc_0_3",
+        "name": "13cm - 4 món không rế · Thư giãn",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "sc_0_4",
+        "name": "13cm - 4 món không rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "sc_0_5",
+        "name": "13cm - 4 món không rế · Khử mùi",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "sc_0_6",
+        "name": "13cm - 4 món không rế · Xua muỗi",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "sc_0_7",
+        "name": "13cm - 4 món không rế · Hương ấm",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Hương ấm"
+        }
+      },
+      {
+        "id": "sc_1_0",
+        "name": "13cm - 5 món có rế · Tẩy uế",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "sc_1_1",
+        "name": "13cm - 5 món có rế · Mix 12 loại",
+        "sku": "",
+        "price": 203000,
+        "originalPrice": 290000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "sc_1_2",
+        "name": "13cm - 5 món có rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "sc_1_3",
+        "name": "13cm - 5 món có rế · Thư giãn",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "sc_1_4",
+        "name": "13cm - 5 món có rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "sc_1_5",
+        "name": "13cm - 5 món có rế · Khử mùi",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "sc_1_6",
+        "name": "13cm - 5 món có rế · Xua muỗi",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "sc_1_7",
+        "name": "13cm - 5 món có rế · Hương ấm",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Hương ấm"
+        }
+      }
+    ],
+    "content": {
+      "intro": "Bộ bếp xông thảo mộc đất nung màu socola, đường kính miệng bếp 13 cm, đủ món để xông nhà ngay khi nhận hàng: bếp niêu, đế nến có tay cầm, gói thảo mộc và 10 viên nến tealight. Chọn bộ 4 món (không rế) hoặc bộ 5 món (thêm rế mây lót bếp). Bếp dùng nến tealight, không cần điện: nhiệt nến làm thảo mộc khô trên nắp bếp tỏa mùi nhẹ trong phòng.",
+      "highlights": [
+        "Thiết kế bếp niêu đất nung mộc mạc, màu socola tự nhiên, hợp phòng khách, phòng làm việc, spa, cửa hàng.",
+        "Mặt bếp có các lỗ để nhiệt từ nến truyền lên phần thảo mộc.",
+        "Khoang đặt nến rộng, đế nến có tay cầm giúp đưa nến vào và lấy ra dễ dàng.",
+        "Chọn gói thảo mộc theo nhu cầu: tẩy uế, nhà mới, thư giãn, thanh lọc không khí, khử mùi, xua muỗi, hương ấm hoặc mix 12 loại (180 g; các gói còn lại 100 g).",
+        "Hợp xông nhà dịp lễ Tết, tân gia hoặc thư giãn hằng ngày."
+      ],
+      "specs": [
+        {
+          "label": "Bộ 4 món",
+          "value": "bếp niêu, đế nến, gói thảo mộc, vỉ 10 viên nến tealight"
+        },
+        {
+          "label": "Bộ 5 món",
+          "value": "thêm rế mây lót bếp"
+        },
+        {
+          "label": "Chất liệu",
+          "value": "đất nung, màu socola"
+        },
+        {
+          "label": "Bếp",
+          "value": "đường kính miệng 13 cm, cao 8,5 cm, cửa bếp rộng 9 cm"
+        },
+        {
+          "label": "Đế nến",
+          "value": "dài 8,3 cm, đường kính lòng 4,1 cm, cao 1,6 cm"
+        }
+      ],
+      "steps": [
+        "Đặt bếp trên mặt phẳng chắc chắn, chịu nhiệt (lót rế nếu có).",
+        "Cho một lượng thảo mộc vừa đủ lên mặt bếp.",
+        "Đặt viên nến tealight vào đế nến rồi đưa đế vào khoang bếp.",
+        "Thắp nến, xông 20–40 phút tùy diện tích phòng, sau đó mở cửa cho thông thoáng."
+      ],
+      "care": [
+        "Đặt bếp xa rèm, giấy và vật dễ cháy; luôn có người trông khi nến còn cháy.",
+        "Bếp và rế lót rất nóng khi dùng; thao tác bằng tay cầm của đế nến.",
+        "Chờ bếp nguội hẳn rồi đổ thảo mộc đã xông và lau bằng khăn khô.",
+        "Các món đất nung bể vỡ do vận chuyển hoặc lỗi sản xuất được đổi mới."
+      ]
+    },
+    "herbGuide": [
+      {
+        "name": "Tẩy uế",
+        "weight": "100 g",
+        "items": "Bồ kết, bưởi, quế, gừng, hoa hồi",
+        "use": "Đầu tháng, ngày rằm, cuối năm"
+      },
+      {
+        "name": "Mix 12 loại",
+        "weight": "180 g",
+        "items": "Sả, bưởi, cam, hương nhu, bồ kết, bạc hà, khuynh diệp, gừng, hương thảo, oải hương, quế, hoa hồi",
+        "use": "Chưa biết chọn gì, muốn đủ hương"
+      },
+      {
+        "name": "Nhà mới - Khai trương",
+        "weight": "100 g",
+        "items": "Bồ kết, quế, hoa hồi, gừng",
+        "use": "Tân gia, khai trương"
+      },
+      {
+        "name": "Thư giãn",
+        "weight": "100 g",
+        "items": "Oải hương, nguyệt quế, cam, hoa hồi",
+        "use": "Buổi tối nghỉ ngơi"
+      },
+      {
+        "name": "Thanh lọc không khí",
+        "weight": "100 g",
+        "items": "Khuynh diệp, cam, nguyệt quế, hương nhu",
+        "use": "Phòng bí, muốn thoáng mùi"
+      },
+      {
+        "name": "Khử mùi",
+        "weight": "100 g",
+        "items": "Bạc hà, bưởi, quế, gừng",
+        "use": "Nhà ẩm, ám mùi thức ăn"
+      },
+      {
+        "name": "Xua muỗi",
+        "weight": "100 g",
+        "items": "Sả, hương thảo, bạc hà, hương nhu",
+        "use": "Chiều tối, mùa mưa"
+      },
+      {
+        "name": "Hương ấm",
+        "weight": "100 g",
+        "items": "Khuynh diệp, bưởi, gừng, sả",
+        "use": "Ngày se lạnh, thích mùi ấm"
+      }
+    ]
+  },
+  {
     "id": "p_1777474804043_1b5kn",
     "sku": "SP-17395821075",
     "categoryId": "combo",
