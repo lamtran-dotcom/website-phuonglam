@@ -1866,7 +1866,7 @@
     "usage": "",
     "tag": "",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -3535,7 +3535,7 @@
     "usage": "",
     "tag": "Bán chạy",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
