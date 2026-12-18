@@ -1914,6 +1914,77 @@ const categorySeoContent = {
       ['/danh-muc/thao-moc-xong/', 'Xem thảo mộc xông nhà'],
     ],
   },
+  'nen-tru': {
+    title: "Nến trụ trắng không khói, 3 cỡ S M L | Phương Lâm",
+    heading: "Nến trụ trắng không khói cho bàn tiệc và phòng khách",
+    description: "Nến trụ trắng Phương Lâm 3 cỡ S, M, L, cháy khoảng 48 đến 90 giờ, ít khói. Trang trí bàn tiệc, tiệc cưới, nhà hàng, phòng khách.",
+    sections: [
+      ["Chọn cỡ nào?", "Nến trụ có 3 cỡ. Size S 7 x 10 cm cháy khoảng 48 giờ, size M 7 x 15 cm cháy khoảng 68 giờ, size L cháy lâu hơn, tới khoảng 90 giờ. Bàn nhỏ, bàn ăn gia đình: chọn S hoặc M. Bàn tiệc, sảnh, nơi cần đứng lâu: chọn M hoặc L."],
+      ["Dùng ở đâu?", "Dáng trụ tối giản, màu trắng hợp nhiều phong cách nên dùng được cho bàn tiệc, tiệc cưới, nhà hàng và phòng khách. Cháy sạch, không tạo khói đen, ánh sáng vàng dịu."],
+      ["Lưu ý an toàn", "Đặt trên đế hoặc đĩa chịu nhiệt, xa rèm và vật dễ cháy. Không để nến cháy khi không có người. Cắt tim ngắn trước khi thắp lại."],
+    ],
+    links: [
+      ["/blog/huong-dan-xong/trang-tri-ban-tiec-bang-nen-tealight/", "Trang trí bàn tiệc bằng nến tealight"],
+    ],
+  },
+  'nu-tram': {
+    title: "Nụ trầm hương dùng với thác khói, lư xông | Phương Lâm",
+    heading: "Nụ trầm hương cho thác khói và lư xông",
+    description: "Nụ trầm hương Phương Lâm hũ 40 nụ và 65 nụ, mỗi nụ cháy khoảng 20 đến 30 phút. Dùng với thác khói hoặc lư xông cho phòng khách, góc thiền.",
+    sections: [
+      ["Nụ trầm dùng thế nào?", "Đặt thác khói hoặc lư xông trên mặt phẳng chịu nhiệt, nơi thông thoáng, rồi đặt nụ trầm theo hướng dẫn trên sản phẩm. Mỗi nụ cháy khoảng 20 đến 30 phút, tùy điều kiện sử dụng."],
+      ["Chọn hũ 40 hay 65 nụ?", "Hai quy cách hũ 40 nụ và 65 nụ. Mới thử hoặc dùng thỉnh thoảng: hũ 40 nụ. Dùng thường xuyên mỗi ngày: hũ 65 nụ."],
+      ["Cần có gì kèm?", "Nụ trầm không dùng một mình, cần thác khói hoặc lư xông để đặt nụ."],
+      ["Lưu ý an toàn", "Đặt xa vật dễ cháy, nơi thông thoáng, không để nụ cháy khi không có người trông. Cẩn thận hơn khi nhà có trẻ nhỏ, người hen suyễn hoặc thú cưng."],
+    ],
+    links: [
+      ["/blog/kien-thuc/go-thom-xong-nha/", "Gỗ thơm xông nhà"],
+    ],
+  },
+  'tui-thom': {
+    title: "Túi thơm treo xe, tủ quần áo, tủ giày | Phương Lâm",
+    heading: "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày",
+    description: "Túi thơm Phương Lâm làm từ gỗ và thảo mộc, mùi ngọc am, xá xị đỏ, cà phê rang. Treo xe, tủ quần áo, tủ giày, tạo hương nhẹ, không đốt.",
+    sections: [
+      ["Có những loại nào?", "Túi thơm vải có 3 mùi: ngọc am, xá xị đỏ, cà phê rang, khoảng 70 g mỗi túi, thơm rõ nhất khoảng 30 ngày đầu và dùng tốt trong 1 đến 2 tháng sau khi mở, có gói ruột thay thế. Túi lưới dây rút nhìn thấy nguyên liệu bên trong: cà phê rang (cỡ 7×9 cm và 9×12 cm) và gỗ xá xị (cỡ 9×12 cm)."],
+      ["Treo ở đâu?", "Xe ô tô, tủ quần áo, tủ giày, phòng nhỏ, túi xách. Không cần đốt hay dùng điện, hương gỗ và thảo mộc nhẹ, không quá nồng."],
+      ["Khi nào thay?", "Khi hương nhạt đi thì thay gói ruột hoặc mua túi mới. Để xa nước, tránh ngâm ướt túi."],
+    ],
+    links: [
+      ["/blog/kien-thuc/go-xa-xi-la-go-gi/", "Gỗ xá xị là gỗ gì"],
+      ["/blog/kien-thuc/go-ngoc-am-la-go-gi/", "Gỗ ngọc am là gỗ gì"],
+    ],
+  },
+  'go-thom': {
+    title: "Gỗ thơm xông nhà: xá xị đỏ, ngọc am, Palo Santo | Phương Lâm",
+    heading: "Gỗ thơm xông nhà: gỗ xá xị đỏ, gỗ ngọc am, thanh Palo Santo",
+    description: "Gỗ thơm Phương Lâm: dăm gỗ xá xị đỏ, ngọc am (hoàng đàn), thanh Palo Santo 10 cm và khay gốm. Dùng với bếp xông hoặc treo phòng, hương ấm dịu.",
+    sections: [
+      ["Ba cách dùng gỗ thơm", "Dăm gỗ xá xị đỏ và ngọc am (quy cách 50 g, 100 g): làm nóng trên bếp xông gỗ hoặc bếp xông thảo mộc cho hương gỗ ấm, dịu. Thanh Palo Santo 10 cm: đốt đầu thanh rồi thổi tắt lửa để gỗ âm ỉ tỏa khói thơm, dùng được nhiều lần; khay gốm giữ thanh đứng và hứng tro, bán riêng. Thanh gỗ xá xị đỏ 10 cm: bộ 2 thanh có lỗ và dây, đặt bàn hoặc treo phòng, tủ, nhà tắm, không cần đốt."],
+      ["Chọn loại nào?", "Muốn hương gỗ ấm trong phòng bằng bếp xông: dăm gỗ. Muốn khói thơm nhanh ở góc đọc sách, thiền: Palo Santo. Không muốn dùng lửa: thanh gỗ xá xị treo."],
+      ["Lưu ý an toàn", "Khi đốt, đặt trên khay chịu nhiệt, xa vật dễ cháy, chờ tro và khay nguội rồi mới dọn."],
+    ],
+    links: [
+      ["/blog/kien-thuc/go-thom-xong-nha/", "Gỗ thơm xông nhà"],
+      ["/blog/kien-thuc/go-xa-xi-la-go-gi/", "Gỗ xá xị là gỗ gì"],
+      ["/blog/kien-thuc/go-ngoc-am-la-go-gi/", "Gỗ ngọc am là gỗ gì"],
+    ],
+  },
+  'phu-kien': {
+    title: "Phụ kiện bếp xông: nắp, rế lót, đế nến gốm nhôm | Phương Lâm",
+    heading: "Phụ kiện cho bếp xông thảo mộc và đèn xông: nắp, rế, đế nến",
+    description: "Phụ kiện bếp xông Phương Lâm bán lẻ: nắp đất nung 13 và 15 cm, rế lót đan thủ công, đế nến gốm hoặc nhôm có tay cầm, khay đốt gỗ.",
+    sections: [
+      ["Có những phụ kiện nào?", "Nắp đất nung cho bếp niêu (đường kính 13 cm và 15 cm), rế lót đan thủ công từ sợi tự nhiên (kê bếp, hứng vụn thảo mộc), đế đựng nến tealight có tay cầm bằng gốm hoặc nhôm (màu trắng, đen), khay gốm đốt gỗ Palo Santo. Mọi món bán lẻ để thay khi vỡ hoặc cần thêm."],
+      ["Chọn đúng cỡ", "Nắp phải đúng cỡ miệng bếp: đo đường kính miệng bếp trước khi mua. Đế đựng nến có lòng 4,1 cm, dài 8,3 cm, cao 1,6 cm, vừa nến tealight."],
+      ["Gốm hay nhôm?", "Gốm đẹp, hứng sáp gọn; nhôm nhẹ, bền, không sợ vỡ nhưng dẫn nhiệt nên chờ nguội rồi mới chạm vào."],
+      ["Lưu ý", "Chờ bếp và phụ kiện nguội hẳn trước khi lau hoặc cất."],
+    ],
+    links: [
+      ["/blog/huong-dan-xong/phu-kien-thap-nen-quet-gas-202604291546/", "Phụ kiện thắp nến"],
+      ["/danh-muc/combo/", "Xem bộ và combo xông nhà"],
+    ],
+  },
 };
 
 const renderCategoryPage = ({ categoryId, categoryName, products, categories, guidePosts = [] }) => {
