@@ -2177,4 +2177,4 @@ if (require.main === module) server.listen(port, '127.0.0.1', () => {
   setInterval(backgroundCatchUp, 10 * 60 * 1000).unref();
 });
 
-module.exports = { buildBlogHtmlUpload, auditBlogSeo, server, validateProducts, pushGit, syncCheckoutToOrigin, catchUpBeforeContentWrite, backgroundCatchUp, ISOLATED_PUBLISH_PATHS, detectImageExtension, pruneProductBackups, normalizeBlogHtml };
+module.exports = { buildBlogHtmlUpload, auditBlogSeo, server, validateProducts, pushGit, syncCheckoutToOrigin, catchUpBeforeContentWrite, backgroundCatchUp, ISOLATED_PUBLISH_PATHS, detectImageExtension, pruneProductBackups, normalizeBlogHtml, extractImagePrompts };

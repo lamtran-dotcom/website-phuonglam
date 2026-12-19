@@ -1,0 +1,75 @@
+# Publishes an article written by Dot without human approval. tools/publish_dot_article.js rejects anything unsafe.
+name: Publish Dot Article
+
+on:
+  workflow_dispatch:
+    inputs:
+      nguon:
+        description: Link JSON của bài (category, slug, html, images)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: scheduled-blog-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Ho_Chi_Minh
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # The runner's system Python refuses pip install, so use a separate one.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      # The online admin commits product data without rebuilt pages; the link check needs an up-to-date sitemap.
+      - name: Build the current site
+        run: node tools/build_static_site.js
+
+      - name: Check the article and queue it
+        env:
+          NGUON: ${{ inputs.nguon }}
+        run: node tools/publish_dot_article.js "$NGUON"
+
+      - name: Publish it and build the site
+        run: node tools/publish_scheduled_posts.js
+
+      # Staged before the tests so that files a test leaves behind are never committed.
+      - name: Test the built site
+        run: |
+          git add -A
+          node --test tools/*.test.js
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish Dot article"
+          git push || { git checkout -- . && git pull --rebase && git push; }
+
+      # Pushes made with the workflow token do not trigger other workflows, so start the deploy here.
+      - name: Deploy the website
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main
