@@ -1645,9 +1645,13 @@ const renderStaticBuyScript = (product) => {
 </script>`;
 };
 
+// Product text is plain, so the accessory page's name becomes the link customers need to buy a missing part.
+const accessoryUrl = '/san-pham/bo-phu-kien-xong-nha-dat-nung-dung-bep-nieu-tien-loi/';
+const linkAccessory = (html) => html.replace('Phụ kiện xông nhà Phương Lâm', `<a href="${accessoryUrl}">$&</a>`);
+
 // Fixed outline for products that have structured content; navigation labels equal the H2s.
 const renderStructuredSections = (content) => {
-  const items = (lines) => lines.map((line) => `<li>${escapeHtml(line)}</li>`).join('');
+  const items = (lines) => lines.map((line) => `<li>${linkAccessory(escapeHtml(line))}</li>`).join('');
   const sections = [];
   const nav = [];
   sections.push(`<section class="content product-content-section product-info-section" id="product-intro"><h2>Giới thiệu</h2><p>${escapeHtml(content.intro)}</p>${content.highlights.length ? `<h3>Điểm nổi bật</h3><ul>${items(content.highlights)}</ul>` : ''}</section>`);
@@ -1795,7 +1799,7 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
         <p class="product-kicker">${escapeHtml(categoryName)}${product.code ? ` · Mã ${escapeHtml(product.code)}` : ''}</p>
         <h1>${escapeHtml(product.name)}</h1>
         <div class="price" data-buy-price>${priceInfo.hasVariants ? '<span class="price-prefix">Giá từ </span>' : ''}<span class="price-current">${formatVnd(priceInfo.price)}</span>${priceInfo.originalPrice ? `<span class="original-price" data-buy-original>${formatVnd(priceInfo.originalPrice)}</span>` : '<span class="original-price" data-buy-original hidden></span>'}${priceInfo.originalPrice > priceInfo.price ? `<span class="price-badge" data-buy-badge>-${Math.round((1 - priceInfo.price / priceInfo.originalPrice) * 100)}%</span>` : '<span class="price-badge" data-buy-badge hidden></span>'}</div>
-        ${summary ? `<p class="meta-list summary-box">${escapeHtml(summary)}</p>` : ''}
+        ${summary ? `<p class="meta-list summary-box">${linkAccessory(escapeHtml(summary))}</p>` : ''}
         ${renderStaticBuyBox(product)}
       </div>
     </article>

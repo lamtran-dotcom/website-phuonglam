@@ -1201,8 +1201,8 @@
     "name": "Bộ xông nhà trải nghiệm Phương Lâm",
     "price": 88000,
     "originalPrice": 125000,
-    "shortDesc": "Bộ trải nghiệm gồm 1 bếp niêu đất nung, 30 g thảo mộc và 1 viên nến tealight 4 giờ. Chọn bếp 13 cm hoặc 16 cm.",
-    "description": "Bộ xông nhà trải nghiệm dành cho người lần đầu xông thảo mộc: một bếp niêu đất nung, 30 g thảo mộc phối 5 loại và một viên nến tealight 4 giờ.\n\nĐiểm nổi bật:\n- Gọn nhẹ, phù hợp để thử trước khi mua bộ đầy đủ.\n- Thảo mộc phối 5 loại: hoa hồi, vỏ bưởi, vỏ quế, bồ kết, gừng.\n- Chọn cỡ bếp 13 cm hoặc 16 cm.\n\nThông số:\n- Bộ gồm: 1 bếp niêu, 30 g thảo mộc, 1 nến tealight 4 giờ\n- Kích thước bếp: 13 cm hoặc 16 cm\n- Thảo mộc: hoa hồi, vỏ bưởi, vỏ quế, bồ kết, gừng\n- Chất liệu bếp: đất nung\n\nCách dùng:\n1. Đặt bếp ở nơi vững chắc, chịu nhiệt và thông thoáng.\n2. Đặt viên nến vào chỗ giữ nến của bếp rồi châm lửa.\n3. Cho lượng thảo mộc vừa phải lên mặt bếp.\n4. Tắt nến, chờ bếp nguội hẳn rồi đổ thảo mộc và vệ sinh.\n\nLưu ý & bảo quản:\n- Không để nến cháy khi không có người trông.\n- Để bếp xa rèm, giấy, trẻ nhỏ và vật nuôi.\n- Chờ bếp nguội hẳn rồi mới vệ sinh hoặc cất giữ.",
+    "shortDesc": "Bộ trải nghiệm gồm 1 bếp niêu đất nung, 30 g thảo mộc và 1 viên nến tealight 4 giờ. Chọn bếp 13 cm hoặc 16 cm. Bộ chưa kèm đế nến, bạn cần mua thêm ở trang Phụ kiện xông nhà Phương Lâm.",
+    "description": "Bộ xông nhà trải nghiệm dành cho người lần đầu xông thảo mộc: một bếp niêu đất nung, 30 g thảo mộc phối 5 loại và một viên nến tealight 4 giờ.\n\nĐiểm nổi bật:\n- Gọn nhẹ, phù hợp để thử trước khi mua bộ đầy đủ.\n- Thảo mộc phối 5 loại: hoa hồi, vỏ bưởi, vỏ quế, bồ kết, gừng.\n- Chọn cỡ bếp 13 cm hoặc 16 cm.\n\nThông số:\n- Bộ gồm: 1 bếp niêu, 30 g thảo mộc, 1 nến tealight 4 giờ\n- Cần mua thêm: đế nến dùng cho bếp niêu (bộ này chưa kèm)\n- Kích thước bếp: 13 cm hoặc 16 cm\n- Thảo mộc: hoa hồi, vỏ bưởi, vỏ quế, bồ kết, gừng\n- Chất liệu bếp: đất nung\n\nCách dùng:\n1. Đặt bếp ở nơi vững chắc, chịu nhiệt và thông thoáng.\n2. Rải lượng thảo mộc vừa phải lên nắp bếp.\n3. Đặt viên nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp. Bộ này chưa kèm đế, bạn chọn mua \"Đế nến đất nung\" ở trang Phụ kiện xông nhà Phương Lâm.\n4. Tắt nến, chờ bếp nguội hẳn rồi đổ thảo mộc và vệ sinh.\n\nLưu ý & bảo quản:\n- Không đặt viên nến trực tiếp trong lòng bếp, luôn dùng đế nến.\n- Không để nến cháy khi không có người trông.\n- Để bếp xa rèm, giấy, trẻ nhỏ và vật nuôi.\n- Chờ bếp nguội hẳn rồi mới vệ sinh hoặc cất giữ.",
     "usage": "",
     "tag": "Nổi bật",
     "weight": 1300,
@@ -1238,7 +1238,7 @@
     ],
     "slug": "bo-xong-nha-trai-nghiem-tiet-kiem-chi-phi-i-phuong-lam",
     "seoTitle": "Bộ xông nhà trải nghiệm bếp niêu + thảo mộc | Phương Lâm",
-    "seoDescription": "Bộ xông nhà trải nghiệm gồm bếp niêu đất nung 13 hoặc 16 cm, 30 g thảo mộc 5 loại và 1 nến tealight 4 giờ. Phù hợp để thử xông nhà lần đầu.",
+    "seoDescription": "Bộ xông nhà trải nghiệm gồm bếp niêu đất nung 13 hoặc 16 cm, 30 g thảo mộc 5 loại và 1 nến tealight 4 giờ. Chưa kèm đế nến, cần mua thêm.",
     "content": {
       "intro": "Bộ xông nhà trải nghiệm dành cho người lần đầu xông thảo mộc: một bếp niêu đất nung, 30 g thảo mộc phối 5 loại và một viên nến tealight 4 giờ.",
       "highlights": [
@@ -1250,6 +1250,10 @@
         {
           "label": "Bộ gồm",
           "value": "1 bếp niêu, 30 g thảo mộc, 1 nến tealight 4 giờ"
+        },
+        {
+          "label": "Cần mua thêm",
+          "value": "đế nến dùng cho bếp niêu (bộ này chưa kèm)"
         },
         {
           "label": "Kích thước bếp",
@@ -1266,11 +1270,12 @@
       ],
       "steps": [
         "Đặt bếp ở nơi vững chắc, chịu nhiệt và thông thoáng.",
-        "Đặt viên nến vào chỗ giữ nến của bếp rồi châm lửa.",
-        "Cho lượng thảo mộc vừa phải lên mặt bếp.",
+        "Rải lượng thảo mộc vừa phải lên nắp bếp.",
+        "Đặt viên nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp. Bộ này chưa kèm đế, bạn chọn mua \"Đế nến đất nung\" ở trang Phụ kiện xông nhà Phương Lâm.",
         "Tắt nến, chờ bếp nguội hẳn rồi đổ thảo mộc và vệ sinh."
       ],
       "care": [
+        "Không đặt viên nến trực tiếp trong lòng bếp, luôn dùng đế nến.",
         "Không để nến cháy khi không có người trông.",
         "Để bếp xa rèm, giấy, trẻ nhỏ và vật nuôi.",
         "Chờ bếp nguội hẳn rồi mới vệ sinh hoặc cất giữ."
