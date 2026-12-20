@@ -48,7 +48,7 @@ export default {
       if (!first.ok) {
         return corsResponse({ ok: false, error: "Telegram failed", detail: first.detail }, 502);
       }
-      const second = await sendTelegram(env, itemsMessage(orderId, checked), first.messageId);
+      const second = await sendTelegram(env, `${itemsMessage(orderId, checked)}\n\n${visitLine(order.visit)}`, first.messageId);
       if (!second.ok) {
         return corsResponse({ ok: false, error: "Telegram failed", detail: second.detail }, 502);
       }
@@ -152,6 +152,14 @@ function itemsMessage(orderId, checked) {
     lines.push("⚠️ Có sản phẩm không kiểm được giá, xem các dòng có dấu ⚠️.");
   }
   return lines.join("\n");
+}
+
+// Where the customer came from, as remembered by the site (tools/visit_source.js). Unknown stays unknown.
+function visitLine(visit) {
+  const text = key => (typeof visit?.[key] === "string" ? visit[key].trim().slice(0, 120) : "");
+  const source = [text("source"), text("medium"), text("content")].filter(Boolean).map(html).join(" · ");
+  if (!source) return "📍 Khách từ: không xác định";
+  return `📍 Khách từ: ${source}${text("landing") ? `\nVào trang: ${html(text("landing"))}` : ""}`;
 }
 
 async function sendTelegram(env, text, replyTo) {

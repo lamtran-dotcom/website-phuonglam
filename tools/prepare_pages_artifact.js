@@ -5,6 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
+const { withVisitSource } = require('./visit_source');
 
 const root = path.resolve(__dirname, '..');
 
@@ -47,7 +48,9 @@ const prepare = (outDir) => {
       else if (entry.isFile()) {
         const destination = path.join(target, ...relative.split('/'));
         fs.mkdirSync(path.dirname(destination), { recursive: true });
-        fs.copyFileSync(path.join(root, ...relative.split('/')), destination);
+        const from = path.join(root, ...relative.split('/'));
+        if (entry.name.endsWith('.html')) fs.writeFileSync(destination, withVisitSource(fs.readFileSync(from, 'utf8')));
+        else fs.copyFileSync(from, destination);
         count += 1;
       }
     }

@@ -422,6 +422,16 @@ const safeSetLocalStorage = (key, value) => {
 };
 
 
+// Where the customer came from, written by tools/visit_source.js on the page they landed on.
+const readVisitSource = () => {
+  try {
+    const saved = JSON.parse(localStorage.getItem('phuonglam-visit-source'));
+    return saved && Date.now() - saved.at < 30 * 86400000 ? saved : null;
+  } catch {
+    return null;
+  }
+};
+
 // Keys written by older versions of the storefront; nothing reads them any more.
 ['images', 'category-images', 'header-images', 'products', 'featured', 'new-products'].forEach((suffix) => {
   try { localStorage.removeItem(`phuonglam-${suffix}`); } catch {}
@@ -2671,6 +2681,7 @@ const CheckoutPage = ({ cart, setCart, setPage, productImages = {} }) => {
     total,
     weight: shippingInfo.weight,
     source: 'phuonglam.com',
+    visit: readVisitSource(),
     createdAt: new Date().toISOString(),
     items: cart.map(item => ({
       id: item.id,
