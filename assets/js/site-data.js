@@ -740,7 +740,383 @@ const PRODUCTS = [
         "items": "Oải hương, nguyệt quế, cam, hoa hồi",
         "use": "Buổi tối nghỉ ngơi"
       }
+    ],
+    "reviews": [
+      {
+        "name": "ka***08",
+        "rating": 5,
+        "comment": "Shop đóng hàng rất kỹ và sản phẩm khá thơm, đẹp. Mình thuộc dạng khách hàng khó tính và rất hài lòng với cách shop làm việc và chất lượng sản phẩm.",
+        "source": "Shopee",
+        "date": "2025-11-29",
+        "images": [
+          "/assets/reviews/55553449576-0-0.webp"
+        ]
+      },
+      {
+        "name": "t*****3",
+        "rating": 5,
+        "comment": "Hương thơm:thao moc kho tu nhien Chất lượng:cai noi dun tot Tiện lợi:tien loi khi di trong nha Thánks shop",
+        "source": "Shopee",
+        "date": "2026-12-16",
+        "images": [
+          "/assets/reviews/55553449576-2-0.webp"
+        ]
+      },
+      {
+        "name": "ph***04",
+        "rating": 5,
+        "comment": "Sản phẩm còn nguyên vẹn, đầy đủ, như hình ảnh. Đóng gói cẩn thận, ship hàng nhanh chóng",
+        "source": "Shopee",
+        "date": "2026-08-26",
+        "images": [
+          "/assets/reviews/55553449576-3-0.webp"
+        ]
+      },
+      {
+        "name": "ki***94",
+        "rating": 5,
+        "comment": "Nhận hàng đầy đủ. Chống sốc an toàn. Tư vấn nhiệt tình. Sẽ ủng hộ tiếp lần sau",
+        "source": "Shopee",
+        "date": "2026-01-28",
+        "images": [
+          "/assets/reviews/55553449576-4-0.webp"
+        ]
+      },
+      {
+        "name": "tr***18",
+        "rating": 5,
+        "comment": "Mua OK nha . Minhf thích đang đốt ntn hơn là xài mays tinh dầu",
+        "source": "Shopee",
+        "date": "2026-01-04",
+        "images": [
+          "/assets/reviews/55553449576-6-0.webp"
+        ]
+      },
+      {
+        "name": "k*****2",
+        "rating": 5,
+        "comment": "Shop đóng gói cẩn thận nè, giao hàng nhanh, đủ sản phẩm đúng mẫu, chăm sóc khách hàng tốt 👍, sản phẩm trọn 5 thứ, giá hợp lý, tiện lợi khi dùng, khá oki . Thank you 🥰",
+        "source": "Shopee",
+        "date": "2026-04-14"
+      },
+      {
+        "name": "hu***17",
+        "rating": 5,
+        "comment": "Hương thơm:Cỏ cây dễ chịu Chất lượng:Bếp đất nung chắc đẹp !! Tiện lợi:Bep đẹp chắc , bao bì cẩn thận ! cho shop 5 sao",
+        "source": "Shopee",
+        "date": "2026-07-21"
+      }
     ]
+  },
+  {
+    "id": "shopee_57722987446",
+    "sku": "SP-57722987446",
+    "categoryId": "combo",
+    "name": "Bộ bếp xông thảo mộc đất nung màu socola",
+    "price": 161000,
+    "originalPrice": 0,
+    "shortDesc": "Bếp niêu đất nung màu socola 13 cm, đế nến có tay cầm, gói thảo mộc tự chọn và 10 nến tealight. Chọn bộ 4 món không rế hoặc 5 món có rế mây.",
+    "tag": "",
+    "weight": 2000,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Bộ sản phẩm",
+        "values": [
+          "13cm - 4 món không rế",
+          "13cm - 5 món có rế"
+        ]
+      },
+      {
+        "name": "Thảo mộc kèm",
+        "values": [
+          "Tẩy uế",
+          "Mix 12 loại",
+          "Nhà mới - Khai trương",
+          "Thư giãn",
+          "Thanh lọc không khí",
+          "Khử mùi",
+          "Xua muỗi",
+          "Hương ấm"
+        ]
+      }
+    ],
+    "slug": "bo-bep-xong-thao-moc-dat-nung-mau-socola",
+    "seoTitle": "Bộ bếp xông thảo mộc đất nung màu socola | Phương Lâm",
+    "seoDescription": "Bếp niêu đất nung socola 13 cm, đế nến, thảo mộc tự chọn và 10 nến tealight. Bộ 4 món hoặc 5 món có rế mây.",
+    "code": "S66",
+    "optionImages": {},
+    "images": [
+      "/assets/products/uploads/bep-socola-bia.webp",
+      "/assets/products/uploads/bep-socola-huong-dan.webp",
+      "/assets/products/uploads/bep-socola-bep.webp",
+      "/assets/products/uploads/bep-socola-kich-thuoc.webp",
+      "/assets/products/uploads/bep-socola-de-nen.webp",
+      "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+      "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+      "/assets/products/uploads/bep-socola-goc-thu-gian.webp"
+    ],
+    "variants": [
+      {
+        "id": "sc_0_0",
+        "name": "13cm - 4 món không rế · Tẩy uế",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "sc_0_1",
+        "name": "13cm - 4 món không rế · Mix 12 loại",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "sc_0_2",
+        "name": "13cm - 4 món không rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "sc_0_3",
+        "name": "13cm - 4 món không rế · Thư giãn",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "sc_0_4",
+        "name": "13cm - 4 món không rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "sc_0_5",
+        "name": "13cm - 4 món không rế · Khử mùi",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "sc_0_6",
+        "name": "13cm - 4 món không rế · Xua muỗi",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "sc_0_7",
+        "name": "13cm - 4 món không rế · Hương ấm",
+        "sku": "",
+        "price": 161000,
+        "originalPrice": 230000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-4-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 4 món không rế",
+          "Thảo mộc kèm": "Hương ấm"
+        }
+      },
+      {
+        "id": "sc_1_0",
+        "name": "13cm - 5 món có rế · Tẩy uế",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Tẩy uế"
+        }
+      },
+      {
+        "id": "sc_1_1",
+        "name": "13cm - 5 món có rế · Mix 12 loại",
+        "sku": "",
+        "price": 203000,
+        "originalPrice": 290000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Mix 12 loại"
+        }
+      },
+      {
+        "id": "sc_1_2",
+        "name": "13cm - 5 món có rế · Nhà mới - Khai trương",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Nhà mới - Khai trương"
+        }
+      },
+      {
+        "id": "sc_1_3",
+        "name": "13cm - 5 món có rế · Thư giãn",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Thư giãn"
+        }
+      },
+      {
+        "id": "sc_1_4",
+        "name": "13cm - 5 món có rế · Thanh lọc không khí",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Thanh lọc không khí"
+        }
+      },
+      {
+        "id": "sc_1_5",
+        "name": "13cm - 5 món có rế · Khử mùi",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Khử mùi"
+        }
+      },
+      {
+        "id": "sc_1_6",
+        "name": "13cm - 5 món có rế · Xua muỗi",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Xua muỗi"
+        }
+      },
+      {
+        "id": "sc_1_7",
+        "name": "13cm - 5 món có rế · Hương ấm",
+        "sku": "",
+        "price": 182000,
+        "originalPrice": 260000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/bep-socola-bo-5-mon.webp",
+        "options": {
+          "Bộ sản phẩm": "13cm - 5 món có rế",
+          "Thảo mộc kèm": "Hương ấm"
+        }
+      }
+    ],
+    "herbGuide": [
+      {
+        "name": "Tẩy uế",
+        "weight": "100 g",
+        "items": "Bồ kết, bưởi, quế, gừng, hoa hồi",
+        "use": "Đầu tháng, ngày rằm, cuối năm"
+      },
+      {
+        "name": "Mix 12 loại",
+        "weight": "180 g",
+        "items": "Sả, bưởi, cam, hương nhu, bồ kết, bạc hà, khuynh diệp, gừng, hương thảo, oải hương, quế, hoa hồi",
+        "use": "Chưa biết chọn gì, muốn đủ hương"
+      },
+      {
+        "name": "Nhà mới - Khai trương",
+        "weight": "100 g",
+        "items": "Bồ kết, quế, hoa hồi, gừng",
+        "use": "Tân gia, khai trương"
+      },
+      {
+        "name": "Thư giãn",
+        "weight": "100 g",
+        "items": "Oải hương, nguyệt quế, cam, hoa hồi",
+        "use": "Buổi tối nghỉ ngơi"
+      },
+      {
+        "name": "Thanh lọc không khí",
+        "weight": "100 g",
+        "items": "Khuynh diệp, cam, nguyệt quế, hương nhu",
+        "use": "Phòng bí, muốn thoáng mùi"
+      },
+      {
+        "name": "Khử mùi",
+        "weight": "100 g",
+        "items": "Bạc hà, bưởi, quế, gừng",
+        "use": "Nhà ẩm, ám mùi thức ăn"
+      },
+      {
+        "name": "Xua muỗi",
+        "weight": "100 g",
+        "items": "Sả, hương thảo, bạc hà, hương nhu",
+        "use": "Chiều tối, mùa mưa"
+      },
+      {
+        "name": "Hương ấm",
+        "weight": "100 g",
+        "items": "Khuynh diệp, bưởi, gừng, sả",
+        "use": "Ngày se lạnh, thích mùi ấm"
+      }
+    ],
+    "reviews": []
   },
   {
     "id": "p_1777474804043_1b5kn",
@@ -784,7 +1160,48 @@ const PRODUCTS = [
     ],
     "slug": "bo-xong-nha-trai-nghiem-tiet-kiem-chi-phi-i-phuong-lam",
     "seoTitle": "Bộ xông nhà trải nghiệm bếp niêu + thảo mộc | Phương Lâm",
-    "seoDescription": "Bộ xông nhà trải nghiệm gồm bếp niêu đất nung 13 hoặc 16 cm, 30 g thảo mộc 5 loại và 1 nến tealight 4 giờ. Phù hợp để thử xông nhà lần đầu."
+    "seoDescription": "Bộ xông nhà trải nghiệm gồm bếp niêu đất nung 13 hoặc 16 cm, 30 g thảo mộc 5 loại và 1 nến tealight 4 giờ. Phù hợp để thử xông nhà lần đầu.",
+    "reviews": [
+      {
+        "name": "s*****3",
+        "rating": 5,
+        "comment": "Đóng gói rất chỉn chu, kỹ lưỡng. Tư vấn nhanh, nhiệt tình và hỗ trợ hết sức tử tế. Sản phẩm đẹp, chắc chắn. Lần đầu mua đồ gốm online mà hài lòng quá chừng. Rất gợi ý mọi người lựa chọn shop này vì sự uy tín",
+        "source": "Shopee",
+        "date": "2026-04-03",
+        "images": [
+          "/assets/reviews/p_1777474804043_1b5kn-0-0.webp",
+          "/assets/reviews/p_1777474804043_1b5kn-0-1.webp"
+        ]
+      },
+      {
+        "name": "ha***13",
+        "rating": 5,
+        "comment": "Đã nhận được hàng. Giao hàng nhanh. Đóng gói cẩn thận. Sẽ ủng hộ tiếp khi cần thiết. Thanks",
+        "source": "Shopee",
+        "date": "2026-08-04"
+      },
+      {
+        "name": "bn***95",
+        "rating": 5,
+        "comment": "Giao hàng nhanh. Đóng gói kĩ lưỡng. Giao hàng đúng và đủ sản phẩm",
+        "source": "Shopee",
+        "date": "2026-06-10"
+      },
+      {
+        "name": "b*****n",
+        "rating": 5,
+        "comment": "Mùi hương:shop dễ thương sản phẩm rất ok nha.",
+        "source": "Shopee",
+        "date": "2026-11-13"
+      },
+      {
+        "name": "ho***20",
+        "rating": 5,
+        "comment": "Bếp đẹp, vừa dùng cho gia đình! 👍👍👍",
+        "source": "Shopee",
+        "date": "2026-06-10"
+      }
+    ]
   },
   {
     "id": "shopee_17395821074",
@@ -840,7 +1257,101 @@ const PRODUCTS = [
     "slug": "bep-xong-le-xong-thao-moc-bo-ket-khu-mui-thom-nha",
     "seoTitle": "Bếp xông thảo mộc đất nung bán lẻ | Phương Lâm",
     "seoDescription": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, cỡ 10, 13 hoặc 16 cm. Dùng với nến tealight để làm nóng thảo mộc khô khi xông nhà.",
-    "code": "S04"
+    "code": "S04",
+    "reviews": [
+      {
+        "name": "ho***29",
+        "rating": 5,
+        "comment": "Khá là ấn tượng vì shop gói hàng quá hợp lý, có thể nói là bao ship bất cẩn. - Shop đóng gói bao bì cẩn thận. - Hàng được vận chuyển chắc chắn. - Giá cả phù hợp với chất lượng. - Sẽ tiếp tục ủng hộ shop.",
+        "source": "Shopee",
+        "date": "2025-02-20",
+        "images": [
+          "/assets/reviews/17395821074-0-0.webp",
+          "/assets/reviews/17395821074-0-1.webp"
+        ]
+      },
+      {
+        "name": "tr***68",
+        "rating": 5,
+        "comment": "Sản phẩm đúng mô tả, shop chuẩn bị hàng nhanh, gói hàng cũng rất kỹ lưỡng, lần đầu mua cực hài lòng, giá ưu đãi rẻ, còn có thư cảm ơn dễ thương lắm lắm luôn ấy, sẽ tiếp tục ủng hộ shop",
+        "source": "Shopee",
+        "date": "2026-04-21",
+        "images": [
+          "/assets/reviews/17395821074-1-0.webp",
+          "/assets/reviews/17395821074-1-1.webp"
+        ]
+      },
+      {
+        "name": "e*****2",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh, đầy đủ, gói rất kĩ lưỡng. Trời lạnh nên mua thử để xông phòng, cảm giác ấm cúng không gian lắm ạ, mùi mix theo sở thích, khuyến khích mn nên mua👍🏻",
+        "source": "Shopee",
+        "date": "2024-12-17",
+        "images": [
+          "/assets/reviews/17395821074-2-0.webp",
+          "/assets/reviews/17395821074-2-1.webp"
+        ]
+      },
+      {
+        "name": "mi***31",
+        "rating": 5,
+        "comment": "Shop hỗ trợ cực kỳ nhiệt tình, thân thiện, nhanh, rốp rẻng, hàng đóng gói chắc chắn, bếp tiện lắm. Khen nhiều quá ngta bảo ảo chứ rep 100đ cho shop khoảng service😍",
+        "source": "Shopee",
+        "date": "2024-08-21",
+        "images": [
+          "/assets/reviews/17395821074-3-0.webp"
+        ]
+      },
+      {
+        "name": "na***91",
+        "rating": 5,
+        "comment": "Sản phẩm giao nhanh bất ngờ luôn. Mùi xông thảo mộc cực kì dễ chịu, lâu lâu có khói nhè nhẹ bay lên thôi chớ không bị khói um gay gắt đâu. 10 điểm nè",
+        "source": "Shopee",
+        "date": "2024-09-17",
+        "images": [
+          "/assets/reviews/17395821074-4-0.webp",
+          "/assets/reviews/17395821074-4-1.webp"
+        ]
+      },
+      {
+        "name": "h*****8",
+        "rating": 5,
+        "comment": "Bếp nhỏ nhỏ xinh xinh, đóng gói kỹ quá chừng đến mức tự tin không cần khách quay video mở hàng. Bồ kết sạch và thơm! Nhận đơn và giao hàng rất nhanh.",
+        "source": "Shopee",
+        "date": "2025-02-16",
+        "images": [
+          "/assets/reviews/17395821074-5-0.webp",
+          "/assets/reviews/17395821074-5-1.webp"
+        ]
+      },
+      {
+        "name": "an***xe",
+        "rating": 5,
+        "comment": "Nhận được hàng rồi cảm ơn shop đã nhiệt tình, nhanh chóng đổi lại sản phẩm nguyên vẹn cho mình, sử dụng thử nếu ok sẽ tiếp tục ủng hộ shop!!!",
+        "source": "Shopee",
+        "date": "2026-05-19",
+        "images": [
+          "/assets/reviews/17395821074-6-0.webp"
+        ]
+      },
+      {
+        "name": "da***nd",
+        "rating": 5,
+        "comment": "Giao hàng nhanh , hàng chắc chắn ok á mọi người nên mua nha, e săn sale nên giá cũng ok . Dễ lắp ráp . Sẽ ủng hộ shop lần sau ạ. Cảm ơn shop",
+        "source": "Shopee",
+        "date": "2024-08-17"
+      },
+      {
+        "name": "s*****6",
+        "rating": 5,
+        "comment": "Đóng gói rất chắn chắn, shop rất tử tế đóng gói đầy đủ cẩn thận, ship nhanh, còn tặng quà, rất thơm rất chất lượng, sẽ mua lại nhìu lần",
+        "source": "Shopee",
+        "date": "2024-12-01",
+        "images": [
+          "/assets/reviews/17395821074-8-0.webp"
+        ]
+      }
+    ]
   },
   {
     "id": 1,
@@ -904,6 +1415,66 @@ const PRODUCTS = [
         "comment": "Xinh iu lắm nha mn, shop viết thiệp với đóng gói kỹ càng lắm. Mình rất ít đánh giá mà phải vào cho shop 5 sao. Mùi thơm dễ chịu lắm, nến nhìn bé bé vậy thôi chứ đốt đc cũng lâu lắm. Nchung là giá hợp lý, hài lòng và dùng hết sẽ ủng hộ shop tiếp",
         "source": "Shopee",
         "date": "2025-08-07"
+      },
+      {
+        "name": "k*****y",
+        "rating": 5,
+        "comment": "Shop giao đúng lượng mình đặt. Nến đẹp lắm, đúng loại ko mùi 👌 Shop giao nhanh như 1 cơn gió. Shop đóng gói chuẩn, hàng đến nơi ko xẹp ko móp j 👌",
+        "source": "Shopee",
+        "date": "2026-08-15",
+        "images": [
+          "/assets/reviews/1-0-0.webp",
+          "/assets/reviews/1-0-1.webp"
+        ]
+      },
+      {
+        "name": "ng***90",
+        "rating": 5,
+        "comment": "Nến k mùi màu trắng có hoa mai đẹp, đốt cháy đc tầm 3-4 tiếng , hết sẽ mua dùng tiếp , thấy tốt dễ dùng , mọi ngừoi nên dùng thử",
+        "source": "Shopee",
+        "date": "2025-08-30"
+      },
+      {
+        "name": "mi***94",
+        "rating": 5,
+        "comment": "Đúng với mô tả:đúng với mô tả Chất lượng sản phẩm:shop đóng gói cẩn thận Bình xông tinh dầu đẹp lắm",
+        "source": "Shopee",
+        "date": "2025-07-21",
+        "images": [
+          "/assets/reviews/1-2-0.webp"
+        ]
+      },
+      {
+        "name": "ba***56",
+        "rating": 5,
+        "comment": "Shop giao nhanh, đóng gói cẩn thận, chỉn chu và đẹp, có kèm theo thư cám ơn nữa",
+        "source": "Shopee",
+        "date": "2025-05-10",
+        "images": [
+          "/assets/reviews/1-3-0.webp",
+          "/assets/reviews/1-3-1.webp"
+        ]
+      },
+      {
+        "name": "18***in",
+        "rating": 5,
+        "comment": "Mình mua phòng cúp điện nên chưz dùng. Shop giao giống mẫu đăng bán",
+        "source": "Shopee",
+        "date": "2025-11-26",
+        "images": [
+          "/assets/reviews/1-4-0.webp"
+        ]
+      },
+      {
+        "name": "jo***97",
+        "rating": 5,
+        "comment": "Shop nay đong goi ky lam va hon may cho khac. Shop ship nhanh.",
+        "source": "Shopee",
+        "date": "2024-10-03",
+        "images": [
+          "/assets/reviews/1-5-0.webp",
+          "/assets/reviews/1-5-1.webp"
+        ]
       }
     ],
     "variants": [
@@ -1187,7 +1758,81 @@ const PRODUCTS = [
     ],
     "slug": "nen-tealight-2-gio-dot-den-xong-tinh-dau-trang-tri-tiec-i-phuong-lam",
     "seoTitle": "Nến tealight 2 giờ loại Mai vỏ nhôm | Phương Lâm",
-    "seoDescription": "Nến tealight 2 giờ loại Mai, vỏ nhôm, cháy khoảng 1 giờ 35–50 phút, ít khói. Dùng cho đèn xông, bếp xông, hâm trà. Màu trắng, vàng, đỏ; 20 đến 100 viên."
+    "seoDescription": "Nến tealight 2 giờ loại Mai, vỏ nhôm, cháy khoảng 1 giờ 35–50 phút, ít khói. Dùng cho đèn xông, bếp xông, hâm trà. Màu trắng, vàng, đỏ; 20 đến 100 viên.",
+    "reviews": [
+      {
+        "name": "wj***_y",
+        "rating": 5,
+        "comment": "Ship nhanh Đóng gói cẩn thận Nhìn đẹp và sang Sản phẩm rất hài lòng Sẽ ủng hộ lần sau Cho shop 10d",
+        "source": "Shopee",
+        "date": "2026-05-04"
+      },
+      {
+        "name": "ph***90",
+        "rating": 5,
+        "comment": "Thời gian giao hàng nhanh,lần nào mua cũng đc tặng quà,sản phẩm vô cùng chất lượng cho shop 5 *",
+        "source": "Shopee",
+        "date": "2024-01-03"
+      },
+      {
+        "name": "lo***cm",
+        "rating": 5,
+        "comment": "Đã nhận được hàng . Đèn sử dụng rất ok. Để dùng hết sẽ mua thêm ủng hộ shop....",
+        "source": "Shopee",
+        "date": "2024-09-05"
+      },
+      {
+        "name": "aw***80",
+        "rating": 5,
+        "comment": "giao đúng số lượng và sản phẩm đặt hàng nến đúng mô tả, không mùi, cháy lâu",
+        "source": "Shopee",
+        "date": "2025-10-20"
+      },
+      {
+        "name": "a*****4",
+        "rating": 5,
+        "comment": "Nến đốt để xông tinh dầu, giá cả hợp lý, đóng hàng cẩn thân có chống xốc",
+        "source": "Shopee",
+        "date": "2025-12-21",
+        "images": [
+          "/assets/reviews/p_1777468148980_4ztop-4-0.webp"
+        ]
+      },
+      {
+        "name": "p*****2",
+        "rating": 5,
+        "comment": "hàng giao nhanh. đóng gói cẩn thận giá rẻ, hàng y hình . sẽ ủng hộ thêm",
+        "source": "Shopee",
+        "date": "2026-02-04",
+        "images": [
+          "/assets/reviews/p_1777468148980_4ztop-5-0.webp"
+        ]
+      },
+      {
+        "name": "hc***99",
+        "rating": 5,
+        "comment": "Đơn hàng vừa đặt là hôm sau có liền luôn, cho shop 5 sao , mãi đỉnh",
+        "source": "Shopee",
+        "date": "2024-08-08"
+      },
+      {
+        "name": "2*****1",
+        "rating": 5,
+        "comment": "thơm chất lượng cháy lâu Shipper nhiệt tình ship nhanh Mua nl rồ",
+        "source": "Shopee",
+        "date": "2026-11-16",
+        "images": [
+          "/assets/reviews/p_1777468148980_4ztop-7-0.webp"
+        ]
+      },
+      {
+        "name": "t*****i",
+        "rating": 5,
+        "comment": "Giaooo hàng nhanhh Săn salee nên giá rẻ nên mua nha mọi người ơi",
+        "source": "Shopee",
+        "date": "2024-07-29"
+      }
+    ]
   },
   {
     "id": "p_1777435996053_fbofd",
@@ -1259,7 +1904,79 @@ const PRODUCTS = [
     ],
     "slug": "nen-tealight-4-gio-phuong-lam-xong-thao-moc-thu-gian-khong-khoi-khong-mui-loai-tron",
     "seoTitle": "Nến tealight 4 giờ loại Trơn không khói | Phương Lâm",
-    "seoDescription": "Nến tealight loại Trơn cháy khoảng 4 giờ/viên, vỏ nhôm, không khói, không mùi. Dùng cho bếp xông, đèn tinh dầu, hâm trà. Chọn 20, 50 hoặc 100 viên."
+    "seoDescription": "Nến tealight loại Trơn cháy khoảng 4 giờ/viên, vỏ nhôm, không khói, không mùi. Dùng cho bếp xông, đèn tinh dầu, hâm trà. Chọn 20, 50 hoặc 100 viên.",
+    "reviews": [
+      {
+        "name": "an***go",
+        "rating": 5,
+        "comment": "Nói chung cũng được. Xài hết mua tiếp. Giá cũng tương đối. Mình mua 2 hộp chắc xài cũng nhanh.",
+        "source": "Shopee",
+        "date": "2024-11-08"
+      },
+      {
+        "name": "ae***23",
+        "rating": 5,
+        "comment": "Nến tealight rất tốt cháy lâu gần 4h liền shop phục vụ tốt đóng gói cẩn thận. Giao nhanh.",
+        "source": "Shopee",
+        "date": "2020-05-15"
+      },
+      {
+        "name": "tu***kn",
+        "rating": 5,
+        "comment": "Hàng chất lượng, shop rất chu đáo, dễ thương. Hàng đi rất nhanh, đóng gói cẩn thận.",
+        "source": "Shopee",
+        "date": "2024-12-10"
+      },
+      {
+        "name": "h*****2",
+        "rating": 5,
+        "comment": "Nến xịn nha dùng xong ko bị mùi khét khói, nến này khử mùi và hút mùi tốt ạ",
+        "source": "Shopee",
+        "date": "2024-07-06",
+        "images": [
+          "/assets/reviews/p_1777435996053_fbofd-3-0.webp",
+          "/assets/reviews/p_1777435996053_fbofd-3-1.webp"
+        ]
+      },
+      {
+        "name": "3b***og",
+        "rating": 5,
+        "comment": "Tinn tế chu đáo nhiệt tình, sp chất lượng thơ.",
+        "source": "Shopee",
+        "date": "2025-07-17",
+        "images": [
+          "/assets/reviews/p_1777435996053_fbofd-4-0.webp"
+        ]
+      },
+      {
+        "name": "tr***15",
+        "rating": 5,
+        "comment": "Giao đủ hàng, đúng phân loại sp 👌",
+        "source": "Shopee",
+        "date": "2020-10-23"
+      },
+      {
+        "name": "ga***03",
+        "rating": 5,
+        "comment": "Giao hàng siêu nhanh, sản phẩm đúng mô tả, bồ kết ko bị mọt hay mốc, xông phòng rất thơm",
+        "source": "Shopee",
+        "date": "2023-12-16"
+      },
+      {
+        "name": "sd***hz",
+        "rating": 5,
+        "comment": "Thời gian cháy:t Chất lượng:thời gian cháy rất lâu Khử mùi:mùi thơm dễ chịu",
+        "source": "Shopee",
+        "date": "2026-05-30"
+      },
+      {
+        "name": "t*****7",
+        "rating": 5,
+        "comment": "Giao hàng nhanh,sản phẩm chất lượng. Đã mua nhiều lần dùng khá ổn",
+        "source": "Shopee",
+        "date": "2025-06-10"
+      }
+    ]
   },
   {
     "id": "shopee_57653126590",
@@ -1271,7 +1988,7 @@ const PRODUCTS = [
     "shortDesc": "Quế thanh Yên Bái khô, đã cạo vỏ, thơm ấm. Dùng làm gia vị, pha trà hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
     "tag": "",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -1314,7 +2031,8 @@ const PRODUCTS = [
     "slug": "que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien",
     "seoTitle": "Quế thanh Yên Bái khô, đã cạo vỏ | Phương Lâm",
     "seoDescription": "Quế thanh Yên Bái khô nguyên thanh, đã cạo vỏ, thơm ấm. Dùng nấu phở, bò kho, pha trà quế hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
-    "code": "S51"
+    "code": "S51",
+    "reviews": []
   },
   {
     "id": "shopee_57058955812",
@@ -1408,7 +2126,8 @@ const PRODUCTS = [
     "slug": "nen-tealight-8-gio-trang-tri-tiec-anh-sang-am-chay-on-dinh-l-phuong-lam",
     "seoTitle": "Nến tealight vỏ mica trong suốt 8 giờ | Phương Lâm",
     "seoDescription": "Nến tealight vỏ mica trong suốt, cháy khoảng 8 giờ/viên, ánh sáng đẹp cho trang trí bàn tiệc, phòng ngủ, spa. Chọn 5, 10, 20 hoặc 50 viên.",
-    "code": "S58"
+    "code": "S58",
+    "reviews": []
   },
   {
     "id": "shopee_54450013830",
@@ -1466,7 +2185,8 @@ const PRODUCTS = [
     "slug": "nen-tru-trang-72h-trang-tri-ban-tiec-chay-em-khong-khoi",
     "seoTitle": "Nến trụ trắng không khói 3 cỡ S, M, L | Phương Lâm",
     "seoDescription": "Nến trụ trắng không khói, cỡ S 7x10 cm (48 giờ), M 7x15 cm (68 giờ), L 7x20 cm (90 giờ). Trang trí bàn tiệc, tiệc cưới, nhà hàng, phòng khách.",
-    "code": "S07"
+    "code": "S07",
+    "reviews": []
   },
   {
     "id": "shopee_41330081336",
@@ -1658,7 +2378,8 @@ const PRODUCTS = [
     "slug": "bo-phu-kien-xong-nha-dat-nung-dung-bep-nieu-tien-loi",
     "seoTitle": "Phụ kiện xông nhà: nắp, rế, đế nến, khay | Phương Lâm",
     "seoDescription": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
-    "code": "S38"
+    "code": "S38",
+    "reviews": []
   },
   {
     "id": "shopee_40170692234",
@@ -1709,7 +2430,8 @@ const PRODUCTS = [
     "slug": "nu-tram-huong-tu-nhien-xong-nha-thien-dinh-thom-diu",
     "seoTitle": "Nụ trầm hương cho thác khói, lư xông | Phương Lâm",
     "seoDescription": "Nụ trầm hương dùng với thác khói hoặc lư xông, mỗi nụ cháy khoảng 20–30 phút. Chọn hũ 40 nụ hoặc 65 nụ. Đậy kín, bảo quản nơi khô ráo.",
-    "code": "S41"
+    "code": "S41",
+    "reviews": []
   },
   {
     "id": "shopee_29011454025",
@@ -1784,7 +2506,86 @@ const PRODUCTS = [
     "slug": "nen-tealight-4-gio-huong-lai-trang-tri-tiec-khong-khoi-l-phuong-lam",
     "seoTitle": "Nến tealight hương lài cháy 4 giờ | Phương Lâm",
     "seoDescription": "Nến tealight hương lài cháy khoảng 4 giờ/viên, không khói, vỏ nhôm, sáp cọ. Trang trí tiệc, phòng ngủ, spa, quán cà phê. Chọn 20, 50 hoặc 100 viên.",
-    "code": "S11"
+    "code": "S11",
+    "reviews": [
+      {
+        "name": "ml***89",
+        "rating": 5,
+        "comment": "Nến cháy được rất là lâu, ko nhanh hết như nến cốc thông thường, vì vậy mà tính ra rất tiết kiệm luôn ạ. Ảnh trên là mình đã đốt được hơn 2 tiếng rồi mà vẫn còn gần đầy dầu. Nhà m thường dùng để khử mùi nhà tắm, xông tinh dầu quế cho thơm phòng. Mùa này thời tiết miền Bắc ẩm ương, dùng rất phù hợp",
+        "source": "Shopee",
+        "date": "2026-04-02"
+      },
+      {
+        "name": "x*****3",
+        "rating": 5,
+        "comment": "Sản phẩm bên shop rất ok, mình cũng đã mua sử dụng vài lần. Thơm mùi lài dịu nhẹ. Mong vẫn mua được sản phẩm bên shop chất lượng và giá tốt. Cảm ơn shop",
+        "source": "Shopee",
+        "date": "2026-10-06",
+        "images": [
+          "/assets/reviews/29011454025-1-0.webp"
+        ]
+      },
+      {
+        "name": "xu***03",
+        "rating": 5,
+        "comment": "Mình mua bên shop vài lần sử dụng thấy thơm dịu nhẹ mùi lài. Sản phẩm nến cháy rất lâu ah. Sẽ ủng hộ shop lần sau khi có nhu cầu. Cảm ơn shop",
+        "source": "Shopee",
+        "date": "2026-08-09",
+        "images": [
+          "/assets/reviews/29011454025-2-0.webp"
+        ]
+      },
+      {
+        "name": "mi***76",
+        "rating": 5,
+        "comment": "Mua sản phẩm này là lần 2,nến thơm mùi lài lắm nên mình rất thích,shop đóng gói rất chắc chắn cẩn thận,sẽ còn tiếp tục ủng hộ shop nhé!",
+        "source": "Shopee",
+        "date": "2025-06-04",
+        "images": [
+          "/assets/reviews/29011454025-3-0.webp"
+        ]
+      },
+      {
+        "name": "n*****9",
+        "rating": 5,
+        "comment": "Đã nhận hàng rồi đây, mở hộp ra là mùi thơm phản phất, hình hoa mai đầy đặn, rất hài lòng với shop, sẽ ủng hộ lần sau nhé",
+        "source": "Shopee",
+        "date": "2025-05-29",
+        "images": [
+          "/assets/reviews/29011454025-4-0.webp",
+          "/assets/reviews/29011454025-4-1.webp"
+        ]
+      },
+      {
+        "name": "th***05",
+        "rating": 5,
+        "comment": "Mặt hàng rất ok, chất lượng phù hợp với giá tiền , nhân viên tư vấn nhiệt tình, lần sau sẽ ủng hộ tiếp ạ. Minh cảm ơn",
+        "source": "Shopee",
+        "date": "2025-04-15"
+      },
+      {
+        "name": "mi***76",
+        "rating": 5,
+        "comment": "Đã mua sản phẩm bên shop nhiều lần rồi,nến thơm mùi lài,sẽ ủng hộ sản phẩm của shop dài lâu,cảm ơn shop nhiều nhé!",
+        "source": "Shopee",
+        "date": "2026-03-08",
+        "images": [
+          "/assets/reviews/29011454025-7-0.webp",
+          "/assets/reviews/29011454025-7-1.webp"
+        ]
+      },
+      {
+        "name": "t*****1",
+        "rating": 5,
+        "comment": "Shop rất đáng yêu khi nhắn gửi những dòng nhỏ nhắn này! Mong shop luôn nhận được những điều may mắn vui vẻ!",
+        "source": "Shopee",
+        "date": "2025-07-02",
+        "images": [
+          "/assets/reviews/29011454025-8-0.webp",
+          "/assets/reviews/29011454025-8-1.webp"
+        ]
+      }
+    ]
   },
   {
     "id": "shopee_28422178672",
@@ -1844,7 +2645,67 @@ const PRODUCTS = [
     "slug": "nap-bep-nieu-xong-thao-moc-dat-nung-chiunhiet",
     "seoTitle": "Nắp đất nung cho bếp niêu xông thảo mộc | Phương Lâm",
     "seoDescription": "Nắp đất nung thay thế cho bếp niêu xông thảo mộc, đường kính 13 cm hoặc 15 cm, làm từ đất sét. Đặt thảo mộc lên nắp, đốt nến bên dưới để tỏa hương.",
-    "code": "S31"
+    "code": "S31",
+    "reviews": [
+      {
+        "name": "h*****a",
+        "rating": 5,
+        "comment": "Shop gói hàng cẩn thận,xác nhận đơn lẹ,chất lượng sản phẩm khá ổn,shipper lịch sự gọi trước khi giao hàng,có nhu cầu sẽ ủng hộ thêm",
+        "source": "Shopee",
+        "date": "2025-01-15"
+      },
+      {
+        "name": "th***nh",
+        "rating": 5,
+        "comment": "Shop đóng gói và chuẩn bị hàng nhanh chóng, đơn vị vận chuyển và thần tốc, shop giao đủ đơn hàng, sản phẩm chất lượng tốt",
+        "source": "Shopee",
+        "date": "2026-06-18"
+      },
+      {
+        "name": "tr***ee",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh đúng hàng .năm sao cho shop .shop đóng gói cẩn thận .lần sau sẽ ủng hộ tiếp",
+        "source": "Shopee",
+        "date": "2025-12-30",
+        "images": [
+          "/assets/reviews/28422178672-2-0.webp"
+        ]
+      },
+      {
+        "name": "hu***ld",
+        "rating": 5,
+        "comment": "Giao hàng nhanh. Shop đóng gói cẩn thận. Mua nắp 15 mà giao nắp 17 to đùng ko vừa bếp.",
+        "source": "Shopee",
+        "date": "2025-12-17",
+        "images": [
+          "/assets/reviews/28422178672-3-0.webp"
+        ]
+      },
+      {
+        "name": "ho***89",
+        "rating": 5,
+        "comment": "Đã nhận được kiện hàng với đầy đủ các sản phẩm, cảm ơn Shop gửi hàng nhanh.",
+        "source": "Shopee",
+        "date": "2025-03-26",
+        "images": [
+          "/assets/reviews/28422178672-4-0.webp"
+        ]
+      },
+      {
+        "name": "24***_z",
+        "rating": 5,
+        "comment": "Hàng giao rất nhanh, đóng gói rất cẩn thận và kỹ, giao đúng mẫu sản phẩm chọn mua",
+        "source": "Shopee",
+        "date": "2026-09-12"
+      },
+      {
+        "name": "co***nh",
+        "rating": 5,
+        "comment": "Nắp khá đẹp ,đúng với mô tả shop gói hàng chống sốc rất cẩn thận",
+        "source": "Shopee",
+        "date": "2026-06-01"
+      }
+    ]
   },
   {
     "id": "shopee_28251842874",
@@ -1913,7 +2774,96 @@ const PRODUCTS = [
     "slug": "nen-tealight-8-gio-vo-nhom-xong-thao-moc-tinh-dau-l-phuong-lam",
     "seoTitle": "Nến tealight 8 giờ vỏ nhôm không khói | Phương Lâm",
     "seoDescription": "Nến tealight vỏ nhôm cháy khoảng 8 giờ/viên, không khói, không mùi, cao 2,5 cm. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc, trang trí. Chọn 5–50 viên.",
-    "code": "S40"
+    "code": "S40",
+    "reviews": [
+      {
+        "name": "a*****u",
+        "rating": 5,
+        "comment": "Này là loại nến trắng không mùi, đốt thực tế chắc tầm 7-8 tiếng cho 2 ngày. Đóng gói cẩn thận, giao hàng nhanh, shop cực kỳ dễ thương nên sẽ tiếp tục ủng hộ",
+        "source": "Shopee",
+        "date": "2024-09-25"
+      },
+      {
+        "name": "h*****2",
+        "rating": 5,
+        "comment": "Nến to đốt được siêu lâu, mà dùng thích ạ vì ko bị mùi khói khó chịu và mùi sáp nến kiểu thơm nhè nhẹ :))) ko biết mô tả sao ạ kiểu mùi tự nhiên thôi ạ",
+        "source": "Shopee",
+        "date": "2024-07-06",
+        "images": [
+          "/assets/reviews/28251842874-1-0.webp",
+          "/assets/reviews/28251842874-1-1.webp"
+        ]
+      },
+      {
+        "name": "xu***57",
+        "rating": 5,
+        "comment": "Nến OK nha shop, nen cao này mình thích vì cháy được lâu hơn.loại này mình tin tưởng về chất lượng hơn nên mua, chắc sẽ đặt lại",
+        "source": "Shopee",
+        "date": "2025-01-14",
+        "images": [
+          "/assets/reviews/28251842874-2-0.webp"
+        ]
+      },
+      {
+        "name": "da***02",
+        "rating": 5,
+        "comment": "Giao hàng nhanh Chăm sóc khách hàng tốt và nhiệt tình Lời nhắn nhủ của shop cũng rất dễ thương nữa ạ 🥰🥰🥰",
+        "source": "Shopee",
+        "date": "2025-01-15",
+        "images": [
+          "/assets/reviews/28251842874-3-0.webp",
+          "/assets/reviews/28251842874-3-1.webp"
+        ]
+      },
+      {
+        "name": "ca***ay",
+        "rating": 5,
+        "comment": "Sản phẩm y hình. Gói hàng kỹ giao hàng nhanh. Hôm qua Đạt hôm nay đã có liền. Năm sao cho tốc độ",
+        "source": "Shopee",
+        "date": "2021-04-20",
+        "images": [
+          "/assets/reviews/28251842874-4-0.webp",
+          "/assets/reviews/28251842874-4-1.webp"
+        ]
+      },
+      {
+        "name": "k*****6",
+        "rating": 5,
+        "comment": "Mua thử nến đốt xem được trong vòng 8h được ko? Kích thước lớn không mùi, hàng đặt giao nhanh",
+        "source": "Shopee",
+        "date": "2026-07-31",
+        "images": [
+          "/assets/reviews/28251842874-5-0.webp"
+        ]
+      },
+      {
+        "name": "y***",
+        "rating": 5,
+        "comment": "Shop gửi kèm thư cảm ơn rất dễ thương và chu đáo. Mình sẽ giới thiệu và đặt thêm vào lần tới.",
+        "source": "Shopee",
+        "date": "2020-10-01",
+        "images": [
+          "/assets/reviews/28251842874-6-0.webp"
+        ]
+      },
+      {
+        "name": "em***12",
+        "rating": 5,
+        "comment": "Shop đóng gói cẩn thận, hàng xinh, nến dùng ổn. đóng gói và giao hàng đủ, hỗ trợ nhanh cho kh",
+        "source": "Shopee",
+        "date": "2024-04-03",
+        "images": [
+          "/assets/reviews/28251842874-7-0.webp"
+        ]
+      },
+      {
+        "name": "bi***03",
+        "rating": 5,
+        "comment": "sản phẩm duoc giao day đủ số lượng.. bao bì đóng gói rất cẩn thận... de ủng hộ shop tiếp tục",
+        "source": "Shopee",
+        "date": "2025-12-26"
+      }
+    ]
   },
   {
     "id": "p_vi10_8h_vo_nhom",
@@ -2012,7 +2962,61 @@ const PRODUCTS = [
     "slug": "vi-10-nen-tealight-8-gio-vo-nhom",
     "seoTitle": "Vỉ 10 nến tealight 8 giờ vỏ nhôm | Phương Lâm",
     "seoDescription": "Vỉ 10 nến tealight 8 tiếng vỏ nhôm, không khói, không mùi. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc, trang trí. Chọn 1–5 vỉ.",
-    "code": "S59"
+    "code": "S59",
+    "reviews": [
+      {
+        "name": "l*****7",
+        "rating": 5,
+        "comment": "M mua bồ kết, khuynh diệp và sả. Thực sự đốt 3 lá khuynh diệp với 1 quả bồ kết mà khói nhè nhẹ và mùi thơm vô cungg dễ chịu.",
+        "source": "Shopee",
+        "date": "2024-02-03"
+      },
+      {
+        "name": "m*****8",
+        "rating": 5,
+        "comment": "Nến tốt, cháy lâu tầm 4h ko mùi ko khói dùng an toàn nên mua đốt thơm phòng",
+        "source": "Shopee",
+        "date": "2021-07-10"
+      },
+      {
+        "name": "m*****8",
+        "rating": 5,
+        "comment": "Mua 2-3 lẩn rồi dùng ổn, ko mùi, đốt 4-5h thật rất lâu, không bị khói đen",
+        "source": "Shopee",
+        "date": "2021-08-13"
+      },
+      {
+        "name": "n*****0",
+        "rating": 5,
+        "comment": "Nến nhỏ, dùng để xông đốt lò, cháy tốt, chất lượng ok.",
+        "source": "Shopee",
+        "date": "2024-08-16"
+      },
+      {
+        "name": "7*****7",
+        "rating": 5,
+        "comment": "Đúng với mô tả:được Chất lượng sản phẩm:được Hành đc",
+        "source": "Shopee",
+        "date": "2023-12-14"
+      },
+      {
+        "name": "h*****6",
+        "rating": 5,
+        "comment": "Đốt lên thơm nhè ngẹ, thíc hợp vs trời nồm ẩm",
+        "source": "Shopee",
+        "date": "2023-02-11",
+        "images": [
+          "/assets/reviews/p_vi10_8h_vo_nhom-5-0.webp"
+        ]
+      },
+      {
+        "name": "p*****n",
+        "rating": 5,
+        "comment": "Ko có ảnh cơ mà nến chất lượng đốt k có khói đen và mùi hơn nữa đốt xog trong suốt cảm thấy an toàn sk . Dùng hết 70 c xog ủng hộ tiếp",
+        "source": "Shopee",
+        "date": "2021-11-05"
+      }
+    ]
   },
   {
     "id": "shopee_26007254880",
@@ -2460,7 +3464,94 @@ const PRODUCTS = [
     "slug": "thao-moc-xong-nha-tu-nhien-tay-ue-khu-mui-xua-con-trung-nhieu-loai-tu-chon",
     "seoTitle": "Thảo mộc khô xông nhà mua lẻ nhiều loại | Phương Lâm",
     "seoDescription": "Thảo mộc khô xông nhà bán lẻ từng loại: quế, bồ kết, vỏ bưởi, sả, bạc hà, oải hương, lát cam, gừng… Tự phối theo sở thích. Gói 30–100 g.",
-    "code": "S01"
+    "code": "S01",
+    "reviews": [
+      {
+        "name": "l*****i",
+        "rating": 5,
+        "comment": "Giao hàng hàng nhanh, đại hồi, bồ kết, quế đốt lên thơm mua về để xông nhà cũng là 1 sự lựa chọn hợp lý có thể kết hợp thêm những loại thảo mộc khác. Không gian cảm thấy thư giãn, thoải mái có năng lượng hơn cho ngôi nhà.",
+        "source": "Shopee",
+        "date": "2025-10-21",
+        "images": [
+          "/assets/reviews/26007254880-0-0.webp",
+          "/assets/reviews/26007254880-0-1.webp"
+        ]
+      },
+      {
+        "name": "s*****5",
+        "rating": 5,
+        "comment": "giao hàng nhanh. sản phẩm ok. giá cả phải chăng hơn so với những shop khác. Đóng gói kĩ càng.mọi người có thể trải nghiệm thử. Shipper giao hàng nhanh chóng nhiệt tình. cảm ơn shop",
+        "source": "Shopee",
+        "date": "2026-07-27"
+      },
+      {
+        "name": "k*****6",
+        "rating": 5,
+        "comment": "Mua 4 loại xông, mùi hương thảo mộc tự nhiên, đóng gói tiện dụng gọn gàng, mua chung với nến, hy vọng mùi thảo mộc giúp chữa lành khử mùi thanh lọc không khí...",
+        "source": "Shopee",
+        "date": "2026-05-26",
+        "images": [
+          "/assets/reviews/26007254880-2-0.webp",
+          "/assets/reviews/26007254880-2-1.webp"
+        ]
+      },
+      {
+        "name": "ln***tl",
+        "rating": 5,
+        "comment": "Giao hàng nhanh đóng gói cẩn thận mình đặt trong mấy hôm đã có rồi ấy mọi người nên mua nha mình sẽ ủng hộ shop thêm nhiều lần sau Xuất sắc nha ủng hộ 100 năm",
+        "source": "Shopee",
+        "date": "2026-02-01"
+      },
+      {
+        "name": "k*****y",
+        "rating": 5,
+        "comment": "Shop giao đúng và đủ lượng mình đặt. Múi bồ hết, hương nhu và hồi đều thơm. Hàng khô ko mốc, chuẩn 👌 Shop đóng gói ok nhé 👌 Giao nhanh như 1 cơn gió 🔥",
+        "source": "Shopee",
+        "date": "2026-08-15",
+        "images": [
+          "/assets/reviews/26007254880-4-0.webp",
+          "/assets/reviews/26007254880-4-1.webp"
+        ]
+      },
+      {
+        "name": "ze***03",
+        "rating": 5,
+        "comment": "Shop ship nhanh, rep tin nhắn nhiệt tình, mình mua xông nhà mới, mà sao cái mùi giống mùi ngũ vị hương nấu ăn dữ ta :))))",
+        "source": "Shopee",
+        "date": "2026-07-10",
+        "images": [
+          "/assets/reviews/26007254880-5-0.webp"
+        ]
+      },
+      {
+        "name": "0*****g",
+        "rating": 5,
+        "comment": "Giá rẻ . Giao nhanh . Thảo mộc thơm vô cùng tận . Mình rất thích mấy kiểu mùi xông tự nhiên như này. Mùi thơm dễ chịu",
+        "source": "Shopee",
+        "date": "2025-07-27",
+        "images": [
+          "/assets/reviews/26007254880-6-0.webp"
+        ]
+      },
+      {
+        "name": "m*****3",
+        "rating": 5,
+        "comment": "Hương thơm thảo mộc nhẹ nhàng , rất thư giãn relax , đóng gói cẩn thận chu đáo , mình rất ưng ý , sẽ ủng hộ lâu dài 🥰",
+        "source": "Shopee",
+        "date": "2024-09-25",
+        "images": [
+          "/assets/reviews/26007254880-7-0.webp",
+          "/assets/reviews/26007254880-7-1.webp"
+        ]
+      },
+      {
+        "name": "lo***27",
+        "rating": 5,
+        "comment": "Mua shop lần đầu thấy xài ok nến thơm cháy lâu nên giờ đặt mua tiếp, đặt giao hoả tốc luôn. Ship giao đúng giờ",
+        "source": "Shopee",
+        "date": "2026-09-16"
+      }
+    ]
   },
   {
     "id": "shopee_23752423694",
@@ -2525,7 +3616,102 @@ const PRODUCTS = [
     "slug": "de-dung-nen-tealight-dung-xong-tinh-dau-thao-moc",
     "seoTitle": "Đế gốm đựng nến tealight có cán dài | Phương Lâm",
     "seoDescription": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
-    "code": "S15"
+    "code": "S15",
+    "reviews": [
+      {
+        "name": "ho***24",
+        "rating": 5,
+        "comment": "Shop tỉ mỉ đến từng chi tiết. Chuẩn bị hàng, giao hàng nhanh. Giao đúng đủ hàng. Đóng gói hàng rất cẩn thận. Mình cảm nhận dc shop trân trọng từng khách hàng của shop. Sẽ ủng hộ nhiều lần nữa.",
+        "source": "Shopee",
+        "date": "2025-02-04",
+        "images": [
+          "/assets/reviews/23752423694-0-0.webp",
+          "/assets/reviews/23752423694-0-1.webp"
+        ]
+      },
+      {
+        "name": "bu***au",
+        "rating": 5,
+        "comment": "Nến rất thơm hàng đảm bảo chất lượng giao hàng đầy đủ và nhanh chóng nên đặt nha mọi người đã đặt lần thứ hai shop rất uy tín",
+        "source": "Shopee",
+        "date": "2024-06-06",
+        "images": [
+          "/assets/reviews/23752423694-1-0.webp"
+        ]
+      },
+      {
+        "name": "t*****g",
+        "rating": 5,
+        "comment": "Đúng với mô tả:đúng Chất lượng sản phẩm:đế đựng nến bằng gốm dày dặn, nhìn đẹp và sang. Giá rẻ",
+        "source": "Shopee",
+        "date": "2025-10-30",
+        "images": [
+          "/assets/reviews/23752423694-2-0.webp"
+        ]
+      },
+      {
+        "name": "wj***_y",
+        "rating": 5,
+        "comment": "Ship nhanh Đóng gói cẩn thận Sản phẩm dễ thương tiện dụng Sẽ ủng hộ lần sau Shipper dễ thương",
+        "source": "Shopee",
+        "date": "2026-05-03",
+        "images": [
+          "/assets/reviews/23752423694-3-0.webp"
+        ]
+      },
+      {
+        "name": "t*****6",
+        "rating": 5,
+        "comment": "Đế xinh, Nến cháy 4h không khói, shoppp giap hangg nhanh lắm, ủng hộ shoppp lâu dài",
+        "source": "Shopee",
+        "date": "2025-08-09",
+        "images": [
+          "/assets/reviews/23752423694-4-0.webp"
+        ]
+      },
+      {
+        "name": "c*****m",
+        "rating": 5,
+        "comment": "Gói cẩn thận Chế độ chăm soc khách hàng tốt San phẩm như miêu tả Hài lòng",
+        "source": "Shopee",
+        "date": "2026-04-16",
+        "images": [
+          "/assets/reviews/23752423694-5-0.webp",
+          "/assets/reviews/23752423694-5-1.webp"
+        ]
+      },
+      {
+        "name": "u*****0",
+        "rating": 5,
+        "comment": "Sản phẩm đúng mô tả. Chắc chắn, hạn chế phỏng tay khi cầm trực tiếp nến",
+        "source": "Shopee",
+        "date": "2025-04-29",
+        "images": [
+          "/assets/reviews/23752423694-6-0.webp"
+        ]
+      },
+      {
+        "name": "kd***ah",
+        "rating": 5,
+        "comment": "Nên làm to hơn xíu nữa để giữ nến bên trong khi đốt nến k chảy ra ngoài",
+        "source": "Shopee",
+        "date": "2025-05-30",
+        "images": [
+          "/assets/reviews/23752423694-7-0.webp",
+          "/assets/reviews/23752423694-7-1.webp"
+        ]
+      },
+      {
+        "name": "ho***10",
+        "rating": 5,
+        "comment": "Giao đúng với yêu cầu đã nhờ với shop đúng màu bên ngoài giống với ảnh",
+        "source": "Shopee",
+        "date": "2025-11-27",
+        "images": [
+          "/assets/reviews/23752423694-8-0.webp"
+        ]
+      }
+    ]
   },
   {
     "id": "shopee_22361508205",
@@ -2537,7 +3723,7 @@ const PRODUCTS = [
     "shortDesc": "Bồ kết khô dùng nấu nước gội đầu hoặc xông với bếp xông. Túi 100 g, 200 g, 500 g.",
     "tag": "Bán chạy",
     "weight": 200,
-    "hidden": false,
+    "hidden": true,
     "optionGroups": [],
     "optionImages": {},
     "images": [
@@ -2581,7 +3767,8 @@ const PRODUCTS = [
     "slug": "bo-ket-kho-goi-dau-xong-nha-khu-mui-thom-tu-nhien",
     "seoTitle": "Bồ kết khô gội đầu, xông nhà | Phương Lâm",
     "seoDescription": "Bồ kết khô dùng nấu nước gội đầu hoặc xông với bếp xông thảo mộc. Túi 100 g, 200 g, 500 g. Hướng dẫn nấu nước gội và bảo quản.",
-    "code": "S43"
+    "code": "S43",
+    "reviews": []
   },
   {
     "id": "shopee_22353875434",
@@ -2691,7 +3878,92 @@ const PRODUCTS = [
     "slug": "combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung",
     "seoTitle": "Combo thảo mộc khô xông nhà phối sẵn | Phương Lâm",
     "seoDescription": "Combo thảo mộc khô phối sẵn theo gói: thư giãn, nhà mới, khử mùi, combo 12 loại… Dùng với bếp xông để xông nhà. Thành phần ghi trên từng gói.",
-    "code": "S13"
+    "code": "S13",
+    "reviews": [
+      {
+        "name": "tr***68",
+        "rating": 5,
+        "comment": "Sản phẩm đúng mô tả, 1 gói cũng nhiều dữ lắm tha hồ xông k biết khi nào hết, shop gói hàng kỹ, chuẩn bị hàng nhanh, thư cảm ơn dễ thương cực, lần đầu mua hài lòng lắm, sẽ tiếp tục ủng hộ shop",
+        "source": "Shopee",
+        "date": "2026-04-21",
+        "images": [
+          "/assets/reviews/22353875434-0-0.webp",
+          "/assets/reviews/22353875434-0-1.webp"
+        ]
+      },
+      {
+        "name": "p*****3",
+        "rating": 5,
+        "comment": "Shop đóng gói rất cẩn thận. Giao hàng nhanh. Mùi thảo mộc dễ chịu. Nếu dùng lâu thaya ổn mình sẽ quay lại mua",
+        "source": "Shopee",
+        "date": "2026-04-13",
+        "images": [
+          "/assets/reviews/22353875434-1-0.webp"
+        ]
+      },
+      {
+        "name": "v*****y",
+        "rating": 5,
+        "comment": "Shop đóng gói và giao hàng khá nhanh. Đủ hàng. Lá xông thơm. Nến nhỏ nhỏ mà cháy hơn 3 giờ, khá là ok.",
+        "source": "Shopee",
+        "date": "2026-01-31",
+        "images": [
+          "/assets/reviews/22353875434-2-0.webp"
+        ]
+      },
+      {
+        "name": "q*****k",
+        "rating": 5,
+        "comment": "Mùi thơm:very natural Chất lượng:well packed and good quality Không gian:suitable for larger rooms",
+        "source": "Shopee",
+        "date": "2026-02-23",
+        "images": [
+          "/assets/reviews/22353875434-3-0.webp"
+        ]
+      },
+      {
+        "name": "cy***in",
+        "rating": 5,
+        "comment": "Hàng ok đúng hàng đúng mẫu, thảo mộc khô thơm, xông tốt, shop phục vụ ok, bao bì đẹp, đóng gói kĩ.",
+        "source": "Shopee",
+        "date": "2026-02-26",
+        "images": [
+          "/assets/reviews/22353875434-4-0.webp",
+          "/assets/reviews/22353875434-4-1.webp"
+        ]
+      },
+      {
+        "name": "y*****8",
+        "rating": 5,
+        "comment": "nhận hàng nhanh và đốt lên mùi khá dễ chịu, sẽ quay lại mua thêm nhiều mùi khác nhau",
+        "source": "Shopee",
+        "date": "2026-07-21"
+      },
+      {
+        "name": "ng***11",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh… tư vấn hỗ trợ nhiệt tình, rất hài lòng ? Cám ơn bạn shop",
+        "source": "Shopee",
+        "date": "2026-04-03",
+        "images": [
+          "/assets/reviews/22353875434-6-0.webp"
+        ]
+      },
+      {
+        "name": "ng***68",
+        "rating": 5,
+        "comment": "Giống shop bán , mình lười chụp lên lấy ảnh đại đại kiếm xu vậy hâhhaha 😆😆😆",
+        "source": "Shopee",
+        "date": "2026-02-08"
+      },
+      {
+        "name": "a*****n",
+        "rating": 5,
+        "comment": "Sản phẩm đi đôi với chất lượng giá cả hợp lý, rất tiện ích đáng để mua",
+        "source": "Shopee",
+        "date": "2026-08-14"
+      }
+    ]
   },
   {
     "id": "shopee_22080262041",
@@ -2841,7 +4113,101 @@ const PRODUCTS = [
     "slug": "den-xong-tinh-dau-dot-nen-trang-tri-phong-ngu-sang-trong",
     "seoTitle": "Đèn xông tinh dầu gốm sứ dùng nến tealight | Phương Lâm",
     "seoDescription": "Đèn xông tinh dầu gốm sứ dùng nến tealight, mẫu hoa trắng, búp sen, đài sen, có đế trắng. Không cần điện, vừa xông tinh dầu vừa trang trí phòng.",
-    "code": "S08"
+    "code": "S08",
+    "reviews": [
+      {
+        "name": "no***01",
+        "rating": 5,
+        "comment": "Đóng gói chỉnh chu, đẹp mắt. Mẫu mã đẹp. Shop rất dễ thương. Sẽ ủng hộ shop thêm nữa. Giá cả mình thấy xứng đáng với chất lượng nha!",
+        "source": "Shopee",
+        "date": "2026-08-29",
+        "images": [
+          "/assets/reviews/22080262041-0-0.webp"
+        ]
+      },
+      {
+        "name": "c*****a",
+        "rating": 5,
+        "comment": "Đèn xông tinh dầu dùng để xông/đốt tinh dầu thiên nhiên. Đèn xông tinh dầu cung cấp nhiệt độ cao, làm cho tinh dầu lan toả",
+        "source": "Shopee",
+        "date": "2025-08-20",
+        "images": [
+          "/assets/reviews/22080262041-1-0.webp"
+        ]
+      },
+      {
+        "name": "dr***07",
+        "rating": 5,
+        "comment": "Thật sự rất đẹp, màu trắng sang trọng, men đep, cầm chắc tay. Shop bọc trong hộp xốp bên ngoài là carton rất cẩn thận",
+        "source": "Shopee",
+        "date": "2026-09-19",
+        "images": [
+          "/assets/reviews/22080262041-2-0.webp",
+          "/assets/reviews/22080262041-2-1.webp"
+        ]
+      },
+      {
+        "name": "l*****n",
+        "rating": 5,
+        "comment": "Giao hàng nhanh lắm, gói hàng kỹ cẩn thận nữa, cả nhà mình rất thích nha, sẽ ủng hộ shop thêm nhiều lần nữa.",
+        "source": "Shopee",
+        "date": "2024-12-01",
+        "images": [
+          "/assets/reviews/22080262041-3-0.webp"
+        ]
+      },
+      {
+        "name": "t*****l",
+        "rating": 5,
+        "comment": "Xinh xắn, tiệp dụng. Nhà mình đã mua 2 bộ. Rất hài lòng về sản phẩm. Sẽ giới thiệu sản phẩm cho mọi người.",
+        "source": "Shopee",
+        "date": "2025-10-09",
+        "images": [
+          "/assets/reviews/22080262041-4-0.webp"
+        ]
+      },
+      {
+        "name": "ln***le",
+        "rating": 5,
+        "comment": "Shop đóng gói chỉn chu Sản phẩm 10 điểm mà cách phục vụ thì 100 điểm lận mới đủ :)) Cảm ơn shop nhiều ạ",
+        "source": "Shopee",
+        "date": "2025-01-17",
+        "images": [
+          "/assets/reviews/22080262041-5-0.webp"
+        ]
+      },
+      {
+        "name": "nm***08",
+        "rating": 5,
+        "comment": "Hàng đẹp. Shop gói rất cẩn thận (10 điểm). Ship nhanh. Lần đầu mua ở sốp, mình rất ưng khi nhận đc hàng",
+        "source": "Shopee",
+        "date": "2025-01-10",
+        "images": [
+          "/assets/reviews/22080262041-6-0.webp",
+          "/assets/reviews/22080262041-6-1.webp"
+        ]
+      },
+      {
+        "name": "va***05",
+        "rating": 5,
+        "comment": "Rất xinh, đóng gói rất cẩn thận, về tay mình k bị mẻ 1 miếng nào nha, chắc tay nhìn rất sang trọng",
+        "source": "Shopee",
+        "date": "2025-04-18",
+        "images": [
+          "/assets/reviews/22080262041-7-0.webp"
+        ]
+      },
+      {
+        "name": "l*****9",
+        "rating": 5,
+        "comment": "Giao hàng nhanh, đóng gói rất cẩn thận, đèn xông rất đẹp, shop trả lời rất nhiệt tình.",
+        "source": "Shopee",
+        "date": "2024-11-24",
+        "images": [
+          "/assets/reviews/22080262041-8-0.webp"
+        ]
+      }
+    ]
   },
   {
     "id": "shopee_19636361517",
@@ -3003,7 +4369,95 @@ const PRODUCTS = [
     "slug": "vi-nen-tealight-2h-4h-khong-khoi-khong-mui-10-vien-vi",
     "seoTitle": "Hộp 10 nến tealight 2, 4, 8 giờ | Phương Lâm",
     "seoDescription": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài. Dùng cho đèn xông, bếp xông, hâm trà, trang trí.",
-    "code": "S05"
+    "code": "S05",
+    "reviews": [
+      {
+        "name": "2*****l",
+        "rating": 5,
+        "comment": "Shop đóng gói và vận chuyển giao hàng rất nhanh. Chất lượng nến rất tốt, cháy rất lâu và đặc biệt là không có mùi. Mình sử dụng bỏ vào trái thơm đốt rất thơm, rất ok nha. Đốt hết sẽ tiếp tục mua hàng lại.",
+        "source": "Shopee",
+        "date": "2026-11-26",
+        "images": [
+          "/assets/reviews/19636361517-0-0.webp",
+          "/assets/reviews/19636361517-0-1.webp"
+        ]
+      },
+      {
+        "name": "le***nh",
+        "rating": 5,
+        "comment": "Giao hàng đúng hẹn, đóng gói kĩ. Chất lượng nến ổn áp lắm ah. Mình mua để đốt thơm trong phòng và cả đốt bình trà rata chill. Giá shop này rẻ hơn nhiều shop khác nên mọi người mua dùng thử nhé",
+        "source": "Shopee",
+        "date": "2024-05-09",
+        "images": [
+          "/assets/reviews/19636361517-1-0.webp"
+        ]
+      },
+      {
+        "name": "ki***77",
+        "rating": 5,
+        "comment": "Thời gian cháy:toi thay thoi gian chay nen kha lau phuf hop nhu cau su dung Chất lượng:chat luong tot sap sach khong khoi khi dot Thiết kế:thiet ke vien tronf nho Hợp lý",
+        "source": "Shopee",
+        "date": "2026-06-01"
+      },
+      {
+        "name": "hc***99",
+        "rating": 5,
+        "comment": "Mình đã mua lần thứ 2 , thấy shop đóng gói để bảo đảm sản phẩm vô cùng thích và không bị móp méo nữa, cảm ơn shop nhiều,mãi cho shop 5 sao",
+        "source": "Shopee",
+        "date": "2024-06-19"
+      },
+      {
+        "name": "25***z1",
+        "rating": 5,
+        "comment": "Giao đúng hàng đúng mẫu. Thời gian giao hàng khá nhanh. Để dùng xem thời gian có ok như loại mình đang xài không thì sẽ ủng hộ tiếp",
+        "source": "Shopee",
+        "date": "2024-12-31",
+        "images": [
+          "/assets/reviews/19636361517-4-0.webp"
+        ]
+      },
+      {
+        "name": "n*****9",
+        "rating": 5,
+        "comment": "M đặt hôm qua là nay đã nhận được. Sáp thơm ngọt. Dễ sử dụng. Giá rẻ. M mua để làm hoa kẽm nhung nên ko đòi hỏi nhiều.",
+        "source": "Shopee",
+        "date": "2026-01-17",
+        "images": [
+          "/assets/reviews/19636361517-5-0.webp"
+        ]
+      },
+      {
+        "name": "ki***10",
+        "rating": 5,
+        "comment": "Cũng nhỏ nhỏ xinh xinh mới dùng 2-3 lần gì đó nói chung là cũng được được á Cho sh0p 5 sao Ai có nhu cầu thì mua thui",
+        "source": "Shopee",
+        "date": "2025-06-23",
+        "images": [
+          "/assets/reviews/19636361517-6-0.webp"
+        ]
+      },
+      {
+        "name": "tr***34",
+        "rating": 5,
+        "comment": "Nến đầy đặn, không có mùi, màu trắng, được gói lại cẩn thận đầy đủ, không có gì để nhận xét, đốt xem được mấy tiếng",
+        "source": "Shopee",
+        "date": "2024-07-20",
+        "images": [
+          "/assets/reviews/19636361517-7-0.webp"
+        ]
+      },
+      {
+        "name": "th***93",
+        "rating": 5,
+        "comment": "Nến cháy tương đối, phù hợp để đốt tinh dầu trong 2 tiếng, không có khói, không mùi, có dịp sẽ ủng hộ",
+        "source": "Shopee",
+        "date": "2026-02-07",
+        "images": [
+          "/assets/reviews/19636361517-8-0.webp",
+          "/assets/reviews/19636361517-8-1.webp"
+        ]
+      }
+    ]
   },
   {
     "id": "shopee_6203380691",
@@ -3068,7 +4522,44 @@ const PRODUCTS = [
     "slug": "nen-ly-72h-no-lon-tho-cung-khong-khoi-phuong-lam",
     "seoTitle": "Nến ly nơ lớn thờ cúng cháy 3–4 ngày | Phương Lâm",
     "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu vàng hoặc đỏ.",
-    "code": "S55"
+    "code": "S55",
+    "reviews": [
+      {
+        "name": "cg***3i",
+        "rating": 5,
+        "comment": "Sản phẩm chất lượng, shop ship hàng nhanh. Mọi người nên mua nha nsndbd ĐH",
+        "source": "Shopee",
+        "date": "2023-08-15"
+      },
+      {
+        "name": "tr***nh",
+        "rating": 5,
+        "comment": "Nhận hàng nhanh kiểm tra hàng nguyên sử dụng hết sẽ ủng hộ nữa ah, cám ơn Shop giao nhanh",
+        "source": "Shopee",
+        "date": "2025-11-19"
+      },
+      {
+        "name": "t*****2",
+        "rating": 5,
+        "comment": "Nến ly công giáo dùng đc lâu, không khói, nói chung mua ookie nhé",
+        "source": "Shopee",
+        "date": "2024-09-11"
+      },
+      {
+        "name": "tr***an",
+        "rating": 5,
+        "comment": "Tốt lắm, giao nhanh, hàng còn nguyên vẹn",
+        "source": "Shopee",
+        "date": "2021-07-21"
+      },
+      {
+        "name": "na***86",
+        "rating": 5,
+        "comment": "Chất lượng tốt ,mua tiếp",
+        "source": "Shopee",
+        "date": "2023-09-13"
+      }
+    ]
   },
   {
     "id": "shopee_4903385000",
@@ -3131,7 +4622,88 @@ const PRODUCTS = [
     "slug": "nen-ly-no-dai-120h-tho-cung-no-dai-khong-khoi-trang-nghiem",
     "seoTitle": "Nến ly nơ đại thờ cúng cháy 120 giờ | Phương Lâm",
     "seoDescription": "Nến ly nơ đại thờ cúng cao 22 cm, cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly (3 cặp), chọn màu vàng hoặc đỏ.",
-    "code": "S54"
+    "code": "S54",
+    "reviews": [
+      {
+        "name": "si***er",
+        "rating": 5,
+        "comment": "Đúng với mô tả:Đã mua của shop nhiều lần, đóng gói cẩn thận, nến cháy tốt, không có gì để phàn nàn",
+        "source": "Shopee",
+        "date": "2024-09-25"
+      },
+      {
+        "name": "mi***89",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh, tư vấn cho khách rõ ràng Highly reccomend mua hàng của shop",
+        "source": "Shopee",
+        "date": "2020-04-09",
+        "images": [
+          "/assets/reviews/4903385000-1-0.webp"
+        ]
+      },
+      {
+        "name": "n*****3",
+        "rating": 5,
+        "comment": "Shop đóng gói kĩ giao hàng siêu nhanh,đủ số lượng. Hàng nguyên vẹn ly nến đẹp",
+        "source": "Shopee",
+        "date": "2026-08-19",
+        "images": [
+          "/assets/reviews/4903385000-2-0.webp",
+          "/assets/reviews/4903385000-2-1.webp"
+        ]
+      },
+      {
+        "name": "mi***89",
+        "rating": 5,
+        "comment": "Shop đóng gói kỹ, sản phẩm dùng tốt Sẽ tiếp tục ủng hộ shop Cảm ơn shop",
+        "source": "Shopee",
+        "date": "2020-06-18",
+        "images": [
+          "/assets/reviews/4903385000-3-0.webp"
+        ]
+      },
+      {
+        "name": "mi***89",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh, đóng gói cẩn thận Sẽ tiếp tục ủng hộ shop",
+        "source": "Shopee",
+        "date": "2020-04-29",
+        "images": [
+          "/assets/reviews/4903385000-4-0.webp"
+        ]
+      },
+      {
+        "name": "mi***89",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh. Sản phẩm dùng tốt Sẽ tiếp tục ủng hộ shop",
+        "source": "Shopee",
+        "date": "2020-05-23",
+        "images": [
+          "/assets/reviews/4903385000-5-0.webp"
+        ]
+      },
+      {
+        "name": "do***hi",
+        "rating": 5,
+        "comment": "Hàng tốt Em bé shipper rất ngoan, mẹ mình khen nãy giờ luôn",
+        "source": "Shopee",
+        "date": "2024-06-15"
+      },
+      {
+        "name": "qu***90",
+        "rating": 5,
+        "comment": "Chất lượng:Chất lượng: Theo tôi, chất lượng nến ly thờ rất ổn và dùng tốt. Thời gian cháy:Thời gian cháy: Nến cháy lâu, phù hợp với nhiều dịp lễ tết.",
+        "source": "Shopee",
+        "date": "2026-07-04"
+      },
+      {
+        "name": "mi***89",
+        "rating": 5,
+        "comment": "Lần 2 mua hàng của shop Shop đóng gói kỹ hơn lần trước nữa và rất chú ý đến khách hàng Highly recommend mua hàng tại shop",
+        "source": "Shopee",
+        "date": "2020-04-21"
+      }
+    ]
   },
   {
     "id": "shopee_54367578815",
@@ -3268,7 +4840,8 @@ const PRODUCTS = [
         }
       }
     ],
-    "code": "S30"
+    "code": "S30",
+    "reviews": []
   },
   {
     "id": "shopee_56102764086",
@@ -3328,7 +4901,8 @@ const PRODUCTS = [
       }
     ],
     "slug": "re-lot-bep-xong-thao-moc-dan-thu-cong-phuong-lam",
-    "code": "S25"
+    "code": "S25",
+    "reviews": []
   },
   {
     "id": "shopee_50267690045",
@@ -3437,7 +5011,8 @@ const PRODUCTS = [
       }
     ],
     "slug": "go-xa-xi-do-dam-bao-xong-nha-phuong-lam",
-    "code": "S29"
+    "code": "S29",
+    "reviews": []
   },
   {
     "id": "shopee_48864137960",
@@ -3504,7 +5079,33 @@ const PRODUCTS = [
       }
     ],
     "slug": "thanh-go-palo-santo-tu-nhien-10cm-phuong-lam",
-    "code": "S06"
+    "code": "S06",
+    "reviews": [
+      {
+        "name": "em***01",
+        "rating": 5,
+        "comment": "Mua xài vì đọc thông tin về gỗ Paolo Santo thấy cũng hay nên đặt mua dùng thử. Nếu OK sẽ tiếp tục mua dùng trong gia đình. Shop gói hàng và giao hàng tiêu chuẩn. Chấm 5 ⭐ cho shop",
+        "source": "Shopee",
+        "date": "2026-12-05",
+        "images": [
+          "/assets/reviews/48864137960-0-1.webp"
+        ]
+      },
+      {
+        "name": "mi***ap",
+        "rating": 5,
+        "comment": "Chất lượng tốt . Giá thành mềm hơn rát nhiều nói bán trên day. 5 sao shop ơi",
+        "source": "Shopee",
+        "date": "2026-10-14"
+      },
+      {
+        "name": "ho***65",
+        "rating": 5,
+        "comment": "Mùi thảo mộc tự nhiên, đốt xông thơm nhà, khử mùi hôi trong phòng",
+        "source": "Shopee",
+        "date": "2026-10-07"
+      }
+    ]
   },
   {
     "id": "shopee_47417886680",
@@ -3530,7 +5131,8 @@ const PRODUCTS = [
     ],
     "variants": [],
     "slug": "thanh-go-xa-xi-do-10cm-de-ban-treo-phong-phuong-lam",
-    "code": "S35"
+    "code": "S35",
+    "reviews": []
   },
   {
     "id": "shopee_46517698279",
@@ -3623,7 +5225,8 @@ const PRODUCTS = [
       }
     ],
     "slug": "go-ngoc-am-hoang-dan-dam-go-xong-nha-phuong-lam",
-    "code": "S36"
+    "code": "S36",
+    "reviews": []
   },
   {
     "id": "shopee_24604156053",
@@ -3802,7 +5405,91 @@ const PRODUCTS = [
         }
       }
     ],
-    "code": "S09"
+    "code": "S09",
+    "reviews": [
+      {
+        "name": "no***01",
+        "rating": 5,
+        "comment": "Nhỏ nhỏ xinh xinh, đóng gói chỉnh chu, cẩn thận. Rất đáng để mua dùng thử",
+        "source": "Shopee",
+        "date": "2026-08-29",
+        "images": [
+          "/assets/reviews/24604156053-0-0.webp"
+        ]
+      },
+      {
+        "name": "t*****n",
+        "rating": 5,
+        "comment": "Mùi thơm sang trọng dể chịu",
+        "source": "Shopee",
+        "date": "2026-07-31"
+      },
+      {
+        "name": "d*****1",
+        "rating": 5,
+        "comment": "Đồ đúng mẫu shop đăng, chất liệu ổn nhẹ thoáng chuẩn bị ship cũng khá nhanh. Có thể mua nhé mng an",
+        "source": "Shopee",
+        "date": "2026-07-19"
+      },
+      {
+        "name": "ho***cl",
+        "rating": 5,
+        "comment": "Nhận hàng tất cả đều ổn, tinh dầu gỗ đàn hương thơm lắm",
+        "source": "Shopee",
+        "date": "2026-06-21",
+        "images": [
+          "/assets/reviews/24604156053-3-0.webp"
+        ]
+      },
+      {
+        "name": "vo***05",
+        "rating": 5,
+        "comment": "Thơm lắm ạ, độ toả hương cũng dễ chịu nữa ạ, em nhỏ 3 giọt vào đĩa xông mà xông gần 3 tiếng mới hết, thơm khá lâu ấy ạ",
+        "source": "Shopee",
+        "date": "2026-02-02",
+        "images": [
+          "/assets/reviews/24604156053-4-0.webp",
+          "/assets/reviews/24604156053-4-1.webp"
+        ]
+      },
+      {
+        "name": "ho***hi",
+        "rating": 5,
+        "comment": "Đẹp xuất sắc mọi người ơi!rất ưng nè.Sẽ ủng hộ tiếp cho shop.Mọi người yên tâm tin dùng",
+        "source": "Shopee",
+        "date": "2026-01-02"
+      },
+      {
+        "name": "me***y3",
+        "rating": 5,
+        "comment": "Shop giao hoả tốc nhanh, vì shop có đủ những sản phẩm cần mua nên tiện chọn lựa",
+        "source": "Shopee",
+        "date": "2025-09-22",
+        "images": [
+          "/assets/reviews/24604156053-6-0.webp"
+        ]
+      },
+      {
+        "name": "g*****6",
+        "rating": 5,
+        "comment": "Tinh dầu đóng gói đẹp nha, mùi gỗ thơm nhẹ, mùi cam quýt dễ chịu hơn cho bạn nào không thích mùi nặng",
+        "source": "Shopee",
+        "date": "2025-07-15",
+        "images": [
+          "/assets/reviews/24604156053-7-0.webp"
+        ]
+      },
+      {
+        "name": "gi***ao",
+        "rating": 5,
+        "comment": "Hàng giao rất nhanh.nến cháy totis và tinh dầu cũng rất thơm .  Shop còn in hẵng thư cảm ơn, rất tận tâm . 1 điều nhỏ như thế cũng đủ biết shop uy tín rồi . Mình sẽ ủng hộ shop",
+        "source": "Shopee",
+        "date": "2025-06-06",
+        "images": [
+          "/assets/reviews/24604156053-8-0.webp"
+        ]
+      }
+    ]
   },
   {
     "id": "p_de_nen_nhom",
@@ -3864,7 +5551,8 @@ const PRODUCTS = [
     "slug": "de-dung-nen-tealight-nhom-co-tay-cam",
     "seoTitle": "Đế đựng nến tealight bằng nhôm | Phương Lâm",
     "seoDescription": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
-    "code": "S60"
+    "code": "S60",
+    "reviews": []
   },
   {
     "id": "p_khay_dot_go",
@@ -3926,7 +5614,8 @@ const PRODUCTS = [
     "slug": "khay-dot-go-palo-santo-bang-gom",
     "seoTitle": "Khay đốt gỗ Palo Santo bằng gốm | Phương Lâm",
     "seoDescription": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
-    "code": "S61"
+    "code": "S61",
+    "reviews": []
   },
   {
     "id": "p_nen_ly_thanh_gia",
@@ -3951,7 +5640,8 @@ const PRODUCTS = [
     "slug": "nen-ly-thanh-gia-72h",
     "seoTitle": "Nến ly Thánh Giá cháy 72 giờ, hộp 6 ly | Phương Lâm",
     "seoDescription": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
-    "code": "S63"
+    "code": "S63",
+    "reviews": []
   },
   {
     "id": "p_tui_luoi_ca_phe",
@@ -4012,7 +5702,8 @@ const PRODUCTS = [
         }
       }
     ],
-    "code": "S64"
+    "code": "S64",
+    "reviews": []
   },
   {
     "id": "p_tui_luoi_xa_xi",
@@ -4058,11 +5749,24 @@ const PRODUCTS = [
         }
       }
     ],
-    "code": "S65"
+    "code": "S65",
+    "reviews": []
   }
 ];
 
 const BLOG_POSTS = [
+  {
+    "id": 40,
+    "title": "Khử mùi nhà bếp sau khi nấu: làm gì trước, xông gì sau",
+    "excerpt": "Khử mùi nhà bếp sau khi nấu bằng cách dọn dầu mỡ, đưa hơi ra ngoài và tìm chỗ còn ám mùi. Xem khi nào nên xông thảo mộc và cách đặt bếp an toàn.",
+    "date": "20 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "khu-mui-nha-bep",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/khu-mui-nha-bep/",
+    "image": "/assets/blog/khu-mui-nha-bep-1797730680135-1-image-1.webp",
+    "coverImage": "/assets/blog/khu-mui-nha-bep-1797730680135-1-image-1.webp"
+  },
   {
     "id": 39,
     "title": "Lá xông nhà: 10 loại thảo mộc, cách đốt và cách nấu",
