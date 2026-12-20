@@ -1330,8 +1330,8 @@
     "name": "Bếp xông thảo mộc đất nung bán lẻ",
     "price": 74000,
     "originalPrice": 105000,
-    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm nến và thảo mộc. Chọn cỡ 10, 13 hoặc 16 cm.",
-    "description": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có ba cỡ 10 cm, 13 cm và 16 cm. Bếp xông thảo mộc đất nung (bếp niêu) dùng nhiệt của nến tealight để thảo mộc khô như vỏ bưởi, vỏ quế, hoa hồi, bồ kết hay gừng tỏa mùi nhẹ trong phòng, không cần điện.\n\nĐiểm nổi bật:\n- Bán lẻ bếp và nắp, phù hợp khi đã có sẵn nến và thảo mộc.\n- Ba cỡ 10, 13 và 16 cm.\n- Chất liệu đất nung.\n- Không dùng điện: chỉ cần một viên nến tealight đặt trong bếp.\n- Hợp xông nhà dịp cuối năm hoặc tạo mùi thơm nhẹ cho phòng khi tiếp khách.\n\nThông số:\n- Bộ gồm: bếp và nắp (không kèm nến, thảo mộc)\n- Kích thước: khoảng 10, 13 hoặc 16 cm\n- Chất liệu: đất nung\n\nCách dùng:\n1. Đặt bếp trên mặt phẳng, chịu nhiệt.\n2. Đặt nến tealight vào chỗ giữ nến rồi châm lửa.\n3. Cho lượng thảo mộc vừa phải lên mặt nắp.\n4. Giữ phòng thông thoáng trong lúc xông.\n5. Xông xong, tắt nến và đợi bếp nguội hẳn rồi mới đổ thảo mộc đã dùng.\n\nLưu ý & bảo quản:\n- Theo dõi bếp suốt thời gian nến cháy, đặt xa vật dễ cháy.\n- Không chạm, di chuyển hoặc lau bếp khi còn nóng.\n- Để nơi khô ráo, tránh va đập vì đất nung có thể sứt hoặc vỡ.",
+    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm đế nến, nến và thảo mộc. Chọn cỡ 10, 13 hoặc 16 cm.",
+    "description": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có ba cỡ 10 cm, 13 cm và 16 cm. Bếp xông thảo mộc đất nung (bếp niêu) dùng nhiệt của nến tealight để thảo mộc khô như vỏ bưởi, vỏ quế, hoa hồi, bồ kết hay gừng tỏa mùi nhẹ trong phòng, không cần điện.\n\nĐiểm nổi bật:\n- Bán lẻ bếp và nắp, phù hợp khi đã có sẵn đế nến, nến và thảo mộc.\n- Ba cỡ 10, 13 và 16 cm.\n- Chất liệu đất nung.\n- Không dùng điện: chỉ cần một viên nến tealight đặt trong đế nến.\n- Hợp xông nhà dịp cuối năm hoặc tạo mùi thơm nhẹ cho phòng khi tiếp khách.\n\nThông số:\n- Bộ gồm: bếp và nắp (không kèm đế nến, nến, thảo mộc)\n- Kích thước: khoảng 10, 13 hoặc 16 cm\n- Chất liệu: đất nung\n\nCách dùng:\n1. Đặt bếp trên mặt phẳng, chịu nhiệt.\n2. Rải lượng thảo mộc vừa phải lên mặt nắp.\n3. Đặt nến tealight vào đế nến, châm lửa rồi đưa đế vào lòng bếp. Bếp bán lẻ chưa kèm đế, bạn chọn mua \"Đế nến đất nung\" ở trang Phụ kiện xông nhà Phương Lâm.\n4. Giữ phòng thông thoáng trong lúc xông.\n5. Xông xong, tắt nến và đợi bếp nguội hẳn rồi mới đổ thảo mộc đã dùng.\n\nLưu ý & bảo quản:\n- Không đặt viên nến trực tiếp trong lòng bếp, luôn dùng đế nến.\n- Theo dõi bếp suốt thời gian nến cháy, đặt xa vật dễ cháy.\n- Không chạm, di chuyển hoặc lau bếp khi còn nóng.\n- Để nơi khô ráo, tránh va đập vì đất nung có thể sứt hoặc vỡ.",
     "usage": "",
     "tag": "Nổi bật",
     "weight": 1300,
@@ -1382,16 +1382,16 @@
     "content": {
       "intro": "Bếp xông thảo mộc đất nung bán lẻ gồm bếp và nắp, dùng nến tealight để làm nóng thảo mộc khô. Có ba cỡ 10 cm, 13 cm và 16 cm. Bếp xông thảo mộc đất nung (bếp niêu) dùng nhiệt của nến tealight để thảo mộc khô như vỏ bưởi, vỏ quế, hoa hồi, bồ kết hay gừng tỏa mùi nhẹ trong phòng, không cần điện.",
       "highlights": [
-        "Bán lẻ bếp và nắp, phù hợp khi đã có sẵn nến và thảo mộc.",
+        "Bán lẻ bếp và nắp, phù hợp khi đã có sẵn đế nến, nến và thảo mộc.",
         "Ba cỡ 10, 13 và 16 cm.",
         "Chất liệu đất nung.",
-        "Không dùng điện: chỉ cần một viên nến tealight đặt trong bếp.",
+        "Không dùng điện: chỉ cần một viên nến tealight đặt trong đế nến.",
         "Hợp xông nhà dịp cuối năm hoặc tạo mùi thơm nhẹ cho phòng khi tiếp khách."
       ],
       "specs": [
         {
           "label": "Bộ gồm",
-          "value": "bếp và nắp (không kèm nến, thảo mộc)"
+          "value": "bếp và nắp (không kèm đế nến, nến, thảo mộc)"
         },
         {
           "label": "Kích thước",
@@ -1404,12 +1404,13 @@
       ],
       "steps": [
         "Đặt bếp trên mặt phẳng, chịu nhiệt.",
-        "Đặt nến tealight vào chỗ giữ nến rồi châm lửa.",
-        "Cho lượng thảo mộc vừa phải lên mặt nắp.",
+        "Rải lượng thảo mộc vừa phải lên mặt nắp.",
+        "Đặt nến tealight vào đế nến, châm lửa rồi đưa đế vào lòng bếp. Bếp bán lẻ chưa kèm đế, bạn chọn mua \"Đế nến đất nung\" ở trang Phụ kiện xông nhà Phương Lâm.",
         "Giữ phòng thông thoáng trong lúc xông.",
         "Xông xong, tắt nến và đợi bếp nguội hẳn rồi mới đổ thảo mộc đã dùng."
       ],
       "care": [
+        "Không đặt viên nến trực tiếp trong lòng bếp, luôn dùng đế nến.",
         "Theo dõi bếp suốt thời gian nến cháy, đặt xa vật dễ cháy.",
         "Không chạm, di chuyển hoặc lau bếp khi còn nóng.",
         "Để nơi khô ráo, tránh va đập vì đất nung có thể sứt hoặc vỡ."
@@ -1519,7 +1520,7 @@
     "price": 38000,
     "originalPrice": 60000,
     "shortDesc": "Nến tealight loại Mai, vỏ nhôm, cháy khoảng 4 giờ mỗi viên, không khói, không mùi. Chọn màu và quy cách 20, 50 hoặc 100 viên.",
-    "description": "Nến tealight 4 giờ loại Mai là nến viên nhỏ, vỏ nhôm, cháy khoảng 4 giờ mỗi viên. Nến không khói, không mùi, dùng để đốt đèn xông tinh dầu, bếp xông thảo mộc, hâm trà hoặc trang trí.\n\nĐiểm nổi bật:\n- Cháy khoảng 4 giờ mỗi viên, ngọn lửa nhỏ và ổn định.\n- Không khói, không mùi, không lấn át hương tinh dầu hay thảo mộc.\n- Vỏ nhôm, dễ đặt vào bếp xông, đèn xông, ly nến.\n- 3 màu trắng, vàng, đỏ; quy cách 20, 50 hoặc 100 viên.\n\nThông số:\n- Thời gian cháy: khoảng 4 giờ/viên\n- Vỏ: nhôm\n- Màu: trắng, vàng, đỏ\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n\nCách dùng:\n1. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "description": "Nến tealight 4 giờ loại Mai là nến viên nhỏ, vỏ nhôm, cháy khoảng 4 giờ mỗi viên. Nến không khói, không mùi, dùng để đốt đèn xông tinh dầu, bếp xông thảo mộc, hâm trà hoặc trang trí.\n\nĐiểm nổi bật:\n- Cháy khoảng 4 giờ mỗi viên, ngọn lửa nhỏ và ổn định.\n- Không khói, không mùi, không lấn át hương tinh dầu hay thảo mộc.\n- Vỏ nhôm, dễ đặt vào bếp xông, đèn xông, ly nến.\n- 3 màu trắng, vàng, đỏ; quy cách 20, 50 hoặc 100 viên.\n\nThông số:\n- Thời gian cháy: khoảng 4 giờ/viên\n- Vỏ: nhôm\n- Màu: trắng, vàng, đỏ\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n\nCách dùng:\n1. Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Bán chạy",
     "weight": 200,
@@ -1786,7 +1787,7 @@
         }
       ],
       "steps": [
-        "Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.",
+        "Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.",
         "Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.",
         "Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.",
         "Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp."
@@ -1807,7 +1808,7 @@
     "price": 49000,
     "originalPrice": 70000,
     "shortDesc": "Nến tealight loại Mai, vỏ nhôm, cháy thực tế khoảng 1 giờ 35–50 phút mỗi viên. Chọn màu và quy cách 20, 50 hoặc 100 viên.",
-    "description": "Nến tealight 2 giờ loại Mai là nến viên vỏ nhôm, cháy thực tế khoảng 1 giờ 35 đến 1 giờ 50 phút mỗi viên. Phù hợp cho đèn xông tinh dầu, bếp xông thảo mộc, hâm trà hoặc trang trí khi chỉ cần thắp trong thời gian ngắn.\n\nĐiểm nổi bật:\n- Ít khói, mùi nhẹ, không lấn át hương tinh dầu hay thảo mộc.\n- Vỏ nhôm giữ sáp ổn định, dễ thay sau khi dùng.\n- 3 màu trắng, vàng, đỏ.\n- Quy cách 20, 50 hoặc 100 viên.\n\nThông số:\n- Thời gian cháy: khoảng 1 giờ 35 – 1 giờ 50 phút/viên\n- Kích thước 1 viên: khoảng 3,8 x 3,8 x 1 cm\n- Chất liệu: vỏ nhôm, sáp cọ\n- Màu: trắng, vàng, đỏ\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "description": "Nến tealight 2 giờ loại Mai là nến viên vỏ nhôm, cháy thực tế khoảng 1 giờ 35 đến 1 giờ 50 phút mỗi viên. Phù hợp cho đèn xông tinh dầu, bếp xông thảo mộc, hâm trà hoặc trang trí khi chỉ cần thắp trong thời gian ngắn.\n\nĐiểm nổi bật:\n- Ít khói, mùi nhẹ, không lấn át hương tinh dầu hay thảo mộc.\n- Vỏ nhôm giữ sáp ổn định, dễ thay sau khi dùng.\n- 3 màu trắng, vàng, đỏ.\n- Quy cách 20, 50 hoặc 100 viên.\n\nThông số:\n- Thời gian cháy: khoảng 1 giờ 35 – 1 giờ 50 phút/viên\n- Kích thước 1 viên: khoảng 3,8 x 3,8 x 1 cm\n- Chất liệu: vỏ nhôm, sáp cọ\n- Màu: trắng, vàng, đỏ\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Nổi bật",
     "weight": 200,
@@ -1996,7 +1997,7 @@
       ],
       "steps": [
         "Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.",
-        "Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.",
+        "Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.",
         "Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.",
         "Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp."
       ],
@@ -2090,7 +2091,7 @@
     "price": 53000,
     "originalPrice": 75000,
     "shortDesc": "Nến tealight loại Trơn, vỏ nhôm, cháy khoảng 4 giờ mỗi viên, không khói, không mùi. Dùng cho bếp xông, đèn xông, hâm trà hoặc trang trí.",
-    "description": "Nến tealight 4 giờ loại Trơn có thiết kế đơn giản, vỏ nhôm, cháy ổn định khoảng 4 giờ mỗi viên. Dùng cho bếp xông thảo mộc, đèn xông tinh dầu, hâm trà, hâm nóng món ăn nhẹ và trang trí.\n\nĐiểm nổi bật:\n- Không khói, không mùi, ngọn lửa nhỏ và đều.\n- Thiết kế trơn, dễ phối với nhiều không gian.\n- Dùng được với đế hâm trà và khay hâm chịu nhiệt.\n- Màu trắng; quy cách 20, 50 hoặc 100 viên, tiện mua dự trữ.\n\nThông số:\n- Thời gian cháy: khoảng 4 giờ/viên\n- Vỏ: nhôm\n- Màu: trắng\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n\nCách dùng:\n1. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Hâm trà hoặc đồ ăn: đặt nến đúng vị trí của đế hâm; chỉ dùng dụng cụ chịu nhiệt.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "description": "Nến tealight 4 giờ loại Trơn có thiết kế đơn giản, vỏ nhôm, cháy ổn định khoảng 4 giờ mỗi viên. Dùng cho bếp xông thảo mộc, đèn xông tinh dầu, hâm trà, hâm nóng món ăn nhẹ và trang trí.\n\nĐiểm nổi bật:\n- Không khói, không mùi, ngọn lửa nhỏ và đều.\n- Thiết kế trơn, dễ phối với nhiều không gian.\n- Dùng được với đế hâm trà và khay hâm chịu nhiệt.\n- Màu trắng; quy cách 20, 50 hoặc 100 viên, tiện mua dự trữ.\n\nThông số:\n- Thời gian cháy: khoảng 4 giờ/viên\n- Vỏ: nhôm\n- Màu: trắng\n- Quy cách: 2 vỉ (20 viên), 50 viên, hộp 100 viên\n\nCách dùng:\n1. Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n3. Hâm trà hoặc đồ ăn: đặt nến đúng vị trí của đế hâm; chỉ dùng dụng cụ chịu nhiệt.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Sale",
     "weight": 200,
@@ -2182,7 +2183,7 @@
         }
       ],
       "steps": [
-        "Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.",
+        "Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.",
         "Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.",
         "Hâm trà hoặc đồ ăn: đặt nến đúng vị trí của đế hâm; chỉ dùng dụng cụ chịu nhiệt.",
         "Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp."
@@ -3257,7 +3258,7 @@
     "price": 11000,
     "originalPrice": null,
     "shortDesc": "Nến tealight vỏ nhôm cháy khoảng 8 giờ mỗi viên, không khói, không mùi. Chọn 5, 10, 20 hoặc 50 viên.",
-    "description": "Nến tealight 8 giờ vỏ nhôm cháy khoảng 8 giờ mỗi viên, không khói, không mùi. Phù hợp đốt đèn xông tinh dầu, bếp xông thảo mộc hoặc trang trí khi cần ánh nến lâu.\n\nĐiểm nổi bật:\n- Cháy lâu khoảng 8 giờ, ít phải thay nến.\n- Không khói, không mùi.\n- Vỏ nhôm, dùng tốt cho bếp xông và đèn xông.\n- Quy cách 5, 10, 20 hoặc 50 viên.\n\nThông số:\n- Thời gian cháy: khoảng 8 giờ/viên\n- Kích thước 1 viên: cao 2,5 cm, đường kính 3,5 cm\n- Khối lượng: khoảng 25 g/viên\n- Chất liệu: vỏ nhôm, sáp\n- Quy cách: 5, 10, 20, 50 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n3. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "description": "Nến tealight 8 giờ vỏ nhôm cháy khoảng 8 giờ mỗi viên, không khói, không mùi. Phù hợp đốt đèn xông tinh dầu, bếp xông thảo mộc hoặc trang trí khi cần ánh nến lâu.\n\nĐiểm nổi bật:\n- Cháy lâu khoảng 8 giờ, ít phải thay nến.\n- Không khói, không mùi.\n- Vỏ nhôm, dùng tốt cho bếp xông và đèn xông.\n- Quy cách 5, 10, 20 hoặc 50 viên.\n\nThông số:\n- Thời gian cháy: khoảng 8 giờ/viên\n- Kích thước 1 viên: cao 2,5 cm, đường kính 3,5 cm\n- Khối lượng: khoảng 25 g/viên\n- Chất liệu: vỏ nhôm, sáp\n- Quy cách: 5, 10, 20, 50 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.\n3. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Sale",
     "weight": 23,
@@ -3354,7 +3355,7 @@
       ],
       "steps": [
         "Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.",
-        "Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.",
+        "Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.",
         "Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp."
       ],
       "care": [
@@ -5009,7 +5010,7 @@
     "price": 22000,
     "originalPrice": 32000,
     "shortDesc": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài.",
-    "description": "Hộp 10 viên nến tealight, chọn loại cháy 2, 4 hoặc 8 giờ, nến trắng, nến trơn hoặc hương lài. Quy cách nhỏ, tiện dùng thử hoặc dùng hằng ngày cho đèn xông, bếp xông và trang trí.\n\nĐiểm nổi bật:\n- Hộp 10 viên hoặc 2 hộp 20 viên.\n- Có loại 2 giờ và 4 giờ.\n- Không khói; loại trắng và trơn không mùi, loại lài có hương lài.\n- Vỏ nhôm, sáp cọ.\n\nThông số:\n- Thời gian cháy: khoảng 2, 4 hoặc 8 giờ/viên tùy loại\n- Kích thước nến 4 giờ: 3,8 x 3,8 x 1,6 cm\n- Kích thước nến 2 giờ: 3,8 x 3,8 x 1 cm\n- Khối lượng: 8–14 g/viên\n- Chất liệu: vỏ nhôm, sáp cọ\n- Quy cách: hộp 10 viên, 2 hộp 20 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "description": "Hộp 10 viên nến tealight, chọn loại cháy 2, 4 hoặc 8 giờ, nến trắng, nến trơn hoặc hương lài. Quy cách nhỏ, tiện dùng thử hoặc dùng hằng ngày cho đèn xông, bếp xông và trang trí.\n\nĐiểm nổi bật:\n- Hộp 10 viên hoặc 2 hộp 20 viên.\n- Có loại 2 giờ và 4 giờ.\n- Không khói; loại trắng và trơn không mùi, loại lài có hương lài.\n- Vỏ nhôm, sáp cọ.\n\nThông số:\n- Thời gian cháy: khoảng 2, 4 hoặc 8 giờ/viên tùy loại\n- Kích thước nến 4 giờ: 3,8 x 3,8 x 1,6 cm\n- Kích thước nến 2 giờ: 3,8 x 3,8 x 1 cm\n- Khối lượng: 8–14 g/viên\n- Chất liệu: vỏ nhôm, sáp cọ\n- Quy cách: hộp 10 viên, 2 hộp 20 viên\n- Xuất xứ: Việt Nam\n\nCách dùng:\n1. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.\n2. Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.\n3. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n4. Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
     "usage": "",
     "tag": "Sale",
     "weight": 100,
@@ -5203,7 +5204,7 @@
       ],
       "steps": [
         "Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vào khoang đốt rồi châm lửa.",
-        "Bếp xông thảo mộc: đặt nến vào chỗ giữ nến, châm lửa rồi cho thảo mộc lên khay phía trên.",
+        "Bếp xông thảo mộc: rải thảo mộc lên nắp bếp trước, đặt nến vào đế nến, châm lửa rồi đưa đế vào lòng bếp.",
         "Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.",
         "Tắt nến bằng cách nhấn nhẹ tim xuống phần sáp lỏng rồi dựng lại; hạn chế thổi để tránh bắn sáp."
       ],

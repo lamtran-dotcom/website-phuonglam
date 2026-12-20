@@ -1210,7 +1210,7 @@ const PRODUCTS = [
     "name": "Bếp xông thảo mộc đất nung bán lẻ",
     "price": 74000,
     "originalPrice": 105000,
-    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm nến và thảo mộc. Chọn cỡ 10, 13 hoặc 16 cm.",
+    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm đế nến, nến và thảo mộc. Chọn cỡ 10, 13 hoặc 16 cm.",
     "tag": "Nổi bật",
     "weight": 1300,
     "hidden": false,
