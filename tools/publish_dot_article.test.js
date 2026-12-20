@@ -5,7 +5,7 @@ const http = require('http');
 const os = require('os');
 const path = require('path');
 const test = require('node:test');
-const { checkArticle, checkText } = require('./publish_dot_article');
+const { applyEdits, checkArticle, checkText, editDotArticle } = require('./publish_dot_article');
 const { runScheduledPublish } = require('./publish_scheduled_posts');
 
 const slug = 'bai-cua-dot';
@@ -158,6 +158,63 @@ test('a good article goes through the queue to blog/, a bad one writes nothing',
     assert.match((await run(`${origin}/bai.json`)).stderr, /đã có bài/);
   } finally {
     server.close();
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+const live = `<html><head><title>Cũ</title><meta name="description" content="Mô tả cũ."><script type="application/ld+json">{"@type":"FAQPage","a":"Đốt bốn viên là vừa."}</script></head><body><header class="seo-header"></header><h1>Cách xông nhà</h1>
+<figure class="article-figure"><img src="/a.webp" alt="Bếp xông trên bàn"></figure><p>Mở cửa rồi mới xông.</p><p>Đốt bốn viên là vừa.</p><p>Không dùng để chữa bệnh.</p><p>Câu này lặp lại.</p><p>Câu này lặp lại.</p>
+<section class="article-link-panel"><p>Khối sản phẩm tự thêm.</p></section></body></html>`;
+const edit = (thay, them = {}) => applyEdits({ html: live, category: 'kien-thuc', slug, sua: { thay, ...them }, pageExists: (p) => p === '/danh-muc/combo/' });
+
+test('an edit changes only the named text, the title and the FAQ copy', () => {
+  const { errors, html } = edit([{ cu: '<p>Đốt bốn viên là vừa.</p>', moi: '<p>Đốt hai viên là vừa.</p><p>Xem <a href="/danh-muc/combo/">bộ xông</a>, $& thôi.</p>' }], { tieu_de: 'Tiêu đề mới', mo_ta: 'Mô tả mới.' });
+  assert.deepEqual(errors, []);
+  assert.match(html, /<title>Tiêu đề mới<\/title><meta name="description" content="Mô tả mới\.">/);
+  assert.match(html, /"a":"Đốt hai viên là vừa\./);
+  assert.equal(html.includes('$& thôi'), true);
+  assert.equal(html.split('<h1>')[1].split('<p>Đốt')[0], live.split('<h1>')[1].split('<p>Đốt')[0]);
+});
+
+for (const [name, thay, message] of [
+  ['missing text', [{ cu: 'Không hề có câu này', moi: 'x' }], /không có trong bài/],
+  ['repeated text', [{ cu: 'Câu này lặp lại.', moi: 'x' }], /nhiều hơn một lần/],
+  ['the product panel', [{ cu: 'Khối sản phẩm tự thêm.', moi: 'x' }], /không có trong bài/],
+  ['an image', [{ cu: '<img src="/a.webp" alt="Bếp xông trên bàn">', moi: '' }], /đụng tới ảnh/],
+  ['text inside a tag', [{ cu: 'Bếp xông trên bàn', moi: 'Bếp khác' }], /giữa một thẻ/],
+  ['unbalanced tags', [{ cu: 'Mở cửa rồi mới xông.</p>', moi: 'Mở cửa.' }], /lệch thẻ/],
+  ['a script', [{ cu: 'Mở cửa rồi mới xông.', moi: '<script>x()</script>' }], /<script>/],
+  ['a dead link', [{ cu: 'Mở cửa rồi mới xông.', moi: '<a href="/khong-co/">a</a>' }], /không tồn tại/],
+  ['a price', [{ cu: 'Mở cửa rồi mới xông.', moi: 'Bộ này 120k.' }], /ghi giá/],
+  ['a removed negation', [{ cu: 'Không dùng để ', moi: 'Dùng để ' }], /claim bị cấm/],
+]) {
+  test(`an edit is rejected for ${name}`, () => {
+    const { errors } = edit(thay);
+    assert.ok(errors.some((error) => message.test(error)), JSON.stringify(errors));
+  });
+}
+
+test('a real article is edited in place once, keeping its publish date and place in the list', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'phuonglam-dot-edit-'));
+  const real = path.join(__dirname, '..');
+  const [category, name] = ['kien-thuc', 'phan-biet-nen-tealight-2h-4h-8h'];
+  const file = path.join(root, 'blog', category, name, 'index.html');
+  try {
+    for (const item of [`blog/${category}/${name}/index.html`, 'assets/js/site-data.js', 'sitemap.xml']) {
+      fs.mkdirSync(path.dirname(path.join(root, item)), { recursive: true });
+      fs.copyFileSync(path.join(real, item), path.join(root, item));
+    }
+    const old = fs.readFileSync(file, 'utf8');
+    const cu = old.slice(old.indexOf('<h1')).match(/<p[^>]*>[^<]{60,}<\/p>/)[0];
+    const run = () => editDotArticle({ category, slug: name, gio: Date.now() - 60000, siteRoot: root, build: false, sua: { tieu_de: 'Nến tealight 2h, 4h, 8h khác nhau chỗ nào?', thay: [{ cu, moi: `${cu}\n<p>Câu thêm của Dot.</p>` }] } });
+    assert.equal(run().meta.title, 'Nến tealight 2h, 4h, 8h khác nhau chỗ nào?');
+    const now = fs.readFileSync(file, 'utf8');
+    assert.equal(now.match(/Câu thêm của Dot/g).length, 1);
+    assert.equal(now.match(/"datePublished":"[^"]+"/)[0], old.match(/"datePublished":"[^"]+"/)[0]);
+    const slugs = (dir) => [...fs.readFileSync(path.join(dir, 'assets/js/site-data.js'), 'utf8').split('const BLOG_POSTS')[1].matchAll(/"slug": "([^"]+)"/g)].map((match) => match[1]);
+    assert.deepEqual(slugs(root), slugs(real));
+    assert.throws(run, /đã được sửa/);
+  } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }
 });

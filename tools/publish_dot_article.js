@@ -1,8 +1,9 @@
 // Puts an article written by Dot into scheduled-posts/ with publishAt = now. Nobody reviews it, so checkArticle is the only gate.
 const fs = require('fs');
 const path = require('path');
+const { spawnSync } = require('child_process');
 const { auditBlogSeo, buildBlogHtmlUpload, detectImageExtension, extractImagePrompts } = require('./local_admin_server');
-const { readBlogPosts, readScheduledHistory } = require('./publish_scheduled_posts');
+const { readBlogPosts, readScheduledHistory, replaceBlogPosts } = require('./publish_scheduled_posts');
 
 const root = path.resolve(__dirname, '..');
 const siteUrl = 'https://phuonglam.com';
@@ -154,6 +155,82 @@ const checkArticle = ({ category, slug, html, imageCount, takenSlugs = new Set()
   return [...new Set([...errors, ...checkText(publicText(html))])];
 };
 
+// The part of a live article Dot may edit: from the H1 to the product panel the site adds by itself.
+const editableRange = (html) => {
+  const start = html.indexOf('<h1');
+  const length = html.slice(start).search(/<section\b[^>]*class=["'][^"']*\barticle-link-panel\b/i);
+  return start < 0 || length < 0 ? null : [start, start + length];
+};
+
+const tagBalance = (html) => {
+  const counts = {};
+  for (const [, close, name] of html.matchAll(tagPattern)) counts[name.toLowerCase()] = (counts[name.toLowerCase()] || 0) + (close ? -1 : 1);
+  return JSON.stringify(Object.entries(counts).filter(([name, count]) => count && !['br', 'hr'].includes(name)).sort());
+};
+
+// sua = { tieu_de?, mo_ta?, thay: [{ cu, moi }] }. Everything outside those exact pieces of text stays as it is.
+const applyEdits = ({ html, category, slug, sua, pageExists }) => {
+  const { tieu_de: title, mo_ta: description, thay = [] } = sua || {};
+  if (!Array.isArray(thay) || thay.length > 20 || !(thay.length || title || description)) return { errors: ['Cần từ 1 đến 20 chỗ sửa'] };
+  if (thay.some((edit) => typeof edit?.cu !== 'string' || typeof edit.moi !== 'string' || edit.cu.length < 10 || edit.cu === edit.moi)) return { errors: ['Mỗi chỗ sửa cần `cu` từ 10 ký tự và `moi` khác `cu`'] };
+  if ([title, description].some((text) => text !== undefined && (typeof text !== 'string' || !text.trim() || /[<>"&]/.test(text)))) return { errors: ['Tiêu đề, mô tả phải là chữ thường, không có < > " &'] };
+  const range = editableRange(html);
+  if (!range) return { errors: ['Bài kiểu cũ, máy không sửa được'] };
+
+  const errors = [];
+  const before = html.slice(...range);
+  let body = before;
+  let head = html.slice(0, range[0]);
+  for (const { cu, moi } of thay) {
+    const label = `"${cu.slice(0, 60)}"`;
+    const at = body.indexOf(cu);
+    if (at < 0 || body.indexOf(cu, at + 1) >= 0) {
+      errors.push(`Đoạn ${label} ${at < 0 ? 'không có trong bài' : 'có nhiều hơn một lần trong bài'}`);
+      continue;
+    }
+    if (body.lastIndexOf('<', at - 1) > body.lastIndexOf('>', at - 1)) errors.push(`Đoạn ${label} nằm giữa một thẻ HTML`);
+    if (/<\/?(?:h1|img|figure|figcaption|html|head|body|article)\b/i.test(cu + moi)) errors.push(`Đoạn ${label} đụng tới ảnh hoặc khung bài`);
+    if (tagBalance(cu) !== tagBalance(moi)) errors.push(`Đoạn ${label} làm lệch thẻ đóng mở`);
+    body = body.slice(0, at) + moi + body.slice(at + cu.length);
+    // FAQ answers are repeated as plain text in the FAQPage block.
+    const plain = (text) => JSON.stringify(decodeText(text.replace(tagPattern, '')).trim()).slice(1, -1);
+    if (plain(cu) && plain(moi)) head = head.replace(jsonLdPattern, (script) => (script.includes('FAQPage') ? script.replace(plain(cu), () => plain(moi)) : script));
+  }
+  const canonical = `${siteUrl}/blog/${category}/${slug}/`;
+  errors.push(...checkArticle({
+    category,
+    slug,
+    html: `<html><head><title>${title || ''}</title><meta name="description" content="${description || ''}"><link rel="canonical" href="${canonical}"></head><body><article class="article-wrap"><h1>.</h1>\n${thay.map((edit) => edit.moi).join('\n')}</article></body></html>`,
+    imageCount: 0,
+    pageExists,
+  }));
+  const known = new Set(checkText(publicText(before)));
+  errors.push(...checkText(publicText(body)).filter((error) => !known.has(error)));
+  if (title) head = head.replace(/<title>[\s\S]*?<\/title>/i, () => `<title>${title}</title>`);
+  if (description) head = head.replace(/<meta\b[^>]*name=["']description["'][^>]*>/i, () => `<meta name="description" content="${description}">`);
+  return { errors: [...new Set(errors)], html: head + body + html.slice(range[1]) };
+};
+
+const editDotArticle = ({ category, slug, sua, gio, siteRoot = root, build = true }) => {
+  const { pageExists } = readSite(siteRoot);
+  if (!categories.includes(category) || !/^[a-z0-9-]+$/.test(slug) || !pageExists(`/blog/${category}/${slug}/`)) throw new Error('Không có bài này trên website');
+  const file = path.join(siteRoot, 'blog', category, slug, 'index.html');
+  const live = fs.readFileSync(file, 'utf8');
+  // The Worker may ask twice; an edit that keeps its old text would then be added twice.
+  if (Date.parse(live.match(/"dateModified":\s*"([^"]+)"/)?.[1]) >= gio) throw new Error('Bài đã được sửa sau giờ hẹn này');
+  const { errors, html } = applyEdits({ html: live, category, slug, sua, pageExists });
+  if (errors.length) throw new Error(`Bản sửa của Dot bị từ chối:\n- ${errors.join('\n- ')}`);
+  const { normalized } = buildBlogHtmlUpload({ fields: { category, slug, html }, persist: false });
+  fs.writeFileSync(file, normalized.html);
+  const siteDataPath = path.join(siteRoot, 'assets', 'js', 'site-data.js');
+  replaceBlogPosts(siteDataPath, readBlogPosts(siteDataPath).map((post) => (post.slug === slug ? { ...post, title: normalized.meta.title, excerpt: normalized.meta.description } : post)));
+  if (build) {
+    const result = spawnSync(process.execPath, [path.join(siteRoot, 'tools', 'build_static_site.js')], { cwd: siteRoot, encoding: 'utf8' });
+    if (result.status !== 0) throw new Error(result.stderr || 'Build website thất bại');
+  }
+  return { meta: normalized.meta };
+};
+
 const readSite = (siteRoot = root) => {
   const sitemap = fs.readFileSync(path.join(siteRoot, 'sitemap.xml'), 'utf8');
   // The sitemap, not the folders: retired pages still have a redirect stub on disk.
@@ -188,7 +265,8 @@ const download = async (url, maxBytes) => {
 };
 
 const publishDotArticle = async (source) => {
-  const { category, slug, html: htmlUrl, images: imageUrls } = JSON.parse((await download(source, MAX_JSON)).toString('utf8'));
+  const { category, slug, html: htmlUrl, images: imageUrls, sua, gio } = JSON.parse((await download(source, MAX_JSON)).toString('utf8'));
+  if (sua) return editDotArticle({ category, slug, sua, gio });
   if (!Array.isArray(imageUrls) || imageUrls.length < 4 || imageUrls.length > 6) throw new Error('Bài phải có từ 4 đến 6 ảnh');
   const html = (await download(htmlUrl, MAX_HTML)).toString('utf8');
   const errors = checkArticle({ category, slug, html, imageCount: imageUrls.length, ...readSite() });
@@ -232,4 +310,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { checkArticle, checkText, publicText, publishDotArticle, readSite };
+module.exports = { applyEdits, checkArticle, checkText, editDotArticle, publicText, publishDotArticle, readSite };
