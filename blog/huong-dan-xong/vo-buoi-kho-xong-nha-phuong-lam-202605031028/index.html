@@ -86,36 +86,32 @@
     }
     .article-breadcrumb a { color: #318223; font-weight: 800; text-decoration: none; }
     .article-breadcrumb a:hover { text-decoration: underline; }
-    .article-link-panel {
-      margin: 52px 0 0;
-      padding: 24px;
-      border: 1px solid #dde8d8;
-      border-radius: 16px;
-      background: #f7fbf5;
-    }
+    .article-link-panel { margin: 48px 0 0; }
     .article-link-panel h2 {
-      margin: 0 0 14px;
+      margin: 0 0 12px;
       font-size: 20px;
       line-height: 1.35;
       color: #17351a;
     }
+    .article-link-panel h2 + .article-link-grid { margin-top: 0; }
     .article-link-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-      margin: 0 0 22px;
+      gap: 8px;
+      margin: 0 0 32px;
     }
     .article-link-card {
       display: block;
       border: 1px solid #dbe8d7;
-      border-radius: 12px;
-      background: #fff;
-      padding: 13px 14px;
+      border-radius: 8px;
+      background: #fbfdf9;
+      padding: 10px 12px;
       color: #21351f !important;
       text-decoration: none !important;
-      font-weight: 900 !important;
+      font-size: 13px;
+      font-weight: 800 !important;
       line-height: 1.35;
-      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+      transition: border-color .18s ease, background .18s ease;
     }
     .article-link-card span {
       display: block;
@@ -125,32 +121,131 @@
       margin-top: 4px;
     }
     .article-link-card:hover {
-      transform: translateY(-2px);
       border-color: rgba(49, 130, 35, .35);
-      box-shadow: 0 12px 24px rgba(22, 63, 22, .12);
+      background: #f2f8ef;
     }
-    .article-related-list {
+    .article-related-grid {
       display: grid;
-      gap: 8px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
       margin: 0;
       padding: 0;
       list-style: none;
     }
-    .article-related-list a {
+    .article-related-card {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 12px;
+      min-height: 86px;
+      box-sizing: border-box;
+      border: 1px solid #dbe8d7;
+      border-radius: 8px;
+      background: #fff;
+      text-decoration: none !important;
+      overflow: hidden;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .article-related-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(49, 130, 35, .35);
+      box-shadow: 0 12px 24px rgba(22, 63, 22, .10);
+    }
+    .article-related-card img {
       display: block;
-      color: #318223 !important;
+      width: 112px;
+      height: 84px;
+      object-fit: cover;
+      background: #edf3e9;
+    }
+    .article-related-copy {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8px 10px 8px 0;
+    }
+    .article-related-meta {
+      color: #5B6657;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .article-related-title {
+      display: -webkit-box;
+      margin-top: 4px;
+      overflow: hidden;
+      color: #246f1f;
+      font-size: 14px;
+      font-weight: 850;
+      line-height: 1.35;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+    .article-more-link {
+      display: inline-block;
+      margin-top: 14px;
+      color: #246f1f !important;
+      font-size: 13px;
       font-weight: 800 !important;
       text-decoration: none !important;
-      line-height: 1.45;
     }
-    .article-related-list a:hover { text-decoration: underline !important; }
+    .article-more-link:hover { text-decoration: underline !important; }
+    article .cta-block {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "heading action"
+        "copy action";
+      align-items: center;
+      gap: 16px;
+      margin-top: 42px !important;
+      padding: 24px !important;
+      border-color: #dbe8d7 !important;
+      text-align: left !important;
+    }
+    article .cta-block h2, article .cta-block h3 {
+      grid-area: heading !important;
+      margin: 0 0 6px !important;
+      font-size: 20px !important;
+      line-height: 1.35 !important;
+    }
+    article .cta-block > p {
+      grid-area: copy !important;
+      margin: 0 !important;
+    }
+    article .cta-block > p:first-child {
+      grid-area: heading !important;
+      margin: 0 0 6px !important;
+      font-size: 20px !important;
+      font-weight: 800 !important;
+      line-height: 1.35 !important;
+    }
+    article .cta-block .btn-cta {
+      grid-area: action !important;
+      display: inline-flex !important;
+      width: auto !important;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      margin: 0 !important;
+      padding: 10px 16px !important;
+      border-radius: 8px !important;
+      font-size: 14px !important;
+      white-space: nowrap;
+    }
     @media (max-width: 720px) {
       .article-wrap { width: min(100% - 28px, 820px); }
-      .article-link-panel { padding: 18px; }
       .article-link-grid { grid-template-columns: 1fr; }
+      .article-related-grid { grid-template-columns: 1fr; }
+      article .cta-block {
+        grid-template-columns: 1fr;
+        grid-template-areas: "heading" "copy" "action";
+      }
+      article .cta-block .btn-cta { width: 100% !important; }
     }
   </style>
-            <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://phuonglam.com"},{"@type":"ListItem","position":2,"name":"Hướng Dẫn","item":"https://phuonglam.com/blog/"},{"@type":"ListItem","position":3,"name":"Vỏ bưởi khô xông nhà: tác dụng và cách làm đơn giản tại nhà","item":"https://phuonglam.com/blog/huong-dan-xong/vo-buoi-kho-xong-nha-phuong-lam-202605031028/"}]}</script>
+              <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://phuonglam.com"},{"@type":"ListItem","position":2,"name":"Hướng Dẫn","item":"https://phuonglam.com/blog/"},{"@type":"ListItem","position":3,"name":"Vỏ bưởi khô xông nhà: tác dụng và cách làm | Phương Lâm","item":"https://phuonglam.com/blog/huong-dan-xong/vo-buoi-kho-xong-nha-phuong-lam-202605031028/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Vỏ bưởi khô xông nhà: tác dụng và cách làm | Phương Lâm","description":"Vỏ bưởi khô xông nhà làm thế nào? Cách tự phơi vỏ bưởi, xông khô bằng bếp xông đất nung, xông ướt bằng nồi nước và mẹo kết hợp thảo mộc khác.","image":["https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp"],"url":"https://phuonglam.com/blog/huong-dan-xong/vo-buoi-kho-xong-nha-phuong-lam-202605031028/","datePublished":"2026-12-21T15:00:39+07:00","dateModified":"2026-12-21T15:00:39+07:00","author":{"@type":"Organization","name":"Phương Lâm"},"publisher":{"@type":"Organization","name":"Phương Lâm","logo":{"@type":"ImageObject","url":"https://phuonglam.com/assets/media/generated/embedded-001.png"}},"mainEntityOfPage":"https://phuonglam.com/blog/huong-dan-xong/vo-buoi-kho-xong-nha-phuong-lam-202605031028/"}</script>
 </head>
 <body>
   <header class="seo-header">
@@ -256,9 +351,9 @@
     <p>Cách xông hiệu quả và an toàn nhất là kết hợp vỏ bưởi khô với <a href="https://phuonglam.com/danh-muc/bep-xong/">bếp xông thảo mộc đất nung Phương Lâm</a> — nhiệt từ nến tealight làm ấm đều mặt bếp, tinh dầu trong vỏ bưởi bốc hơi từ từ mà không bị cháy khét:</p>
     <ul>
       <li>Rải 1–2 nắm vỏ bưởi khô lên mặt bếp xông đất nung.</li>
-      <li>Đặt <a href="https://phuonglam.com/danh-muc/nen-thom/">nến tealight 4 giờ không khói</a> vào khoang bếp bên dưới và đốt lên.</li>
+      <li>Đặt <a href="https://phuonglam.com/danh-muc/nen-thom/">nến tealight</a> vào đế nến phù hợp với bếp niêu rồi thắp nến. Không đặt nến trực tiếp vào lòng bếp.</li>
       <li>Hé mở cửa sổ nhẹ để không khí lưu thông — hương vỏ bưởi bắt đầu lan tỏa sau 5–10 phút.</li>
-      <li>Xông 30–45 phút cho phòng khoảng 20m² — có thể di chuyển bếp từ phòng này sang phòng khác.</li>
+      <li>Nếu muốn chuyển bếp sang phòng khác, hãy tắt nến và đợi bếp, đế nến và nến nguội hẳn rồi mới di chuyển.</li>
     </ul>
 
     <h3>2.3. Cách xông ướt bằng vỏ bưởi (đun nước)</h3>
@@ -266,7 +361,7 @@
     <ul>
       <li>Cho 1 nắm vỏ bưởi khô (hoặc vỏ tươi) vào nồi cùng 2–3 lít nước lạnh.</li>
       <li>Đun sôi rồi hạ lửa nhỏ, để hé vung cho hơi nước mang theo hương thơm từ từ bay lên.</li>
-      <li>Đặt nồi ở vị trí trung tâm nhà 30–45 phút, hoặc bê đi từng phòng (chú ý lót khăn dày, tránh bỏng).</li>
+      <li>Trông nồi khi còn trên bếp. Tắt bếp sau khi dùng và không bê nồi nước xông đang nóng qua các phòng. Để nồi ở vị trí vững chắc, xa mép bàn và ngoài tầm với của trẻ; chờ nồi và nước nguội hẳn rồi mới di chuyển.</li>
       <li>Xông xong mở cửa sổ cho hơi ẩm thoát ra ngoài, tránh đọng nước gây ẩm mốc ngược.</li>
     </ul>
 
