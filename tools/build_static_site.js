@@ -2614,19 +2614,53 @@ const optimizeIndexRuntime = (settings = {}) => {
   fs.writeFileSync(indexPath, html);
 };
 
+// Receipts print only the variant name (owner's choice, full names are too long for A5). These products
+// have variants like "Đỏ" or "50 Viên" that say nothing alone, so a short word goes in front.
+const RECEIPT_PREFIXES = {
+  shopee_57722987446: 'Socola',
+  1: 'Nến Mai',
+  p_1777468148980_4ztop: 'Nến Mai',
+  p_1777435996053_fbofd: 'Nến Trơn',
+  shopee_29011454025: 'Nến Lài',
+  shopee_57058955812: 'Nến 8h mica',
+  shopee_28251842874: 'Nến 8h nhôm',
+  p_vi10_8h_vo_nhom: 'Nến 8h nhôm',
+  shopee_54450013830: 'Nến trụ',
+  shopee_6203380691: 'Nến ly nơ lớn',
+  shopee_40170692234: 'Nụ trầm',
+  shopee_22080262041: 'Đèn',
+  shopee_24604156053: 'Tinh dầu',
+  shopee_48864137960: 'Gỗ Palo',
+  shopee_50267690045: 'Xá xị',
+  shopee_46517698279: 'Ngọc am',
+  p_tui_luoi_ca_phe: 'Túi lưới cà phê',
+  p_tui_luoi_xa_xi: 'Túi lưới xá xị',
+};
+const receiptName = (product, variant) => {
+  const clean = (value) => String(value || '').replace(/[\p{Extended_Pictographic}\uFE0F]/gu, '').replace(/\s+/g, ' ').trim();
+  const name = clean(variant?.name);
+  if (!name) return clean(product.name);
+  const prefix = RECEIPT_PREFIXES[product.id];
+  return !prefix || name.toLocaleLowerCase('vi').includes(prefix.toLocaleLowerCase('vi')) ? name : `${prefix} ${name}`;
+};
+
 // Public price list the order Worker reads to recompute every order
-// (workers/order-webhook/worker.js). Generated on each build, not committed.
+// (workers/order-webhook/worker.js); the retail receipt tool shows it in its "Giá website" tab. Generated on each build, not committed.
 const writeOrderPricing = (products, shipping) => {
   const catalog = {};
   for (const product of products) {
     const variants = {};
     (Array.isArray(product.variants) ? product.variants : []).forEach((variant, index) => {
       variants[variant.id || `variant_${index}`] = {
+        name: variant.name || '',
+        receiptName: receiptName(product, variant),
         price: Number(variant.price) || 0,
         weight: Number(variant.weight) || Number(product.weight) || 0,
       };
     });
     catalog[product.id] = {
+      name: product.name || '',
+      receiptName: receiptName(product),
       price: Number(product.price) || 0,
       weight: Number(product.weight) || 0,
       hidden: isHiddenProduct(product),
@@ -2694,4 +2728,4 @@ if (require.main === module) {
   else main();
 }
 
-module.exports = { normalizeSettings, normalizeCategories, writeOrderPricing, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };
+module.exports = { normalizeSettings, normalizeCategories, writeOrderPricing, receiptName, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };

@@ -10,7 +10,7 @@ const loadWorker = async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'order-worker-'));
   const file = path.join(dir, 'worker.mjs');
   const source = fs.readFileSync(path.join(__dirname, '..', 'workers', 'order-webhook', 'worker.js'), 'utf8');
-  fs.writeFileSync(file, `${source}\nexport { priceOrder, itemsMessage, shippingFee };\n`);
+  fs.writeFileSync(file, `${source}\nexport { priceOrder, itemsMessage, shippingFee, buildReceipt, saveReceipt };\n`);
   return import(file);
 };
 
@@ -73,10 +73,11 @@ test('the build writes the price list the Worker reads', () => {
   const target = path.join(__dirname, '..', 'assets', 'js', 'order-pricing.json');
   const before = fs.existsSync(target) ? fs.readFileSync(target) : null;
   try {
-    writeOrderPricing([{ id: 'a', price: 1000, weight: 0, variants: [{ id: 'v', price: 900, weight: 0 }, { price: 800, weight: 50 }] }], rules);
+    writeOrderPricing([{ id: 'a', name: 'Nến', price: 1000, weight: 0, variants: [{ id: 'v', name: 'Đỏ', price: 900, weight: 0 }, { price: 800, weight: 50 }] }], rules);
     const data = JSON.parse(fs.readFileSync(target, 'utf8'));
     assert.deepEqual(data.shipping, rules);
-    assert.deepEqual(data.products.a.variants, { v: { price: 900, weight: 0 }, variant_1: { price: 800, weight: 50 } });
+    assert.equal(data.products.a.name, 'Nến');
+    assert.deepEqual(data.products.a.variants, { v: { name: 'Đỏ', receiptName: 'Đỏ', price: 900, weight: 0 }, variant_1: { name: '', receiptName: 'Nến', price: 800, weight: 50 } });
   } finally {
     if (before) fs.writeFileSync(target, before); else fs.rmSync(target, { force: true });
   }
@@ -95,4 +96,48 @@ test('orders under the freeship threshold pay the flat small-order fee', async (
   const checked = priceOrder(order, { ...pricing, shipping: small });
   assert.equal(checked.shipping, 20000);
   assert.equal(checked.total, 84000);
+});
+
+test('a web order becomes an unpaid receipt at web prices, with no spreadsheet formulas', async () => {
+  const { priceOrder, buildReceipt } = await loadWorker();
+  const order = { customerName: '=IMPORTXML("http://x")', phone: '0901234567', address: '+1 Lê Lợi', city: 'Hà Nội', deliveryMethod: 'Giao thường',
+    items: [{ id: 'herb', variantId: 'v50', name: 'Hoa hồi khô - Túi 50g', variantName: '=Túi 50g', qty: 2, price: 1 }] };
+  const receipt = buildReceipt('PL2112-0001', order, priceOrder(order, pricing));
+  assert.equal(receipt.number, 'PL2112-0001');
+  assert.equal(receipt.name, 'IMPORTXML("http://x")');
+  assert.equal(receipt.address, '1 Lê Lợi');
+  assert.deepEqual(receipt.items, [{ name: 'Túi 50g', unit: '', qty: 2, price: 23000 }]);
+  assert.deepEqual([receipt.total, receipt.paid, receipt.debt], [46000, 0, 46000]);
+});
+
+test('saving the receipt retries once and tells Telegram only when it really failed', async (t) => {
+  const { saveReceipt } = await loadWorker();
+  const env = { SHEET_URL: 'https://sheet.test/exec', SHEET_KEY: 'k', TELEGRAM_BOT_TOKEN: 't', TELEGRAM_CHAT_ID: 'c' };
+  const run = async (replies, settings = env) => {
+    const calls = { sheet: 0, telegram: [] };
+    t.mock.method(globalThis, 'fetch', async (url, init) => {
+      if (String(url).startsWith('https://api.telegram.org')) { calls.telegram.push(JSON.parse(init.body).text); return Response.json({ ok: true, result: {} }); }
+      const reply = replies[calls.sheet++];
+      if (reply instanceof Error) throw reply;
+      return Response.json(reply);
+    });
+    await saveReceipt(settings, { number: 'PL1' }, 5);
+    t.mock.restoreAll();
+    return calls;
+  };
+  const saved = { ok: true, saved: ['PL1'], skipped: [] };
+  const skipped = { ok: true, saved: [], skipped: ['PL1'] };
+  assert.deepEqual(await run([saved]), { sheet: 1, telegram: [] });
+  assert.deepEqual(await run([new Error('timeout'), skipped]), { sheet: 2, telegram: [] });
+  assert.match((await run([skipped])).telegram[0], /CHƯA vào phiếu bán lẻ/);
+  assert.match((await run([{ ok: false, error: 'Sai mã bí mật' }, { ok: false, error: 'Sai mã bí mật' }])).telegram[0], /Sai mã bí mật/);
+  assert.deepEqual(await run([], {}), { sheet: 0, telegram: [] });
+});
+
+test('receipt names are the variant name, with a short word only where it is unclear alone', () => {
+  const { receiptName } = require('./build_static_site');
+  assert.equal(receiptName({ id: 'x', name: 'Bếp xông đất nung' }, { name: '13cm - bếp lẻ🔥' }), '13cm - bếp lẻ');
+  assert.equal(receiptName({ id: 'shopee_6203380691', name: 'Nến ly nơ lớn dùng thờ cúng' }, { name: 'Đỏ' }), 'Nến ly nơ lớn Đỏ');
+  assert.equal(receiptName({ id: 'shopee_50267690045', name: 'Gỗ' }, { name: 'Gỗ Xá Xị 50g' }), 'Gỗ Xá Xị 50g');
+  assert.equal(receiptName({ id: 'x', name: 'Khay đốt gỗ' }), 'Khay đốt gỗ');
 });

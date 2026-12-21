@@ -1,6 +1,8 @@
 // Cloudflare Worker "phuonglam-order-webhook": receives checkout orders from phuonglam.com
 // and posts them to Telegram. Deployed from the Cloudflare dashboard; this copy is the source.
 // Env vars: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
+// Optional secrets SHEET_URL (Apps Script web app of the retail receipt tool) and SHEET_KEY
+// (its SECRET): when both are set, each order is also saved there as an unpaid (COD) receipt.
 //
 // Prices, weights and the shipping fee are recomputed from the site's own price list
 // (/assets/js/order-pricing.json, written by tools/build_static_site.js). The amount to
@@ -10,7 +12,7 @@
 const PRICING_URL = "https://phuonglam.com/assets/js/order-pricing.json";
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === "OPTIONS") {
       return corsResponse(null, 204);
     }
@@ -52,6 +54,9 @@ export default {
       if (!second.ok) {
         return corsResponse({ ok: false, error: "Telegram failed", detail: second.detail }, 502);
       }
+
+      // After the reply: a slow or broken sheet must never cost the customer their order.
+      ctx.waitUntil(saveReceipt(env, buildReceipt(orderId, order, checked), first.messageId));
 
       return corsResponse({ ok: true, orderId });
     } catch (error) {
@@ -96,7 +101,7 @@ function priceOrder(order, pricing) {
       items: sentItems.map(item => {
         const qty = Math.max(1, Math.floor(Number(item.qty)) || 1);
         const unitPrice = Number(item.price) || 0;
-        return { name: item.name, qty, unitPrice, lineTotal: unitPrice * qty, sentPrice: unitPrice, problem: "" };
+        return { name: item.name, receiptName: item.variantName || item.name, qty, unitPrice, lineTotal: unitPrice * qty, sentPrice: unitPrice, problem: "" };
       }),
       ...sent,
       sent,
@@ -113,16 +118,18 @@ function priceOrder(order, pricing) {
     let unitPrice = sentPrice;
     let itemWeight = Number(item.weight) || 0;
     let problem = "";
+    let receiptName = item.variantName || item.name;
     if (!product) problem = "sản phẩm không còn trên web";
     else if (item.variantId && !variant) problem = "phân loại không còn trên web";
     else {
       const source = variant || product;
       unitPrice = source.price;
       itemWeight = source.weight;
+      receiptName = source.receiptName || receiptName;
       if (product.hidden) problem = "sản phẩm đang ẩn";
     }
     weight += (itemWeight > 0 ? itemWeight : rules.defaultItemWeight) * qty;
-    return { name: item.name, qty, unitPrice, lineTotal: unitPrice * qty, sentPrice, problem };
+    return { name: item.name, receiptName, qty, unitPrice, lineTotal: unitPrice * qty, sentPrice, problem };
   });
 
   const subtotal = items.reduce((sum, item) => sum + item.lineTotal, 0);
@@ -152,6 +159,54 @@ function itemsMessage(orderId, checked) {
     lines.push("⚠️ Có sản phẩm không kiểm được giá, xem các dòng có dấu ⚠️.");
   }
   return lines.join("\n");
+}
+
+// Customer text goes into Google Sheets cells: a leading = + - @ would run as a formula there.
+const cellText = (value, max = 300) => String(value ?? "").replace(/\s+/g, " ").replace(/^[\s=+\-@']+/, "").trim().slice(0, max);
+
+// Same shape as an order made in phieu-ban-le.html; the Telegram code is the receipt number,
+// so it cannot clash with the PL-ddmmyy-001 numbers the tool hands out itself.
+function buildReceipt(orderId, order, checked) {
+  return {
+    number: orderId,
+    date: new Date().toISOString(),
+    name: cellText(order.customerName, 120),
+    phone: cellText(order.phone, 30),
+    address: cellText(order.address),
+    items: checked.items.map(item => ({ name: cellText(item.receiptName), unit: "", qty: item.qty, price: item.unitPrice })),
+    subtotal: checked.subtotal,
+    discount: 0,
+    ship: checked.shipping,
+    total: checked.total,
+    paid: 0,
+    debt: checked.total,
+    reprintOf: "",
+  };
+}
+
+async function saveReceipt(env, receipt, replyTo) {
+  if (!env.SHEET_URL || !env.SHEET_KEY) return;
+  let problem = "";
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(env.SHEET_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ key: env.SHEET_KEY, action: "saveOrders", orders: [receipt] }),
+        signal: AbortSignal.timeout(12000),
+      });
+      const data = await res.json();
+      if (!data.ok) throw new Error(data.error || "Google Sheet báo lỗi");
+      if (data.saved?.includes(receipt.number)) return;
+      // The first try may have been saved although its reply never arrived.
+      if (attempt > 0 && data.skipped?.includes(receipt.number)) return;
+      problem = "trùng số phiếu";
+      break;
+    } catch (error) {
+      problem = error.message;
+    }
+  }
+  await sendTelegram(env, `⚠️ Đơn #${receipt.number} CHƯA vào phiếu bán lẻ (${html(problem)}). Nhập tay giúp đơn này.`, replyTo);
 }
 
 // Where the customer came from, as remembered by the site (tools/visit_source.js). Unknown stays unknown.
