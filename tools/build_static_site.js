@@ -256,14 +256,11 @@ const getStaticOptionGroups = (product, variants = normalizeProductVariants(prod
     .filter((group) => group.values.length);
 };
 
-const getProductGalleryImages = (product) => {
-  const variants = normalizeProductVariants(product);
-  return uniqueTruthy([
-    firstImage(product),
-    ...(Array.isArray(product.images) ? product.images : []),
-    ...variants.map((variant) => variant.image),
-  ]);
-};
+// Variant photos are left out: they sit on the option boxes and open in the main image when chosen.
+const getProductGalleryImages = (product) => uniqueTruthy([
+  firstImage(product),
+  ...(Array.isArray(product.images) ? product.images : []),
+]);
 
 const renderStaticInlineMarkdown = (text) => escapeHtml(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 
@@ -477,7 +474,7 @@ const getStaticOptionImage = (product, variants, groupName, value) => {
 
 const renderStaticVariantPill = ({ value, image = '', attrs = '' }) => {
   const thumb = image
-    ? `\n          <img class="variant-pill-thumb" src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 767px) 24px, 28px')} alt="" loading="lazy" />`
+    ? `\n          <img class="variant-pill-thumb" src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 820px) 46px, 54px')} alt="" loading="lazy" />`
     : '';
   return `<button class="variant-pill" type="button" aria-pressed="false" data-option-value="${escapeHtml(value)}"${attrs}>${thumb}
           <span class="variant-pill-text">${escapeHtml(value)}</span>
@@ -598,6 +595,7 @@ a { color: inherit; }
 .static-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
 .seo-main { width: 100%; max-width: 1120px; margin: 0 auto; padding: 20px; overflow-x: hidden; }
 .category-main { max-width: 1320px; }
+.product-main { max-width: 1240px; }
 .breadcrumb { font-size: 14px; color: var(--seo-muted); margin: -8px 0 10px; overflow-wrap: anywhere; }
 .breadcrumb a { color: var(--seo-muted); text-decoration: none; display: inline-block; padding: 10px 0; }
 .breadcrumb a:hover { color: var(--color-primary-strong); text-decoration: underline; }
@@ -608,27 +606,32 @@ a { color: inherit; }
 .category-side-link:hover { background: var(--color-primary-tint); color: var(--color-primary-strong); transform: translateX(2px); }
 .category-side-link.is-active { background: var(--color-primary-tint); color: var(--color-primary-strong); }
 .category-content { min-width: 0; }
-.product-layout { display: grid; grid-template-columns: minmax(280px, 480px) minmax(0, 1fr); gap: 40px; align-items: start; min-width: 0; }
+.product-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: start; min-width: 0; }
 .product-gallery { display: grid; gap: 12px; min-width: 0; }
-.product-image { width: 100%; border-radius: 18px; border: 1px solid var(--seo-border); background: var(--seo-bg); aspect-ratio: 1 / 1; object-fit: cover; }
-.product-thumbs-wrap { position: relative; min-width: 0; padding: 0 26px; }
-.product-thumbs { display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden; padding-bottom: 4px; scroll-snap-type: x proximity; scrollbar-width: none; }
+.product-image { width: 100%; border-radius: var(--radius-md); border: 1px solid var(--seo-border); background: var(--seo-bg); aspect-ratio: 1 / 1; object-fit: cover; }
+.product-thumbs-wrap { position: relative; min-width: 0; }
+.product-thumbs { display: flex; gap: 8px; overflow-x: auto; overflow-y: hidden; padding: 2px; scroll-snap-type: x proximity; scrollbar-width: none; }
 .product-thumbs::-webkit-scrollbar { display: none; }
-.product-thumb { flex: 0 0 calc((100% - 40px) / 5); width: calc((100% - 40px) / 5); padding: 0; border: 1.5px solid var(--seo-border); border-radius: 10px; background: #fff; cursor: pointer; overflow: hidden; transition: border-color .15s ease, box-shadow .15s ease; scroll-snap-align: start; }
-.product-thumb img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: var(--seo-bg); }
-.product-thumb.is-active { border-color: var(--seo-primary); box-shadow: 0 0 0 2px rgba(49, 130, 35, .12); }
-.thumb-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 30px; height: 42px; border: 0; border-radius: 8px; background: rgba(255,255,255,.95); color: var(--seo-primary); box-shadow: 0 6px 18px rgba(22,63,22,.16); cursor: pointer; font-size: 28px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
-.thumb-arrow:hover { background: var(--color-primary-tint); }
+.product-thumb { flex: none; width: 76px; padding: 0; border: 2px solid var(--seo-border); border-radius: var(--radius-sm); background: #fff; cursor: pointer; overflow: hidden; transition: border-color .15s ease, box-shadow .15s ease; scroll-snap-align: start; }
+.product-thumb img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: var(--seo-bg); }
+.product-thumb.is-active { border-color: var(--seo-primary); box-shadow: 0 0 0 1px var(--color-primary); }
+.thumb-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: #fff; color: #1f1f1f; box-shadow: 0 2px 10px rgb(0 0 0 / .2); cursor: pointer; font-size: 0; }
+.thumb-arrow[hidden] { display: none; }
+.thumb-arrow::before { content: ""; position: absolute; inset: 0; margin: auto; width: 7px; height: 7px; border: solid currentColor; border-width: 1.5px 1.5px 0 0; border-radius: 1px; transform: translateX(-1px) rotate(45deg); }
+.thumb-arrow.prev::before { transform: translateX(1px) rotate(-135deg); }
+/* Tap area stays 40px around the 28px button. */
+.thumb-arrow::after { content: ""; position: absolute; inset: -6px; }
 .thumb-arrow.prev { left: 0; }
 .thumb-arrow.next { right: 0; }
-.product-kicker { color: var(--seo-primary); font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 8px; }
+.product-kicker { display: flex; align-items: center; gap: 10px; color: var(--color-text-muted); font-size: 14px; font-weight: 600; margin: 0 0 8px; }
+.product-code { padding: 2px 10px; border-radius: 6px; background: var(--color-text); color: #fff; font-weight: 700; }
 h1 { font-size: clamp(28px, 5vw, 52px); line-height: 1.08; margin: 0 0 16px; letter-spacing: 0; overflow-wrap: anywhere; }
-.product-layout h1 { font-size: clamp(16px, 1.8vw, 20px); line-height: 1.35; font-weight: 800; }
+.product-layout h1 { font-size: 28px; line-height: 1.3; font-weight: 700; margin: 0 0 14px; }
 h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; }
-.price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--color-price); font-size: 30px; font-weight: 800; margin: 18px 0; font-variant-numeric: tabular-nums; }
+.price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--color-price); font-size: 30px; font-weight: 800; margin: 0 0 8px; font-variant-numeric: tabular-nums; }
 .original-price { color: var(--color-price-old); text-decoration: line-through; font-size: 18px; }
 .summary, .content { color: var(--color-text); font-size: 17px; overflow-wrap: anywhere; }
-.summary-box { line-height: 1.6; }
+.product-layout .summary-box { line-height: 1.6; margin: 0; padding: 0; border: 0; color: var(--color-text-muted); }
 .content p { margin: 0 0 14px; }
 .content h2, .content h3 { color: var(--seo-text); line-height: 1.35; margin: 24px 0 10px; }
 .content h2 { font-size: 22px; }
@@ -639,24 +642,28 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .meta-list { display: grid; gap: 10px; padding: 18px; border: 1px solid var(--seo-border); border-radius: 14px; background: var(--seo-bg); margin: 22px 0; }
 .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; background: var(--color-primary); color: var(--color-on-primary); text-decoration: none; border-radius: var(--radius-md); padding: 0 20px; font-weight: 700; margin-top: 10px; transition: background-color .2s ease-out; }
 .cta:hover { background: var(--color-primary-strong); }
-.buy-box { display: grid; gap: 12px; padding: 18px; border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-surface); box-shadow: var(--shadow-md); margin-top: 18px; }
+.buy-box { display: grid; gap: 20px; margin-top: 24px; }
 .buy-options { display: grid; gap: 24px; }
 .buy-label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; color: var(--color-text); }
 .buy-select, .buy-qty { width: 100%; min-height: 48px; border: 1.5px solid var(--color-border-strong); border-radius: var(--radius-sm); padding: 12px 14px; font: inherit; font-size: 16px; background: #fff; color: var(--seo-text); }
-.variant-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; align-items: start; }
-.variant-group-stacked { grid-template-columns: minmax(0, 1fr); gap: 9px; }
-.variant-label { color: var(--color-text); font-size: 14px; font-weight: 700; padding-top: 0; }
-.variant-options { display: flex; flex-wrap: wrap; gap: 9px; min-width: 0; }
-.variant-group-stacked .variant-options { align-items: stretch; }
-.variant-pill { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; max-width: 100%; padding: 7px 12px; border: 1.5px solid var(--color-border-strong); border-radius: var(--radius-sm); background: #fff; color: var(--seo-text); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: border-color .15s ease, background .15s ease, color .15s ease, opacity .15s ease; }
+.variant-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: start; }
+.variant-label { color: var(--color-text); font-size: 18px; font-weight: 700; padding-top: 0; }
+.variant-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; min-width: 0; }
+.variant-pill { display: flex; align-items: center; gap: 10px; min-height: 68px; max-width: 100%; padding: 6px 10px 6px 6px; border: 1px solid #b9c2bc; border-radius: var(--radius-sm); background: #fff; color: var(--seo-text); font: inherit; font-size: 15px; line-height: 1.35; text-align: left; cursor: pointer; transition: border-color .15s ease, color .15s ease; }
+.variant-pill:not(:has(img)) { min-height: 56px; padding-left: 12px; }
 .variant-pill:hover { border-color: var(--color-primary); color: var(--color-primary-strong); }
-.variant-pill.is-active { border: 2px solid var(--color-primary); background: var(--color-primary-tint); color: var(--color-primary-strong); font-weight: 800; }
-.variant-pill.is-active::after { content: ""; position: absolute; right: 0; bottom: 0; width: 0; height: 0; border-style: solid; border-width: 0 0 14px 14px; border-color: transparent transparent var(--seo-primary) transparent; }
+.variant-pill.is-active { border-color: var(--color-primary); box-shadow: 0 0 0 1px var(--color-primary); color: var(--color-text); }
 .variant-pill.is-hidden { display: none; }
-.variant-pill-thumb { width: 28px; height: 28px; object-fit: cover; border-radius: 3px; flex-shrink: 0; background: var(--seo-bg); }
+.variant-pill-thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 6px; flex-shrink: 0; background: var(--seo-bg); }
 .variant-pill-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.3; }
-.buy-purchase { display: grid; gap: 18px; margin-top: 8px; }
-.variant-options.variant-options-split { display: grid; grid-template-columns: repeat(2, max-content); grid-template-rows: repeat(var(--split-rows), auto); grid-auto-flow: column; }
+.pill-price { display: block; white-space: nowrap; }
+.pill-price b { color: var(--color-price); font-weight: 700; }
+.pill-price s, .pill-price i { display: inline-block; margin-left: 6px; font-size: 12px; white-space: nowrap; }
+.pill-price s { color: var(--color-price-old); }
+.pill-price i { padding: 1px 5px; border-radius: 6px; background: var(--color-primary-tint); color: var(--color-primary-strong); font-style: normal; font-weight: 700; }
+.buy-purchase { display: grid; gap: 18px; }
+.buy-zalo { margin: 0; font-size: 16px; }
+.variant-options.variant-options-split { grid-template-rows: repeat(var(--split-rows), auto); grid-auto-flow: column; }
 .herb-guide summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 14px; font-weight: 700; color: var(--color-primary-strong); text-decoration: underline; }
 .herb-guide table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.45; }
 .herb-guide th, .herb-guide td { border: 1px solid var(--seo-border); padding: 8px 10px; text-align: left; vertical-align: top; }
@@ -668,14 +675,15 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .qty-stepper { display: inline-grid; grid-template-columns: 44px 56px 44px; height: 44px; border: 1.5px solid var(--color-border-strong); border-radius: var(--radius-sm); overflow: hidden; background: #fff; }
 .qty-stepper button { border: 0; border-right: 1px solid var(--seo-border); background: #fff; color: var(--color-text); font-size: 22px; cursor: pointer; }
 .qty-stepper button:last-child { border-right: 0; border-left: 1px solid var(--seo-border); }
-.buy-qty { width: 100%; border: 0; border-radius: 0; padding: 0; text-align: center; font: inherit; font-weight: 800; color: var(--seo-text); background: #fff; }
+.buy-qty { width: 100%; border: 0; border-radius: 0; padding: 0; text-align: center; font: inherit; font-weight: 800; color: var(--seo-text); background: #fff; appearance: textfield; -webkit-appearance: textfield; }
+.buy-qty::-webkit-inner-spin-button, .buy-qty::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
 .stock-note { color: var(--color-text-muted); font-size: 14px; font-weight: 700; }
 .buy-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: stretch; }
 .buy-btn { border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 18px; min-height: 52px; background: var(--color-surface); color: var(--color-primary-strong); font: inherit; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
 .buy-icon { width: 24px; height: 24px; flex: 0 0 auto; stroke: currentColor; }
 .price-badge[hidden] { display: none; }
 .price-badge:not([hidden]) { display: inline-flex; align-items: center; min-height: 24px; padding: 4px 8px; align-self: center; border-radius: var(--radius-pill); background: var(--color-sale); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; vertical-align: middle; }
-.trust-row { list-style: none; margin: 4px 0 0; padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; background: var(--color-background); border-radius: var(--radius-md); }
+.trust-row { list-style: none; margin: 0; padding: 12px; border: 1px solid var(--color-border); display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; background: var(--color-background); border-radius: var(--radius-md); }
 .trust-row a { display: flex; align-items: center; gap: 8px; min-height: 44px; color: var(--color-text); font-size: 14px; text-decoration: none; }
 .trust-row a:hover { color: var(--color-primary-strong); text-decoration: underline; }
 .trust-row svg { width: 20px; height: 20px; flex-shrink: 0; color: var(--color-primary); }
@@ -702,6 +710,7 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 }
 .buy-link { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; border: 2px solid var(--color-primary); border-radius: var(--radius-md); padding: 0 16px; color: var(--color-primary-strong); background: var(--color-surface); text-decoration: none; font-weight: 700; }
 .buy-status { min-height: 22px; color: var(--color-primary-strong); font-weight: 700; font-size: 14px; }
+.buy-status:empty { display: none; }
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 24px; }
 .card { border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface); box-shadow: var(--shadow-md); text-decoration: none; display: flex; flex-direction: column; }
 .category-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin-top: 0; }
@@ -749,6 +758,11 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .blog-card-title { margin: 0 0 10px; font-size: 16px; line-height: 1.45; font-weight: 900; }
 .blog-excerpt { margin: 0 0 14px; color: var(--seo-muted); font-size: 13px; line-height: 1.65; }
 .blog-meta { display: flex; justify-content: space-between; gap: 12px; color: var(--color-text-muted); font-size: 12px; font-weight: 700; }
+@media (max-width: 1023px) {
+  .pill-price:has(s) { white-space: normal; }
+  .pill-price b { display: block; }
+  .pill-price s { margin-left: 0; }
+}
 @media (max-width: 820px) {
   .seo-header-inner { min-height: 68px; padding: 0 8px 0 12px; gap: 4px; }
   .seo-logo img { height: 66px; transform: translateY(-5px); }
@@ -764,17 +778,14 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
   .category-sidebar::-webkit-scrollbar { display: none; }
   .category-sidebar-title { flex: 0 0 auto; align-self: center; margin: 0 4px 0 0; white-space: nowrap; }
   .category-side-link { flex: 0 0 auto; white-space: nowrap; }
-  .product-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .product-thumbs-wrap { padding: 0 22px; }
-  .product-thumbs { gap: 8px; }
-  .product-thumb { flex-basis: calc((100% - 32px) / 5); width: calc((100% - 32px) / 5); }
-  .thumb-arrow { width: 32px; height: 44px; font-size: 24px; }
+  .product-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .product-thumb { width: 64px; }
   h1 { font-size: 28px; line-height: 1.15; }
-  .product-layout h1 { font-size: 18px; line-height: 1.36; }
-  .variant-group { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-  .variant-label { padding-top: 0; }
-  .variant-pill { min-height: 44px; padding: 6px 11px; font-size: 14px; }
-  .variant-pill-thumb { width: 24px; height: 24px; }
+  .product-layout h1 { font-size: 22px; }
+  .variant-pill { gap: 8px; padding: 5px 6px 5px 5px; font-size: 14px; }
+  .variant-pill-thumb { width: 46px; height: 46px; }
+  .pill-price s, .pill-price i { font-size: 11px; }
+  .pill-price i { margin-left: 3px; padding: 1px 4px; }
   .buy-options, .buy-row, .qty-row { grid-template-columns: 1fr; }
   .qty-stepper { grid-template-columns: 44px 56px 44px; height: 44px; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
@@ -802,7 +813,7 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .product-usage-section ol { list-style: none; counter-reset: product-step; padding: 0; }
 .product-usage-section ol li { position: relative; min-height: 40px; margin: 0 0 12px; padding: 9px 12px 9px 48px; border: 1px solid var(--color-border); border-radius: 10px; background: var(--color-background); counter-increment: product-step; }
 .product-usage-section ol li::before { position: absolute; top: 7px; left: 10px; display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; background: var(--color-primary-tint); color: var(--color-primary); content: counter(product-step); font-size: 14px; font-weight: 800; }
-.product-callout-warning { padding: 18px 20px; border: 1px solid #f0dfbd; border-left: 4px solid #d4a34e; border-radius: 12px; background: #fffaf0; }
+.product-callout-warning { padding: 18px 20px; border: 1px solid #f0dfbd; border-left: 4px solid #d4a34e; border-radius: 12px; background: var(--color-background); }
 .product-callout-warning h2 { border-bottom-color: #f4e8d1; }
 .product-callout-note { padding: 18px 20px; border: 1px solid var(--color-border); border-left: 4px solid #8ab77e; border-radius: 12px; background: var(--color-background); }
 .product-callout-note h2 { border-bottom-color: var(--color-border); }
@@ -819,10 +830,13 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .review-comment { margin: 0; line-height: 1.7; white-space: pre-line; }
 .review-photos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .review-photos img { width: 88px; height: 88px; object-fit: cover; border-radius: 10px; border: 1px solid var(--seo-border); display: block; }
+/* Articles carry their own inline styles; keep every page and note box white. */
+body, .sapo, .tip-box, .warn-box, .comparison-box, .cta-block, .article-link-card { background: #fff !important; }
 .related-products { padding-top: 10px; border-top: 1px solid var(--color-border); }
 .related-products ul { padding-left: 22px; }
 .related-products li { margin: 8px 0; }
 .price-prefix { font-size: .56em; font-weight: 650; vertical-align: .18em; }
+.price-prefix:empty { display: none; }
 @media (max-width: 767px) {
   .product-content-shell { max-width: 100%; margin-top: 28px; }
   .product-content-nav { gap: 7px; margin-bottom: 22px; }
@@ -1248,6 +1262,11 @@ const bakeSettingsIntoApp = (settings) => {
 // Some products name their pack-size option "Số lượng", which clashes with the quantity stepper label.
 const displayGroupName = (name) => (/^số lượng$/i.test(String(name || '').trim()) ? 'Quy cách' : name);
 
+const sentenceCase = (text) => {
+  const lower = String(text || '').trim().toLocaleLowerCase('vi');
+  return lower.charAt(0).toLocaleUpperCase('vi') + lower.slice(1);
+};
+
 // Shipping settings for the trust row, read once per build.
 let trustShippingCache = null;
 const trustShipping = () => {
@@ -1297,7 +1316,7 @@ const renderStaticBuyBox = (product) => {
   const optionGroups = getStaticOptionGroups(product, variants);
   const optionFields = optionGroups.length ? `<div class="buy-options">
       ${optionGroups.map((group, index) => `<div class="variant-group${index > 0 ? ' variant-group-stacked' : ''}">
-        <div class="variant-label">${escapeHtml(displayGroupName(group.name))}</div>
+        <div class="variant-label">${escapeHtml(sentenceCase(displayGroupName(group.name)))} (<span data-option-count>${group.values.length}</span>)</div>
         <div class="variant-options${splitColumns(group.values)}" data-option-pills data-option-index="${index}" data-option-name="${escapeHtml(group.name)}">
           ${group.values.map((value) => renderStaticVariantPill({
             value,
@@ -1308,7 +1327,7 @@ const renderStaticBuyBox = (product) => {
     </div>
     ` : '';
   const variantField = !optionGroups.length && variants.length ? `<div class="variant-group">
-      <div class="variant-label">Phân loại</div>
+      <div class="variant-label">Phân loại (${variants.length})</div>
       <div class="variant-options" data-variant-pills>
         ${variants.map((variant) => renderStaticVariantPill({
           value: variant.name,
@@ -1339,10 +1358,7 @@ const renderStaticBuyBox = (product) => {
         </button>
         <button class="buy-now-btn" type="button" data-buy-now>Mua Ngay</button>
       </div>
-      <div class="meta-list">
-        <div><strong>Zalo:</strong> 0773829593</div>
-        <div><strong>Tình trạng:</strong> Còn hàng</div>
-      </div>
+      <p class="buy-zalo"><strong>Zalo:</strong> 0773829593</p>
     </div>
     <div class="buy-status" data-buy-status aria-live="polite"></div>
     ${renderTrustRow()}
@@ -1390,7 +1406,7 @@ const renderStaticBuyScript = (product) => {
   const currentPriceEl = document.querySelector('.price-current');
   const pricePrefixEl = document.querySelector('.price-prefix');
   const thumbButtons = [...document.querySelectorAll('[data-thumb-src]')];
-  const money = (value) => Number(value || 0).toLocaleString('vi-VN', { style: 'currency', currency: 'VND' });
+  const money = (value) => Number(value || 0).toLocaleString('vi-VN') + '\u00a0đ';
   const responsiveAttrs = (src) => {
     if (!src || typeof src !== 'string' || src.startsWith('data:')) return null;
     const pathOnly = src.split('?')[0];
@@ -1400,7 +1416,7 @@ const renderStaticBuyScript = (product) => {
     if (!baseName) return null;
     return {
       srcset: '/assets/products/responsive/' + baseName + '-480.webp 480w, /assets/products/responsive/' + baseName + '-720.webp 720w, ' + src + ' 900w',
-      sizes: '(max-width: 767px) 100vw, 480px',
+      sizes: '(max-width: 820px) 100vw, 580px',
     };
   };
   const getActiveValue = (container) => container?.querySelector('.variant-pill.is-active')?.dataset.optionValue || '';
@@ -1473,6 +1489,17 @@ const renderStaticBuyScript = (product) => {
     const step = firstThumb ? (firstThumb.getBoundingClientRect().width + gap) * 5 : track.clientWidth;
     track.scrollBy({ left: direction * step, behavior: 'smooth' });
   };
+  // Each arrow shows only while there are photos left on its side.
+  const thumbsTrack = document.querySelector('[data-thumbs-track]');
+  if (thumbsTrack) {
+    const updateArrows = () => {
+      document.querySelector('.thumb-arrow.prev').hidden = thumbsTrack.scrollLeft < 4;
+      document.querySelector('.thumb-arrow.next').hidden = thumbsTrack.scrollLeft + thumbsTrack.clientWidth > thumbsTrack.scrollWidth - 4;
+    };
+    thumbsTrack.addEventListener('scroll', updateArrows, { passive: true });
+    updateArrows();
+    if ('ResizeObserver' in window) new ResizeObserver(updateArrows).observe(thumbsTrack);
+  }
   document.querySelectorAll('[data-thumb-scroll]').forEach((button) => {
     button.addEventListener('click', () => scrollThumbs(Number(button.dataset.thumbScroll || 1)));
   });
@@ -1524,6 +1551,8 @@ const renderStaticBuyScript = (product) => {
         pill.classList.toggle('is-hidden', !isValid);
         if (!isValid) pill.classList.remove('is-active');
       });
+      const countEl = container.closest('.variant-group')?.querySelector('[data-option-count]');
+      if (countEl) countEl.textContent = pills.filter((pill) => !pill.hidden).length;
     });
   };
   const updateMainImage = (variant) => {
@@ -1541,13 +1570,48 @@ const renderStaticBuyScript = (product) => {
     }
     updateActiveThumb(nextSrc);
   };
+  const oldPrice = (variant) => (variant.originalPrice > variant.price ? variant.originalPrice : null);
+  const priceRange = (prices) => {
+    const low = Math.min(...prices);
+    const high = Math.max(...prices);
+    return low === high ? money(low) : money(low) + ' – ' + money(high);
+  };
+  // Variants a pill can still lead to, given what is chosen in the other groups.
+  const variantsForPill = (pill) => (pill.dataset.variantId
+    ? variants.filter((variant) => String(variant.id) === pill.dataset.variantId)
+    : variants.filter((variant) => optionPillGroups.every((container) => {
+      const value = container.contains(pill) ? pill.dataset.optionValue : getActiveValue(container);
+      return !value || variant.options?.[container.dataset.optionName] === value;
+    })));
+  const updatePillPrices = () => {
+    form.querySelectorAll('.variant-pill').forEach((pill) => {
+      const matches = variantsForPill(pill);
+      let box = pill.querySelector('.pill-price');
+      if (!box) {
+        box = document.createElement('span');
+        box.className = 'pill-price';
+        pill.querySelector('.variant-pill-text').append(box);
+      }
+      box.replaceChildren();
+      if (!matches.length) return;
+      const add = (tag, text) => box.append(Object.assign(document.createElement(tag), { textContent: text }));
+      const cheapest = matches.reduce((best, variant) => (variant.price < best.price ? variant : best));
+      const old = oldPrice(cheapest);
+      const same = matches.every((variant) => variant.price === cheapest.price && oldPrice(variant) === old);
+      add('b', (same ? '' : 'Từ ') + money(cheapest.price));
+      if (same && old) {
+        add('s', money(old));
+        add('i', '-' + Math.round((1 - cheapest.price / old) * 100) + '%');
+      }
+    });
+  };
   const updatePrice = () => {
     const variant = getVariant();
     const selectionComplete = isSelectionComplete();
     const price = variant ? variant.price : (defaultVariant?.price ?? product.price);
     const original = variant ? variant.originalPrice : (defaultVariant?.originalPrice ?? product.originalPrice);
     if (currentPriceEl) currentPriceEl.textContent = money(price);
-    if (pricePrefixEl) pricePrefixEl.textContent = selectionComplete ? '' : 'Giá từ ';
+    if (pricePrefixEl) pricePrefixEl.textContent = '';
     if (originalEl) {
       originalEl.textContent = original ? money(original) : '';
       originalEl.hidden = !original;
@@ -1558,6 +1622,15 @@ const renderStaticBuyScript = (product) => {
       badgeEl.textContent = pct ? '-' + pct + '%' : '';
       badgeEl.hidden = !pct;
     }
+    if (variants.length && !selectionComplete) {
+      if (currentPriceEl) currentPriceEl.textContent = priceRange(variants.map((variant) => variant.price));
+      if (originalEl) {
+        originalEl.hidden = !variants.some(oldPrice);
+        originalEl.textContent = originalEl.hidden ? '' : priceRange(variants.map(oldPrice).filter(Boolean));
+      }
+      if (badgeEl) badgeEl.hidden = true;
+    }
+    updatePillPrices();
     const stickyPrice = document.querySelector('[data-sticky-price]');
     if (stickyPrice) stickyPrice.textContent = money(price);
     if (variant) updateMainImage(variant);
@@ -1775,19 +1848,20 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
   const contentNavItems = structuredView
     ? [...structuredView.nav, ...(reviews.length ? [['product-reviews', 'Đánh giá']] : [])]
     : legacyNavItems;
-  const thumbs = galleryImages.length > 1 ? `<div class="product-thumbs-wrap">
+  // A single shared photo still gets its thumbnail when option photos can replace it in the main image.
+  const thumbs = galleryImages.length > 1 || (galleryImages.length && normalizeProductVariants(product).some((variant) => variant.image && variant.image !== galleryImages[0])) ? `<div class="product-thumbs-wrap">
             <button class="thumb-arrow prev" type="button" data-thumb-scroll="-1" aria-label="Xem ảnh trước">‹</button>
             <div class="product-thumbs" data-thumbs-track aria-label="Ảnh sản phẩm">
             ${galleryImages.map((src, index) => `<button class="product-thumb${index === 0 ? ' is-active' : ''}" type="button" data-thumb-src="${escapeHtml(src)}" aria-label="Xem ảnh ${index + 1}">
-              <img src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 767px) 68px, 88px')} alt="${escapeHtml(`${product.name} – ảnh ${index + 1}`)}" width="88" height="88" loading="${index < 5 ? 'eager' : 'lazy'}" />
+              <img src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 820px) 64px, 76px')} alt="${escapeHtml(`${product.name} – ảnh ${index + 1}`)}" width="88" height="88" loading="${index < 5 ? 'eager' : 'lazy'}" />
             </button>`).join('\n            ')}
             </div>
             <button class="thumb-arrow next" type="button" data-thumb-scroll="1" aria-label="Xem ảnh tiếp theo">›</button>
           </div>` : '';
   const gallery = galleryImages.length ? `<div class="product-gallery">
-          <img class="product-image" src="${escapeHtml(galleryImages[0])}"${responsiveImageAttrs(galleryImages[0], '(max-width: 767px) 100vw, 480px')} alt="${escapeHtml(product.name)}" fetchpriority="high" />${thumbs ? `\n          ${thumbs}` : ''}
+          <img class="product-image" src="${escapeHtml(galleryImages[0])}"${responsiveImageAttrs(galleryImages[0], '(max-width: 820px) 100vw, 580px')} alt="${escapeHtml(product.name)}" fetchpriority="high" />${thumbs ? `\n          ${thumbs}` : ''}
         </div>` : `<div class="product-image" role="img" aria-label="${escapeHtml(product.name)}"></div>`;
-  const body = `<main class="seo-main">
+  const body = `<main class="seo-main product-main">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Trang chủ</a> / <a href="/danh-muc/${escapeHtml(product.categoryId)}/">${escapeHtml(categoryName)}</a> / ${escapeHtml(product.name)}
     </nav>
@@ -1796,7 +1870,7 @@ const renderProductPage = ({ product, categoryName, relatedProducts = [], guideP
         ${gallery}
       </div>
       <div>
-        <p class="product-kicker">${escapeHtml(categoryName)}${product.code ? ` · Mã ${escapeHtml(product.code)}` : ''}</p>
+        <p class="product-kicker">${product.code ? `<span class="product-code">${escapeHtml(product.code)}</span>` : ''}${escapeHtml(categoryName)}</p>
         <h1>${escapeHtml(product.name)}</h1>
         <div class="price" data-buy-price>${priceInfo.hasVariants ? '<span class="price-prefix">Giá từ </span>' : ''}<span class="price-current">${formatVnd(priceInfo.price)}</span>${priceInfo.originalPrice ? `<span class="original-price" data-buy-original>${formatVnd(priceInfo.originalPrice)}</span>` : '<span class="original-price" data-buy-original hidden></span>'}${priceInfo.originalPrice > priceInfo.price ? `<span class="price-badge" data-buy-badge>-${Math.round((1 - priceInfo.price / priceInfo.originalPrice) * 100)}%</span>` : '<span class="price-badge" data-buy-badge hidden></span>'}</div>
         ${summary ? `<p class="meta-list summary-box">${linkAccessory(escapeHtml(summary))}</p>` : ''}

@@ -40,7 +40,7 @@ Warm cream page background, white product surfaces, clover green for brand and a
 | Price | `#225A1A` | `--color-price` | on white 8.25 ✓ |
 | Old (struck) price | `#6B7468` | `--color-price-old` | on white 4.86 ✓ (was `#aaa` 2.32 ✗) |
 | Sale / discount (terracotta) | `#A8482A` | `--color-sale` | white on it 5.79 ✓ (was `#E84848` 3.85 ✗) |
-| Background (page) | `#FAF7F0` | `--color-background` | — |
+| Background (page) | `#FFFFFF` | `--color-background` | — |
 | Surface (cards, panels) | `#FFFFFF` | `--color-surface` | — |
 | Text | `#1F2A1F` | `--color-text` | on cream 13.93, on white 14.90 ✓ |
 | Muted text | `#5B6657` | `--color-text-muted` | on white 6.03, on cream 5.64 ✓ (was `#777` 4.48 ✗) |

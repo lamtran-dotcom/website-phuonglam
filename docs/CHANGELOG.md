@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 (product page redesign, white background)
+- Product page: equal columns, sliding photo strip with round arrows, code badge, price range, 2-column option boxes with price, old price and −%; number field spinners removed.
+- White background on home, cart/checkout, category, product, blog, info and thank-you pages, and in the shipping popup.
+
 ## 2026-12-19 (Dot articles without approval)
 - New workflow `.github/workflows/dot-article.yml` (input `nguon`) + `tools/publish_dot_article.js`: downloads an article from the Dot Worker, rejects unsafe HTML, outside or dead links, prices and forbidden claims, then publishes it through the scheduled-post path. Tests in `tools/publish_dot_article.test.js`.
 

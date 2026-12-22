@@ -169,8 +169,8 @@ test('product page has the trust row, sticky buy bar and a "Quy cách" label for
   assert.match(html, /class="trust-row"/);
   assert.match(html, /Đổi trả trong 7 ngày/);
   assert.match(html, /data-sticky-buy hidden/);
-  assert.match(html, /<div class="variant-label">Quy cách<\/div>/);
-  assert.doesNotMatch(html, /<div class="variant-label">Số lượng<\/div>/);
+  assert.match(html, /<div class="variant-label">Quy cách \(<span data-option-count>2<\/span>\)<\/div>/);
+  assert.doesNotMatch(html, /<div class="variant-label">Số lượng/);
 });
 
 test('products retired through legacyRedirects count as hidden', () => {
@@ -183,4 +183,26 @@ test('product schema carries the return policy and shipping details from the pol
   assert.match(html, /"@type":\s*"MerchantReturnPolicy"/);
   assert.match(html, /"merchantReturnDays":\s*7/);
   assert.match(html, /"@type":\s*"OfferShippingDetails"/);
+});
+
+test('options with and without a stand sit in two columns, stand on the left', () => {
+  const sizes = ['10cm - có rế', '13cm - có rế', '10cm - không rế', '13cm - không rế'];
+  const html = renderProductPage({
+    product: product({ code: 'S10', optionGroups: [{ name: 'Kích Thước', values: sizes }], variants: sizes.map((size, i) => ({ id: `v${i}`, name: size, price: 1000 + i, options: { 'Kích Thước': size } })) }),
+    categoryName: 'Combo',
+  });
+  assert.match(html, /variant-options-split" style="--split-rows:2"/);
+  assert.match(html, /<span class="product-code">S10<\/span>Combo/);
+});
+
+test('the photo strip leaves variant photos to the option boxes', () => {
+  const html = renderProductPage({
+    product: product({
+      images: ['/assets/products/uploads/a.webp', '/assets/products/uploads/b.webp'],
+      variants: [{ id: 'v1', name: 'Đỏ', price: 1000, image: '/assets/products/uploads/red.webp' }],
+    }),
+    categoryName: 'Nến thơm',
+  });
+  assert.equal((html.match(/data-thumb-src="/g) || []).length, 2);
+  assert.match(html, /variant-pill-thumb" src="\/assets\/products\/uploads\/red\.webp"/);
 });

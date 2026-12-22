@@ -144,3 +144,9 @@ Decision: Product copy lives in `content` (Giới thiệu, Điểm nổi bật, 
 Reason: 12 different nav variants, mismatched labels and inconsistent copy hurt readability and SEO.
 Impact: New products should be entered through the admin structured fields.
 Status: Active
+
+### 2026-12-22 - White page background
+Decision: `--color-background` is `#FFFFFF` (was cream `#FAF7F0`) on every page; blocks are separated by thin borders.
+Reason: Owner wants one consistent white background.
+Impact: New pages, articles and popups should not add cream backgrounds.
+Status: Active

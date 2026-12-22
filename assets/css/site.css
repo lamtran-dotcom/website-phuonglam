@@ -255,7 +255,7 @@
 .home-static-primary, .home-static-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 10px; font-weight: 700; box-sizing: border-box; }
 .home-static .home-static-primary { background: #318223; color: #fff; }
 .home-static .home-static-secondary { border: 1px solid #318223; background: #fff; color: #286d1d; }
-.home-static-hero-image { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border: 10px solid #efe7d8; border-radius: 24px; box-sizing: border-box; }
+.home-static-hero-image { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border: 10px solid #fff; border-radius: 24px; box-sizing: border-box; }
 .home-static-trust { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 22px 8px; color: #40503d; font-size: 14px; font-weight: 600; text-align: center; }
 .home-static-section { padding: 48px 0; scroll-margin-top: 90px; }
 .home-static-section-head { margin-bottom: 28px; text-align: center; }
