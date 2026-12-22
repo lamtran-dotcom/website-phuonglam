@@ -1125,7 +1125,7 @@ const PRODUCTS = [
     "name": "Bộ xông nhà trải nghiệm Phương Lâm",
     "price": 88000,
     "originalPrice": 125000,
-    "shortDesc": "Bộ trải nghiệm gồm 1 bếp niêu đất nung, 30 g thảo mộc và 1 viên nến tealight 4 giờ. Chọn bếp 13 cm hoặc 16 cm. Bộ chưa kèm đế nến, bạn cần mua thêm ở trang Phụ kiện xông nhà Phương Lâm.",
+    "shortDesc": "Bộ trải nghiệm gồm 1 bếp niêu đất nung, 30 g thảo mộc và 1 viên nến tealight 4 giờ. Chọn bếp 13 cm hoặc 16 cm. Bộ không kèm đế nến, vẫn dùng được; muốn tiện hơn thì mua thêm đế ở trang Phụ kiện xông nhà Phương Lâm.",
     "tag": "Nổi bật",
     "weight": 1300,
     "hidden": false,
@@ -1160,7 +1160,7 @@ const PRODUCTS = [
     ],
     "slug": "bo-xong-nha-trai-nghiem-tiet-kiem-chi-phi-i-phuong-lam",
     "seoTitle": "Bộ xông nhà trải nghiệm bếp niêu + thảo mộc | Phương Lâm",
-    "seoDescription": "Bộ xông nhà trải nghiệm gồm bếp niêu đất nung 13 hoặc 16 cm, 30 g thảo mộc 5 loại và 1 nến tealight 4 giờ. Chưa kèm đế nến, cần mua thêm.",
+    "seoDescription": "Bộ xông nhà trải nghiệm gồm bếp niêu đất nung 13 hoặc 16 cm, 30 g thảo mộc 5 loại và 1 nến tealight 4 giờ. Không cần đế nến vẫn dùng được.",
     "reviews": [
       {
         "name": "s*****3",
