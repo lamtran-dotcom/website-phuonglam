@@ -5756,6 +5756,18 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 41,
+    "title": "Xông tinh dầu có hại không? Cách xông an toàn cho cả nhà",
+    "excerpt": "Xông tinh dầu có hại không? Dấu hiệu cần dừng, ai cần thận trọng (trẻ nhỏ, bà bầu, thú cưng) và checklist 8 điểm để xông an toàn.",
+    "date": "22 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "xong-tinh-dau-co-hai-khong",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/xong-tinh-dau-co-hai-khong/",
+    "image": "/assets/blog/xong-tinh-dau-co-hai-khong-1796955308964-1-den-xong-tinh-dau-chua-thap-canh-chai-tinh-dau-tra-trang-tre.webp",
+    "coverImage": "/assets/blog/xong-tinh-dau-co-hai-khong-1796955308964-1-den-xong-tinh-dau-chua-thap-canh-chai-tinh-dau-tra-trang-tre.webp"
+  },
+  {
     "id": 40,
     "title": "Khử mùi nhà bếp sau khi nấu: làm gì trước, xông gì sau",
     "excerpt": "Khử mùi nhà bếp sau khi nấu bằng cách dọn dầu mỡ, đưa hơi ra ngoài và tìm chỗ còn ám mùi. Xem khi nào nên xông thảo mộc và cách đặt bếp an toàn.",
