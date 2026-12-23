@@ -698,7 +698,7 @@ const SHIPPING_RULES = {
 
 // Automatic order vouchers from data/vouchers.json, baked by the build: the highest tier reached
 // applies, once (same rule as voucherOff in the order Worker).
-const VOUCHERS = /*BAKED_VOUCHERS*/[{"min":200000,"off":10000},{"min":300000,"off":22000},{"min":500000,"off":45000}]/*END_BAKED_VOUCHERS*/;
+const VOUCHERS = /*BAKED_VOUCHERS*/[{"min":100000,"off":3000},{"min":200000,"off":10000},{"min":300000,"off":22000},{"min":500000,"off":45000}]/*END_BAKED_VOUCHERS*/;
 const voucherOff = (subtotal, tiers) => tiers.reduce((off, tier) => (subtotal >= tier.min ? Math.max(off, tier.off) : off), 0);
 
 // Money saved against crossed-out prices, and that as a share of the crossed-out total.
@@ -1314,11 +1314,6 @@ const CheckoutPage = ({ cart, setCart }) => {
               : <span>Đơn đã được mức voucher cao nhất</span>}
           </div>
           <div className="pl-voucher-bar" aria-hidden="true"><i style={{ width: `${nextVoucher ? Math.round((subtotal / nextVoucher.min) * 100) : 100}%` }} /></div>
-          <ul>
-            {VOUCHERS.map(tier => (
-              <li key={tier.min} className={tier.off === voucher ? 'on' : ''}><b>Giảm {vnd(tier.off)}</b><span>đơn từ {vnd(tier.min)}</span></li>
-            ))}
-          </ul>
         </div>
       )}
       {cart.map(item => {
@@ -1362,9 +1357,9 @@ const CheckoutPage = ({ cart, setCart }) => {
         <span style={{ textAlign: 'right' }}>{vnd(subtotal)}{savings.saved > 0 && <span style={cartStyles.savedNote}>(tiết kiệm {shortVnd(savings.saved)})</span>}</span>
       </div>
       {voucher > 0 && (
-        <div style={coStyles.summaryRow}>
-          <span>Voucher đơn từ {vnd(VOUCHERS.filter(tier => tier.min <= subtotal).pop().min)}</span>
-          <span style={{ color: 'var(--color-primary)' }}>−{vnd(voucher)}</span>
+        <div style={{ ...coStyles.summaryRow, color: 'var(--color-primary)', fontSize: 18, fontWeight: 700 }}>
+          <span>Voucher giảm giá</span>
+          <span style={{ whiteSpace: 'nowrap' }}>−{vnd(voucher)}</span>
         </div>
       )}
       <div style={coStyles.summaryRow}>

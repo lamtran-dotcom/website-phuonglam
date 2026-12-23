@@ -148,7 +148,7 @@ test('the highest voucher tier is taken off once, and checkout and Worker agree'
   const vouchers = readVouchers();
   const app = fs.readFileSync(path.join(__dirname, '..', 'assets', 'js', 'app.jsx'), 'utf8');
   const appVoucherOff = new Function(`${app.match(/const voucherOff = .*;/)[0]} return voucherOff;`)();
-  for (const [subtotal, off] of [[199999, 0], [200000, 10000], [299999, 10000], [300000, 22000], [499999, 22000], [500000, 45000], [2000000, 45000]]) {
+  for (const [subtotal, off] of [[99999, 0], [100000, 3000], [199999, 3000], [200000, 10000], [299999, 10000], [300000, 22000], [499999, 22000], [500000, 45000], [2000000, 45000]]) {
     const priced = { shipping: rules, vouchers, products: { x: { price: subtotal, weight: 100, variants: {} } } };
     const checked = priceOrder({ city: 'Huế', total: subtotal - off, items: [{ id: 'x', name: 'X', qty: 1, price: subtotal }] }, priced);
     assert.equal(checked.voucher, off);

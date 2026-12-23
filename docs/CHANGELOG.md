@@ -1,7 +1,8 @@
 # Changelog
 
 ## 2026-12-23 (voucher box in the cart)
-- The cart always shows a voucher box on top: amount already off, how much more to buy for the next tier, and all tiers. It replaces the small hint under the items.
+- The cart always shows a voucher box on top: amount already off, and how much more to buy for the next tier. The voucher line in the order summary is large and bold.
+- New tier: 100.000đ −3.000đ. It replaces the small hint under the items.
 
 ## 2026-12-23 (herb category order)
 - Combo thảo mộc khô and Quế thanh Yên Bái swapped places in Thảo Mộc Xông.
