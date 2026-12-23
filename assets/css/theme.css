@@ -199,6 +199,12 @@ h1, h2, h3 { text-wrap: balance; }
 .category-side-link.is-active { background: var(--xanh); border-color: var(--xanh); color: #fff; }
 .category-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 20px; }
 .category-main .content { max-width: 820px; }
+.dm-them { margin-top: 40px; border-top: 1px solid var(--ke); border-bottom: 1px solid var(--ke); }
+.dm-them summary { display: flex; align-items: center; justify-content: space-between; min-height: 56px; cursor: pointer; font-size: 16px; font-weight: 500; color: var(--muc); list-style: none; }
+.dm-them summary::-webkit-details-marker { display: none; }
+.dm-them summary::after { content: "+"; font-size: 24px; font-weight: 400; line-height: 1; color: var(--xanh); }
+.dm-them[open] summary::after { content: "–"; }
+.dm-them summary:hover { color: var(--xanh); }
 .category-main .content h2, .related-products h2 { font-weight: 600; letter-spacing: -.02em; }
 
 /* Blog */

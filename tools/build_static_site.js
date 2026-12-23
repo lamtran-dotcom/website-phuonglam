@@ -2121,6 +2121,8 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
   const categoryImage = readSettings().categoryImages[categoryId];
   const description = seo?.description || `${categoryName} Phương Lâm: sản phẩm chọn lọc, phù hợp cho thư giãn, xông hương và chăm sóc không gian sống tự nhiên.`;
   const guide = seo ? `<section class="content" aria-label="Hướng dẫn chọn sản phẩm">${seo.sections.map(([heading, text]) => `<h2>${escapeHtml(heading)}</h2><p>${escapeHtml(text)}</p>`).join('')}<h2>Tham khảo thêm</h2><ul>${seo.links.map(([url, label]) => `<li><a href="${escapeHtml(url)}">${escapeHtml(label)}</a></li>`).join('')}</ul></section>` : '';
+  // Folded by default, but still in the HTML so search engines read it.
+  const more = guide + renderGuideSection(guidePosts);
   const categoryLinks = categories.map((category) => `<a class="category-side-link${category.id === categoryId ? ' is-active' : ''}" href="/danh-muc/${escapeHtml(category.id)}/">${escapeHtml(category.name)}</a>`).join('\n        ');
   const photos = readHomePhotos().productPhotos;
   const cards = products.map((product, index) => renderProductCard({ product, index, photos: photos[product.slug], priority: index < 6 })).join('\n');
@@ -2149,8 +2151,7 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
         <div class="grid category-grid" aria-label="Danh sách sản phẩm" data-category-grid>${cards || '<p class="category-empty">Sản phẩm trong danh mục này đang được cập nhật.</p>'}</div>
       </section>
     </div>
-${guide}
-    ${renderGuideSection(guidePosts)}
+    ${more ? `<details class="dm-them"><summary>Tìm hiểu thêm về ${escapeHtml(categoryName.toLowerCase())}</summary>${more}</details>` : ''}
   </main>`;
 
   return pageShell({

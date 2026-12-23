@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (category text folded)
+- The guide text and article links under every category are folded behind "Tìm hiểu thêm về …"; the text stays in the HTML for search engines.
+
 ## 2026-12-23 (nến ly from the marketplace)
 - All 3 nến ly products: new photos and prices 30% below the marketplace. Nơ lớn also comes in white.
 
