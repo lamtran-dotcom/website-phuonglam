@@ -1305,6 +1305,22 @@ const CheckoutPage = ({ cart, setCart }) => {
           }}>×</button>
         </div>
       )}
+      {VOUCHERS.length > 0 && (
+        <div className="pl-voucher" role="note" aria-label="Voucher giảm giá">
+          <div className="pl-voucher-text">
+            {voucher > 0 && <strong>Đã giảm {vnd(voucher)}</strong>}
+            {nextVoucher
+              ? <span>Mua thêm <b>{vnd(nextVoucher.min - subtotal)}</b> để được giảm <b>{vnd(nextVoucher.off)}</b></span>
+              : <span>Đơn đã được mức voucher cao nhất</span>}
+          </div>
+          <div className="pl-voucher-bar" aria-hidden="true"><i style={{ width: `${nextVoucher ? Math.round((subtotal / nextVoucher.min) * 100) : 100}%` }} /></div>
+          <ul>
+            {VOUCHERS.map(tier => (
+              <li key={tier.min} className={tier.off === voucher ? 'on' : ''}><b>Giảm {vnd(tier.off)}</b><span>đơn từ {vnd(tier.min)}</span></li>
+            ))}
+          </ul>
+        </div>
+      )}
       {cart.map(item => {
         const itemKey = getCartItemKey(item);
         const original = Number(item.originalPrice) || 0;
@@ -1334,9 +1350,6 @@ const CheckoutPage = ({ cart, setCart }) => {
           </div>
         );
       })}
-      {freeshipGap === 0 && nextVoucher && (
-        <div style={{ ...coStyles.fieldHint, marginTop: 12, color: 'var(--color-primary)', fontWeight: 500 }}>Mua thêm {vnd(nextVoucher.min - subtotal)} để được giảm {vnd(nextVoucher.off)}</div>
-      )}
       {hasCandleCup && <div style={coStyles.fieldHint}>Nến ly giao toàn quốc. Hỏa tốc trong 1 giờ áp dụng tại nội thành TP.HCM.</div>}
     </section>
   );
