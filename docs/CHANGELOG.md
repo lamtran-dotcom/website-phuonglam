@@ -2,7 +2,7 @@
 
 ## 2026-12-23 (poster links)
 - Each home poster opens the page of the product it shows, not the category page (`product` in `data/home.json`).
-- Removed the voucher line from the home page. It stays on product pages and in the cart.
+- Removed the voucher line from the home page and product pages. Vouchers show only in the cart.
 
 ## 2026-12-23 (voucher box in the cart)
 - The cart always shows a voucher box on top: amount already off, and how much more to buy for the next tier. The voucher line in the order summary is large and bold.

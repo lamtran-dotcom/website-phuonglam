@@ -655,8 +655,6 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .variant-pill.is-hidden { display: none; }
 .variant-pill-thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 6px; flex-shrink: 0; background: var(--seo-bg); }
 .variant-pill-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.3; }
-.voucher-note { margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: var(--color-primary-strong); }
-.voucher-note span { display: inline-block; margin-right: 10px; }
 .pill-price { display: block; }
 .pill-price b { color: var(--color-price); font-weight: 700; white-space: nowrap; }
 .pill-price s, .pill-price i { display: inline-block; margin-left: 6px; font-size: 12px; white-space: nowrap; }
@@ -1286,12 +1284,6 @@ const readVouchers = (file = paths.vouchers) => {
   return tiers;
 };
 
-const renderVoucherNote = () => {
-  const tiers = readVouchers();
-  if (!tiers.length) return '';
-  return `<p class="voucher-note"><strong>Voucher tự trừ ở giỏ hàng:</strong> ${tiers.map((t) => `<span>đơn từ ${formatDong(t.min)} giảm ${formatDong(t.off)}</span>`).join(' ')}</p>`;
-};
-
 const bakeSettingsIntoApp = (settings) => {
   const appPath = path.join(paths.jsDir, 'app.jsx');
   let source = fs.readFileSync(appPath, 'utf8');
@@ -1402,7 +1394,6 @@ const renderStaticBuyBox = (product) => {
       <p class="buy-zalo"><strong>Zalo:</strong> 0773829593</p>
     </div>
     <div class="buy-status" data-buy-status aria-live="polite"></div>
-    ${renderVoucherNote()}
     ${renderTrustRow()}
   </form>
   <div class="sticky-buy" data-sticky-buy hidden>
