@@ -2491,9 +2491,11 @@ const writeHomeContent = ({ products, categories, blogPosts, settings }) => {
   const bestsellers = featured.length ? featured : visible.slice(0, 8);
   const posters = settings.headerImages.length ? settings.headerImages : ['/assets/media/generated/embedded-002.jpg'];
   const slides = posters.map((src, index) => {
-    const { category, alt = 'Nến và thảo mộc Phương Lâm' } = photos.posters[src] || {};
+    const { product: slug, category, alt = 'Nến và thảo mộc Phương Lâm' } = photos.posters[src] || {};
     const img = `<img src="${escapeHtml(src)}"${responsiveImageAttrs(src, HOME_POSTER_SIZES)} alt="${escapeHtml(alt)}" width="1200" height="800"${index ? ' loading="lazy"' : ' fetchpriority="high"'}>`;
-    return category ? `<a class="mo-tam" href="/danh-muc/${escapeHtml(category)}/">${img}</a>` : `<div class="mo-tam">${img}</div>`;
+    // The category is the fallback when the product is hidden or renamed.
+    const href = visible.some((product) => product.slug === slug) ? `/san-pham/${slug}/` : category && `/danh-muc/${category}/`;
+    return href ? `<a class="mo-tam" href="${escapeHtml(href)}">${img}</a>` : `<div class="mo-tam">${img}</div>`;
   });
   // Categories missing from categoryOrder (added later in the admin) go last.
   const place = ({ id }) => (photos.categoryOrder.indexOf(id) + 1) || Infinity;
@@ -2518,7 +2520,6 @@ const writeHomeContent = ({ products, categories, blogPosts, settings }) => {
     BLOG: posts.join(''),
     FREESHIP: formatVnd(settings.shipping.smallOrderThreshold),
     HOA_TOC: formatVnd(settings.shipping.expressFee),
-    VOUCHER: renderVoucherNote(),
   };
   const main = fs.readFileSync(paths.homeTemplate, 'utf8').trim().replace(/\{\{([A-Z_]+)\}\}/g, (match, key) => {
     if (!(key in values)) throw new Error(`Unknown home template field: ${match}`);
