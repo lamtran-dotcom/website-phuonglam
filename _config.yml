@@ -3,6 +3,8 @@
 # but are left out of the public site.
 exclude:
   - AGENTS.md
+  - CLAUDE.md
+  - adminphuonglam/
   - CONTEXT.md
   - README.md
   - Mo Admin Phuong Lam.command

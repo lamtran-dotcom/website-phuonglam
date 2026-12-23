@@ -34,3 +34,8 @@ _site_check/
 
 # Wrangler local cache (account info)
 .wrangler/
+
+# Private shop admin app (contains Google Sheet keys): never commit or publish.
+/adminphuonglam/
+# Local Claude Code entry file; loads the private app notes too.
+/CLAUDE.md
