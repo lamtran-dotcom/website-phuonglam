@@ -1,7 +1,7 @@
 # Changelog
 
 ## 2026-12-23 (category bar order)
-- Phụ Kiện Xông moved to the end of the category bar.
+- Phụ Kiện Xông moved to the end of the category bar and of the homepage category grid.
 
 ## 2026-12-23 (net sachet prices)
 - Túi lưới cà phê 20.000/24.000đ and túi lưới xá xị 38.000đ, 30% below the marketplace, with crossed-out prices.

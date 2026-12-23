@@ -4,12 +4,12 @@
     "thao-moc-xong",
     "bep-xong",
     "nen-thom",
-    "phu-kien",
     "go-thom",
     "tui-thom",
     "nu-tram",
     "nen-tru",
-    "nen-ly"
+    "nen-ly",
+    "phu-kien"
   ],
   "posters": {
     "/assets/products/uploads/home-poster-1.webp": {
