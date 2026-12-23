@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (new home posters)
+- Six posters chosen by the owner (four new, extended to 1536 × 1024 on white without redrawing) and a new Combo Xông Nhà category photo.
+
 ## 2026-12-23 (oil lamp cover)
 - Đèn xông tinh dầu: new cover photo, lamp with candle holder listed on the left and lamp only on the right.
 

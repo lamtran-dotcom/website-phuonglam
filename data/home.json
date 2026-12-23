@@ -12,37 +12,29 @@
     "phu-kien"
   ],
   "posters": {
-    "/assets/products/uploads/home-poster-1.webp": {
+    "/assets/products/uploads/home-poster-bep-do.webp": {
       "category": "combo",
-      "alt": "Bếp xông đất nung Phương Lâm với cam khô, quế, hồi và nến đang cháy"
+      "alt": "Bếp xông đất nung đỏ với bồ kết, gừng, hồi, quế và nến đang cháy"
     },
-    "/assets/products/uploads/home-poster-2.webp": {
-      "category": "thao-moc-xong",
-      "alt": "Thảo mộc khô xông nhà nhiều loại tự chọn"
+    "/assets/products/uploads/home-poster-bep-socola.webp": {
+      "category": "combo",
+      "alt": "Bếp xông đất nung màu socola với quế, hồi và nến đang cháy"
+    },
+    "/assets/products/uploads/home-poster-tui-ca-phe.webp": {
+      "category": "tui-thom",
+      "alt": "Túi lưới hạt cà phê treo xe, tủ quần áo"
     },
     "/assets/products/uploads/home-poster-3.webp": {
       "category": "nen-thom",
       "alt": "Nến tealight 4 giờ loại Mai Phương Lâm"
     },
-    "/assets/products/uploads/home-poster-4.webp": {
-      "category": "nen-thom",
-      "alt": "Nến tealight 8 giờ vỏ mica"
-    },
-    "/assets/products/uploads/home-poster-5.webp": {
-      "category": "bep-xong",
-      "alt": "Đèn xông tinh dầu gốm trắng hình đài sen"
-    },
     "/assets/products/uploads/home-poster-6.webp": {
       "category": "tui-thom",
       "alt": "Túi thơm vải treo xe, tủ quần áo – Phương Lâm"
     },
-    "/assets/products/uploads/home-poster-7.webp": {
-      "category": "tui-thom",
-      "alt": "Túi lưới cà phê treo xe, tủ quần áo"
-    },
-    "/assets/products/uploads/home-poster-8.webp": {
-      "category": "phu-kien",
-      "alt": "Khay gốm đốt gỗ Palo Santo màu trắng đốm"
+    "/assets/products/uploads/home-poster-den-sen.webp": {
+      "category": "bep-xong",
+      "alt": "Đèn xông tinh dầu gốm trắng hình đài sen"
     }
   },
   "categoryHover": {
