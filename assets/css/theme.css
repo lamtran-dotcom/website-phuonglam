@@ -108,6 +108,8 @@ h1, h2, h3 { text-wrap: balance; }
 
 .hua { list-style: none; margin: 0; padding: 0 var(--mep); display: flex; justify-content: space-between; flex-wrap: wrap; border-block: 1px solid var(--ke); }
 .hua li { display: flex; align-items: center; gap: 10px; min-height: 68px; font-size: 15px; }
+.hua + .voucher-note { margin: 0; padding: 16px var(--mep); border-bottom: 1px solid var(--ke); font-size: 15px; line-height: 1.7; text-align: center; color: var(--color-primary-strong); }
+.hua + .voucher-note span { display: inline-block; margin: 0 8px; }
 .hua svg, .lat svg { width: 21px; height: 21px; fill: none; stroke: var(--xanh); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 
 .khu { max-width: var(--rong); margin: clamp(72px, 9vw, 128px) auto 0; padding: 0 var(--le); box-sizing: border-box; scroll-margin-top: 40px; }

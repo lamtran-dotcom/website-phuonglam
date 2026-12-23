@@ -2518,6 +2518,7 @@ const writeHomeContent = ({ products, categories, blogPosts, settings }) => {
     BLOG: posts.join(''),
     FREESHIP: formatVnd(settings.shipping.smallOrderThreshold),
     HOA_TOC: formatVnd(settings.shipping.expressFee),
+    VOUCHER: renderVoucherNote(),
   };
   const main = fs.readFileSync(paths.homeTemplate, 'utf8').trim().replace(/\{\{([A-Z_]+)\}\}/g, (match, key) => {
     if (!(key in values)) throw new Error(`Unknown home template field: ${match}`);

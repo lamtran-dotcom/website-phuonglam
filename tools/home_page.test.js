@@ -16,6 +16,7 @@ test('home page is readable without JavaScript: H1, every category, bestsellers,
   for (const { id } of settings.categories) assert.ok(html.includes(`<a class="o" href="/danh-muc/${id}/">`), id);
   assert.ok(html.match(/<a class="card"/g).length >= 1);
   assert.ok(html.includes('<div id="root"></div>'));
+  assert.match(html, /class="voucher-note"/);
   assert.doesNotMatch(html, /\{\{[A-Z_]+\}\}/);
 });
 
