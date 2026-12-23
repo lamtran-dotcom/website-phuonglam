@@ -2,6 +2,10 @@
 
 ## Decision Log
 
+### 2026-12-23 - Web price is 30% below the marketplace price
+Decision: Web price = current marketplace selling price x 0.7, rounded to 1.000đ. The marketplace price is shown crossed out.
+Reason: Owner rule, so buying on the website is always cheaper than on the marketplace.
+
 ### 2026-11-30 - UI uses design tokens from one file
 Decision: Colours, type, spacing, radius and shadows come from `assets/css/tokens.css` (source: `design-system/phuong-lam/MASTER.md`, style "Nature Distilled", logo green #318223, one font Be Vietnam Pro). React styles use `var(--color-…)`; static CSS gets the tokens inlined by the build.
 Reason: the React pages and static pages looked like two sites; several colours failed WCAG contrast.

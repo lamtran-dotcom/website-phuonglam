@@ -3457,6 +3457,109 @@
     ]
   },
   {
+    "id": "p_nen_50_vien_8h",
+    "sku": "",
+    "categoryId": "nen-thom",
+    "name": "Gói 50 nến tealight 8 giờ vỏ trong suốt, vỏ nhôm",
+    "slug": "goi-50-nen-tealight-8-gio-vo-trong-suot-vo-nhom",
+    "price": 315000,
+    "originalPrice": null,
+    "shortDesc": "Gói 50 viên nến tealight cháy khoảng 8 giờ mỗi viên. Chọn vỏ trong suốt để trang trí hoặc vỏ nhôm để xông.",
+    "description": "Gói 50 viên nến tealight, mỗi viên cháy khoảng 8 giờ, dành cho nhà dùng nến thường xuyên, quán, spa hoặc bàn tiệc. Có 2 loại vỏ: trong suốt để trang trí, nhôm để xông.\n\nĐiểm nổi bật:\n- Vỏ trong suốt: ánh nến lan qua thành vỏ, hợp bàn tiệc, phòng ngủ, spa, góc thiền.\n- Vỏ nhôm: chịu nhiệt tốt hơn, hợp đèn xông tinh dầu và bếp xông thảo mộc.\n- Một gói đủ 50 viên, chọn 1 trong 2 loại vỏ.\n- Nếu cần đốt liên tục để xông, nên chọn vỏ nhôm.\n\nThông số:\n- Quy cách: 50 viên/gói\n- Loại vỏ: mica trong suốt hoặc nhôm\n- Thời gian cháy: khoảng 8 giờ/viên\n\nCách dùng:\n1. Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.\n2. Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vỏ nhôm vào khoang đốt rồi châm lửa.\n3. Tắt nến trước khi rời khỏi phòng.\n\nLưu ý & bảo quản:\n- Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.\n- Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.\n- Với đèn xông, không để khay cạn nước khi nến còn cháy.\n- Để xa tầm tay trẻ em và vật nuôi.\n- Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng.",
+    "usage": "",
+    "seoTitle": "Gói 50 nến tealight 8 giờ, 2 loại vỏ | Phương Lâm",
+    "seoDescription": "Gói 50 viên nến tealight cháy khoảng 8 giờ/viên. Vỏ trong suốt hợp trang trí bàn tiệc, spa; vỏ nhôm hợp đèn xông tinh dầu, bếp xông thảo mộc.",
+    "tag": "Mới",
+    "weight": 2000,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Loại vỏ",
+        "values": [
+          "50 viên vỏ trong suốt",
+          "50 viên vỏ nhôm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Loại vỏ": {
+        "50 viên vỏ trong suốt": "/assets/products/uploads/nen-50-vien-vo-trong-suot.webp",
+        "50 viên vỏ nhôm": "/assets/products/uploads/nen-50-vien-vo-nhom.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/nen-50-vien-vo-nhom.webp",
+      "/assets/products/uploads/nen-50-vien-vo-trong-suot.webp",
+      "/assets/products/uploads/nen-50-vien-spa.webp",
+      "/assets/products/uploads/nen-50-vien-den-xong.webp",
+      "/assets/products/uploads/nen-50-vien-ban-tiec.webp",
+      "/assets/products/uploads/nen-50-vien-goc-thien.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_nen_50_vien_8h__1",
+        "name": "50 viên vỏ trong suốt",
+        "sku": "",
+        "price": 364000,
+        "originalPrice": 520000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/nen-50-vien-vo-trong-suot.webp",
+        "options": {
+          "Loại vỏ": "50 viên vỏ trong suốt"
+        }
+      },
+      {
+        "id": "p_nen_50_vien_8h__2",
+        "name": "50 viên vỏ nhôm",
+        "sku": "",
+        "price": 315000,
+        "originalPrice": 450000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/nen-50-vien-vo-nhom.webp",
+        "options": {
+          "Loại vỏ": "50 viên vỏ nhôm"
+        }
+      }
+    ],
+    "content": {
+      "intro": "Gói 50 viên nến tealight, mỗi viên cháy khoảng 8 giờ, dành cho nhà dùng nến thường xuyên, quán, spa hoặc bàn tiệc. Có 2 loại vỏ: trong suốt để trang trí, nhôm để xông.",
+      "highlights": [
+        "Vỏ trong suốt: ánh nến lan qua thành vỏ, hợp bàn tiệc, phòng ngủ, spa, góc thiền.",
+        "Vỏ nhôm: chịu nhiệt tốt hơn, hợp đèn xông tinh dầu và bếp xông thảo mộc.",
+        "Một gói đủ 50 viên, chọn 1 trong 2 loại vỏ.",
+        "Nếu cần đốt liên tục để xông, nên chọn vỏ nhôm."
+      ],
+      "specs": [
+        {
+          "label": "Quy cách",
+          "value": "50 viên/gói"
+        },
+        {
+          "label": "Loại vỏ",
+          "value": "mica trong suốt hoặc nhôm"
+        },
+        {
+          "label": "Thời gian cháy",
+          "value": "khoảng 8 giờ/viên"
+        }
+      ],
+      "steps": [
+        "Trang trí: đặt nến trong ly, khay hoặc đế chịu nhiệt trên mặt phẳng rồi châm lửa ở tim nến.",
+        "Đèn xông tinh dầu: cho nước và vài giọt tinh dầu vào khay, đặt nến vỏ nhôm vào khoang đốt rồi châm lửa.",
+        "Tắt nến trước khi rời khỏi phòng."
+      ],
+      "care": [
+        "Đặt nến xa rèm, giấy, vải, gỗ mỏng và vật dễ cháy.",
+        "Không di chuyển nến khi đang cháy hoặc sáp còn nóng; không để nến cháy khi không có người trông.",
+        "Với đèn xông, không để khay cạn nước khi nến còn cháy.",
+        "Để xa tầm tay trẻ em và vật nuôi.",
+        "Bảo quản nơi khô ráo, thoáng mát, tránh nắng nóng để nến không mềm hoặc biến dạng."
+      ]
+    },
+    "code": "S67",
+    "reviews": []
+  },
+  {
     "id": "p_vi10_8h_vo_nhom",
     "sku": "PL-VI10-8H",
     "categoryId": "nen-thom",

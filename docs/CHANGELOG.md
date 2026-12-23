@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (new product S67)
+- Added "Gói 50 nến tealight 8 giờ vỏ trong suốt, vỏ nhôm" with 6 photos; prices are 30% below the marketplace.
+
 ## 2026-12-23 (site redesign)
 - New static home page, header menu, footer, category and blog look, checkout/receipt/thank-you styling, motion (slider, reveal, hover photos, page transitions, reduced-motion off switch).
 - Option thumbnails follow the other chosen options (pick yellow, sizes show yellow candles). Empty cart no longer shows "0". Prices read "22.000 đ" everywhere.

@@ -2866,6 +2866,72 @@ const PRODUCTS = [
     ]
   },
   {
+    "id": "p_nen_50_vien_8h",
+    "sku": "",
+    "categoryId": "nen-thom",
+    "name": "Gói 50 nến tealight 8 giờ vỏ trong suốt, vỏ nhôm",
+    "slug": "goi-50-nen-tealight-8-gio-vo-trong-suot-vo-nhom",
+    "price": 315000,
+    "originalPrice": null,
+    "shortDesc": "Gói 50 viên nến tealight cháy khoảng 8 giờ mỗi viên. Chọn vỏ trong suốt để trang trí hoặc vỏ nhôm để xông.",
+    "seoTitle": "Gói 50 nến tealight 8 giờ, 2 loại vỏ | Phương Lâm",
+    "seoDescription": "Gói 50 viên nến tealight cháy khoảng 8 giờ/viên. Vỏ trong suốt hợp trang trí bàn tiệc, spa; vỏ nhôm hợp đèn xông tinh dầu, bếp xông thảo mộc.",
+    "tag": "Mới",
+    "weight": 2000,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Loại vỏ",
+        "values": [
+          "50 viên vỏ trong suốt",
+          "50 viên vỏ nhôm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Loại vỏ": {
+        "50 viên vỏ trong suốt": "/assets/products/uploads/nen-50-vien-vo-trong-suot.webp",
+        "50 viên vỏ nhôm": "/assets/products/uploads/nen-50-vien-vo-nhom.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/nen-50-vien-vo-nhom.webp",
+      "/assets/products/uploads/nen-50-vien-vo-trong-suot.webp",
+      "/assets/products/uploads/nen-50-vien-spa.webp",
+      "/assets/products/uploads/nen-50-vien-den-xong.webp",
+      "/assets/products/uploads/nen-50-vien-ban-tiec.webp",
+      "/assets/products/uploads/nen-50-vien-goc-thien.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_nen_50_vien_8h__1",
+        "name": "50 viên vỏ trong suốt",
+        "sku": "",
+        "price": 364000,
+        "originalPrice": 520000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/nen-50-vien-vo-trong-suot.webp",
+        "options": {
+          "Loại vỏ": "50 viên vỏ trong suốt"
+        }
+      },
+      {
+        "id": "p_nen_50_vien_8h__2",
+        "name": "50 viên vỏ nhôm",
+        "sku": "",
+        "price": 315000,
+        "originalPrice": 450000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/nen-50-vien-vo-nhom.webp",
+        "options": {
+          "Loại vỏ": "50 viên vỏ nhôm"
+        }
+      }
+    ],
+    "code": "S67",
+    "reviews": []
+  },
+  {
     "id": "p_vi10_8h_vo_nhom",
     "sku": "PL-VI10-8H",
     "categoryId": "nen-thom",
