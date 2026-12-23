@@ -46,6 +46,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Article links and facts after the product update — 2026-12-23: 24 live and 9 scheduled articles corrected (bồ kết, quế thanh, đại hồi, Thánh Giá and coffee sachet now link to their own pages; loose herbs 50/100 g; burners 10/13/16 cm; no prices; the shop sells no lighters). In articles, "bếp xông / bộ xông thảo mộc" links go to `/danh-muc/combo/`, because `/danh-muc/bep-xong/` only lists oil lamps and tinh dầu. No slug, H1 or title changed.
+
 Thảo Mộc Xông order — 2026-12-23: Combo thảo mộc khô swapped with Quế thanh S51.
 
 Đèn xông S08 — 2026-12-23: cover is now `den-xong-2.webp` (three lamps); options and variants list "đèn + đế" first (left), "đèn lẻ" second (right).
