@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (home and category photos)
+- Photos chosen by the owner: tealight box poster, new Palo Santo poster (seven posters now), Nến Xông and Gỗ thơm category photos, and new bestseller photos for the full burner set, the oil lamp and the herb combo.
+
 ## 2026-12-23 (poster links)
 - Each home poster opens the page of the product it shows, not the category page (`product` in `data/home.json`).
 - Removed the voucher line from the home page and product pages. Vouchers show only in the cart.

@@ -27,10 +27,10 @@
       "category": "tui-thom",
       "alt": "Túi lưới hạt cà phê treo xe, tủ quần áo"
     },
-    "/assets/products/uploads/home-poster-3.webp": {
+    "/assets/products/uploads/home-poster-nen-hop.webp": {
       "product": "nen-tealight-4-gio-phuong-lam-xong-thao-moc-thu-gian-khong-khoi-khong-mui-loai-mai",
       "category": "nen-thom",
-      "alt": "Nến tealight 4 giờ loại Mai Phương Lâm"
+      "alt": "Hộp 100 nến tealight 4 giờ loại Mai"
     },
     "/assets/products/uploads/home-poster-6.webp": {
       "product": "tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang",
@@ -41,6 +41,11 @@
       "product": "den-xong-tinh-dau-dot-nen-trang-tri-phong-ngu-sang-trong",
       "category": "bep-xong",
       "alt": "Đèn xông tinh dầu gốm trắng hình đài sen"
+    },
+    "/assets/products/uploads/home-poster-palo-santo.webp": {
+      "product": "thanh-go-palo-santo-tu-nhien-10cm-phuong-lam",
+      "category": "go-thom",
+      "alt": "Thanh gỗ Palo Santo dài 10 cm, nặng 6–10 gram"
     }
   },
   "categoryHover": {
@@ -51,21 +56,21 @@
     "nen-thom": "/assets/products/uploads/1777435820024-image.webp",
     "nen-tru": "/assets/products/mirrored/dc71bd43.webp",
     "nen-ly": "/assets/products/uploads/home-nen-ly-2.webp",
-    "go-thom": "/assets/products/uploads/1797435717736-go-xa-xi.webp",
+    "go-thom": "/assets/products/uploads/home-go-palo-santo.webp",
     "nu-tram": "/assets/products/mirrored/779a83f5.webp",
     "tui-thom": "/assets/products/uploads/pl-v-tui-xaxi.webp"
   },
   "productPhotos": {
     "bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du": [
-      "/assets/products/uploads/bo-bep-xong-kem-re-1.webp",
-      "/assets/products/uploads/thao-moc-le-bia-8.webp"
+      "/assets/products/uploads/home-combo.webp",
+      "/assets/products/uploads/bo-bep-xong-kem-re-2.webp"
     ],
     "nen-tealight-4-gio-phuong-lam-xong-thao-moc-thu-gian-khong-khoi-khong-mui-loai-mai": [
       "/assets/products/uploads/1777435799447-chatgpt-image-14-52-27-22-thg-4-2026.webp",
       "/assets/products/uploads/1777455636813-chatgpt-image-16-12-04-29-thg-4-2026.webp"
     ],
     "den-xong-tinh-dau-dot-nen-trang-tri-phong-ngu-sang-trong": [
-      "/assets/products/uploads/den-xong-2.webp",
+      "/assets/products/uploads/pl-v-den-bupsende.webp",
       "/assets/products/uploads/1794453534297-chatgpt-image-11-00-19-18-thg-5-2026.webp"
     ],
     "nen-tealight-8-gio-trang-tri-tiec-anh-sang-am-chay-on-dinh-l-phuong-lam": [
@@ -86,7 +91,7 @@
     ],
     "combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung": [
       "/assets/products/uploads/home-combo-thao-moc.webp",
-      "/assets/products/uploads/1794453528407-lo-dat-thao-moc-ben-hoa-mai-2.webp"
+      "/assets/products/uploads/1791430906647-chatgpt-image-18-52-30-10-thg-8-2026.webp"
     ]
   }
 }

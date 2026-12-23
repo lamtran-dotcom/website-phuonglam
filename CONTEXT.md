@@ -46,6 +46,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Home and category photos — 2026-12-23: owner's picks from the local demo picker applied to `data/settings.json` and `data/home.json` (2 posters, 3 category photos, 4 bestseller photos). Square posters are padded to 1536 × 1024 with their own background, never redrawn. A new poster needs a `posters` entry with its `product` slug.
+
 Article links and facts after the product update — 2026-12-23: 24 live and 9 scheduled articles corrected (bồ kết, quế thanh, đại hồi, Thánh Giá and coffee sachet now link to their own pages; loose herbs 50/100 g; burners 10/13/16 cm; no prices; the shop sells no lighters). In articles, "bếp xông / bộ xông thảo mộc" links go to `/danh-muc/combo/`, because `/danh-muc/bep-xong/` only lists oil lamps and tinh dầu. No slug, H1 or title changed.
 
 Thảo Mộc Xông order — 2026-12-23: Combo thảo mộc khô swapped with Quế thanh S51.
