@@ -4668,8 +4668,8 @@ const PRODUCTS = [
     "sku": "SP-6203380691",
     "categoryId": "nen-ly",
     "name": "Nến ly nơ lớn dùng thờ cúng",
-    "price": 175000,
-    "originalPrice": 250000,
+    "price": 203000,
+    "originalPrice": 290000,
     "shortDesc": "Nến ly nơ lớn thờ cúng, mỗi ly cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly.",
     "tag": "Mới",
     "weight": 1000,
@@ -4678,32 +4678,46 @@ const PRODUCTS = [
       {
         "name": "Màu Sắc",
         "values": [
+          "Đỏ",
           "Vàng",
-          "Đỏ"
+          "Trắng"
         ]
       }
     ],
     "optionImages": {
       "Màu Sắc": {
         "Vàng": "/assets/products/uploads/pl-v-ly-vang.webp",
-        "Đỏ": "/assets/products/uploads/pl-v-ly-do.webp"
+        "Đỏ": "/assets/products/uploads/pl-v-ly-do.webp",
+        "Trắng": "/assets/products/uploads/nen-ly-no-lon-6.webp"
       }
     },
     "images": [
-      "/assets/products/uploads/nen-ly-no-lon-1.webp",
+      "/assets/products/uploads/nen-ly-no-lon-bia.webp",
+      "/assets/products/uploads/nen-ly-no-lon-hop-6.webp",
       "/assets/products/uploads/nen-ly-no-lon-2.webp",
       "/assets/products/uploads/nen-ly-no-lon-3.webp",
       "/assets/products/uploads/nen-ly-no-lon-4.webp",
-      "/assets/products/uploads/nen-ly-no-lon-5.webp",
-      "/assets/products/uploads/nen-ly-no-lon-6.webp"
+      "/assets/products/uploads/nen-ly-no-lon-5.webp"
     ],
     "variants": [
+      {
+        "id": "shopee_variant_8641104010",
+        "name": "Đỏ",
+        "sku": "",
+        "price": 203000,
+        "originalPrice": 290000,
+        "weight": 2000,
+        "image": "/assets/products/uploads/pl-v-ly-do.webp",
+        "options": {
+          "Màu Sắc": "Đỏ"
+        }
+      },
       {
         "id": "shopee_variant_8641104012",
         "name": "Vàng",
         "sku": "",
-        "price": 175000,
-        "originalPrice": 250000,
+        "price": 203000,
+        "originalPrice": 290000,
         "weight": 2000,
         "image": "/assets/products/uploads/pl-v-ly-vang.webp",
         "options": {
@@ -4711,21 +4725,21 @@ const PRODUCTS = [
         }
       },
       {
-        "id": "shopee_variant_8641104010",
-        "name": "Đỏ",
+        "id": "shopee_6203380691_trang",
+        "name": "Trắng",
         "sku": "",
-        "price": 175000,
-        "originalPrice": 250000,
+        "price": 203000,
+        "originalPrice": 290000,
         "weight": 2000,
-        "image": "/assets/products/uploads/pl-v-ly-do.webp",
+        "image": "/assets/products/uploads/nen-ly-no-lon-6.webp",
         "options": {
-          "Màu Sắc": "Đỏ"
+          "Màu Sắc": "Trắng"
         }
       }
     ],
     "slug": "nen-ly-72h-no-lon-tho-cung-khong-khoi-phuong-lam",
     "seoTitle": "Nến ly nơ lớn thờ cúng cháy 3–4 ngày | Phương Lâm",
-    "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu vàng hoặc đỏ.",
+    "seoDescription": "Nến ly nơ lớn thờ cúng cao 14 cm, cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly, màu đỏ, vàng hoặc trắng.",
     "code": "S55",
     "reviews": [
       {
@@ -4770,8 +4784,8 @@ const PRODUCTS = [
     "sku": "SP-4903385000",
     "categoryId": "nen-ly",
     "name": "Nến ly nơ đại 120 giờ dùng thờ cúng",
-    "price": 259000,
-    "originalPrice": 370000,
+    "price": 273000,
+    "originalPrice": 390000,
     "shortDesc": "Nến ly nơ đại thờ cúng cao 22 cm, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly.",
     "tag": "",
     "weight": 1000,
@@ -4792,18 +4806,19 @@ const PRODUCTS = [
       }
     },
     "images": [
-      "/assets/products/uploads/nen-ly-no-dai-1.webp",
-      "/assets/products/uploads/nen-ly-no-dai-2.webp",
-      "/assets/products/uploads/nen-ly-no-dai-3.webp",
-      "/assets/products/uploads/nen-ly-no-dai-4.webp"
+      "/assets/products/uploads/nen-ly-no-dai-bia.webp",
+      "/assets/products/uploads/nen-ly-no-dai-thong-so.webp",
+      "/assets/products/uploads/nen-ly-no-dai-tho-cung.webp",
+      "/assets/products/uploads/pl-v-dai-vang.webp",
+      "/assets/products/uploads/nen-ly-no-dai-anh-that.webp"
     ],
     "variants": [
       {
         "id": "shopee_variant_8642375206",
         "name": "Hộp Nơ Đại (Vàng)",
         "sku": "",
-        "price": 259000,
-        "originalPrice": 370000,
+        "price": 273000,
+        "originalPrice": 390000,
         "weight": 2000,
         "image": "/assets/products/uploads/pl-v-dai-vang.webp",
         "options": {
@@ -4814,8 +4829,8 @@ const PRODUCTS = [
         "id": "shopee_variant_8642375205",
         "name": "Hộp Nơ Đại (Đỏ)",
         "sku": "",
-        "price": 259000,
-        "originalPrice": 370000,
+        "price": 273000,
+        "originalPrice": 390000,
         "weight": 2000,
         "image": "/assets/products/uploads/pl-v-dai-do.webp",
         "options": {
@@ -5905,8 +5920,8 @@ const PRODUCTS = [
     "sku": "",
     "categoryId": "nen-ly",
     "name": "Nến ly Thánh Giá thờ cúng 72 giờ – hộp 6 ly",
-    "price": 175000,
-    "originalPrice": 250000,
+    "price": 203000,
+    "originalPrice": 290000,
     "shortDesc": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
     "tag": "Mới",
     "weight": 1000,
@@ -5914,10 +5929,10 @@ const PRODUCTS = [
     "optionGroups": [],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/nen-ly-thanh-gia-1.webp",
-      "/assets/products/uploads/nen-ly-thanh-gia-2.webp",
-      "/assets/products/uploads/nen-ly-thanh-gia-3.webp",
-      "/assets/products/uploads/nen-ly-thanh-gia-4.webp"
+      "/assets/products/uploads/nen-ly-thanh-gia-bia.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-anh-that.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-thong-so.webp",
+      "/assets/products/uploads/nen-ly-thanh-gia-hop-6.webp"
     ],
     "variants": [],
     "slug": "nen-ly-thanh-gia-72h",

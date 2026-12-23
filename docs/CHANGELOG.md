@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (nến ly from the marketplace)
+- All 3 nến ly products: new photos and prices 30% below the marketplace. Nơ lớn also comes in white.
+
 ## 2026-12-23 (herbs back, coffee sachet)
 - Quế thanh, bồ kết and hoa đại hồi are sold on their own pages again; redirects removed, new photos and prices (30% below the marketplace).
 - New product "Túi thơm hạt cà phê, túi vải và túi lưới" (S68).
