@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (net sachet prices)
+- Túi lưới cà phê 20.000/24.000đ and túi lưới xá xị 38.000đ, 30% below the marketplace, with crossed-out prices.
+
 ## 2026-12-23 (category text folded)
 - The guide text and article links under every category are folded behind "Tìm hiểu thêm về …"; the text stays in the HTML for search engines.
 
