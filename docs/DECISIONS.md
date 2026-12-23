@@ -150,3 +150,9 @@ Decision: `--color-background` is `#FFFFFF` (was cream `#FAF7F0`) on every page;
 Reason: Owner wants one consistent white background.
 Impact: New pages, articles and popups should not add cream backgrounds.
 Status: Active
+
+### 2026-12-23 - Home page is static, React is only search, popup and checkout
+Decision: `index.html` is fully rendered by the build; `app.jsx` mounts in `#root` for search, the shipping popup and the cart/checkout. Theme overrides stay in `assets/css/theme.css` + `assets/js/theme.js`. Articles get the shared header/footer at deploy time instead of being rewritten in the repo.
+Reason: Owner approved a new design; the home page existed twice (static and React) and had to be changed in both places.
+Impact: Change the home page in `tools/home_template.html` and `writeHomeContent`; choose extra photos in `data/home.json`. A deploy without `prepare_pages_artifact.js` would show articles with the old header.
+Status: Active

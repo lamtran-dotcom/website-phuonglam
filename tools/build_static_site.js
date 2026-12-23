@@ -13,6 +13,8 @@ const paths = {
   index: path.join(root, 'index.html'),
   products: path.join(root, 'data', 'products.json'),
   settings: path.join(root, 'data', 'settings.json'),
+  home: path.join(root, 'data', 'home.json'),
+  homeTemplate: path.join(root, 'tools', 'home_template.html'),
   cssDir: path.join(root, 'assets', 'css'),
   jsDir: path.join(root, 'assets', 'js'),
   babelStandalone: path.join(root, 'tools', 'vendor', 'babel-standalone-7.29.0.min.js'),
@@ -74,8 +76,7 @@ const slugify = (value) => {
   return slug || 'san-pham';
 };
 
-const formatVnd = (value) =>
-  Number(value || 0).toLocaleString('vi-VN', { style: 'currency', currency: 'VND' });
+const formatVnd = (value) => `${Number(value || 0).toLocaleString('vi-VN')}\u00a0đ`;
 
 const jsonForHtml = (value) =>
   JSON.stringify(value, null, 2)
@@ -549,8 +550,8 @@ const writeStaticCss = () => {
   --seo-bg: var(--color-background);
 }
 * { box-sizing: border-box; }
-html { width: 100%; max-width: 100%; overflow-x: hidden; }
-body { margin: 0; width: 100%; max-width: 100%; overflow-x: hidden; font-family: var(--font-body); color: var(--seo-text); background: var(--color-background); line-height: 1.65; }
+html { width: 100%; max-width: 100%; overflow-x: clip; }
+body { margin: 0; width: 100%; max-width: 100%; overflow-x: clip; font-family: var(--font-body); color: var(--seo-text); background: var(--color-background); line-height: 1.65; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--color-ring); outline-offset: 2px; }
 .seo-header { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--color-border); }
@@ -656,8 +657,8 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .variant-pill.is-hidden { display: none; }
 .variant-pill-thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 6px; flex-shrink: 0; background: var(--seo-bg); }
 .variant-pill-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.3; }
-.pill-price { display: block; white-space: nowrap; }
-.pill-price b { color: var(--color-price); font-weight: 700; }
+.pill-price { display: block; }
+.pill-price b { color: var(--color-price); font-weight: 700; white-space: nowrap; }
 .pill-price s, .pill-price i { display: inline-block; margin-left: 6px; font-size: 12px; white-space: nowrap; }
 .pill-price s { color: var(--color-price-old); }
 .pill-price i { padding: 1px 5px; border-radius: 6px; background: var(--color-primary-tint); color: var(--color-primary-strong); font-style: normal; font-weight: 700; }
@@ -759,7 +760,6 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .blog-excerpt { margin: 0 0 14px; color: var(--seo-muted); font-size: 13px; line-height: 1.65; }
 .blog-meta { display: flex; justify-content: space-between; gap: 12px; color: var(--color-text-muted); font-size: 12px; font-weight: 700; }
 @media (max-width: 1023px) {
-  .pill-price:has(s) { white-space: normal; }
   .pill-price b { display: block; }
   .pill-price s { margin-left: 0; }
 }
@@ -868,7 +868,7 @@ const renderStaticRuntimeScript = () => `<script>
     }
   };
   const miniCartEl = document.querySelector('[data-static-minicart]');
-  const money = (value) => Number(value || 0).toLocaleString('vi-VN') + 'đ';
+  const money = (value) => Number(value || 0).toLocaleString('vi-VN') + '\u00a0đ';
   const el = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -954,43 +954,50 @@ const contentVersion = (filePath) => (fs.existsSync(filePath)
   ? crypto.createHash('sha1').update(fs.readFileSync(filePath)).digest('hex').slice(0, 10)
   : '0');
 
+const readJson = (filePath, fallback) => (fs.existsSync(filePath) ? JSON.parse(fs.readFileSync(filePath, 'utf8')) : fallback);
+const readSettings = () => normalizeSettings(readJson(paths.settings, {}));
+// Home page extras the online admin has no field for: poster links, tile order, hover photos, bestseller photos.
+const readHomePhotos = () => ({ posters: {}, categoryOrder: [], categoryHover: {}, productPhotos: {}, ...readJson(paths.home, {}) });
+
 const GOOGLE_FONT_URL = 'https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap';
 const staticCssVersion = () => contentVersion(path.join(paths.cssDir, 'static-seo.css'));
 
-const pageShell = ({ title, description, canonical, image, schema, body, scripts = '', robots = '' }) => `<!DOCTYPE html>
-<html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(title)}</title>
-  <meta name="description" content="${escapeHtml(description)}" />${robots ? `
-  <meta name="robots" content="${escapeHtml(robots)}" />` : ''}
-  <link rel="canonical" href="${escapeHtml(canonical)}" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="${escapeHtml(title)}" />
-  <meta property="og:description" content="${escapeHtml(description)}" />
-  ${image ? `<meta property="og:image" content="${escapeHtml(absoluteUrl(image))}" />` : ''}
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="${GOOGLE_FONT_URL}" />
-  <link rel="stylesheet" href="/assets/css/static-seo.css?v=${staticCssVersion()}" />
-  <link rel="stylesheet" href="/assets/css/noel.css?v=${contentVersion(path.join(paths.cssDir, 'noel.css'))}" />
-  <script type="application/ld+json">${jsonForHtml(schema)}</script>
-</head>
-<body>
-  <header class="seo-header">
+// Menu and footer groups; a category added in the admin that is not listed here joins the last group.
+const MENU_GROUPS = [
+  ['Xông nhà', ['combo', 'thao-moc-xong', 'bep-xong', 'phu-kien']],
+  ['Nến', ['nen-thom', 'nen-tru', 'nen-ly']],
+  ['Hương gỗ', ['go-thom', 'nu-tram', 'tui-thom']],
+];
+const renderMenuGroups = (className) => {
+  const categories = readSettings().categories || [];
+  const names = new Map(categories.map((category) => [category.id, category.name]));
+  const listed = new Set(MENU_GROUPS.flatMap(([, ids]) => ids));
+  const rest = categories.map((category) => category.id).filter((id) => !listed.has(id));
+  return MENU_GROUPS.map(([title, ids], index) => {
+    const links = [...ids, ...(index === MENU_GROUPS.length - 1 ? rest : [])]
+      .filter((id) => names.has(id))
+      .map((id) => `<a href="/danh-muc/${escapeHtml(id)}/">${escapeHtml(names.get(id))}</a>`).join('');
+    return `<div class="${className}"><p>${title}</p>${links}</div>`;
+  }).join('');
+};
+
+const renderThemeLinks = () => `<link rel="stylesheet" href="/assets/css/theme.css?v=${contentVersion(path.join(paths.cssDir, 'theme.css'))}" />
+  <script defer src="/assets/js/theme.js?v=${contentVersion(path.join(paths.jsDir, 'theme.js'))}"></script>`;
+
+const renderSiteHeader = () => `<header class="seo-header">
     <div class="seo-header-inner">
     <a class="seo-logo" href="/" aria-label="Phương Lâm">
       <img src="/assets/media/generated/embedded-001.png" alt="Phương Lâm" />
     </a>
     <input class="seo-menu-toggle" type="checkbox" id="seo-menu-toggle" aria-label="Mở menu" />
-    <nav class="seo-nav" aria-label="Điều hướng chính">
-      <a href="/danh-muc/nen-thom/">Nến Tealight Xông</a>
-      <a href="/danh-muc/combo/">Combo Xông Nhà</a>
-      <a href="/danh-muc/thao-moc-xong/">Thảo Mộc Xông</a>
-      <a href="/danh-muc/bep-xong/">Đèn Xông Tinh Dầu</a>
-      <a href="/danh-muc/phu-kien/">Phụ Kiện Xông</a>
-      <a href="/blog/">Hướng Dẫn</a>
+    <nav class="hd-nav" aria-label="Điều hướng chính">
+      <div class="hd-sp"><a href="/#danh-muc-san-pham" class="hd-link">Sản phẩm <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+        <div class="hd-mega"><div class="hd-mega-in">${renderMenuGroups('hd-nhom')}
+          <a class="hd-anh" href="/danh-muc/combo/"><img src="/assets/products/uploads/home-menu-bo-xong.webp" alt="" loading="lazy" width="320" height="320"><span>Bộ xông nhà</span></a></div></div></div>
+      <a class="hd-link" href="/danh-muc/combo/">Bộ xông nhà</a>
+      <a class="hd-link" href="/danh-muc/nen-thom/">Nến tealight</a>
+      <a class="hd-link" href="/blog/">Hướng dẫn</a>
+      <a class="hd-link" href="/lien-he/">Liên hệ</a>
     </nav>
     <div class="seo-actions">
       <a class="seo-icon-link" href="/?search=open" rel="nofollow" aria-label="Tìm kiếm">
@@ -1010,20 +1017,44 @@ const pageShell = ({ title, description, canonical, image, schema, body, scripts
       <label class="seo-menu-btn" for="seo-menu-toggle" aria-label="Mở menu"><span class="seo-menu-icon"></span></label>
     </div>
     </div>
-  </header>
+  </header>`;
+
+const renderSiteFooter = () => `<footer class="ft"><div class="ft-in">
+      <div class="ft-dau"><p class="ft-ten">Phương Lâm</p><p>Nến thơm, nến tealight và thảo mộc xông tự nhiên.</p>
+        <a class="nut nut-sang" href="${ZALO_URL}" rel="noopener">Nhắn Zalo ${ZALO_PHONE}</a></div>
+      ${renderMenuGroups('ft-cot')}
+      <div class="ft-cot"><p>Hỗ trợ</p><a href="/chinh-sach-doi-tra/">Chính sách đổi trả</a><a href="/chinh-sach-van-chuyen/">Chính sách vận chuyển</a><a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a><a href="/lien-he/">Liên hệ</a></div>
+      </div><div class="ft-cuoi"><span>Phường Tân Phú, TP. Hồ Chí Minh</span><span>8:00 – 20:00 mỗi ngày</span>
+      <span><a href="https://www.facebook.com/nenphuonglam" rel="noopener">Facebook</a> <a href="https://www.instagram.com/nen.phuonglam/" rel="noopener">Instagram</a></span></div></footer>`;
+
+const renderToastAndRuntime = () => `<div class="static-toast" data-static-toast role="status" aria-live="polite"></div>
+  ${renderStaticRuntimeScript()}`;
+
+const pageShell = ({ title, description, canonical, image, schema, body, scripts = '', robots = '' }) => `<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${escapeHtml(title)}</title>
+  <meta name="description" content="${escapeHtml(description)}" />${robots ? `
+  <meta name="robots" content="${escapeHtml(robots)}" />` : ''}
+  <link rel="canonical" href="${escapeHtml(canonical)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="${escapeHtml(title)}" />
+  <meta property="og:description" content="${escapeHtml(description)}" />
+  ${image ? `<meta property="og:image" content="${escapeHtml(absoluteUrl(image))}" />` : ''}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="${GOOGLE_FONT_URL}" />
+  <link rel="stylesheet" href="/assets/css/static-seo.css?v=${staticCssVersion()}" />
+  ${renderThemeLinks()}
+  <script type="application/ld+json">${jsonForHtml(schema)}</script>
+</head>
+<body>
+  ${renderSiteHeader()}
   ${body}
-  <footer class="seo-footer">
-    <div>Phương Lâm - Nến thơm, nến tealight và thảo mộc xông tự nhiên.</div>
-    <nav class="seo-footer-links" aria-label="Hỗ trợ khách hàng">
-      <a href="/chinh-sach-doi-tra/">Chính sách đổi trả</a>
-      <a href="/chinh-sach-van-chuyen/">Chính sách vận chuyển</a>
-      <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>
-      <a href="/lien-he/">Liên hệ</a>
-    </nav>
-    <div>Zalo/Hotline: 077 3829 593</div>
-  </footer>
-  <div class="static-toast" data-static-toast role="status" aria-live="polite"></div>
-  ${renderStaticRuntimeScript()}
+  ${renderSiteFooter()}
+  ${renderToastAndRuntime()}
 ${scripts ? `  ${scripts}\n` : ''}</body>
 </html>
 `;
@@ -1233,12 +1264,7 @@ const ensureSettingsJson = (fallbackCategories = []) => {
     settings = normalizeSettings(JSON.parse(fs.readFileSync(paths.settings, 'utf8')));
   } else {
     const source = fs.existsSync(appPath) ? fs.readFileSync(appPath, 'utf8') : '';
-    settings = normalizeSettings({
-      featuredIds: readInlineJson(source, 'BAKED_FEATURED', []),
-      headerImages: readInlineJson(source, 'BAKED_HEADER_IMAGES', []),
-      categoryImages: readInlineJson(source, 'BAKED_CATEGORY_IMAGES', {}),
-      shipping: readInlineJson(source, 'BAKED_SHIPPING', {}),
-    });
+    settings = normalizeSettings({ shipping: readInlineJson(source, 'BAKED_SHIPPING', {}) });
   }
   if (!settings.categories) {
     const seeded = normalizeCategories(fallbackCategories);
@@ -1252,9 +1278,6 @@ const ensureSettingsJson = (fallbackCategories = []) => {
 const bakeSettingsIntoApp = (settings) => {
   const appPath = path.join(paths.jsDir, 'app.jsx');
   let source = fs.readFileSync(appPath, 'utf8');
-  source = writeInlineJson(source, 'BAKED_FEATURED', settings.featuredIds);
-  source = writeInlineJson(source, 'BAKED_HEADER_IMAGES', settings.headerImages);
-  source = writeInlineJson(source, 'BAKED_CATEGORY_IMAGES', settings.categoryImages);
   source = writeInlineJson(source, 'BAKED_SHIPPING', settings.shipping);
   fs.writeFileSync(appPath, source);
 };
@@ -1586,6 +1609,12 @@ const renderStaticBuyScript = (product) => {
   const updatePillPrices = () => {
     form.querySelectorAll('.variant-pill').forEach((pill) => {
       const matches = variantsForPill(pill);
+      const thumb = pill.querySelector('.variant-pill-thumb');
+      const image = matches.find((variant) => variant.image)?.image;
+      if (thumb && image && thumb.getAttribute('src') !== image) {
+        thumb.srcset = responsiveAttrs(image)?.srcset || '';
+        thumb.src = image;
+      }
       let box = pill.querySelector('.pill-price');
       if (!box) {
         box = document.createElement('span');
@@ -2067,24 +2096,18 @@ const categorySeoContent = {
   },
 };
 
-const renderCategoryPage = ({ categoryId, categoryName, products, categories, guidePosts = [] }) => {
-  const categoryUrl = `${siteUrl}/danh-muc/${categoryId}/`;
-  const seo = categorySeoContent[categoryId];
-  const description = seo?.description || `${categoryName} Phương Lâm: sản phẩm chọn lọc, phù hợp cho thư giãn, xông hương và chăm sóc không gian sống tự nhiên.`;
-  const guide = seo ? `<section class="content" aria-label="Hướng dẫn chọn sản phẩm">${seo.sections.map(([heading, text]) => `<h2>${escapeHtml(heading)}</h2><p>${escapeHtml(text)}</p>`).join('')}<h2>Tham khảo thêm</h2><ul>${seo.links.map(([url, label]) => `<li><a href="${escapeHtml(url)}">${escapeHtml(label)}</a></li>`).join('')}</ul></section>` : '';
-  const categoryLinks = categories.map((category) => `<a class="category-side-link${category.id === categoryId ? ' is-active' : ''}" href="/danh-muc/${escapeHtml(category.id)}/">${escapeHtml(category.name)}</a>`).join('\n        ');
-  const cards = products.map((product, index) => {
-    const image = firstImage(product);
-    const priceInfo = getStaticPriceInfo(product);
-    const imagePriority = index < 6
-      ? ' loading="eager" fetchpriority="high"'
-      : ' loading="lazy"';
-    const discount = priceInfo.originalPrice > priceInfo.price
-      ? Math.round((1 - priceInfo.price / priceInfo.originalPrice) * 100)
-      : 0;
-    return `<a class="card" href="/san-pham/${escapeHtml(product.slug)}/" data-price="${priceInfo.price}" data-order="${index}">
+// Product card on the home page and category pages; photos = [main, hover] overrides the first product photo.
+const renderProductCard = ({ product, index, photos, priority = false }) => {
+  const [image, hover] = photos || [firstImage(product)];
+  const priceInfo = getStaticPriceInfo(product);
+  const sizes = '(max-width: 820px) 62vw, 360px';
+  const discount = priceInfo.originalPrice > priceInfo.price
+    ? Math.round((1 - priceInfo.price / priceInfo.originalPrice) * 100)
+    : 0;
+  return `<a class="card" href="/san-pham/${escapeHtml(product.slug)}/" data-price="${priceInfo.price}" data-order="${index}">
       <div class="card-media">
-      ${image ? `<img src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 767px) 50vw, 210px')} alt="${escapeHtml(product.name)}" width="400" height="400"${imagePriority} />` : ''}
+      ${image ? `<img src="${escapeHtml(image)}"${responsiveImageAttrs(image, sizes)} alt="${escapeHtml(product.name)}" width="400" height="400"${priority ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"'} />` : ''}
+      ${hover ? `<img class="anh2" src="${escapeHtml(hover)}"${responsiveImageAttrs(hover, sizes)} alt="" width="400" height="400" loading="lazy" />` : ''}
       ${discount > 0 ? `<span class="card-badge">-${discount}%</span>` : ''}
       </div>
       <div class="card-body">
@@ -2093,12 +2116,23 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
         <span class="card-cta">${priceInfo.hasVariants ? 'Chọn phân loại' : 'Xem và mua'}</span>
       </div>
     </a>`;
-  }).join('\n');
+};
+
+const renderCategoryPage = ({ categoryId, categoryName, products, categories, guidePosts = [] }) => {
+  const categoryUrl = `${siteUrl}/danh-muc/${categoryId}/`;
+  const seo = categorySeoContent[categoryId];
+  const categoryImage = readSettings().categoryImages[categoryId];
+  const description = seo?.description || `${categoryName} Phương Lâm: sản phẩm chọn lọc, phù hợp cho thư giãn, xông hương và chăm sóc không gian sống tự nhiên.`;
+  const guide = seo ? `<section class="content" aria-label="Hướng dẫn chọn sản phẩm">${seo.sections.map(([heading, text]) => `<h2>${escapeHtml(heading)}</h2><p>${escapeHtml(text)}</p>`).join('')}<h2>Tham khảo thêm</h2><ul>${seo.links.map(([url, label]) => `<li><a href="${escapeHtml(url)}">${escapeHtml(label)}</a></li>`).join('')}</ul></section>` : '';
+  const categoryLinks = categories.map((category) => `<a class="category-side-link${category.id === categoryId ? ' is-active' : ''}" href="/danh-muc/${escapeHtml(category.id)}/">${escapeHtml(category.name)}</a>`).join('\n        ');
+  const photos = readHomePhotos().productPhotos;
+  const cards = products.map((product, index) => renderProductCard({ product, index, photos: photos[product.slug], priority: index < 6 })).join('\n');
 
   const body = `<main class="seo-main category-main">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> / ${escapeHtml(categoryName)}</nav>
-    <h1>${escapeHtml(seo?.heading || `${categoryName} Phương Lâm`)}</h1>
-    <p class="category-intro">${escapeHtml(description)}</p>
+    <div class="dm-dau"><div><h1>${escapeHtml(seo?.heading || `${categoryName} Phương Lâm`)}</h1>
+    <p class="category-intro">${escapeHtml(description)}</p></div>
+    ${categoryImage ? `<img src="${escapeHtml(categoryImage)}"${responsiveImageAttrs(categoryImage, '340px')} alt="" width="600" height="600" />` : ''}</div>
     <div class="category-layout">
       <aside class="category-sidebar" aria-label="Danh mục sản phẩm">
         <p class="category-sidebar-title">Danh mục</p>
@@ -2158,6 +2192,9 @@ const blogPostTime = (post) => {
 const sortBlogPostsNewestFirst = (posts) => [...posts].sort((a, b) =>
   (blogPostTime(b) - blogPostTime(a)) || ((Number(b.id) || 0) - (Number(a.id) || 0)));
 
+// The "| Phương Lâm" suffix is for search results, not for headings on the page.
+const shortPostTitle = (post) => String(post.title || '').replace(/\s*\|\s*Phương Lâm\s*$/, '');
+
 const renderBlogIndexPage = ({ blogPosts = [] }) => {
   const description = 'Hướng dẫn và kiến thức từ Phương Lâm về nến tealight, bếp xông, thảo mộc xông nhà và cách chăm sóc không gian sống tự nhiên.';
   const posts = sortBlogPostsNewestFirst(blogPosts.filter((post) => post.url)).slice(0, 24);
@@ -2168,7 +2205,7 @@ const renderBlogIndexPage = ({ blogPosts = [] }) => {
       ${image ? `<img src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 767px) 100vw, 360px')} alt="${escapeHtml(post.title)}"${imagePriority} />` : ''}
       <div class="blog-card-body">
         <span class="blog-tag">${escapeHtml(post.tag || 'Bài viết')}</span>
-        <h2 class="blog-card-title">${escapeHtml(post.title)}</h2>
+        <h2 class="blog-card-title">${escapeHtml(shortPostTitle(post))}</h2>
         <p class="blog-excerpt">${escapeHtml(post.excerpt || '')}</p>
         <div class="blog-meta">
           <span>${escapeHtml(post.date || '')}</span>
@@ -2267,7 +2304,7 @@ const INFO_PAGES = [
 
 const infoPageUrls = () => INFO_PAGES.map((page) => `${siteUrl}/${page.path}/`);
 
-const formatDong = (value) => `${Number(value).toLocaleString('vi-VN')}đ`;
+const formatDong = formatVnd;
 
 // Shipping rule in words, from data/settings.json so the policy page matches checkout.
 const shippingRuleHtml = (shipping) => {
@@ -2420,75 +2457,67 @@ Sitemap: ${siteUrl}/sitemap.xml
 
 const homeTitle = 'Phương Lâm | Nến tealight, nến ly & thảo mộc xông nhà';
 const homeDescription = 'Khám phá nến tealight, nến ly, thảo mộc xông nhà và bộ xông tại Phương Lâm. Tìm hiểu phân loại sản phẩm và hướng dẫn sử dụng.';
-const homeHeroDescription = 'Từ ánh nến dịu ấm đến hương thảo mộc mộc mạc — cùng Phương Lâm chăm chút từng góc nhà. Khám phá nến tealight, nến ly, thảo mộc và bộ xông phù hợp với bạn.';
 
-// Visible initial content is replaced by React when the storefront mounts.
-// Generate from the same catalog/settings so admin rebuilds keep links current.
+const HOME_POSTER_SIZES = '(max-width: 820px) 100vw, min(56vw, 800px)';
+const HOME_BURNER_SLUG = 'bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du';
+
+// The home page is static; React (app.jsx) only adds search, the shipping popup and the checkout in #root.
+// Posters, category photos and bestsellers come from settings.json (online admin), extras from data/home.json.
 const writeHomeContent = ({ products, categories, blogPosts, settings }) => {
-  const visible = products.filter(product => product.hidden !== true && product.hidden !== 'true');
-  const featured = settings.featuredIds.length
-    ? settings.featuredIds.map(id => visible.find(product => String(product.id) === String(id))).filter(Boolean).slice(0, 6)
-    : visible.filter(product => product.tag === 'Bán chạy' || product.tag === 'Nổi bật').slice(0, 6);
-  const heroImage = settings.headerImages?.[0] || '/assets/media/generated/embedded-002.jpg';
-  const comboImage = settings.categoryImages?.combo || firstImage(visible.find(product => product.categoryId === 'combo') || {});
-  // Cheapest visible product per category; same rule as getCategoryFromLabel in app.jsx.
-  const fromLabel = (categoryId) => {
-    const prices = visible.filter(product => product.categoryId === categoryId)
-      .map(product => getStaticPriceInfo(product).price).filter(price => price > 0);
-    return prices.length ? `Từ ${Math.min(...prices).toLocaleString('vi-VN')}đ` : '';
+  const visible = products.filter((product) => !isHiddenProduct(product));
+  const photos = readHomePhotos();
+  const priceOf = (product) => getStaticPriceInfo(product).price;
+  const featured = settings.featuredIds.map((id) => visible.find((product) => String(product.id) === id)).filter(Boolean);
+  const bestsellers = featured.length ? featured : visible.slice(0, 8);
+  const posters = settings.headerImages.length ? settings.headerImages : ['/assets/media/generated/embedded-002.jpg'];
+  const slides = posters.map((src, index) => {
+    const { category, alt = 'Nến và thảo mộc Phương Lâm' } = photos.posters[src] || {};
+    const img = `<img src="${escapeHtml(src)}"${responsiveImageAttrs(src, HOME_POSTER_SIZES)} alt="${escapeHtml(alt)}" width="1200" height="800"${index ? ' loading="lazy"' : ' fetchpriority="high"'}>`;
+    return category ? `<a class="mo-tam" href="/danh-muc/${escapeHtml(category)}/">${img}</a>` : `<div class="mo-tam">${img}</div>`;
+  });
+  // Categories missing from categoryOrder (added later in the admin) go last.
+  const place = ({ id }) => (photos.categoryOrder.indexOf(id) + 1) || Infinity;
+  const tiles = [...categories].sort((a, b) => (place(a) === place(b) ? 0 : place(a) - place(b))).map(({ id, name }) => {
+    const prices = visible.filter((product) => product.categoryId === id).map(priceOf).filter((price) => price > 0);
+    const image = settings.categoryImages[id];
+    const hover = photos.categoryHover[id];
+    const picture = (src, alt, className = '') => `<img${className} src="${escapeHtml(src)}"${responsiveImageAttrs(src, '(max-width: 1000px) 46vw, 290px')} alt="${escapeHtml(alt)}" loading="lazy" width="600" height="600">`;
+    return `<a class="o" href="/danh-muc/${escapeHtml(id)}/"><span class="o-anh">${image ? picture(image, name) : ''}${image && hover ? picture(hover, '', ' class="anh2"') : ''}</span><span class="o-chu"><b>${escapeHtml(name)}</b>${prices.length ? `<small>Từ ${formatVnd(Math.min(...prices))}</small>` : ''}</span></a>`;
+  });
+  const posts = sortBlogPostsNewestFirst(blogPosts.filter((post) => post.url)).slice(0, 3)
+    .map((post) => `<a class="bv" href="${escapeHtml(post.url)}"><span class="bv-anh">${post.image ? `<img src="${escapeHtml(post.image)}" alt="" loading="lazy" width="800" height="800">` : ''}</span><span class="bv-chu"><b>${escapeHtml(shortPostTitle(post))}</b><span>${escapeHtml(post.excerpt || '')}</span></span></a>`);
+  const burner = visible.find((product) => product.slug === HOME_BURNER_SLUG);
+  const values = {
+    POSTER: slides.join(''),
+    CHAM: slides.length > 1 ? slides.map((_, index) => `<button type="button" aria-label="Xem ảnh ${index + 1}"></button>`).join('') : '',
+    DANH_MUC: tiles.join(''),
+    BAN_CHAY: bestsellers.map((product, index) => renderProductCard({ product, index, photos: photos.productPhotos[product.slug] })).join(''),
+    NUT_BEP: burner
+      ? `<a class="nut" href="/san-pham/${HOME_BURNER_SLUG}/">Bộ bếp đầy đủ, từ ${formatVnd(priceOf(burner))}</a>`
+      : '<a class="nut" href="/danh-muc/combo/">Xem bộ xông nhà</a>',
+    BLOG: posts.join(''),
+    FREESHIP: formatVnd(settings.shipping.smallOrderThreshold),
+    HOA_TOC: formatVnd(settings.shipping.expressFee),
   };
-  const categoryLinks = categories.map(category => {
-    const image = settings.categoryImages?.[category.id] || '';
-    return `<a href="/danh-muc/${escapeHtml(category.id)}/">
-      ${image ? `<img src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 767px) 45vw, 280px')} alt="${escapeHtml(category.name)}" loading="lazy" />` : ''}
-      <span>${escapeHtml(category.name)}</span>
-      ${fromLabel(category.id) ? `<small>${escapeHtml(fromLabel(category.id))}</small>` : ''}
-    </a>`;
-  }).join('\n');
-  const cards = featured.map(product => `<a class="home-static-card" href="/san-pham/${escapeHtml(product.slug)}/">
-    <img src="${escapeHtml(firstImage(product))}"${responsiveImageAttrs(firstImage(product), '(max-width: 767px) 45vw, 300px')} alt="${escapeHtml(product.name)}" width="300" height="300" loading="lazy" />
-    <h3>${escapeHtml(product.name)}</h3>
-  </a>`).join('\n');
-  const posts = blogPosts.filter(post => post.url).slice(0, 3).map(post => `<a class="home-static-guide" href="${escapeHtml(post.url)}">
-    <h3>${escapeHtml(post.title)}</h3>
-    <p>${escapeHtml(post.excerpt || '')}</p>
-    <span>Đọc hướng dẫn →</span>
-  </a>`).join('\n');
-  const content = `<div id="root"><!-- HOME_STATIC_START -->
-  <div class="home-static">
-    <header><a href="/" aria-label="Phương Lâm - Trang chủ">Phương Lâm</a><a href="/blog/">Hướng dẫn &amp; kiến thức</a></header>
-    <main>
-      <section class="home-static-hero">
-        <div class="home-static-hero-copy">
-          <p class="home-static-kicker">Nến &amp; thảo mộc Phương Lâm</p>
-          <h1>Thắp chút ấm áp.<br /><span>Ươm hương an yên.</span></h1>
-          <p class="home-static-hero-description">${escapeHtml(homeHeroDescription)}</p>
-          <nav aria-label="Khám phá sản phẩm"><a class="home-static-primary" href="#danh-muc-san-pham">Khám phá sản phẩm</a><a class="home-static-secondary" href="/danh-muc/combo/">Xem bộ xông</a></nav>
-        </div>
-        <img class="home-static-hero-image" src="${escapeHtml(heroImage)}"${responsiveImageAttrs(heroImage, '(max-width: 767px) 100vw, 560px')} alt="Nến, bếp xông và thảo mộc Phương Lâm" width="900" height="900" loading="eager" fetchpriority="high" />
-      </section>
-      <div class="home-static-trust" aria-label="Khám phá cửa hàng"><span>🕯️ Nến &amp; thảo mộc</span><span>🔥 Bếp xông &amp; phụ kiện</span><span>🎁 Combo nhiều lựa chọn</span><span>📖 Bài viết hướng dẫn</span></div>
-      <section class="home-static-section" id="danh-muc-san-pham"><div class="home-static-section-head"><h2>Danh mục sản phẩm</h2><p>Nến, bếp xông, thảo mộc và phụ kiện theo nhu cầu</p></div><nav class="home-static-categories" aria-label="Danh mục sản phẩm">${categoryLinks}</nav></section>
-      <section class="home-static-section"><div class="home-static-section-head"><h2>Sản phẩm nổi bật</h2><p>Những lựa chọn được giới thiệu từ danh mục Phương Lâm</p></div><div class="home-static-grid">${cards}</div><p class="home-static-more"><a href="#danh-muc-san-pham">Xem các danh mục →</a></p></section>
-      <section class="home-static-combo">
-        <img src="${escapeHtml(comboImage)}"${responsiveImageAttrs(comboImage, '(max-width: 767px) 100vw, 520px')} alt="Bộ xông nhà Phương Lâm" width="720" height="540" loading="lazy" />
-        <div><p class="home-static-kicker">Bộ xông nhà</p><h2>Bắt đầu với một bộ xông</h2><p>Khám phá các bộ xông và lựa chọn phân loại trên từng sản phẩm. Bạn có thể xem thông tin và giá hiện hành trước khi chọn.</p><a class="home-static-primary" href="/danh-muc/combo/">Khám phá các bộ xông</a></div>
-      </section>
-      <section class="home-static-section"><div class="home-static-section-head"><h2>Hướng dẫn chọn và sử dụng</h2><p>Thông tin về nến và thảo mộc xông nhà</p></div><div class="home-static-guides">${posts}</div><p class="home-static-more"><a href="/blog/">Xem tất cả hướng dẫn →</a></p></section>
-    </main>
-  </div>
-  <!-- HOME_STATIC_END --></div>`;
-  let html = fs.readFileSync(paths.index, 'utf8');
-  const rootPattern = /<div id="root">(?:<!-- HOME_STATIC_START -->[\s\S]*?<!-- HOME_STATIC_END -->)?<\/div>/;
-  if (!rootPattern.test(html)) throw new Error('Homepage root marker missing; refusing to overwrite unexpected markup.');
-  html = html.replace(rootPattern, () => content);
-  fs.writeFileSync(paths.index, html);
+  const main = fs.readFileSync(paths.homeTemplate, 'utf8').trim().replace(/\{\{([A-Z_]+)\}\}/g, (match, key) => {
+    if (!(key in values)) throw new Error(`Unknown home template field: ${match}`);
+    return values[key];
+  });
+  const content = `<!-- HOME_STATIC_START -->
+  ${renderSiteHeader()}
+  <div id="root"></div>
+  ${main}
+  ${renderSiteFooter()}
+  ${renderToastAndRuntime()}
+  <!-- HOME_STATIC_END -->`;
+  const html = fs.readFileSync(paths.index, 'utf8');
+  const marker = /<!-- HOME_STATIC_START -->[\s\S]*?<!-- HOME_STATIC_END -->/;
+  if (!marker.test(html)) throw new Error('Homepage markers missing; refusing to overwrite unexpected markup.');
+  fs.writeFileSync(paths.index, html.replace(marker, () => content));
 };
 
 const updateIndexHead = (html) => {
   html = html
-    .replace(/(href="\/assets\/css\/site\.css)(?:\?v=[^"]*)?"/, `$1?v=${contentVersion(path.join(paths.cssDir, 'site.css'))}"`)
-    .replace(/(href="\/assets\/css\/tokens\.css)(?:\?v=[^"]*)?"/, `$1?v=${contentVersion(path.join(paths.cssDir, 'tokens.css'))}"`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(homeTitle)}</title>`)
     .replace(/<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${escapeHtml(homeDescription)}" />`)
     .replace(/<meta property="og:title" content="[^"]*"\s*\/?>/, `<meta property="og:title" content="${escapeHtml(homeTitle)}" />`)
@@ -2635,13 +2664,8 @@ const bustIndexCache = () => {
   const indexPath = paths.index;
   let html = fs.readFileSync(indexPath, 'utf8');
   // Runs after site-data.js, app.min.js and site.css are final for this build.
-  html = html
-    .replace(
-      /(<script\b[^>]*\bsrc="\/assets\/js\/(site-data|app\.min)\.js)(?:\?v=[^"]*)?("[^>]*><\/script>)/g,
-      (match, prefix, name, suffix) => `${prefix}?v=${contentVersion(path.join(paths.jsDir, `${name}.js`))}${suffix}`
-    )
-    .replace(/(href="\/assets\/css\/site\.css)(?:\?v=[^"]*)?"/, `$1?v=${contentVersion(path.join(paths.cssDir, 'site.css'))}"`)
-    .replace(/(href="\/assets\/css\/tokens\.css)(?:\?v=[^"]*)?"/, `$1?v=${contentVersion(path.join(paths.cssDir, 'tokens.css'))}"`);
+  html = html.replace(/("\/assets\/)(css|js)\/([\w.-]+)(?:\?v=[^"]*)?"/g, (match, prefix, dir, file) =>
+    `${prefix}${dir}/${file}?v=${contentVersion(path.join(root, 'assets', dir, file))}"`);
   fs.writeFileSync(indexPath, html);
 };
 
@@ -2677,7 +2701,8 @@ const optimizeIndexRuntime = (settings = {}) => {
   // images that later stopped appearing above the fold.
   const heroImage = settings.headerImages?.[0] || '/assets/media/generated/embedded-002.jpg';
   html = html.replace(/\n?[ \t]*<link rel="preload" as="image"[^>]*>/g, '');
-  html = html.replace('</head>', `  <link rel="preload" as="image" href="${escapeHtml(heroImage)}" fetchpriority="high" />\n</head>`);
+  const heroSrcset = responsiveImageAttrs(heroImage, HOME_POSTER_SIZES).replace('srcset=', 'imagesrcset=').replace('sizes=', 'imagesizes=');
+  html = html.replace('</head>', `  <link rel="preload" as="image" href="${escapeHtml(heroImage)}"${heroSrcset} fetchpriority="high" />\n</head>`);
   for (const link of preloadLinks) {
     const marker = link.match(/(?:href|property|name)="([^"]+)"/)?.[1];
     if (marker && !html.includes(marker)) {
@@ -2802,4 +2827,4 @@ if (require.main === module) {
   else main();
 }
 
-module.exports = { normalizeSettings, normalizeCategories, writeOrderPricing, receiptName, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };
+module.exports = { renderSiteHeader, renderSiteFooter, renderThemeLinks, renderStaticRuntimeScript, normalizeSettings, normalizeCategories, writeOrderPricing, receiptName, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };

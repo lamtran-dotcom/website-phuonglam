@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 (site redesign)
+- New static home page, header menu, footer, category and blog look, checkout/receipt/thank-you styling, motion (slider, reveal, hover photos, page transitions, reduced-motion off switch).
+- Option thumbnails follow the other chosen options (pick yellow, sizes show yellow candles). Empty cart no longer shows "0". Prices read "22.000 đ" everywhere.
+- Removed the unused React home, category, product and blog screens.
+
 ## 2026-12-22 (product page redesign, white background)
 - Product page: equal columns, sliding photo strip with round arrows, code badge, price range, 2-column option boxes with price, old price and −%; number field spinners removed.
 - White background on home, cart/checkout, category, product, blog, info and thank-you pages, and in the shipping popup.

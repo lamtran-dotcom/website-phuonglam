@@ -1,0 +1,94 @@
+{
+  "categoryOrder": [
+    "combo",
+    "thao-moc-xong",
+    "bep-xong",
+    "nen-thom",
+    "phu-kien",
+    "go-thom",
+    "tui-thom",
+    "nu-tram",
+    "nen-tru",
+    "nen-ly"
+  ],
+  "posters": {
+    "/assets/products/uploads/home-poster-1.webp": {
+      "category": "combo",
+      "alt": "Bếp xông đất nung Phương Lâm với cam khô, quế, hồi và nến đang cháy"
+    },
+    "/assets/products/uploads/home-poster-2.webp": {
+      "category": "thao-moc-xong",
+      "alt": "Thảo mộc khô xông nhà nhiều loại tự chọn"
+    },
+    "/assets/products/uploads/home-poster-3.webp": {
+      "category": "nen-thom",
+      "alt": "Nến tealight 4 giờ loại Mai Phương Lâm"
+    },
+    "/assets/products/uploads/home-poster-4.webp": {
+      "category": "nen-thom",
+      "alt": "Nến tealight 8 giờ vỏ mica"
+    },
+    "/assets/products/uploads/home-poster-5.webp": {
+      "category": "bep-xong",
+      "alt": "Đèn xông tinh dầu gốm trắng hình đài sen"
+    },
+    "/assets/products/uploads/home-poster-6.webp": {
+      "category": "tui-thom",
+      "alt": "Túi thơm vải treo xe, tủ quần áo – Phương Lâm"
+    },
+    "/assets/products/uploads/home-poster-7.webp": {
+      "category": "tui-thom",
+      "alt": "Túi lưới cà phê treo xe, tủ quần áo"
+    },
+    "/assets/products/uploads/home-poster-8.webp": {
+      "category": "phu-kien",
+      "alt": "Khay gốm đốt gỗ Palo Santo màu trắng đốm"
+    }
+  },
+  "categoryHover": {
+    "combo": "/assets/products/uploads/bo-bep-xong-kem-re-8.webp",
+    "thao-moc-xong": "/assets/products/uploads/home-thao-moc-2.webp",
+    "bep-xong": "/assets/products/uploads/pl-v-den-daisende.webp",
+    "phu-kien": "/assets/products/uploads/phu-kien-bo-5.webp",
+    "nen-thom": "/assets/products/uploads/1777435820024-image.webp",
+    "nen-tru": "/assets/products/mirrored/dc71bd43.webp",
+    "nen-ly": "/assets/products/uploads/home-nen-ly-2.webp",
+    "go-thom": "/assets/products/uploads/1797435717736-go-xa-xi.webp",
+    "nu-tram": "/assets/products/mirrored/779a83f5.webp",
+    "tui-thom": "/assets/products/uploads/pl-v-tui-xaxi.webp"
+  },
+  "productPhotos": {
+    "bo-bep-xong-cao-cap-xong-thao-xong-nha-thu-gian-day-du": [
+      "/assets/products/uploads/bo-bep-xong-kem-re-1.webp",
+      "/assets/products/uploads/thao-moc-le-bia-8.webp"
+    ],
+    "nen-tealight-4-gio-phuong-lam-xong-thao-moc-thu-gian-khong-khoi-khong-mui-loai-mai": [
+      "/assets/products/uploads/1777435799447-chatgpt-image-14-52-27-22-thg-4-2026.webp",
+      "/assets/products/uploads/1777455636813-chatgpt-image-16-12-04-29-thg-4-2026.webp"
+    ],
+    "den-xong-tinh-dau-dot-nen-trang-tri-phong-ngu-sang-trong": [
+      "/assets/products/uploads/pl-v-den-bupsende.webp",
+      "/assets/products/uploads/1794453534297-chatgpt-image-11-00-19-18-thg-5-2026.webp"
+    ],
+    "nen-tealight-8-gio-trang-tri-tiec-anh-sang-am-chay-on-dinh-l-phuong-lam": [
+      "/assets/products/uploads/1777463252181-chatgpt-image-16-52-36-29-thg-4-2026.webp",
+      "/assets/products/uploads/1777457022840-chatgpt-image-17-03-36-29-thg-4-2026.webp"
+    ],
+    "nu-tram-huong-tu-nhien-xong-nha-thien-dinh-thom-diu": [
+      "/assets/products/mirrored/278345e8.webp",
+      "/assets/products/mirrored/779a83f5.webp"
+    ],
+    "nen-tealight-4-gio-huong-lai-trang-tri-tiec-khong-khoi-l-phuong-lam": [
+      "/assets/products/uploads/1777466312414-image.webp",
+      "/assets/products/mirrored/aa119daa.webp"
+    ],
+    "nen-tru-trang-72h-trang-tri-ban-tiec-chay-em-khong-khoi": [
+      "/assets/products/mirrored/dc71bd43.webp",
+      "/assets/products/mirrored/9da69a94.webp"
+    ],
+    "combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung": [
+      "/assets/products/uploads/home-combo-thao-moc.webp",
+      "/assets/products/uploads/1794453528407-lo-dat-thao-moc-ben-hoa-mai-2.webp"
+    ]
+  }
+}

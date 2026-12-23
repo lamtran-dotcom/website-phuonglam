@@ -6,6 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { withVisitSource } = require('./visit_source');
+const { withArticleShell } = require('./article_shell');
+const { renderSiteHeader, renderSiteFooter, renderThemeLinks, renderStaticRuntimeScript } = require('./build_static_site');
 
 const root = path.resolve(__dirname, '..');
 
@@ -38,6 +40,11 @@ const prepare = (outDir) => {
     return excludes.has(relative);
   };
 
+  const articleShell = {
+    header: renderSiteHeader(), footer: renderSiteFooter(), themeLinks: renderThemeLinks(), runtime: renderStaticRuntimeScript(),
+  };
+  const publicHtml = (relative, html) => withVisitSource(/^blog\/[^/]+\/[^/]+\/index\.html$/.test(relative) ? withArticleShell(html, articleShell) : html);
+
   fs.rmSync(target, { recursive: true, force: true });
   let count = 0;
   const copyDir = (relativeDir) => {
@@ -49,7 +56,7 @@ const prepare = (outDir) => {
         const destination = path.join(target, ...relative.split('/'));
         fs.mkdirSync(path.dirname(destination), { recursive: true });
         const from = path.join(root, ...relative.split('/'));
-        if (entry.name.endsWith('.html')) fs.writeFileSync(destination, withVisitSource(fs.readFileSync(from, 'utf8')));
+        if (entry.name.endsWith('.html')) fs.writeFileSync(destination, publicHtml(relative, fs.readFileSync(from, 'utf8')));
         else fs.copyFileSync(from, destination);
         count += 1;
       }

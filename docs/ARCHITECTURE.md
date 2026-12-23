@@ -8,8 +8,10 @@ Local admin tools update source data and regenerate static pages. Production hos
 ## Main Modules
 - Public static pages: `index.html`, `san-pham/`, `danh-muc/`, and `blog/`.
 - Catalog data: `data/products.json`, `data/settings.json`, and keyword JSON files.
-- Client UI: `assets/js/app.jsx`, built into `assets/js/app.min.js`.
-- Styling: `assets/css/site.css` for the app and `assets/css/static-seo.css` for static SEO pages.
+- Client UI: `assets/js/app.jsx`, built into `assets/js/app.min.js` (search, shipping popup, cart/checkout only).
+- Home page: `tools/home_template.html` + `data/home.json` + `data/settings.json`, written into `index.html` by the build.
+- Styling: `assets/css/site.css` for the app, `assets/css/static-seo.css` for static pages, `assets/css/theme.css` + `assets/js/theme.js` (look and motion) on every page.
+- Article shell: `tools/article_shell.js` gives articles the shared header/footer at deploy time.
 - Local admin: `admin-upload.html` and `tools/local_admin_server.js`.
 - Build tools: `tools/build_static_site.js`, image utilities, and generated reports.
 - SEO discovery: `sitemap.xml`, `robots.txt`, canonical tags, and structured data inside generated pages.
