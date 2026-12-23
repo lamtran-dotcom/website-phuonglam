@@ -20,7 +20,7 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - Keep SEO intact: canonical, sitemap, structured data, internal links, and readable static content matter.
 
 ## Fixed Decisions
-- Web price is always 30% below the marketplace price (owner, 2026-12-23): `Giá sau giảm` × 0.7 from the backup (`Giá gốc` when there is no sale price), rounded to 1.000đ; the marketplace price is the crossed-out one.
+- Web price is always 30% below the marketplace price (owner, 2026-12-23): `Giá sau giảm` × 0.7 from the backup (`Giá gốc` when there is no sale price), rounded down to 1.000đ; the marketplace price is the crossed-out one.
 - Public website remains static-first for speed and SEO.
 - Products are edited in the online Admin v2 (`workers/product-admin/`, Cloudflare Worker with owner-password login, commits to `main` via GitHub API, live at https://phuonglam-admin.tranquanglam1998.workers.dev). The old local admin stays for blog/orders/settings until moved. See `docs/ADMIN-V2.md`.
 - Product/category/blog pages should be readable without depending on React runtime.
@@ -46,6 +46,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Herbs and coffee sachet from the marketplace backup — 2026-12-23: quế thanh (S51, backup SP55), bồ kết (S43, SP57) and hoa đại hồi (S27, SP44) are public again at their old URLs with new photos and prices; their redirects were removed. This replaces the earlier "2-link herb rule" for these three only. New product `p_tui_thom_hat_ca_phe` (S68, SP05). Open: S64 túi lưới cà phê still sells the same 7×9 / 9×12 sachets at 50.000/60.000đ while S68 sells them at 20.000/24.000đ; S30's coffee cloth sachet is 35.000đ against 41.000đ in S68. Owner to decide.
+
 New product `p_nen_50_vien_8h` (code S67) — 2026-12-23: "Gói 50 nến tealight 8 giờ vỏ trong suốt, vỏ nhôm", from SP63 in the owner's marketplace backup `~/Desktop/backup sàn/sản phẩm/` (outside the repo; `phân loại.csv` holds prices and cost, never publish cost). Trong suốt 364.000đ, nhôm 315.000đ. Overlaps the 50-viên options of S58 (350.000đ) and S40 (325.000đ), which were not changed; owner to decide.
 
 Site redesign — 2026-12-23 (owner approved the demo, "Áp lên web thật"): new header with a product menu, dark footer, poster slider, category tiles and bestseller strip with hover photos, 3-step section, reviews, category/blog restyle, motion. `index.html` is now static: `writeHomeContent` fills `tools/home_template.html`; React (`app.jsx`) only renders search (`/?search=open`), the shipping popup and the checkout (`/?cart=open`, `/?checkout=open`) into `#root`; the old React home/category/product/blog screens were deleted. Look lives in `assets/css/theme.css` (loaded last) and motion in `assets/js/theme.js` on every page. Posters, category photos and bestsellers come from `data/settings.json` (Admin v2 still edits them); poster links, tile order, hover photos and clean bestseller photos are in `data/home.json`. Articles keep their old HTML in the repo and get the new header/footer at deploy time (`tools/article_shell.js`, called by `prepare_pages_artifact.js`). Green promo bar removed; popup kept. Snow (`noel.css`) is now only on `/cam-on/`. Not checked: a real iPhone, a real order.

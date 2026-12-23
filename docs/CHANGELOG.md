@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 (herbs back, coffee sachet)
+- Quế thanh, bồ kết and hoa đại hồi are sold on their own pages again; redirects removed, new photos and prices (30% below the marketplace).
+- New product "Túi thơm hạt cà phê, túi vải và túi lưới" (S68).
+
 ## 2026-12-23 (new product S67)
 - Added "Gói 50 nến tealight 8 giờ vỏ trong suốt, vỏ nhôm" with 6 photos; prices are 30% below the marketplace.
 

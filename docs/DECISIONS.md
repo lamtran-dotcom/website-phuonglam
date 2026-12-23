@@ -3,7 +3,7 @@
 ## Decision Log
 
 ### 2026-12-23 - Web price is 30% below the marketplace price
-Decision: Web price = current marketplace selling price x 0.7, rounded to 1.000đ. The marketplace price is shown crossed out.
+Decision: Web price = current marketplace selling price x 0.7, rounded down to 1.000đ. The marketplace price is shown crossed out.
 Reason: Owner rule, so buying on the website is always cheaper than on the marketplace.
 
 ### 2026-11-30 - UI uses design tokens from one file

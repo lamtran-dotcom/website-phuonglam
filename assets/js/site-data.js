@@ -1983,49 +1983,70 @@ const PRODUCTS = [
     "sku": "SP-57653126590",
     "categoryId": "thao-moc-xong",
     "name": "Quế thanh Yên Bái dùng nấu ăn và pha trà",
-    "price": 38000,
+    "price": 31000,
     "originalPrice": null,
     "shortDesc": "Quế thanh Yên Bái khô, đã cạo vỏ, thơm ấm. Dùng làm gia vị, pha trà hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
     "tag": "",
-    "weight": 200,
-    "hidden": true,
-    "optionGroups": [],
-    "optionImages": {},
+    "weight": 50,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "50g",
+          "100g",
+          "200g"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Quy cách": {
+        "50g": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "100g": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "200g": "/assets/products/uploads/que-thanh-phan-loai.webp"
+      }
+    },
     "images": [
-      "/assets/products/mirrored/0ac9444b.webp",
-      "/assets/products/mirrored/77ad5f9a.webp",
-      "/assets/products/mirrored/28252371.webp"
+      "/assets/products/uploads/que-thanh-bia.webp",
+      "/assets/products/uploads/que-thanh-phan-loai.webp",
+      "/assets/products/uploads/que-thanh-so-sanh.webp"
     ],
     "variants": [
+      {
+        "id": "shopee_variant_405301400468",
+        "name": "50g",
+        "sku": "",
+        "price": 31000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "options": {
+          "Quy cách": "50g"
+        }
+      },
       {
         "id": "shopee_variant_405301400469",
         "name": "100g",
         "sku": "",
-        "price": 33000,
-        "originalPrice": 81000,
-        "weight": 200,
-        "image": "/assets/products/mirrored/77ad5f9a.webp",
-        "options": {}
+        "price": 52000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "options": {
+          "Quy cách": "100g"
+        }
       },
       {
         "id": "shopee_variant_405301400470",
         "name": "200g",
         "sku": "",
-        "price": 57000,
-        "originalPrice": 207000,
+        "price": 98000,
+        "originalPrice": 140000,
         "weight": 200,
-        "image": "/assets/products/mirrored/77ad5f9a.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_405301400468",
-        "name": "50g",
-        "sku": "",
-        "price": 26000,
-        "originalPrice": 63000,
-        "weight": 200,
-        "image": "/assets/products/mirrored/77ad5f9a.webp",
-        "options": {}
+        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "options": {
+          "Quy cách": "200g"
+        }
       }
     ],
     "slug": "que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien",
@@ -3784,56 +3805,173 @@ const PRODUCTS = [
     "sku": "SP-22361508205",
     "categoryId": "thao-moc-xong",
     "name": "Bồ kết khô gội đầu và xông nhà",
-    "price": 40000,
+    "price": 29000,
     "originalPrice": null,
     "shortDesc": "Bồ kết khô dùng nấu nước gội đầu hoặc xông với bếp xông. Túi 100 g, 200 g, 500 g.",
     "tag": "Bán chạy",
     "weight": 200,
-    "hidden": true,
-    "optionGroups": [],
-    "optionImages": {},
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "100g Bồ Kết",
+          "200g Bồ Kết",
+          "500g Bồ Kết"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Quy cách": {
+        "100g Bồ Kết": "/assets/products/uploads/bo-ket-kho-thong-tin.webp",
+        "200g Bồ Kết": "/assets/products/uploads/bo-ket-kho-thong-tin.webp",
+        "500g Bồ Kết": "/assets/products/uploads/bo-ket-kho-thong-tin.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/1791429488943-chatgpt-image-18-45-16-10-thg-8-2026.webp",
-      "/assets/products/uploads/1791429491274-chatgpt-image-18-46-49-10-thg-8-2026.webp",
-      "/assets/products/mirrored/87aa2505.webp",
-      "/assets/products/uploads/1777469612987-bo-ket-xong-nha-phuong-lam-202604280416-featured-bo-ket-xong-nha-phuong-lam.webp"
+      "/assets/products/uploads/bo-ket-kho-bia.webp",
+      "/assets/products/uploads/bo-ket-kho-thong-tin.webp",
+      "/assets/products/uploads/bo-ket-kho-cach-xong.webp",
+      "/assets/products/uploads/bo-ket-kho-2-cach-xong.webp",
+      "/assets/products/uploads/bo-ket-kho-anh-that.webp",
+      "/assets/products/uploads/bo-ket-kho-bep-xong.webp"
     ],
     "variants": [
+      {
+        "id": "shopee_variant_235832531168",
+        "name": "100g Bồ Kết",
+        "sku": "",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 200,
+        "image": "/assets/products/uploads/bo-ket-kho-thong-tin.webp",
+        "options": {
+          "Quy cách": "100g Bồ Kết"
+        }
+      },
       {
         "id": "shopee_variant_235832531169",
         "name": "200g Bồ Kết",
         "sku": "",
-        "price": 53000,
-        "originalPrice": 63000,
+        "price": 61000,
+        "originalPrice": 88000,
         "weight": 300,
-        "image": "/assets/products/uploads/1791429513920-chatgpt-image-18-46-49-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/bo-ket-kho-thong-tin.webp",
+        "options": {
+          "Quy cách": "200g Bồ Kết"
+        }
       },
       {
         "id": "shopee_variant_235832531170",
         "name": "500g Bồ Kết",
         "sku": "",
-        "price": 127000,
-        "originalPrice": 173000,
+        "price": 136000,
+        "originalPrice": 195000,
         "weight": 600,
-        "image": "/assets/products/uploads/1791429516612-chatgpt-image-18-46-49-10-thg-8-2026.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_235832531168",
-        "name": "100g Bồ Kết",
-        "sku": "",
-        "price": 33000,
-        "originalPrice": 40000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791429518720-chatgpt-image-18-46-49-10-thg-8-2026.webp",
-        "options": {}
+        "image": "/assets/products/uploads/bo-ket-kho-thong-tin.webp",
+        "options": {
+          "Quy cách": "500g Bồ Kết"
+        }
       }
     ],
     "slug": "bo-ket-kho-goi-dau-xong-nha-khu-mui-thom-tu-nhien",
     "seoTitle": "Bồ kết khô gội đầu, xông nhà | Phương Lâm",
     "seoDescription": "Bồ kết khô dùng nấu nước gội đầu hoặc xông với bếp xông thảo mộc. Túi 100 g, 200 g, 500 g. Hướng dẫn nấu nước gội và bảo quản.",
     "code": "S43",
+    "reviews": []
+  },
+  {
+    "id": "shopee_25314272283",
+    "sku": "SP-25314272283",
+    "categoryId": "thao-moc-xong",
+    "name": "Hoa đại hồi khô xông nhà, nấu ăn – Phương Lâm",
+    "price": 17000,
+    "originalPrice": null,
+    "shortDesc": "Hoa hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, cũng có thể dùng làm gia vị nấu ăn như nước dùng phở, món kho.",
+    "seoTitle": "Hoa đại hồi khô xông nhà, nấu ăn | Phương Lâm",
+    "seoDescription": "Hoa đại hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, hoặc làm gia vị nấu phở, món kho. Có túi 10g, 50g, 100g và túi treo hoa hồi.",
+    "tag": "Bán chạy",
+    "weight": 50,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "Túi 10g",
+          "Túi 50g",
+          "Túi 100g",
+          "Túi Treo Hoa Hồi"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Quy cách": {
+        "Túi 10g": "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+        "Túi 50g": "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+        "Túi 100g": "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+        "Túi Treo Hoa Hồi": "/assets/products/uploads/hoa-hoi-kho-tui-treo.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/hoa-hoi-kho-bia.webp",
+      "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+      "/assets/products/uploads/hoa-hoi-kho-tui-treo.webp",
+      "/assets/products/uploads/hoa-hoi-kho-huong-dan.webp",
+      "/assets/products/uploads/hoa-hoi-kho-can-canh.webp",
+      "/assets/products/uploads/hoa-hoi-kho-bong-to.webp"
+    ],
+    "variants": [
+      {
+        "id": "shopee_variant_168071517047",
+        "name": "Túi 10g",
+        "sku": "",
+        "price": 17000,
+        "originalPrice": 25000,
+        "weight": 50,
+        "image": "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+        "options": {
+          "Quy cách": "Túi 10g"
+        }
+      },
+      {
+        "id": "shopee_variant_168071517048",
+        "name": "Túi 50g",
+        "sku": "",
+        "price": 31000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+        "options": {
+          "Quy cách": "Túi 50g"
+        }
+      },
+      {
+        "id": "shopee_variant_168071517049",
+        "name": "Túi 100g",
+        "sku": "",
+        "price": 52000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/hoa-hoi-kho-thong-tin.webp",
+        "options": {
+          "Quy cách": "Túi 100g"
+        }
+      },
+      {
+        "id": "shopee_variant_336512708854",
+        "name": "Túi Treo Hoa Hồi",
+        "sku": "",
+        "price": 38000,
+        "originalPrice": 55000,
+        "weight": 50,
+        "image": "/assets/products/uploads/hoa-hoi-kho-tui-treo.webp",
+        "options": {
+          "Quy cách": "Túi Treo Hoa Hồi"
+        }
+      }
+    ],
+    "slug": "hoa-dai-hoi-kho-xong-nha-nau-an-phuong-lam",
+    "code": "S27",
     "reviews": []
   },
   {
@@ -4907,6 +5045,85 @@ const PRODUCTS = [
       }
     ],
     "code": "S30",
+    "reviews": []
+  },
+  {
+    "id": "p_tui_thom_hat_ca_phe",
+    "sku": "",
+    "categoryId": "tui-thom",
+    "name": "Túi thơm hạt cà phê, túi vải và túi lưới",
+    "slug": "tui-thom-hat-ca-phe-tui-vai-tui-luoi",
+    "price": 20000,
+    "originalPrice": null,
+    "shortDesc": "Túi thơm hạt cà phê rang mộc treo xe, tủ quần áo, tủ giày. Chọn túi vải treo hoặc túi lưới 7×9 cm, 9×12 cm.",
+    "seoTitle": "Túi thơm hạt cà phê treo xe, tủ quần áo | Phương Lâm",
+    "seoDescription": "Túi thơm hạt cà phê rang mộc treo xe ô tô, tủ quần áo, tủ giày, hỗ trợ giảm mùi ẩm mốc. Có túi vải treo và túi lưới 7×9 cm, 9×12 cm.",
+    "tag": "Mới",
+    "weight": 100,
+    "hidden": false,
+    "optionGroups": [
+      {
+        "name": "Loại túi",
+        "values": [
+          "Túi vải treo",
+          "Túi lưới nhỏ 7×9 cm",
+          "Túi lưới lớn 9×12 cm"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Loại túi": {
+        "Túi vải treo": "/assets/products/uploads/tui-thom-ca-phe-tui-vai.webp",
+        "Túi lưới nhỏ 7×9 cm": "/assets/products/uploads/tui-thom-ca-phe-luoi-7x9.webp",
+        "Túi lưới lớn 9×12 cm": "/assets/products/uploads/tui-thom-ca-phe-luoi-9x12.webp"
+      }
+    },
+    "images": [
+      "/assets/products/uploads/tui-thom-ca-phe-bia.webp",
+      "/assets/products/uploads/tui-thom-ca-phe-can-canh.webp",
+      "/assets/products/uploads/tui-thom-ca-phe-tui-vai.webp",
+      "/assets/products/uploads/tui-thom-ca-phe-luoi-7x9.webp",
+      "/assets/products/uploads/tui-thom-ca-phe-luoi-9x12.webp"
+    ],
+    "variants": [
+      {
+        "id": "p_tui_thom_hat_ca_phe__1",
+        "name": "Túi vải treo",
+        "sku": "",
+        "price": 41000,
+        "originalPrice": 59000,
+        "weight": 100,
+        "image": "/assets/products/uploads/tui-thom-ca-phe-tui-vai.webp",
+        "options": {
+          "Loại túi": "Túi vải treo"
+        }
+      },
+      {
+        "id": "p_tui_thom_hat_ca_phe__2",
+        "name": "Túi lưới nhỏ 7×9 cm",
+        "sku": "",
+        "price": 20000,
+        "originalPrice": 29000,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-thom-ca-phe-luoi-7x9.webp",
+        "options": {
+          "Loại túi": "Túi lưới nhỏ 7×9 cm"
+        }
+      },
+      {
+        "id": "p_tui_thom_hat_ca_phe__3",
+        "name": "Túi lưới lớn 9×12 cm",
+        "sku": "",
+        "price": 24000,
+        "originalPrice": 35000,
+        "weight": 50,
+        "image": "/assets/products/uploads/tui-thom-ca-phe-luoi-9x12.webp",
+        "options": {
+          "Loại túi": "Túi lưới lớn 9×12 cm"
+        }
+      }
+    ],
+    "code": "S68",
     "reviews": []
   },
   {
