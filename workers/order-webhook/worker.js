@@ -88,10 +88,16 @@ function shippingFee({ weight, city, express, subtotal = Infinity }, rules) {
   return base + smallOrder + (express ? rules.expressFee : 0);
 }
 
+// Same rule as voucherOff in assets/js/app.jsx: the highest tier reached applies, once.
+function voucherOff(subtotal, tiers = []) {
+  return tiers.reduce((off, tier) => (subtotal >= tier.min ? Math.max(off, tier.off) : off), 0);
+}
+
 function priceOrder(order, pricing) {
   const sentItems = Array.isArray(order.items) ? order.items : [];
   const sent = {
     subtotal: Number(order.subtotal) || 0,
+    voucher: Number(order.voucher) || 0,
     shipping: Number(order.shipping) || 0,
     total: Number(order.total) || 0,
   };
@@ -135,7 +141,8 @@ function priceOrder(order, pricing) {
   const subtotal = items.reduce((sum, item) => sum + item.lineTotal, 0);
   const express = String(order.deliveryMethod || "").toLowerCase().includes("hỏa tốc");
   const shipping = items.length ? shippingFee({ weight, city: order.city, express, subtotal }, rules) : 0;
-  return { verified: true, items, subtotal, shipping, total: subtotal + shipping, sent };
+  const voucher = voucherOff(subtotal, pricing.vouchers);
+  return { verified: true, items, subtotal, voucher, shipping, total: subtotal - voucher + shipping, sent };
 }
 
 function itemsMessage(orderId, checked) {
@@ -148,6 +155,7 @@ function itemsMessage(orderId, checked) {
   });
   lines.push("");
   lines.push(`Tạm tính: ${formatVnd(checked.subtotal)}`);
+  if (checked.voucher > 0) lines.push(`Voucher: -${formatVnd(checked.voucher)}`);
   lines.push(`Phí ship: ${formatVnd(checked.shipping)}`);
   lines.push(`<b>THU COD: ${formatVnd(checked.total)}</b>`);
   if (!checked.verified) {
@@ -175,7 +183,7 @@ function buildReceipt(orderId, order, checked) {
     address: cellText(order.address),
     items: checked.items.map(item => ({ name: cellText(item.receiptName), unit: "", qty: item.qty, price: item.unitPrice })),
     subtotal: checked.subtotal,
-    discount: 0,
+    discount: checked.voucher,
     ship: checked.shipping,
     total: checked.total,
     paid: 0,

@@ -160,3 +160,9 @@ Decision: `index.html` is fully rendered by the build; `app.jsx` mounts in `#roo
 Reason: Owner approved a new design; the home page existed twice (static and React) and had to be changed in both places.
 Impact: Change the home page in `tools/home_template.html` and `writeHomeContent`; choose extra photos in `data/home.json`. A deploy without `prepare_pages_artifact.js` would show articles with the old header.
 Status: Active
+
+### 2026-12-23 - Automatic order vouchers are real discounts
+Decision: Tiers live in `data/vouchers.json` (`min`, `off`, VND). The build bakes them into `app.jsx` and `order-pricing.json`; free shipping still depends on the item total before the voucher. Prices are never raised to pay for a voucher.
+Reason: Owner wants a visible offer; tiers were checked against cost prices so no order loses money.
+Impact: The rule exists in `app.jsx` and the order Worker (`voucherOff`); change both together. Recheck margins before raising a tier. An admin settings save does not touch this file.
+Status: Active

@@ -696,6 +696,11 @@ const SHIPPING_RULES = {
   ...BAKED_SHIPPING,
 };
 
+// Automatic order vouchers from data/vouchers.json, baked by the build: the highest tier reached
+// applies, once (same rule as voucherOff in the order Worker).
+const VOUCHERS = /*BAKED_VOUCHERS*/[{"min":200000,"off":10000},{"min":300000,"off":22000},{"min":500000,"off":45000}]/*END_BAKED_VOUCHERS*/;
+const voucherOff = (subtotal, tiers) => tiers.reduce((off, tier) => (subtotal >= tier.min ? Math.max(off, tier.off) : off), 0);
+
 // Money saved against crossed-out prices, and that as a share of the crossed-out total.
 const getCartSavings = (cart) => {
   let saved = 0;
@@ -1061,7 +1066,11 @@ const CheckoutPage = ({ cart, setCart }) => {
   const savings = getCartSavings(cart);
   const shippingInfo = calculateShipping(cart, { city: form.city, deliveryMethod: selectedDeliveryMethod });
   const shipping = shippingInfo.fee;
-  const total = subtotal + shipping;
+  const voucher = voucherOff(subtotal, VOUCHERS);
+  const nextVoucher = VOUCHERS.find(tier => tier.min > subtotal);
+  const total = subtotal - voucher + shipping;
+  const totalSaved = savings.saved + voucher;
+  const savedPercent = Math.round((totalSaved / ((subtotal + savings.saved) || 1)) * 100);
   const freeshipGap = getFreeshipGap(subtotal);
 
   React.useEffect(() => {
@@ -1116,6 +1125,7 @@ const CheckoutPage = ({ cart, setCart }) => {
     deliveryMethod: deliveryMethodLabel,
     deliveryNote,
     subtotal,
+    voucher,
     shipping,
     total,
     weight: shippingInfo.weight,
@@ -1153,6 +1163,7 @@ const CheckoutPage = ({ cart, setCart }) => {
         reference: result.orderId || result.order?.id || result.id || '',
         items: cart.map(item => ({ ...item })),
         subtotal,
+        voucher,
         shipping,
         total,
       });
@@ -1197,6 +1208,7 @@ const CheckoutPage = ({ cart, setCart }) => {
           ))}
           <div style={{ borderTop: '1px solid var(--color-border)', marginTop: 12, paddingTop: 14, fontSize: 15 }}>
             <div style={coStyles.receiptRow}><span>Tạm tính</span><span>{vnd(orderReceipt.subtotal)}</span></div>
+            {orderReceipt.voucher > 0 && <div style={coStyles.receiptRow}><span>Voucher</span><span>−{vnd(orderReceipt.voucher)}</span></div>}
             <div style={coStyles.receiptRow}><span>Vận chuyển</span><span>{orderReceipt.shipping === 0 ? 'Miễn phí' : vnd(orderReceipt.shipping)}</span></div>
             <div style={{ ...coStyles.receiptRow, marginBottom: 0, color: 'var(--color-primary)', fontWeight: 600 }}><span>Tổng cộng</span><span>{vnd(orderReceipt.total)}</span></div>
           </div>
@@ -1322,6 +1334,9 @@ const CheckoutPage = ({ cart, setCart }) => {
           </div>
         );
       })}
+      {freeshipGap === 0 && nextVoucher && (
+        <div style={{ ...coStyles.fieldHint, marginTop: 12, color: 'var(--color-primary)', fontWeight: 500 }}>Mua thêm {vnd(nextVoucher.min - subtotal)} để được giảm {vnd(nextVoucher.off)}</div>
+      )}
       {hasCandleCup && <div style={coStyles.fieldHint}>Nến ly giao toàn quốc. Hỏa tốc trong 1 giờ áp dụng tại nội thành TP.HCM.</div>}
     </section>
   );
@@ -1333,6 +1348,12 @@ const CheckoutPage = ({ cart, setCart }) => {
         <span>Tạm tính</span>
         <span style={{ textAlign: 'right' }}>{vnd(subtotal)}{savings.saved > 0 && <span style={cartStyles.savedNote}>(tiết kiệm {shortVnd(savings.saved)})</span>}</span>
       </div>
+      {voucher > 0 && (
+        <div style={coStyles.summaryRow}>
+          <span>Voucher đơn từ {vnd(VOUCHERS.filter(tier => tier.min <= subtotal).pop().min)}</span>
+          <span style={{ color: 'var(--color-primary)' }}>−{vnd(voucher)}</span>
+        </div>
+      )}
       <div style={coStyles.summaryRow}>
         <span>Phí giao hàng</span>
         <span style={{ color: shipping === 0 ? 'var(--color-primary)' : 'inherit' }}>{shipping === 0 ? 'Miễn phí' : vnd(shipping)}</span>
@@ -1342,7 +1363,7 @@ const CheckoutPage = ({ cart, setCart }) => {
         <span>Tổng cộng</span>
         <span style={{ textAlign: 'right' }}>
           <span style={{ color: 'var(--color-primary)', fontSize: 21 }}>{vnd(total)}</span>
-          {savings.percent > 0 && <span style={cartStyles.percentNote}>(Giảm {savings.percent}% so với giá gốc)</span>}
+          {savedPercent > 0 && <span style={cartStyles.percentNote}>(Giảm {savedPercent}% so với giá gốc)</span>}
         </span>
       </div>
     </section>
@@ -1367,7 +1388,7 @@ const CheckoutPage = ({ cart, setCart }) => {
           )}
           <div style={coStyles.orderBarTotal}>
             <div style={{ fontSize: 22, fontWeight: 600, lineHeight: 1.3, color: 'var(--color-primary)', fontVariantNumeric: 'tabular-nums' }}>{vnd(total)}</div>
-            {savings.saved > 0 && <div style={{ fontSize: 13, color: 'var(--color-text-muted)' }}>Tiết kiệm {vnd(savings.saved)}</div>}
+            {totalSaved > 0 && <div style={{ fontSize: 13, color: 'var(--color-text-muted)' }}>Tiết kiệm {vnd(totalSaved)}</div>}
           </div>
           <button type="button" className="pl-btn-primary" style={{ ...coStyles.orderBarBtn, opacity: orderSending ? 0.7 : 1, cursor: orderSending ? 'wait' : 'pointer' }} onClick={placeOrder} disabled={orderSending} aria-busy={orderSending}>
             {orderSending ? 'Đang gửi…' : 'Đặt hàng'}

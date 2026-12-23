@@ -3,6 +3,9 @@
 ## 2026-12-23 (net sachet prices)
 - Túi lưới cà phê 20.000/24.000đ and túi lưới xá xị 38.000đ, 30% below the marketplace, with crossed-out prices.
 
+## 2026-12-23 (order vouchers)
+- Automatic vouchers by item total: 200.000đ −10.000đ, 300.000đ −22.000đ, 500.000đ −45.000đ. Only the highest tier applies. Prices are unchanged. Shown on product pages, in the cart, in the Telegram order message and on the retail receipt.
+
 ## 2026-12-23 (category text folded)
 - The guide text and article links under every category are folded behind "Tìm hiểu thêm về …"; the text stays in the HTML for search engines.
 

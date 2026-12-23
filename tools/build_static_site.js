@@ -13,6 +13,7 @@ const paths = {
   index: path.join(root, 'index.html'),
   products: path.join(root, 'data', 'products.json'),
   settings: path.join(root, 'data', 'settings.json'),
+  vouchers: path.join(root, 'data', 'vouchers.json'),
   home: path.join(root, 'data', 'home.json'),
   homeTemplate: path.join(root, 'tools', 'home_template.html'),
   cssDir: path.join(root, 'assets', 'css'),
@@ -654,6 +655,8 @@ h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.18; margin: 36px 0 12px; 
 .variant-pill.is-hidden { display: none; }
 .variant-pill-thumb { width: 54px; height: 54px; object-fit: cover; border-radius: 6px; flex-shrink: 0; background: var(--seo-bg); }
 .variant-pill-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.3; }
+.voucher-note { margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: var(--color-primary-strong); }
+.voucher-note span { display: inline-block; margin-right: 10px; }
 .pill-price { display: block; }
 .pill-price b { color: var(--color-price); font-weight: 700; white-space: nowrap; }
 .pill-price s, .pill-price i { display: inline-block; margin-left: 6px; font-size: 12px; white-space: nowrap; }
@@ -1272,10 +1275,28 @@ const ensureSettingsJson = (fallbackCategories = []) => {
   return settings;
 };
 
+// Automatic order vouchers ({ min, off } in VND). A bad file stops the build, so a typo never reaches checkout.
+const readVouchers = (file = paths.vouchers) => {
+  const tiers = JSON.parse(fs.readFileSync(file, 'utf8'));
+  tiers.forEach((tier, index) => {
+    const ok = Number.isInteger(tier.min) && Number.isInteger(tier.off) && tier.off > 0 && tier.off < tier.min
+      && (index === 0 || (tier.min > tiers[index - 1].min && tier.off > tiers[index - 1].off));
+    if (!ok) throw new Error(`data/vouchers.json: tier ${index + 1} is invalid`);
+  });
+  return tiers;
+};
+
+const renderVoucherNote = () => {
+  const tiers = readVouchers();
+  if (!tiers.length) return '';
+  return `<p class="voucher-note"><strong>Voucher tự trừ ở giỏ hàng:</strong> ${tiers.map((t) => `<span>đơn từ ${formatDong(t.min)} giảm ${formatDong(t.off)}</span>`).join(' ')}</p>`;
+};
+
 const bakeSettingsIntoApp = (settings) => {
   const appPath = path.join(paths.jsDir, 'app.jsx');
   let source = fs.readFileSync(appPath, 'utf8');
   source = writeInlineJson(source, 'BAKED_SHIPPING', settings.shipping);
+  source = writeInlineJson(source, 'BAKED_VOUCHERS', readVouchers());
   fs.writeFileSync(appPath, source);
 };
 
@@ -1381,6 +1402,7 @@ const renderStaticBuyBox = (product) => {
       <p class="buy-zalo"><strong>Zalo:</strong> 0773829593</p>
     </div>
     <div class="buy-status" data-buy-status aria-live="polite"></div>
+    ${renderVoucherNote()}
     ${renderTrustRow()}
   </form>
   <div class="sticky-buy" data-sticky-buy hidden>
@@ -2764,7 +2786,7 @@ const writeOrderPricing = (products, shipping) => {
       variants,
     };
   }
-  fs.writeFileSync(path.join(paths.jsDir, 'order-pricing.json'), `${JSON.stringify({ shipping, products: catalog })}\n`);
+  fs.writeFileSync(path.join(paths.jsDir, 'order-pricing.json'), `${JSON.stringify({ shipping, vouchers: readVouchers(), products: catalog })}\n`);
 };
 
 const main = () => {
@@ -2825,4 +2847,4 @@ if (require.main === module) {
   else main();
 }
 
-module.exports = { renderSiteHeader, renderSiteFooter, renderThemeLinks, renderStaticRuntimeScript, normalizeSettings, normalizeCategories, writeOrderPricing, receiptName, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };
+module.exports = { readVouchers, renderSiteHeader, renderSiteFooter, renderThemeLinks, renderStaticRuntimeScript, normalizeSettings, normalizeCategories, writeOrderPricing, receiptName, contentVersion, isHiddenProduct, productSitemapUrls, renderProductPage, renderCategoryPage, INFO_PAGES, infoPageUrls, renderInfoPage, sortBlogPostsNewestFirst };

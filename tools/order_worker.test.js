@@ -141,3 +141,34 @@ test('receipt names are the variant name, with a short word only where it is unc
   assert.equal(receiptName({ id: 'shopee_50267690045', name: 'Gỗ' }, { name: 'Gỗ Xá Xị 50g' }), 'Gỗ Xá Xị 50g');
   assert.equal(receiptName({ id: 'x', name: 'Khay đốt gỗ' }), 'Khay đốt gỗ');
 });
+
+test('the highest voucher tier is taken off once, and checkout and Worker agree', async () => {
+  const { priceOrder, itemsMessage, buildReceipt } = await loadWorker();
+  const { readVouchers } = require('./build_static_site');
+  const vouchers = readVouchers();
+  const app = fs.readFileSync(path.join(__dirname, '..', 'assets', 'js', 'app.jsx'), 'utf8');
+  const appVoucherOff = new Function(`${app.match(/const voucherOff = .*;/)[0]} return voucherOff;`)();
+  for (const [subtotal, off] of [[199999, 0], [200000, 10000], [299999, 10000], [300000, 22000], [499999, 22000], [500000, 45000], [2000000, 45000]]) {
+    const priced = { shipping: rules, vouchers, products: { x: { price: subtotal, weight: 100, variants: {} } } };
+    const checked = priceOrder({ city: 'Huế', total: subtotal - off, items: [{ id: 'x', name: 'X', qty: 1, price: subtotal }] }, priced);
+    assert.equal(checked.voucher, off);
+    assert.equal(appVoucherOff(subtotal, vouchers), off);
+    assert.equal(checked.total, subtotal - off);
+    const message = itemsMessage('PL1111-0009', checked);
+    assert.doesNotMatch(message, /Khách thấy tổng/);
+    assert.equal(/Voucher: -/.test(message), off > 0);
+    assert.equal(buildReceipt('PL1111-0009', {}, checked).discount, off);
+  }
+});
+
+test('a price list without vouchers takes nothing off; bad voucher files stop the build', async () => {
+  const { priceOrder } = await loadWorker();
+  const { readVouchers } = require('./build_static_site');
+  const checked = priceOrder({ city: 'Huế', items: [{ id: 'herb', variantId: 'v1kg', name: 'Hồi', qty: 2, price: 330000 }] }, pricing);
+  assert.equal(checked.total, 660000);
+  const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'vouchers-')), 'v.json');
+  for (const bad of [[{ min: 100, off: 100 }], [{ min: 300, off: 20 }, { min: 200, off: 30 }], [{ min: '200', off: 10 }]]) {
+    fs.writeFileSync(file, JSON.stringify(bad));
+    assert.throws(() => readVouchers(file), /vouchers\.json/);
+  }
+});
