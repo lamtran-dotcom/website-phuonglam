@@ -46,6 +46,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Backup website tab synced — 2026-12-23: `~/Desktop/backup sàn/sản phẩm website/` (outside the repo) matches the 39 visible web products. Folder number = WEB code, never renumber; new products take the next number (WEB35–WEB39 = S67, S51, S43, S27, S68). It does not follow the site by itself: update it when web prices or products change. Old nến ly folders are in `backup/bản cũ 2026-12-23/`.
+
 Nến ly category replaced from the marketplace backup — 2026-12-23: SP03 is S55 nơ lớn (203.000đ, white added), SP06 is S54 nơ đại (273.000đ), SP07 is S63 Thánh Giá (203.000đ); same URLs, new photos. White nơ lớn has no photo in the backup, so it shows the box. Weights were left as they were (backup says 3 kg and 4 kg a box, site has 2 kg for S55/S54 and 1 kg for S63), because they change the shipping fee; owner to confirm.
 
 Herbs and coffee sachet from the marketplace backup — 2026-12-23: quế thanh (S51, backup SP55), bồ kết (S43, SP57) and hoa đại hồi (S27, SP44) are public again at their old URLs with new photos and prices; their redirects were removed. This replaces the earlier "2-link herb rule" for these three only. New product `p_tui_thom_hat_ca_phe` (S68, SP05). Open: S64 túi lưới cà phê still sells the same 7×9 / 9×12 sachets at 50.000/60.000đ while S68 sells them at 20.000/24.000đ; S30's coffee cloth sachet is 35.000đ against 41.000đ in S68. Owner to decide.
