@@ -30,11 +30,11 @@ const categoryFallback = {
   'nen-thom': 'Nến Xông',
   combo: 'Combo Xông Nhà',
   'thao-moc-xong': 'Thảo Mộc Xông',
-  'phu-kien': 'Phụ Kiện Xông',
   'bep-xong': 'Đèn Xông Tinh Dầu',
   'nu-tram': 'Nụ Trầm',
   'nen-tru': 'Nến Trụ',
   'nen-ly': 'Nến Ly',
+  'phu-kien': 'Phụ Kiện Xông',
 };
 
 const categoryAliases = {

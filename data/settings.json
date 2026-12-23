@@ -63,11 +63,6 @@
       "icon": "🪵"
     },
     {
-      "id": "phu-kien",
-      "name": "Phụ Kiện Xông",
-      "icon": "✨"
-    },
-    {
       "id": "tui-thom",
       "name": "Túi thơm",
       "icon": "🪴"
@@ -91,6 +86,11 @@
       "id": "nen-ly",
       "name": "Nến Ly",
       "icon": "🫙"
+    },
+    {
+      "id": "phu-kien",
+      "name": "Phụ Kiện Xông",
+      "icon": "✨"
     }
   ]
 }

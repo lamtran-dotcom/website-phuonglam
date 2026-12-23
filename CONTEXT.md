@@ -46,6 +46,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Category bar order — 2026-12-23: Phụ Kiện Xông is last (`categories` in `data/settings.json`, mirrored in `admin-upload.html`, the fallback names and the order test). The homepage tile grid keeps its own order (`categoryOrder` in `data/home.json`).
+
 Price audit against the marketplace backup — 2026-12-23: S64 (20.000/24.000đ) and S65 (38.000đ) now follow the 30% rule. Still less than 30% below, reported to the owner and NOT changed until they agree: S07, S41, S40, S59 (3 and 5 vỉ), nến 4h Mai 50 viên, S35, and S01 bưởi/sả/gừng/dứa. About 77 older variants were rounded up and miss 30% by at most 1.000đ.
 
 Category guide text folded — 2026-12-23: on every `/danh-muc/` page the SEO text and "Hướng dẫn liên quan" sit in a closed `<details class="dm-them">` (`renderCategoryPage`). Owner finds long text under products unnecessary: keep it folded, do not delete it.
