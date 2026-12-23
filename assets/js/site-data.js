@@ -1979,81 +1979,199 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "shopee_57653126590",
-    "sku": "SP-57653126590",
+    "id": "shopee_22353875434",
+    "sku": "SP-22353875434",
     "categoryId": "thao-moc-xong",
-    "name": "Quế thanh Yên Bái dùng nấu ăn và pha trà",
-    "price": 31000,
-    "originalPrice": null,
-    "shortDesc": "Quế thanh Yên Bái khô, đã cạo vỏ, thơm ấm. Dùng làm gia vị, pha trà hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
-    "tag": "",
-    "weight": 50,
+    "name": "Combo thảo mộc khô xông nhà Phương Lâm",
+    "price": 46000,
+    "originalPrice": 65000,
+    "shortDesc": "Combo thảo mộc khô phối sẵn theo gói, dùng với bếp xông. Thành phần ghi trên bao bì từng gói.",
+    "tag": "Bán chạy",
+    "weight": 200,
     "hidden": false,
-    "optionGroups": [
-      {
-        "name": "Quy cách",
-        "values": [
-          "50g",
-          "100g",
-          "200g"
-        ]
-      }
-    ],
-    "optionImages": {
-      "Quy cách": {
-        "50g": "/assets/products/uploads/que-thanh-phan-loai.webp",
-        "100g": "/assets/products/uploads/que-thanh-phan-loai.webp",
-        "200g": "/assets/products/uploads/que-thanh-phan-loai.webp"
-      }
-    },
+    "optionGroups": [],
+    "optionImages": {},
     "images": [
-      "/assets/products/uploads/que-thanh-bia.webp",
-      "/assets/products/uploads/que-thanh-phan-loai.webp",
-      "/assets/products/uploads/que-thanh-so-sanh.webp"
+      "/assets/products/uploads/combo-thao-moc-bia-1.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-2.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-3.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-4.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-5.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-6.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-7.webp",
+      "/assets/products/uploads/combo-thao-moc-bia-8.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_405301400468",
-        "name": "50g",
+        "id": "shopee_variant_238169116862",
+        "name": "GÓI THANH LỌC KO KHÍ",
         "sku": "",
-        "price": 31000,
-        "originalPrice": 45000,
-        "weight": 50,
-        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
-        "options": {
-          "Quy cách": "50g"
-        }
-      },
-      {
-        "id": "shopee_variant_405301400469",
-        "name": "100g",
-        "sku": "",
-        "price": 52000,
-        "originalPrice": 75000,
-        "weight": 100,
-        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
-        "options": {
-          "Quy cách": "100g"
-        }
-      },
-      {
-        "id": "shopee_variant_405301400470",
-        "name": "200g",
-        "sku": "",
-        "price": 98000,
-        "originalPrice": 140000,
+        "price": 46000,
+        "originalPrice": 65000,
         "weight": 200,
-        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
-        "options": {
-          "Quy cách": "200g"
-        }
+        "image": "/assets/products/uploads/combo-thao-moc-thanh-loc.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_238169116864",
+        "name": "GÓI XÔNG XUA MUỖI",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-xua-muoi.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_238169116859",
+        "name": "GÓI XÔNG NHÀ MỚI",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-nha-moi.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_238169116861",
+        "name": "GÓI XÔNG THƯ GIÃN",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-thu-gian.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_355817710874",
+        "name": "GÓI COMBO 12 LOẠI",
+        "sku": "",
+        "price": 69000,
+        "originalPrice": 98000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-mix12.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_238169116860",
+        "name": "GÓI XÔNG KHỬ MÙI",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-khu-mui.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_238169116863",
+        "name": "GÓI XÔNG GIẢI CẢM",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-giai-cam.webp",
+        "options": {}
+      },
+      {
+        "id": "shopee_variant_286959241893",
+        "name": "GÓI XÔNG TẨY UẾ",
+        "sku": "",
+        "price": 46000,
+        "originalPrice": 65000,
+        "weight": 200,
+        "image": "/assets/products/uploads/combo-thao-moc-nong-am.webp",
+        "options": {}
       }
     ],
-    "slug": "que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien",
-    "seoTitle": "Quế thanh Yên Bái khô, đã cạo vỏ | Phương Lâm",
-    "seoDescription": "Quế thanh Yên Bái khô nguyên thanh, đã cạo vỏ, thơm ấm. Dùng nấu phở, bò kho, pha trà quế hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
-    "code": "S51",
-    "reviews": []
+    "slug": "combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung",
+    "seoTitle": "Combo thảo mộc khô xông nhà phối sẵn | Phương Lâm",
+    "seoDescription": "Combo thảo mộc khô phối sẵn theo gói: thư giãn, nhà mới, khử mùi, combo 12 loại… Dùng với bếp xông để xông nhà. Thành phần ghi trên từng gói.",
+    "code": "S13",
+    "reviews": [
+      {
+        "name": "tr***68",
+        "rating": 5,
+        "comment": "Sản phẩm đúng mô tả, 1 gói cũng nhiều dữ lắm tha hồ xông k biết khi nào hết, shop gói hàng kỹ, chuẩn bị hàng nhanh, thư cảm ơn dễ thương cực, lần đầu mua hài lòng lắm, sẽ tiếp tục ủng hộ shop",
+        "source": "Shopee",
+        "date": "2026-04-21",
+        "images": [
+          "/assets/reviews/22353875434-0-0.webp",
+          "/assets/reviews/22353875434-0-1.webp"
+        ]
+      },
+      {
+        "name": "p*****3",
+        "rating": 5,
+        "comment": "Shop đóng gói rất cẩn thận. Giao hàng nhanh. Mùi thảo mộc dễ chịu. Nếu dùng lâu thaya ổn mình sẽ quay lại mua",
+        "source": "Shopee",
+        "date": "2026-04-13",
+        "images": [
+          "/assets/reviews/22353875434-1-0.webp"
+        ]
+      },
+      {
+        "name": "v*****y",
+        "rating": 5,
+        "comment": "Shop đóng gói và giao hàng khá nhanh. Đủ hàng. Lá xông thơm. Nến nhỏ nhỏ mà cháy hơn 3 giờ, khá là ok.",
+        "source": "Shopee",
+        "date": "2026-01-31",
+        "images": [
+          "/assets/reviews/22353875434-2-0.webp"
+        ]
+      },
+      {
+        "name": "q*****k",
+        "rating": 5,
+        "comment": "Mùi thơm:very natural Chất lượng:well packed and good quality Không gian:suitable for larger rooms",
+        "source": "Shopee",
+        "date": "2026-02-23",
+        "images": [
+          "/assets/reviews/22353875434-3-0.webp"
+        ]
+      },
+      {
+        "name": "cy***in",
+        "rating": 5,
+        "comment": "Hàng ok đúng hàng đúng mẫu, thảo mộc khô thơm, xông tốt, shop phục vụ ok, bao bì đẹp, đóng gói kĩ.",
+        "source": "Shopee",
+        "date": "2026-02-26",
+        "images": [
+          "/assets/reviews/22353875434-4-0.webp",
+          "/assets/reviews/22353875434-4-1.webp"
+        ]
+      },
+      {
+        "name": "y*****8",
+        "rating": 5,
+        "comment": "nhận hàng nhanh và đốt lên mùi khá dễ chịu, sẽ quay lại mua thêm nhiều mùi khác nhau",
+        "source": "Shopee",
+        "date": "2026-07-21"
+      },
+      {
+        "name": "ng***11",
+        "rating": 5,
+        "comment": "Shop giao hàng nhanh… tư vấn hỗ trợ nhiệt tình, rất hài lòng ? Cám ơn bạn shop",
+        "source": "Shopee",
+        "date": "2026-04-03",
+        "images": [
+          "/assets/reviews/22353875434-6-0.webp"
+        ]
+      },
+      {
+        "name": "ng***68",
+        "rating": 5,
+        "comment": "Giống shop bán , mình lười chụp lên lấy ảnh đại đại kiếm xu vậy hâhhaha 😆😆😆",
+        "source": "Shopee",
+        "date": "2026-02-08"
+      },
+      {
+        "name": "a*****n",
+        "rating": 5,
+        "comment": "Sản phẩm đi đôi với chất lượng giá cả hợp lý, rất tiện ích đáng để mua",
+        "source": "Shopee",
+        "date": "2026-08-14"
+      }
+    ]
   },
   {
     "id": "shopee_57058955812",
@@ -3975,199 +4093,81 @@ const PRODUCTS = [
     "reviews": []
   },
   {
-    "id": "shopee_22353875434",
-    "sku": "SP-22353875434",
+    "id": "shopee_57653126590",
+    "sku": "SP-57653126590",
     "categoryId": "thao-moc-xong",
-    "name": "Combo thảo mộc khô xông nhà Phương Lâm",
-    "price": 46000,
-    "originalPrice": 65000,
-    "shortDesc": "Combo thảo mộc khô phối sẵn theo gói, dùng với bếp xông. Thành phần ghi trên bao bì từng gói.",
-    "tag": "Bán chạy",
-    "weight": 200,
+    "name": "Quế thanh Yên Bái dùng nấu ăn và pha trà",
+    "price": 31000,
+    "originalPrice": null,
+    "shortDesc": "Quế thanh Yên Bái khô, đã cạo vỏ, thơm ấm. Dùng làm gia vị, pha trà hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
+    "tag": "",
+    "weight": 50,
     "hidden": false,
-    "optionGroups": [],
-    "optionImages": {},
+    "optionGroups": [
+      {
+        "name": "Quy cách",
+        "values": [
+          "50g",
+          "100g",
+          "200g"
+        ]
+      }
+    ],
+    "optionImages": {
+      "Quy cách": {
+        "50g": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "100g": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "200g": "/assets/products/uploads/que-thanh-phan-loai.webp"
+      }
+    },
     "images": [
-      "/assets/products/uploads/combo-thao-moc-bia-1.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-2.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-3.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-4.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-5.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-6.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-7.webp",
-      "/assets/products/uploads/combo-thao-moc-bia-8.webp"
+      "/assets/products/uploads/que-thanh-bia.webp",
+      "/assets/products/uploads/que-thanh-phan-loai.webp",
+      "/assets/products/uploads/que-thanh-so-sanh.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_238169116862",
-        "name": "GÓI THANH LỌC KO KHÍ",
+        "id": "shopee_variant_405301400468",
+        "name": "50g",
         "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-thanh-loc.webp",
-        "options": {}
+        "price": 31000,
+        "originalPrice": 45000,
+        "weight": 50,
+        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "options": {
+          "Quy cách": "50g"
+        }
       },
       {
-        "id": "shopee_variant_238169116864",
-        "name": "GÓI XÔNG XUA MUỖI",
+        "id": "shopee_variant_405301400469",
+        "name": "100g",
         "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-xua-muoi.webp",
-        "options": {}
+        "price": 52000,
+        "originalPrice": 75000,
+        "weight": 100,
+        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "options": {
+          "Quy cách": "100g"
+        }
       },
       {
-        "id": "shopee_variant_238169116859",
-        "name": "GÓI XÔNG NHÀ MỚI",
+        "id": "shopee_variant_405301400470",
+        "name": "200g",
         "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
+        "price": 98000,
+        "originalPrice": 140000,
         "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-nha-moi.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_238169116861",
-        "name": "GÓI XÔNG THƯ GIÃN",
-        "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-thu-gian.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_355817710874",
-        "name": "GÓI COMBO 12 LOẠI",
-        "sku": "",
-        "price": 69000,
-        "originalPrice": 98000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-mix12.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_238169116860",
-        "name": "GÓI XÔNG KHỬ MÙI",
-        "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-khu-mui.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_238169116863",
-        "name": "GÓI XÔNG GIẢI CẢM",
-        "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-giai-cam.webp",
-        "options": {}
-      },
-      {
-        "id": "shopee_variant_286959241893",
-        "name": "GÓI XÔNG TẨY UẾ",
-        "sku": "",
-        "price": 46000,
-        "originalPrice": 65000,
-        "weight": 200,
-        "image": "/assets/products/uploads/combo-thao-moc-nong-am.webp",
-        "options": {}
+        "image": "/assets/products/uploads/que-thanh-phan-loai.webp",
+        "options": {
+          "Quy cách": "200g"
+        }
       }
     ],
-    "slug": "combo-thao-moc-xong-nha-phuong-lam-thanh-tay-xua-con-trung",
-    "seoTitle": "Combo thảo mộc khô xông nhà phối sẵn | Phương Lâm",
-    "seoDescription": "Combo thảo mộc khô phối sẵn theo gói: thư giãn, nhà mới, khử mùi, combo 12 loại… Dùng với bếp xông để xông nhà. Thành phần ghi trên từng gói.",
-    "code": "S13",
-    "reviews": [
-      {
-        "name": "tr***68",
-        "rating": 5,
-        "comment": "Sản phẩm đúng mô tả, 1 gói cũng nhiều dữ lắm tha hồ xông k biết khi nào hết, shop gói hàng kỹ, chuẩn bị hàng nhanh, thư cảm ơn dễ thương cực, lần đầu mua hài lòng lắm, sẽ tiếp tục ủng hộ shop",
-        "source": "Shopee",
-        "date": "2026-04-21",
-        "images": [
-          "/assets/reviews/22353875434-0-0.webp",
-          "/assets/reviews/22353875434-0-1.webp"
-        ]
-      },
-      {
-        "name": "p*****3",
-        "rating": 5,
-        "comment": "Shop đóng gói rất cẩn thận. Giao hàng nhanh. Mùi thảo mộc dễ chịu. Nếu dùng lâu thaya ổn mình sẽ quay lại mua",
-        "source": "Shopee",
-        "date": "2026-04-13",
-        "images": [
-          "/assets/reviews/22353875434-1-0.webp"
-        ]
-      },
-      {
-        "name": "v*****y",
-        "rating": 5,
-        "comment": "Shop đóng gói và giao hàng khá nhanh. Đủ hàng. Lá xông thơm. Nến nhỏ nhỏ mà cháy hơn 3 giờ, khá là ok.",
-        "source": "Shopee",
-        "date": "2026-01-31",
-        "images": [
-          "/assets/reviews/22353875434-2-0.webp"
-        ]
-      },
-      {
-        "name": "q*****k",
-        "rating": 5,
-        "comment": "Mùi thơm:very natural Chất lượng:well packed and good quality Không gian:suitable for larger rooms",
-        "source": "Shopee",
-        "date": "2026-02-23",
-        "images": [
-          "/assets/reviews/22353875434-3-0.webp"
-        ]
-      },
-      {
-        "name": "cy***in",
-        "rating": 5,
-        "comment": "Hàng ok đúng hàng đúng mẫu, thảo mộc khô thơm, xông tốt, shop phục vụ ok, bao bì đẹp, đóng gói kĩ.",
-        "source": "Shopee",
-        "date": "2026-02-26",
-        "images": [
-          "/assets/reviews/22353875434-4-0.webp",
-          "/assets/reviews/22353875434-4-1.webp"
-        ]
-      },
-      {
-        "name": "y*****8",
-        "rating": 5,
-        "comment": "nhận hàng nhanh và đốt lên mùi khá dễ chịu, sẽ quay lại mua thêm nhiều mùi khác nhau",
-        "source": "Shopee",
-        "date": "2026-07-21"
-      },
-      {
-        "name": "ng***11",
-        "rating": 5,
-        "comment": "Shop giao hàng nhanh… tư vấn hỗ trợ nhiệt tình, rất hài lòng ? Cám ơn bạn shop",
-        "source": "Shopee",
-        "date": "2026-04-03",
-        "images": [
-          "/assets/reviews/22353875434-6-0.webp"
-        ]
-      },
-      {
-        "name": "ng***68",
-        "rating": 5,
-        "comment": "Giống shop bán , mình lười chụp lên lấy ảnh đại đại kiếm xu vậy hâhhaha 😆😆😆",
-        "source": "Shopee",
-        "date": "2026-02-08"
-      },
-      {
-        "name": "a*****n",
-        "rating": 5,
-        "comment": "Sản phẩm đi đôi với chất lượng giá cả hợp lý, rất tiện ích đáng để mua",
-        "source": "Shopee",
-        "date": "2026-08-14"
-      }
-    ]
+    "slug": "que-thanh-xuat-khau-yen-bai-nau-an-pha-tra-thom-dam-tu-nhien",
+    "seoTitle": "Quế thanh Yên Bái khô, đã cạo vỏ | Phương Lâm",
+    "seoDescription": "Quế thanh Yên Bái khô nguyên thanh, đã cạo vỏ, thơm ấm. Dùng nấu phở, bò kho, pha trà quế hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
+    "code": "S51",
+    "reviews": []
   },
   {
     "id": "shopee_22080262041",

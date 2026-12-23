@@ -46,6 +46,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Thảo Mộc Xông order — 2026-12-23: Combo thảo mộc khô swapped with Quế thanh S51.
+
 Đèn xông S08 — 2026-12-23: cover is now `den-xong-2.webp` (three lamps); options and variants list "đèn + đế" first (left), "đèn lẻ" second (right).
 
 Tinh dầu S09 replaced by marketplace SP08 — 2026-12-23: 8 scents, new photos, same URL and reviews. Sheraton and Mộc Tê Trà Đào were dropped because SP08 does not have them. 29.000đ, Hilton and B Girl 21.000đ.

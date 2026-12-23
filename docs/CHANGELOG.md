@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-23 (herb category order)
+- Combo thảo mộc khô and Quế thanh Yên Bái swapped places in Thảo Mộc Xông.
+
 ## 2026-12-23 (new home posters)
 - Six posters chosen by the owner (four new, extended to 1536 × 1024 on white without redrawing) and a new Combo Xông Nhà category photo.
 
