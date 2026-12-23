@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23 (oil lamp cover)
+- Đèn xông tinh dầu: new cover photo, lamp with candle holder listed on the left and lamp only on the right.
+
+## 2026-12-23 (hotel scent oils)
+- Tinh dầu khách sạn 10ml now matches the marketplace listing: 8 scents with new photos.
+
 ## 2026-12-23 (category bar order)
 - Phụ Kiện Xông moved to the end of the category bar and of the homepage category grid.
 

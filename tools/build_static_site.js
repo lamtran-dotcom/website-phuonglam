@@ -2033,7 +2033,7 @@ const categorySeoContent = {
       ['Xem hướng dẫn trước khi sử dụng', 'Tham khảo hướng dẫn dùng bếp xông và hướng dẫn riêng của sản phẩm. Đặt dụng cụ chắc chắn trên bề mặt chịu nhiệt, giữ khoảng cách với vật dễ cháy và đợi bếp nguội trước khi di chuyển hoặc vệ sinh.'],
       ["Cách dùng đèn xông tinh dầu bằng nến", "Đặt nến tealight vào khoang đốt, đổ nước ấm vào chén phía trên, nhỏ vài giọt tinh dầu, rồi châm nến. Thêm nước khi gần cạn, không để chén khô. Đèn gốm có mẫu hoa trắng nhỏ, hoa trắng to, búp sen và đài sen, không cần điện."],
       ["Đế gốm đựng nến dùng làm gì?", "Đế gốm có cán dài để đưa nến vào và lấy nến ra khỏi lòng bếp hoặc đèn mà không chạm tay vào phần nóng; có màu trắng hoặc đen."],
-      ["Tinh dầu thơm phòng 12 mùi", "Chai thủy tinh 10 ml với 12 mùi như sả, trà trắng, oải hương, gỗ đàn hương, hoa lê. Nhỏ 3–5 giọt vào đèn xông đã có nước. Dùng nơi thông thoáng; với trẻ nhỏ, phụ nữ mang thai, người hen suyễn và thú cưng nên dùng ít và hỏi ý kiến bác sĩ khi cần."],
+      ["Tinh dầu thơm phòng 8 mùi", "Chai thủy tinh 10 ml với 8 mùi như sả, trà trắng, oải hương, Hilton, Coco. Nhỏ 3–5 giọt vào đèn xông đã có nước. Dùng nơi thông thoáng; với trẻ nhỏ, phụ nữ mang thai, người hen suyễn và thú cưng nên dùng ít và hỏi ý kiến bác sĩ khi cần."],
     ],
     links: [
       ['/blog/huong-dan-xong/huong-dan-dung-bep-xong-thao-moc/', 'Hướng dẫn dùng bếp xông thảo mộc'],

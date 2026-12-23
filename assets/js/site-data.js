@@ -4184,8 +4184,8 @@ const PRODUCTS = [
       {
         "name": "Phân loại",
         "values": [
-          "Đèn Lẻ",
-          "Đèn + Đế nến"
+          "Đèn + Đế nến",
+          "Đèn Lẻ"
         ]
       },
       {
@@ -4200,8 +4200,8 @@ const PRODUCTS = [
     ],
     "optionImages": {},
     "images": [
-      "/assets/products/uploads/den-xong-1.webp",
       "/assets/products/uploads/den-xong-2.webp",
+      "/assets/products/uploads/den-xong-1.webp",
       "/assets/products/uploads/den-xong-3.webp",
       "/assets/products/uploads/den-xong-4.webp",
       "/assets/products/uploads/den-xong-5.webp",
@@ -4210,16 +4210,16 @@ const PRODUCTS = [
     ],
     "variants": [
       {
-        "id": "shopee_variant_49699073017",
-        "name": "BÚP SEN + ĐẾ TRẮNG",
+        "id": "shopee_variant_49699073015",
+        "name": "ĐÈN NHỎ + ĐẾ TRẮNG",
         "sku": "1",
-        "price": 95000,
-        "originalPrice": 150000,
+        "price": 74000,
+        "originalPrice": 105000,
         "weight": 400,
-        "image": "/assets/products/uploads/pl-v-den-bupsende.webp",
+        "image": "/assets/products/uploads/pl-v-den-nhode.webp",
         "options": {
           "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "Búp sen"
+          "Kiểu dáng": "Hoa trắng nhỏ"
         }
       },
       {
@@ -4249,6 +4249,32 @@ const PRODUCTS = [
         }
       },
       {
+        "id": "shopee_variant_214581260521",
+        "name": "HOA TRẮNG TO",
+        "sku": "2",
+        "price": 90000,
+        "originalPrice": 129000,
+        "weight": 600,
+        "image": "/assets/products/uploads/pl-v-den-hoato.webp",
+        "options": {
+          "Phân loại": "Đèn Lẻ",
+          "Kiểu dáng": "Hoa trắng to"
+        }
+      },
+      {
+        "id": "shopee_variant_49699073017",
+        "name": "BÚP SEN + ĐẾ TRẮNG",
+        "sku": "1",
+        "price": 95000,
+        "originalPrice": 150000,
+        "weight": 400,
+        "image": "/assets/products/uploads/pl-v-den-bupsende.webp",
+        "options": {
+          "Phân loại": "Đèn + Đế nến",
+          "Kiểu dáng": "Búp sen"
+        }
+      },
+      {
         "id": "shopee_variant_214581260522",
         "name": "BÚP SEN",
         "sku": "2",
@@ -4259,32 +4285,6 @@ const PRODUCTS = [
         "options": {
           "Phân loại": "Đèn Lẻ",
           "Kiểu dáng": "Búp sen"
-        }
-      },
-      {
-        "id": "shopee_variant_385209422961",
-        "name": "ĐÀI SEN",
-        "sku": "2",
-        "price": 67000,
-        "originalPrice": 95000,
-        "weight": 500,
-        "image": "/assets/products/uploads/pl-v-den-daisen.webp",
-        "options": {
-          "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "Đài sen"
-        }
-      },
-      {
-        "id": "shopee_variant_49699073015",
-        "name": "ĐÈN NHỎ + ĐẾ TRẮNG",
-        "sku": "1",
-        "price": 74000,
-        "originalPrice": 105000,
-        "weight": 400,
-        "image": "/assets/products/uploads/pl-v-den-nhode.webp",
-        "options": {
-          "Phân loại": "Đèn + Đế nến",
-          "Kiểu dáng": "Hoa trắng nhỏ"
         }
       },
       {
@@ -4301,16 +4301,16 @@ const PRODUCTS = [
         }
       },
       {
-        "id": "shopee_variant_214581260521",
-        "name": "HOA TRẮNG TO",
+        "id": "shopee_variant_385209422961",
+        "name": "ĐÀI SEN",
         "sku": "2",
-        "price": 90000,
-        "originalPrice": 129000,
-        "weight": 600,
-        "image": "/assets/products/uploads/pl-v-den-hoato.webp",
+        "price": 67000,
+        "originalPrice": 95000,
+        "weight": 500,
+        "image": "/assets/products/uploads/pl-v-den-daisen.webp",
         "options": {
           "Phân loại": "Đèn Lẻ",
-          "Kiểu dáng": "Hoa trắng to"
+          "Kiểu dáng": "Đài sen"
         }
       }
     ],
@@ -5531,12 +5531,12 @@ const PRODUCTS = [
     "slug": "tinh-dau-thom-phong-khach-san-khu-mui-thu-gian-cao-cap",
     "sku": "SP-24604156053",
     "categoryId": "bep-xong",
-    "name": "Tinh dầu thơm phòng hương khách sạn 10ml, 12 mùi – Phương Lâm",
+    "name": "Tinh dầu thơm phòng hương khách sạn 10ml, 8 mùi – Phương Lâm",
     "price": 21000,
     "originalPrice": 30000,
-    "shortDesc": "Tinh dầu thơm phòng chai 10ml với 12 mùi hương theo phong cách khách sạn và resort; nhỏ vào đèn xông hoặc máy khuếch tán.",
-    "seoTitle": "Tinh dầu thơm phòng khách sạn 10ml, 12 mùi | Phương Lâm",
-    "seoDescription": "Tinh dầu thơm phòng 10ml hương khách sạn, 12 mùi: Hilton, Sheraton, Coco, Holiday, oải hương, gỗ đàn hương… Nhỏ vào đèn xông hoặc máy khuếch tán. Xem giá.",
+    "shortDesc": "Tinh dầu thơm phòng chai 10ml với 8 mùi hương theo phong cách khách sạn và resort; nhỏ vào đèn xông hoặc máy khuếch tán.",
+    "seoTitle": "Tinh dầu thơm phòng khách sạn 10ml, 8 mùi | Phương Lâm",
+    "seoDescription": "Tinh dầu thơm phòng 10ml hương khách sạn, 8 mùi: Hilton, Holiday, Coco, trà trắng, sả, oải hương… Nhỏ vào đèn xông hoặc máy khuếch tán. Xem giá.",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
@@ -5544,162 +5544,132 @@ const PRODUCTS = [
       {
         "name": "Mùi Hương",
         "values": [
-          "Sả🔥",
-          "Khách sạn Sheraton",
-          "Holiday🔥",
-          "Khánh Sạn Hilton🔥",
-          "Trà Trắng(Mùi Sang)🔥",
-          "Coco (Ngọt Ngào)",
-          "Mộc Tê Trà Đào",
-          "Oải Hương",
-          "B Girl ( Hoa Hồng )",
-          "Xô Thơm & Muối Biển🔥"
+          "Khách sạn Hilton",
+          "Xô thơm & muối biển",
+          "Holiday",
+          "Trà trắng",
+          "Sả",
+          "Oải hương",
+          "Coco (ngọt ngào)",
+          "B Girl (hoa hồng)"
         ]
       }
     ],
     "optionImages": {
       "Mùi Hương": {
-        "Sả🔥": "/assets/products/uploads/1791535181500-shopee-vn-11134207-81ztc-mtp9ddo3rojr4f.webp",
-        "Khách sạn Sheraton": "/assets/products/uploads/1791535182464-shopee-vn-11134207-81ztc-mlc575gudslf5a.webp",
-        "Holiday🔥": "/assets/products/uploads/1791535183257-shopee-vn-11134207-81ztc-mtp9atlreg3sba.webp",
-        "Khánh Sạn Hilton🔥": "/assets/products/uploads/1791535184186-shopee-vn-11134207-81ztc-mtp9ail1sjr711.webp",
-        "Trà Trắng(Mùi Sang)🔥": "/assets/products/uploads/1791535185250-shopee-vn-11134207-81ztc-mtp9aqr8g9hmbe.webp",
-        "Coco (Ngọt Ngào)": "/assets/products/uploads/1791535179093-shopee-vn-11134207-820l4-mi8mwfaorh8m35.webp",
-        "Mộc Tê Trà Đào": "/assets/products/uploads/1791535186092-shopee-vn-11134207-81ztc-mtjc773j44qv19.webp",
-        "Oải Hương": "/assets/products/uploads/1791535187028-shopee-vn-11134207-81ztc-mtp9dpu2kphfc1.webp",
-        "B Girl ( Hoa Hồng )": "/assets/products/uploads/1791535187949-shopee-vn-11134207-81ztc-mlc53qh26adgec.webp",
-        "Xô Thơm & Muối Biển🔥": "/assets/products/uploads/1791535188768-shopee-vn-11134207-81ztc-mtp9dmtvvdage2.webp"
+        "Khách sạn Hilton": "/assets/products/uploads/tinh-dau-khach-san-mui-hilton.webp",
+        "Xô thơm & muối biển": "/assets/products/uploads/tinh-dau-khach-san-mui-xo-thom-muoi-bien.webp",
+        "Holiday": "/assets/products/uploads/tinh-dau-khach-san-mui-holiday.webp",
+        "Trà trắng": "/assets/products/uploads/tinh-dau-khach-san-mui-tra-trang.webp",
+        "Sả": "/assets/products/uploads/tinh-dau-khach-san-mui-sa.webp",
+        "Oải hương": "/assets/products/uploads/tinh-dau-khach-san-mui-oai-huong.webp",
+        "Coco (ngọt ngào)": "/assets/products/uploads/tinh-dau-khach-san-mui-coco.webp",
+        "B Girl (hoa hồng)": "/assets/products/uploads/tinh-dau-khach-san-mui-b-girl.webp"
       }
     },
     "images": [
-      "/assets/products/uploads/1791535174232-shopee-vn-11134207-81ztc-mtjcfh2rp81tfb.webp",
-      "/assets/products/uploads/1791535175326-shopee-vn-11134207-820l4-mhj8g7l5cmwy87.webp",
-      "/assets/products/uploads/1791535176210-shopee-vn-11134207-820l4-mi8n6t5hrsw179.webp",
-      "/assets/products/uploads/1791535177306-shopee-vn-11134207-820l4-mhj8g9usos1wc8.webp",
-      "/assets/products/uploads/1791535178313-shopee-vn-11134207-81ztc-mlc57xq4l4w836.webp",
-      "/assets/products/uploads/1791535179093-shopee-vn-11134207-820l4-mi8mwfaorh8m35.webp",
-      "/assets/products/uploads/1791535179932-shopee-vn-11134207-820l4-mi8mwbkw4qo75f.webp",
-      "/assets/products/uploads/1791535180704-shopee-vn-11134207-820l4-mi8mwgus31u034.webp"
+      "/assets/products/uploads/tinh-dau-khach-san-bia.webp",
+      "/assets/products/uploads/tinh-dau-khach-san-cach-dung.webp",
+      "/assets/products/uploads/tinh-dau-khach-san-khong-gian.webp",
+      "/assets/products/uploads/tinh-dau-khach-san-luu-y.webp",
+      "/assets/products/uploads/tinh-dau-khach-san-den-xong.webp",
+      "/assets/products/uploads/tinh-dau-khach-san-5-mui.webp"
     ],
     "variants": [
       {
-        "id": "shopee_variant_401559511963",
-        "name": "Sả🔥",
-        "sku": "",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535181500-shopee-vn-11134207-81ztc-mtp9ddo3rojr4f.webp",
-        "options": {
-          "Mùi Hương": "Sả🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_360296129288",
-        "name": "Khách sạn Sheraton",
-        "sku": "537671_resort_sheraton",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535182464-shopee-vn-11134207-81ztc-mlc575gudslf5a.webp",
-        "options": {
-          "Mùi Hương": "Khách sạn Sheraton"
-        }
-      },
-      {
-        "id": "shopee_variant_440296119909",
-        "name": "Holiday🔥",
-        "sku": "537671_am_ap_que_thong",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535183257-shopee-vn-11134207-81ztc-mtp9atlreg3sba.webp",
-        "options": {
-          "Mùi Hương": "Holiday🔥"
-        }
-      },
-      {
         "id": "shopee_variant_250211429868",
-        "name": "Khánh Sạn Hilton🔥",
-        "sku": "537671_khanh_san_hilton",
+        "name": "Khách sạn Hilton",
+        "sku": "782101_khanh_san_hilton",
         "price": 21000,
         "originalPrice": 30000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791535184186-shopee-vn-11134207-81ztc-mtp9ail1sjr711.webp",
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-hilton.webp",
         "options": {
-          "Mùi Hương": "Khánh Sạn Hilton🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_440296119910",
-        "name": "Trà Trắng(Mùi Sang)🔥",
-        "sku": "537671_tra_trang_mui_sang",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535185250-shopee-vn-11134207-81ztc-mtp9aqr8g9hmbe.webp",
-        "options": {
-          "Mùi Hương": "Trà Trắng(Mùi Sang)🔥"
-        }
-      },
-      {
-        "id": "shopee_variant_440296119908",
-        "name": "Coco (Ngọt Ngào)",
-        "sku": "537671_coco_ngot_ngao",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535179093-shopee-vn-11134207-820l4-mi8mwfaorh8m35.webp",
-        "options": {
-          "Mùi Hương": "Coco (Ngọt Ngào)"
-        }
-      },
-      {
-        "id": "shopee_variant_361547868181",
-        "name": "Mộc Tê Trà Đào",
-        "sku": "",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535186092-shopee-vn-11134207-81ztc-mtjc773j44qv19.webp",
-        "options": {
-          "Mùi Hương": "Mộc Tê Trà Đào"
-        }
-      },
-      {
-        "id": "shopee_variant_401559511964",
-        "name": "Oải Hương",
-        "sku": "",
-        "price": 29000,
-        "originalPrice": 42000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535187028-shopee-vn-11134207-81ztc-mtp9dpu2kphfc1.webp",
-        "options": {
-          "Mùi Hương": "Oải Hương"
-        }
-      },
-      {
-        "id": "shopee_variant_440296119912",
-        "name": "B Girl ( Hoa Hồng )",
-        "sku": "537671_hoa_le_anh",
-        "price": 21000,
-        "originalPrice": 30000,
-        "weight": 200,
-        "image": "/assets/products/uploads/1791535187949-shopee-vn-11134207-81ztc-mlc53qh26adgec.webp",
-        "options": {
-          "Mùi Hương": "B Girl ( Hoa Hồng )"
+          "Mùi Hương": "Khách sạn Hilton"
         }
       },
       {
         "id": "shopee_variant_401559511962",
-        "name": "Xô Thơm & Muối Biển🔥",
-        "sku": "",
+        "name": "Xô thơm & muối biển",
+        "sku": "782101_xo_thom_muoi_bien",
         "price": 29000,
         "originalPrice": 42000,
         "weight": 200,
-        "image": "/assets/products/uploads/1791535188768-shopee-vn-11134207-81ztc-mtp9dmtvvdage2.webp",
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-xo-thom-muoi-bien.webp",
         "options": {
-          "Mùi Hương": "Xô Thơm & Muối Biển🔥"
+          "Mùi Hương": "Xô thơm & muối biển"
+        }
+      },
+      {
+        "id": "shopee_variant_440296119909",
+        "name": "Holiday",
+        "sku": "782101_holiday",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 200,
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-holiday.webp",
+        "options": {
+          "Mùi Hương": "Holiday"
+        }
+      },
+      {
+        "id": "shopee_variant_440296119910",
+        "name": "Trà trắng",
+        "sku": "782101_tra_trang_mui_sang",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 200,
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-tra-trang.webp",
+        "options": {
+          "Mùi Hương": "Trà trắng"
+        }
+      },
+      {
+        "id": "shopee_variant_401559511963",
+        "name": "Sả",
+        "sku": "782101_sa",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 200,
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-sa.webp",
+        "options": {
+          "Mùi Hương": "Sả"
+        }
+      },
+      {
+        "id": "shopee_variant_401559511964",
+        "name": "Oải hương",
+        "sku": "782101_oai_huong",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 200,
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-oai-huong.webp",
+        "options": {
+          "Mùi Hương": "Oải hương"
+        }
+      },
+      {
+        "id": "shopee_variant_440296119908",
+        "name": "Coco (ngọt ngào)",
+        "sku": "782101_coco_ngot_ngao",
+        "price": 29000,
+        "originalPrice": 42000,
+        "weight": 200,
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-coco.webp",
+        "options": {
+          "Mùi Hương": "Coco (ngọt ngào)"
+        }
+      },
+      {
+        "id": "shopee_variant_440296119912",
+        "name": "B Girl (hoa hồng)",
+        "sku": "782101_b_girl_hoa_hong",
+        "price": 21000,
+        "originalPrice": 30000,
+        "weight": 200,
+        "image": "/assets/products/uploads/tinh-dau-khach-san-mui-b-girl.webp",
+        "options": {
+          "Mùi Hương": "B Girl (hoa hồng)"
         }
       }
     ],
