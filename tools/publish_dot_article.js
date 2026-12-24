@@ -211,6 +211,47 @@ const applyEdits = ({ html, category, slug, sua, pageExists }) => {
   return { errors: [...new Set(errors)], html: head + body + html.slice(range[1]) };
 };
 
+// Category pages are rebuilt from data/category-content.json, so an edit changes that file, never the page or its products.
+// sua = { tieu_de?, mo_ta?, thay: [{ cu, moi }] }, all plain text; `cu` must sit inside one paragraph of the guide.
+const editCategoryText = ({ slug, sua, siteRoot = root, build = true }) => {
+  const file = path.join(siteRoot, 'data', 'category-content.json');
+  const content = JSON.parse(fs.readFileSync(file, 'utf8'));
+  if (!Object.hasOwn(content, slug)) throw new Error('Không có danh mục này trên website');
+  const page = content[slug];
+  const { tieu_de: title, mo_ta: description, thay = [] } = sua || {};
+  const errors = [];
+  if (!Array.isArray(thay) || thay.length > 20 || !(thay.length || title || description)) errors.push('Cần từ 1 đến 20 chỗ sửa');
+  else if (thay.some((edit) => typeof edit?.cu !== 'string' || typeof edit.moi !== 'string' || edit.cu.length < 10 || edit.cu === edit.moi)) errors.push('Mỗi chỗ sửa cần `cu` từ 10 ký tự và `moi` khác `cu`');
+  else if ([title, description, ...thay.map((edit) => edit.moi)].some((text) => text !== undefined && (typeof text !== 'string' || /[<>"&\n]/.test(text)))
+    || [title, description].some((text) => text !== undefined && !text.trim())) errors.push('Trang danh mục chỉ nhận chữ thường trên một dòng, không có < > " &');
+  else {
+    const allText = () => [page.title, page.description, ...page.sections.flat()].join('\n');
+    const known = new Set(checkText(allText()));
+    for (const { cu, moi } of thay) {
+      const label = `"${cu.slice(0, 60)}"`;
+      const count = page.sections.reduce((sum, [, text]) => sum + text.split(cu).length - 1, 0);
+      const section = page.sections.find(([, text]) => text.includes(cu));
+      if (count !== 1) errors.push(`Đoạn ${label} ${count ? 'có nhiều hơn một lần' : 'không có'} trong phần hướng dẫn`);
+      // The Worker may ask twice; an edit that keeps its old text would then be added twice.
+      else if (moi.includes(cu) && section[1].includes(moi)) errors.push(`Đoạn ${label} đã được sửa rồi`);
+      else if (section[1].trim() === cu.trim() && !moi.trim()) errors.push(`Đoạn ${label} là cả một mục, không bỏ trống được`);
+      else section[1] = section[1].replace(cu, () => moi);
+    }
+    if (title) page.title = title;
+    if (description) page.description = description;
+    errors.push(...checkText(allText()).filter((error) => !known.has(error)));
+  }
+  if (errors.length) throw new Error(`Bản sửa của Dot bị từ chối:\n- ${errors.join('\n- ')}`);
+  fs.writeFileSync(file, `${JSON.stringify(content, null, 2)}\n`);
+  if (build) buildSite(siteRoot);
+  return { meta: { url: `${siteUrl}/danh-muc/${slug}/` } };
+};
+
+const buildSite = (siteRoot) => {
+  const result = spawnSync(process.execPath, [path.join(siteRoot, 'tools', 'build_static_site.js')], { cwd: siteRoot, encoding: 'utf8' });
+  if (result.status !== 0) throw new Error(result.stderr || 'Build website thất bại');
+};
+
 const editDotArticle = ({ category, slug, sua, gio, siteRoot = root, build = true }) => {
   const { pageExists } = readSite(siteRoot);
   if (!categories.includes(category) || !/^[a-z0-9-]+$/.test(slug) || !pageExists(`/blog/${category}/${slug}/`)) throw new Error('Không có bài này trên website');
@@ -224,10 +265,7 @@ const editDotArticle = ({ category, slug, sua, gio, siteRoot = root, build = tru
   fs.writeFileSync(file, normalized.html);
   const siteDataPath = path.join(siteRoot, 'assets', 'js', 'site-data.js');
   replaceBlogPosts(siteDataPath, readBlogPosts(siteDataPath).map((post) => (post.slug === slug ? { ...post, title: normalized.meta.title, excerpt: normalized.meta.description } : post)));
-  if (build) {
-    const result = spawnSync(process.execPath, [path.join(siteRoot, 'tools', 'build_static_site.js')], { cwd: siteRoot, encoding: 'utf8' });
-    if (result.status !== 0) throw new Error(result.stderr || 'Build website thất bại');
-  }
+  if (build) buildSite(siteRoot);
   return { meta: normalized.meta };
 };
 
@@ -266,6 +304,7 @@ const download = async (url, maxBytes) => {
 
 const publishDotArticle = async (source) => {
   const { category, slug, html: htmlUrl, images: imageUrls, sua, gio } = JSON.parse((await download(source, MAX_JSON)).toString('utf8'));
+  if (sua && category === 'danh-muc') return editCategoryText({ slug, sua });
   if (sua) return editDotArticle({ category, slug, sua, gio });
   if (!Array.isArray(imageUrls) || imageUrls.length < 4 || imageUrls.length > 6) throw new Error('Bài phải có từ 4 đến 6 ảnh');
   const html = (await download(htmlUrl, MAX_HTML)).toString('utf8');
@@ -310,4 +349,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { applyEdits, checkArticle, checkText, editDotArticle, publicText, publishDotArticle, readSite };
+module.exports = { applyEdits, checkArticle, checkText, editCategoryText, editDotArticle, publicText, publishDotArticle, readSite };

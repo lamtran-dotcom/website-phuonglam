@@ -38,6 +38,7 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `tools/local_admin_server.js`: local admin server and save/build endpoints.
 - `tools/build_static_site.js`: static page generation and SEO build script.
 - `data/products.json`: source of truth for product catalog data.
+- `data/category-content.json`: title, description and guide text of the category pages (Dot edits it).
 - `data/settings.json`: homepage settings (featured, header images, category images, categories, shipping).
 - `assets/js/app.jsx`: source React UI for the client experience.
 - `assets/js/app.min.js`: built client script for production pages.
@@ -46,6 +47,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Dot may edit category page text — 2026-12-24 (owner decision): guide text, page title and description of every `/danh-muc/` page moved from `tools/build_static_site.js` to `data/category-content.json` (built pages identical). `editCategoryText` in `tools/publish_dot_article.js` changes that file only: plain text, no prices, no banned claims. Products, prices, photos, headings and links stay out of Dot's reach. The Dot Worker allows one category edit a day, announced on Telegram two hours before.
+
 Home and category photos — 2026-12-23: owner's picks from the local demo picker applied to `data/settings.json` and `data/home.json` (2 posters, 3 category photos, 4 bestseller photos). Square posters are padded to 1536 × 1024 with their own background, never redrawn. A new poster needs a `posters` entry with its `product` slug.
 
 Article links and facts after the product update — 2026-12-23: 24 live and 9 scheduled articles corrected (bồ kết, quế thanh, đại hồi, Thánh Giá and coffee sachet now link to their own pages; loose herbs 50/100 g; burners 10/13/16 cm; no prices; the shop sells no lighters). In articles, "bếp xông / bộ xông thảo mộc" links go to `/danh-muc/combo/`, because `/danh-muc/bep-xong/` only lists oil lamps and tinh dầu. No slug, H1 or title changed.

@@ -5,7 +5,7 @@ const http = require('http');
 const os = require('os');
 const path = require('path');
 const test = require('node:test');
-const { applyEdits, checkArticle, checkText, editDotArticle } = require('./publish_dot_article');
+const { applyEdits, checkArticle, checkText, editCategoryText, editDotArticle } = require('./publish_dot_article');
 const { runScheduledPublish } = require('./publish_scheduled_posts');
 
 const slug = 'bai-cua-dot';
@@ -214,6 +214,35 @@ test('a real article is edited in place once, keeping its publish date and place
     const slugs = (dir) => [...fs.readFileSync(path.join(dir, 'assets/js/site-data.js'), 'utf8').split('const BLOG_POSTS')[1].matchAll(/"slug": "([^"]+)"/g)].map((match) => match[1]);
     assert.deepEqual(slugs(root), slugs(real));
     assert.throws(run, /đã được sửa/);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('category text is edited once, in plain text only', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'phuonglam-dot-category-'));
+  const file = path.join(root, 'data', 'category-content.json');
+  const before = { 'nen-ly': { title: 'T', heading: 'H', description: 'D', sections: [['An toàn', 'Khi đi vắng lâu, nên tắt nến. Chờ ly nguội.'], ['Màu', 'Có màu vàng và đỏ.']], links: [] }, combo: { sections: [] } };
+  try {
+    fs.mkdirSync(path.dirname(file));
+    fs.writeFileSync(file, JSON.stringify(before));
+    const run = (cu, moi, slug = 'nen-ly') => editCategoryText({ slug, sua: { thay: [{ cu, moi }] }, siteRoot: root, build: false });
+    for (const [cu, moi, message] of [
+      ['Không có câu này', 'x', /không có trong/],
+      ['Chờ ly nguội.', '<b>Chờ</b>', /chữ thường/],
+      ['Chờ ly nguội.', 'Hộp này 120k.', /ghi giá/],
+      ['Có màu vàng và đỏ.', '', /bỏ trống/],
+    ]) assert.throws(() => run(cu, moi), message);
+    assert.throws(() => run('Chờ ly nguội.', 'x', 'khong-co'), /Không có danh mục/);
+    assert.throws(() => run('Chờ ly nguội.', 'x', 'constructor'), /Không có danh mục/);
+    assert.deepEqual(JSON.parse(fs.readFileSync(file, 'utf8')), before);
+    run('Khi đi vắng lâu, nên tắt nến.', 'Tắt nến trước khi rời phòng.');
+    run('Chờ ly nguội.', 'Chờ ly nguội. Thêm $ thôi');
+    assert.throws(() => run('Chờ ly nguội.', 'Chờ ly nguội. Thêm $ thôi'), /đã được sửa/);
+    const after = JSON.parse(fs.readFileSync(file, 'utf8'));
+    assert.equal(after['nen-ly'].sections[0][1], 'Tắt nến trước khi rời phòng. Chờ ly nguội. Thêm $ thôi');
+    assert.deepEqual(after['nen-ly'].sections[1], before['nen-ly'].sections[1]);
+    assert.deepEqual(after.combo, before.combo);
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }
