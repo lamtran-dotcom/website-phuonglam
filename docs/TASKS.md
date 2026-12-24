@@ -2,7 +2,7 @@
 
 ## Now
 - [ ] Limit express in the cart to inner TP.HCM districts (owner to give the list).
-- [ ] Align delivery times: checkout (3–5 days for miền Trung, miền Bắc) and policy page (1–3 days).
+- [x] Delivery times match in checkout, policy page and Product schema (2026-12-24).
 - [ ] Admin v2: add a field for `cardName`.
 
 - [x] Checkout street suggestions (TP.HCM, street → old district) + full-address paste parsing, no API key (2026-11-12).

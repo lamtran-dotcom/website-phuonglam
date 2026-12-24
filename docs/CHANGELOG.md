@@ -1,6 +1,7 @@
 # Changelog
 ## 2026-12-24 (storefront wording)
 - Applied docs/RA-SOAT-CAU-CHU.md: home, categories, popup, cart, checkout, support pages, short card names and first lines for 38 products, readable option labels.
+- Policy page and Product schema now use the checkout delivery times (up to 4–5 days for miền Bắc).
 - The cart says shipping is free only when the fee is 0. Removed the countdown on /cam-on/ and the 250k/200k example in the popup.
 
 ## 2026-12-24 (copy review)

@@ -60,7 +60,8 @@ test('policy and contact pages carry only confirmed facts and are listed for the
   assert.match(html['chinh-sach-doi-tra'], /chưa dùng/);
   assert.match(html['chinh-sach-doi-tra'], /còn nguyên bao bì/);
   assert.match(html['chinh-sach-van-chuyen'], /Hỏa tốc nội thành TP\.HCM<\/strong> trong 1 giờ/);
-  assert.match(html['chinh-sach-van-chuyen'], /1–3 ngày/);
+  assert.match(html['chinh-sach-van-chuyen'], /Miền Trung:<\/strong> 3–4 ngày/);
+  assert.match(html['chinh-sach-van-chuyen'], /Miền Bắc:<\/strong> 4–5 ngày/);
   // Header cart icon carries the hover mini-cart and the script that fills it.
   assert.match(html['lien-he'], /data-static-minicart/);
   assert.match(html['lien-he'], /renderMiniCart\(cart\)/);

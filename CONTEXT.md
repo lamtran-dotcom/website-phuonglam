@@ -52,7 +52,7 @@ Storefront wording applied — 2026-12-24 (owner approved all of `docs/RA-SOAT-C
 - `labels` on a product = `{ raw option or group name: text shown }`. Renaming an option in the admin drops its label, so the raw name shows. Cart items carry `selectedVariant.label`; orders still send the raw name.
 - `intro` and `more` in `data/category-content.json` = line under the H1 and the folded section title; `description` is only the meta description.
 - `getShippingPerk` in app.jsx says "miễn phí" only when the standard fee is 0.
-Open: express is inner TP.HCM only, but the cart still offers it for all TP.HCM (needs the owner's district list). Checkout says 3–5 days for miền Trung/miền Bắc, the policy page says 1–3 days.
+Open: express is inner TP.HCM only, but the cart still offers it for all TP.HCM (needs the owner's district list). Standard delivery (owner, 2026-12-24): TP.HCM 1–2 days, miền Nam 2–3, miền Trung 3–4, miền Bắc 4–5; same in checkout, the policy page and Product schema (1–5).
 
 Dot may edit category page text — 2026-12-24 (owner decision): guide text, page title and description of every `/danh-muc/` page moved from `tools/build_static_site.js` to `data/category-content.json` (built pages identical). `editCategoryText` in `tools/publish_dot_article.js` changes that file only: plain text, no prices, no banned claims. Products, prices, photos, headings and links stay out of Dot's reach. The Dot Worker allows one category edit a day, announced on Telegram two hours before.
 

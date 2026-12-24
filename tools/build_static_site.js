@@ -1084,7 +1084,7 @@ const offerShippingDetails = (price) => {
     '@type': 'OfferShippingDetails',
     shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'VN' },
     shippingRate: { '@type': 'MonetaryAmount', value: price >= s.smallOrderThreshold ? 0 : s.smallOrderFee, currency: 'VND' },
-    deliveryTime: { '@type': 'ShippingDeliveryTime', transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' } },
+    deliveryTime: { '@type': 'ShippingDeliveryTime', transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 5, unitCode: 'DAY' } },
   };
 };
 
@@ -2116,10 +2116,12 @@ const INFO_PAGES = [
     path: 'chinh-sach-van-chuyen',
     title: 'Chính sách vận chuyển | Phương Lâm',
     breadcrumb: 'Chính sách vận chuyển',
-    description: 'Phương Lâm giao hỏa tốc 1 giờ nội thành TP.HCM, giao 1–3 ngày ngoại thành và các tỉnh tùy khu vực. Phí vận chuyển hiển thị khi thanh toán.',
+    description: 'Phương Lâm giao hỏa tốc 1 giờ nội thành TP.HCM, giao thường 1–5 ngày tùy khu vực. Phí vận chuyển hiển thị khi thanh toán.',
     h1: 'Chính sách vận chuyển',
-    lead: 'Giao thường toàn quốc trong 1–3 ngày tùy khu vực.',
+    lead: 'Giao thường toàn quốc trong 1–5 ngày tùy khu vực.',
     sections: [
+      // Same times as getStandardDeliveryNote in assets/js/app.jsx.
+      { h2: 'Thời gian giao thường', html: '<ul><li><strong>TP.HCM:</strong> 1–2 ngày.</li><li><strong>Miền Nam:</strong> 2–3 ngày.</li><li><strong>Miền Trung:</strong> 3–4 ngày.</li><li><strong>Miền Bắc:</strong> 4–5 ngày.</li></ul>' },
       { h2: 'Phí giao hàng', html: '{{SHIPPING_RULE}}<p>Bạn sẽ thấy phí giao hàng trước khi đặt đơn.</p>' },
       { h2: 'Hàng bị hỏng hoặc vỡ khi giao', html: '<p>Phương Lâm đổi sản phẩm mới theo <a href="/chinh-sach-doi-tra/">chính sách đổi trả</a>.</p>' },
     ],
