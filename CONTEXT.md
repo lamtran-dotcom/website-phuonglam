@@ -47,6 +47,13 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Storefront wording applied — 2026-12-24 (owner approved all of `docs/RA-SOAT-CAU-CHU.md`): home, 10 categories (short sentence-case names), popup, cart, checkout, support pages, `/cam-on/` (countdown removed, 30% poster kept). Raw names stay for prices, orders, receipts and SEO; only the display changes:
+- `cardName` on a product = short name on cards. The product page keeps `name` as H1 and title. Admin v2 has no field for it yet: after renaming a product there, change `cardName` too. Duplicating a product copies it.
+- `labels` on a product = `{ raw option or group name: text shown }`. Renaming an option in the admin drops its label, so the raw name shows. Cart items carry `selectedVariant.label`; orders still send the raw name.
+- `intro` and `more` in `data/category-content.json` = line under the H1 and the folded section title; `description` is only the meta description.
+- `getShippingPerk` in app.jsx says "miễn phí" only when the standard fee is 0.
+Open: express is inner TP.HCM only, but the cart still offers it for all TP.HCM (needs the owner's district list). Checkout says 3–5 days for miền Trung/miền Bắc, the policy page says 1–3 days.
+
 Dot may edit category page text — 2026-12-24 (owner decision): guide text, page title and description of every `/danh-muc/` page moved from `tools/build_static_site.js` to `data/category-content.json` (built pages identical). `editCategoryText` in `tools/publish_dot_article.js` changes that file only: plain text, no prices, no banned claims. Products, prices, photos, headings and links stay out of Dot's reach. The Dot Worker allows one category edit a day, announced on Telegram two hours before.
 
 Home and category photos — 2026-12-23: owner's picks from the local demo picker applied to `data/settings.json` and `data/home.json` (2 posters, 3 category photos, 4 bestseller photos). Square posters are padded to 1536 × 1024 with their own background, never redrawn. A new poster needs a `posters` entry with its `product` slug.

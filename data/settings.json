@@ -43,17 +43,17 @@
   "categories": [
     {
       "id": "nen-thom",
-      "name": "Nến Xông",
+      "name": "Nến tealight",
       "icon": "🕯️"
     },
     {
       "id": "combo",
-      "name": "Combo Xông Nhà",
+      "name": "Bếp và bộ xông",
       "icon": "🎁"
     },
     {
       "id": "thao-moc-xong",
-      "name": "Thảo Mộc Xông",
+      "name": "Thảo mộc",
       "icon": "🌿"
     },
     {
@@ -68,27 +68,27 @@
     },
     {
       "id": "bep-xong",
-      "name": "Đèn Xông Tinh Dầu",
+      "name": "Đèn và tinh dầu",
       "icon": "🔥"
     },
     {
       "id": "nu-tram",
-      "name": "Nụ Trầm",
+      "name": "Nụ trầm",
       "icon": "🌸"
     },
     {
       "id": "nen-tru",
-      "name": "Nến Trụ",
+      "name": "Nến trụ",
       "icon": "🕯"
     },
     {
       "id": "nen-ly",
-      "name": "Nến Ly",
+      "name": "Nến ly",
       "icon": "🫙"
     },
     {
       "id": "phu-kien",
-      "name": "Phụ Kiện Xông",
+      "name": "Phụ kiện",
       "icon": "✨"
     }
   ]

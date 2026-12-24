@@ -1,4 +1,11 @@
 # Changelog
+## 2026-12-24 (storefront wording)
+- Applied docs/RA-SOAT-CAU-CHU.md: home, categories, popup, cart, checkout, support pages, short card names and first lines for 38 products, readable option labels.
+- The cart says shipping is free only when the fee is 0. Removed the countdown on /cam-on/ and the 250k/200k example in the popup.
+
+## 2026-12-24 (copy review)
+- Added docs/RA-SOAT-CAU-CHU.md with Vietnamese proposals for the public shop, excluding articles. No deployment.
+
 
 ## 2026-12-23 (home and category photos)
 - Photos chosen by the owner: tealight box poster, new Palo Santo poster (seven posters now), Nến Xông and Gỗ thơm category photos, and new bestseller photos for the full burner set, the oil lamp and the herb combo.

@@ -67,3 +67,18 @@ test('the street list file, when present, uses the same district names as the fo
   assert.ok(Object.keys(data.streets).length > 1000);
   assert.deepEqual(data.streets['Khuông Việt'].map((i) => data.districts[i]), ['Quận Tân Phú']);
 });
+
+test('the cart promises free shipping only when the standard fee is 0', () => {
+  const sandbox = {};
+  vm.runInNewContext([
+    "const isHoChiMinhCity = (city) => city === 'TP.HCM';",
+    slice('const BAKED_SHIPPING', 'const CHECKOUT_AUTOCOMPLETE'),
+    'this.perk = getShippingPerk;',
+  ].join('\n'), sandbox);
+  const perk = (price, kg, city) => sandbox.perk([{ price, qty: 1, weight: kg * 1000 }], city).replace(/\u00a0/g, ' ');
+  assert.equal(perk(200000, 2), 'Đơn của bạn được miễn phí giao thường');
+  assert.equal(perk(100000, 2), 'Mua thêm 50.000 đ để được miễn phí giao thường');
+  assert.equal(perk(200000, 4), 'Chọn tỉnh, thành để xem phí giao hàng');
+  assert.equal(perk(200000, 4, 'TP.HCM'), 'Đơn của bạn được miễn phí giao thường');
+  assert.equal(perk(200000, 4, 'Đà Nẵng'), 'Phí giao thường 16.000 đ, vì đơn nặng hơn 3 kg');
+});

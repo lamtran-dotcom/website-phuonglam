@@ -56,10 +56,10 @@ test('policy and contact pages carry only confirmed facts and are listed for the
   ]);
   const html = Object.fromEntries(INFO_PAGES.map(page => [page.path, renderInfoPage(page)]));
   assert.match(html['chinh-sach-doi-tra'], /7 ngày/);
-  assert.match(html['chinh-sach-doi-tra'], /miễn phí đổi trả/i);
-  assert.match(html['chinh-sach-doi-tra'], /chưa sử dụng/);
+  assert.match(html['chinh-sach-doi-tra'], /đổi trả miễn phí/i);
+  assert.match(html['chinh-sach-doi-tra'], /chưa dùng/);
   assert.match(html['chinh-sach-doi-tra'], /còn nguyên bao bì/);
-  assert.match(html['chinh-sach-van-chuyen'], /hỏa tốc trong 1 giờ/);
+  assert.match(html['chinh-sach-van-chuyen'], /Hỏa tốc nội thành TP\.HCM<\/strong> trong 1 giờ/);
   assert.match(html['chinh-sach-van-chuyen'], /1–3 ngày/);
   // Header cart icon carries the hover mini-cart and the script that fills it.
   assert.match(html['lien-he'], /data-static-minicart/);
@@ -205,4 +205,22 @@ test('the photo strip leaves variant photos to the option boxes', () => {
   });
   assert.equal((html.match(/data-thumb-src="/g) || []).length, 2);
   assert.match(html, /variant-pill-thumb" src="\/assets\/products\/uploads\/red\.webp"/);
+});
+
+test('display labels change only what customers read; the cart still carries the raw variant name', () => {
+  const { renderProductPage } = require('./build_static_site');
+  const html = renderProductPage({
+    categoryName: 'Thử',
+    product: {
+      id: 'x', name: 'Nến', slug: 'nen', price: 1000, categoryId: 'nen-thom', description: 'Nến',
+      labels: { 'Số lượng': 'Số viên', 'Hộp 10V': '10 viên' },
+      optionGroups: [{ name: 'Số lượng', values: ['Hộp 10V'] }],
+      variants: [{ id: 'v1', name: 'Hộp 10V', price: 1000, options: { 'Số lượng': 'Hộp 10V' } }],
+    },
+  });
+  assert.match(html, /data-option-value="Hộp 10V"/);
+  assert.match(html, /<span class="variant-pill-text">10 viên<\/span>/);
+  assert.match(html, /Số viên \(/);
+  assert.match(html, /"name":"Hộp 10V"[^}]*\}?,?[^}]*"label":"10 viên"/);
+  assert.match(html, /choiceNames = \["số viên"\]/);
 });

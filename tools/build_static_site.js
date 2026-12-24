@@ -27,14 +27,14 @@ const paths = {
 };
 
 const categoryFallback = {
-  'nen-thom': 'Nến Xông',
-  combo: 'Combo Xông Nhà',
-  'thao-moc-xong': 'Thảo Mộc Xông',
-  'bep-xong': 'Đèn Xông Tinh Dầu',
-  'nu-tram': 'Nụ Trầm',
-  'nen-tru': 'Nến Trụ',
-  'nen-ly': 'Nến Ly',
-  'phu-kien': 'Phụ Kiện Xông',
+  'nen-thom': 'Nến tealight',
+  combo: 'Bếp và bộ xông',
+  'thao-moc-xong': 'Thảo mộc',
+  'bep-xong': 'Đèn và tinh dầu',
+  'nu-tram': 'Nụ trầm',
+  'nen-tru': 'Nến trụ',
+  'nen-ly': 'Nến ly',
+  'phu-kien': 'Phụ kiện',
 };
 
 const categoryAliases = {
@@ -463,6 +463,14 @@ const renderProductContentSection = ({ id, title, blocks, productName, className
   return `<section class="content product-content-section ${className}" id="${id}"><h2>${title}</h2>${content}</section>`;
 };
 
+// Display text only (product.labels = { raw: shown }); data attributes, ids, orders and receipts keep the raw names.
+const labelOf = (product, value) => product.labels?.[value] || value;
+const groupLabel = (product, name) => product.labels?.[name] || sentenceCase(displayGroupName(name));
+const variantLabel = (product, variant, groups) => {
+  const values = groups.map((group) => variant.options?.[group.name]).filter(Boolean);
+  return (values.length ? values : [variant.name]).map((value) => labelOf(product, value)).join(' · ');
+};
+
 const getStaticOptionImage = (product, variants, groupName, value) => {
   const optionImages = product.optionImages && typeof product.optionImages === 'object' ? product.optionImages : {};
   if (typeof optionImages[`${groupName}:${value}`] === 'string') return optionImages[`${groupName}:${value}`];
@@ -471,12 +479,12 @@ const getStaticOptionImage = (product, variants, groupName, value) => {
   return variants.find((variant) => variant.options?.[groupName] === value && variant.image)?.image || '';
 };
 
-const renderStaticVariantPill = ({ value, image = '', attrs = '' }) => {
+const renderStaticVariantPill = ({ value, label = value, image = '', attrs = '' }) => {
   const thumb = image
     ? `\n          <img class="variant-pill-thumb" src="${escapeHtml(image)}"${responsiveImageAttrs(image, '(max-width: 820px) 46px, 54px')} alt="" loading="lazy" />`
     : '';
   return `<button class="variant-pill" type="button" aria-pressed="false" data-option-value="${escapeHtml(value)}"${attrs}>${thumb}
-          <span class="variant-pill-text">${escapeHtml(value)}</span>
+          <span class="variant-pill-text">${escapeHtml(label)}</span>
         </button>`;
 };
 
@@ -892,7 +900,7 @@ const renderStaticRuntimeScript = () => `<script>
         if (typeof imageSrc === 'string') img.src = imageSrc;
         const info = el('span', 'seo-minicart-info');
         info.append(el('span', 'seo-minicart-name', item.name || 'Sản phẩm'));
-        if (item.selectedVariant?.name) info.append(el('span', 'seo-minicart-variant', item.selectedVariant.name));
+        if (item.selectedVariant?.name) info.append(el('span', 'seo-minicart-variant', item.selectedVariant.label || item.selectedVariant.name));
         info.append(el('span', 'seo-minicart-price', Number(item.qty || 0) + ' × ' + money(item.price)));
         row.append(img, info);
         list.append(row);
@@ -925,7 +933,7 @@ const renderStaticRuntimeScript = () => `<script>
   };
   document.addEventListener('phuonglam-cart-updated', (event) => {
     updateCartCount();
-    showToast(event.detail?.message || 'Đã thêm vào giỏ hàng.');
+    showToast(event.detail?.message || 'Đã thêm vào giỏ.');
   });
   window.addEventListener('storage', (event) => {
     if (event.key === 'phuonglam-cart') updateCartCount();
@@ -1018,7 +1026,7 @@ const renderSiteHeader = () => `<header class="seo-header">
   </header>`;
 
 const renderSiteFooter = () => `<footer class="ft"><div class="ft-in">
-      <div class="ft-dau"><p class="ft-ten">Phương Lâm</p><p>Nến thơm, nến tealight và thảo mộc xông tự nhiên.</p>
+      <div class="ft-dau"><p class="ft-ten">Phương Lâm</p><p>Nến, thảo mộc và bộ xông nhà.</p>
         <a class="nut nut-sang" href="${ZALO_URL}" rel="noopener">Nhắn Zalo ${ZALO_PHONE}</a></div>
       ${renderMenuGroups('ft-cot')}
       <div class="ft-cot"><p>Hỗ trợ</p><a href="/chinh-sach-doi-tra/">Chính sách đổi trả</a><a href="/chinh-sach-van-chuyen/">Chính sách vận chuyển</a><a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a><a href="/lien-he/">Liên hệ</a></div>
@@ -1314,10 +1322,10 @@ const trustShipping = () => {
 const renderTrustRow = () => {
   const s = trustShipping();
   return `<ul class="trust-row" aria-label="Chính sách mua hàng">
-      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg><span>Freeship đơn từ ${formatDong(s.smallOrderThreshold)}</span></a></li>
+      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg><span>Miễn phí giao thường từ ${formatDong(s.smallOrderThreshold)}</span></a></li>
       <li><a href="/chinh-sach-doi-tra/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"></path><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"></path></svg><span>Đổi trả trong 7 ngày</span></a></li>
       <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg><span>Thanh toán khi nhận hàng</span></a></li>
-      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg><span>Hỏa tốc 1 giờ TP.HCM +${formatDong(s.expressFee)}</span></a></li>
+      <li><a href="/chinh-sach-van-chuyen/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg><span>Hỏa tốc 1 giờ nội thành TP.HCM +${formatDong(s.expressFee)}</span></a></li>
     </ul>`;
 };
 
@@ -1349,10 +1357,11 @@ const renderStaticBuyBox = (product) => {
   const optionGroups = getStaticOptionGroups(product, variants);
   const optionFields = optionGroups.length ? `<div class="buy-options">
       ${optionGroups.map((group, index) => `<div class="variant-group${index > 0 ? ' variant-group-stacked' : ''}">
-        <div class="variant-label">${escapeHtml(sentenceCase(displayGroupName(group.name)))} (<span data-option-count>${group.values.length}</span>)</div>
+        <div class="variant-label">${escapeHtml(groupLabel(product, group.name))} (<span data-option-count>${group.values.length}</span>)</div>
         <div class="variant-options${splitColumns(group.values)}" data-option-pills data-option-index="${index}" data-option-name="${escapeHtml(group.name)}">
           ${group.values.map((value) => renderStaticVariantPill({
             value,
+            label: labelOf(product, value),
             image: index === 0 && optionGroups.length > 1 ? '' : getStaticOptionImage(product, variants, group.name, value),
           })).join('\n          ')}
         </div>
@@ -1360,10 +1369,11 @@ const renderStaticBuyBox = (product) => {
     </div>
     ` : '';
   const variantField = !optionGroups.length && variants.length ? `<div class="variant-group">
-      <div class="variant-label">Phân loại (${variants.length})</div>
+      <div class="variant-label">${escapeHtml(groupLabel(product, 'Phân loại'))} (${variants.length})</div>
       <div class="variant-options" data-variant-pills>
         ${variants.map((variant) => renderStaticVariantPill({
           value: variant.name,
+          label: labelOf(product, variant.name),
           image: variant.image,
           attrs: ` data-variant-id="${escapeHtml(variant.id)}"`,
         })).join('\n        ')}
@@ -1387,11 +1397,11 @@ const renderStaticBuyBox = (product) => {
       <div class="buy-row">
         <button class="buy-btn" type="submit">
           <svg class="buy-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M2.5 3h3l2.2 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 8H7"></path><path d="M9 11h6"></path><path d="M12 8v6"></path></svg>
-          <span>Thêm Vào Giỏ Hàng</span>
+          <span>Thêm vào giỏ</span>
         </button>
-        <button class="buy-now-btn" type="button" data-buy-now>Mua Ngay</button>
+        <button class="buy-now-btn" type="button" data-buy-now>Mua ngay</button>
       </div>
-      <p class="buy-zalo"><strong>Zalo:</strong> 0773829593</p>
+      <p class="buy-zalo"><strong>Zalo:</strong> ${ZALO_PHONE}</p>
     </div>
     <div class="buy-status" data-buy-status aria-live="polite"></div>
     ${renderTrustRow()}
@@ -1404,8 +1414,10 @@ const renderStaticBuyBox = (product) => {
 };
 
 const renderStaticBuyScript = (product) => {
-  const variants = normalizeProductVariants(product);
-  const optionGroups = getStaticOptionGroups(product, variants);
+  const optionGroups = getStaticOptionGroups(product);
+  const variants = normalizeProductVariants(product).map((variant) => ({ ...variant, label: variantLabel(product, variant, optionGroups) }));
+  const choiceNames = (optionGroups.length ? optionGroups.map((group) => group.name) : ['Phân loại'])
+    .map((name) => groupLabel(product, name).toLocaleLowerCase('vi'));
   const cheapestVariant = variants.length
     ? variants.reduce((best, variant) => (variant.price < best.price ? variant : best), variants[0])
     : null;
@@ -1423,6 +1435,7 @@ const renderStaticBuyScript = (product) => {
   const product = ${jsonForInlineScript(payload)};
   const variants = ${jsonForInlineScript(variants)};
   const optionGroups = ${jsonForInlineScript(optionGroups)};
+  const choiceNames = ${jsonForInlineScript(choiceNames)};
   const defaultVariant = ${jsonForInlineScript(cheapestVariant)};
   const originalImage = ${jsonForInlineScript(originalImage)};
   const form = document.querySelector('[data-buy-box]');
@@ -1471,6 +1484,7 @@ const renderStaticBuyScript = (product) => {
   const isSelectionComplete = () => optionGroups.length
     ? optionGroups.every((group, index) => getActiveValue(optionPillGroups[index]))
     : (!variants.length || !!variantPills?.querySelector('.variant-pill.is-active'));
+  const missingChoice = () => choiceNames[Math.max(0, optionPillGroups.findIndex((container) => !getActiveValue(container)))];
   const keyOf = (item) => item.cartKey || (item.selectedVariant?.id ? item.id + '__' + item.selectedVariant.id : String(item.id));
   // Keep cart entries small: only the fields the cart, shipping rules and checkout read.
   const cartBase = {
@@ -1495,6 +1509,7 @@ const renderStaticBuyScript = (product) => {
       selectedVariant: {
         id: variant.id,
         name: variant.name,
+        label: variant.label,
         image: variant.image || '',
       },
       cartKey: product.id + '__' + variant.id,
@@ -1675,12 +1690,7 @@ const renderStaticBuyScript = (product) => {
     if (variant) updateMainImage(variant);
     if (purchasePanel) purchasePanel.hidden = !selectionComplete;
     if (statusEl) {
-      const nextGroup = optionGroups.find((group, index) => !getActiveValue(optionPillGroups[index]));
-      statusEl.textContent = selectionComplete
-        ? ''
-        : nextGroup
-          ? 'Chọn ' + nextGroup.name + ' để xem giá và tiếp tục.'
-          : 'Vui lòng chọn phân loại để xem giá và tiếp tục.';
+      statusEl.textContent = selectionComplete ? '' : 'Bạn chọn ' + missingChoice() + ' để xem giá nhé.';
     }
   };
   form.querySelectorAll('[data-qty-step]').forEach((button) => {
@@ -1707,7 +1717,7 @@ const renderStaticBuyScript = (product) => {
   const addSelectedToCart = () => {
     const variant = getVariant();
     if ((variants.length || optionGroups.length) && !variant) {
-      if (statusEl) statusEl.textContent = 'Vui lòng chọn đủ phân loại.';
+      if (statusEl) statusEl.textContent = 'Bạn chọn thêm ' + missingChoice() + ' nhé.';
       return false;
     }
     const qty = Math.max(1, parseInt(qtyInput?.value || '1', 10) || 1);
@@ -1721,9 +1731,9 @@ const renderStaticBuyScript = (product) => {
       cart.push({ ...item, qty });
     }
     writeCart(cart);
-    if (statusEl) statusEl.textContent = 'Đã thêm vào giỏ hàng.';
+    if (statusEl) statusEl.textContent = 'Đã thêm vào giỏ.';
     document.dispatchEvent(new CustomEvent('phuonglam-cart-updated', {
-      detail: { message: 'Đã thêm vào giỏ hàng.' },
+      detail: { message: 'Đã thêm vào giỏ.' },
     }));
     return true;
   };
@@ -1959,9 +1969,9 @@ const renderProductCard = ({ product, index, photos, priority = false }) => {
       ${discount > 0 ? `<span class="card-badge">-${discount}%</span>` : ''}
       </div>
       <div class="card-body">
-        <p class="card-title">${escapeHtml(product.name)}</p>
+        <p class="card-title">${escapeHtml(product.cardName || product.name)}</p>
         <div class="card-price">${priceInfo.hasVariants ? '<span class="card-price-prefix">Từ</span> ' : ''}${formatVnd(priceInfo.price)}${priceInfo.originalPrice > priceInfo.price ? ` <span class="card-price-old">${formatVnd(priceInfo.originalPrice)}</span>` : ''}</div>
-        <span class="card-cta">${priceInfo.hasVariants ? 'Chọn phân loại' : 'Xem và mua'}</span>
+        <span class="card-cta">${normalizeProductVariants(product).length > 1 ? 'Chọn loại' : 'Xem sản phẩm'}</span>
       </div>
     </a>`;
 };
@@ -1981,7 +1991,7 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
   const body = `<main class="seo-main category-main">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> / ${escapeHtml(categoryName)}</nav>
     <div class="dm-dau"><div><h1>${escapeHtml(seo?.heading || `${categoryName} Phương Lâm`)}</h1>
-    <p class="category-intro">${escapeHtml(description)}</p></div>
+    <p class="category-intro">${escapeHtml(seo?.intro || description)}</p></div>
     ${categoryImage ? `<img src="${escapeHtml(categoryImage)}"${responsiveImageAttrs(categoryImage, '340px')} alt="" width="600" height="600" />` : ''}</div>
     <div class="category-layout">
       <aside class="category-sidebar" aria-label="Danh mục sản phẩm">
@@ -2002,7 +2012,7 @@ const renderCategoryPage = ({ categoryId, categoryName, products, categories, gu
         <div class="grid category-grid" aria-label="Danh sách sản phẩm" data-category-grid>${cards || '<p class="category-empty">Sản phẩm trong danh mục này đang được cập nhật.</p>'}</div>
       </section>
     </div>
-    ${more ? `<details class="dm-them"><summary>Tìm hiểu thêm về ${escapeHtml(categoryName.toLowerCase())}</summary>${more}</details>` : ''}
+    ${more ? `<details class="dm-them"><summary>${escapeHtml(seo?.more || `Tìm hiểu thêm về ${categoryName.toLowerCase()}`)}</summary>${more}</details>` : ''}
   </main>`;
 
   return pageShell({
@@ -2065,10 +2075,10 @@ const renderBlogIndexPage = ({ blogPosts = [] }) => {
   }).join('\n');
 
   const body = `<main class="seo-main">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> / Hướng Dẫn</nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> / Hướng dẫn</nav>
     <section class="blog-hero">
-      <h1>Hướng Dẫn &amp; Kiến Thức</h1>
-      <p>${escapeHtml(description)}</p>
+      <h1>Hướng dẫn</h1>
+      <p>Cách chọn và dùng nến, bếp xông và thảo mộc.</p>
     </section>
     <section class="blog-grid" aria-label="Danh sách bài viết">${cards}</section>
   </main>`;
@@ -2095,12 +2105,11 @@ const INFO_PAGES = [
     breadcrumb: 'Chính sách đổi trả',
     description: 'Đổi trả trong 7 ngày kể từ khi nhận hàng: miễn phí đổi trả khi đổi ý (sản phẩm chưa sử dụng, còn nguyên bao bì); hàng hư hỏng, bể vỡ đổi mới nhanh chóng.',
     h1: 'Chính sách đổi trả',
-    lead: 'Phương Lâm hỗ trợ đổi trả trong vòng 7 ngày kể từ khi bạn nhận hàng.',
+    lead: 'Đổi trả trong 7 ngày kể từ khi nhận hàng.',
     sections: [
-      { h2: 'Thời gian đổi trả', html: '<p>Trong vòng <strong>7 ngày</strong> kể từ ngày bạn nhận được hàng.</p>' },
-      { h2: 'Miễn phí đổi trả khi đổi ý', html: '<p>Phương Lâm <strong>miễn phí đổi trả</strong> trong 7 ngày nếu bạn không còn nhu cầu sử dụng hoặc muốn đổi ý, với điều kiện:</p><ul><li>Sản phẩm <strong>chưa sử dụng</strong>.</li><li>Sản phẩm <strong>còn nguyên bao bì</strong>.</li></ul>' },
-      { h2: 'Hàng hư hỏng, bể vỡ', html: '<p>Nếu sản phẩm bị hư hỏng hoặc bể vỡ, Phương Lâm sẽ <strong>đổi sản phẩm mới nhanh chóng</strong>. Bạn nhắn CSKH trong vòng 7 ngày kể từ khi nhận hàng.</p>' },
-      { h2: 'Cách yêu cầu đổi trả', html: `<p>Nhắn Zalo chăm sóc khách hàng <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a>. Bộ phận CSKH trả lời và tiếp nhận thông tin nhanh chóng, đồng thời hướng dẫn cụ thể cho từng trường hợp.</p>` },
+      { h2: 'Bạn đổi ý?', html: '<p>Phương Lâm nhận <strong>đổi trả miễn phí</strong> nếu sản phẩm <strong>chưa dùng</strong> và <strong>còn nguyên bao bì</strong>.</p>' },
+      { h2: 'Hàng bị hỏng hoặc vỡ?', html: '<p>Phương Lâm sẽ <strong>đổi sản phẩm mới</strong> cho bạn.</p>' },
+      { h2: 'Cách yêu cầu đổi trả', html: `<p>Nhắn Zalo <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a> trong vòng 7 ngày kể từ khi nhận hàng để được hướng dẫn.</p>` },
     ],
   },
   {
@@ -2109,12 +2118,10 @@ const INFO_PAGES = [
     breadcrumb: 'Chính sách vận chuyển',
     description: 'Phương Lâm giao hỏa tốc 1 giờ nội thành TP.HCM, giao 1–3 ngày ngoại thành và các tỉnh tùy khu vực. Phí vận chuyển hiển thị khi thanh toán.',
     h1: 'Chính sách vận chuyển',
-    lead: 'Phương Lâm giao hàng nhanh tại TP.HCM và hỗ trợ giao hàng toàn quốc.',
+    lead: 'Giao thường toàn quốc trong 1–3 ngày tùy khu vực.',
     sections: [
-      { h2: 'Giao hàng tại TP.HCM', html: '<ul><li><strong>Nội thành TP.HCM:</strong> giao hỏa tốc trong 1 giờ.</li><li><strong>Ngoại thành TP.HCM:</strong> giao từ 1–3 ngày.</li></ul>' },
-      { h2: 'Các tỉnh thành khác', html: `<p>Phương Lâm giao hàng toàn quốc. Giao thường mất <strong>1–3 ngày tùy khu vực</strong>. Bạn có thể hỏi nhanh qua Zalo <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a>.</p>` },
-      { h2: 'Phí vận chuyển', html: '<p>{{SHIPPING_RULE}}</p><p>Phí vận chuyển cuối cùng được tính và hiển thị ở bước thanh toán.</p>' },
-      { h2: 'Hàng bể vỡ khi vận chuyển', html: '<p>Nếu sản phẩm bị hư hỏng hoặc bể vỡ trong quá trình giao, Phương Lâm đổi sản phẩm mới theo <a href="/chinh-sach-doi-tra/">chính sách đổi trả</a>.</p>' },
+      { h2: 'Phí giao hàng', html: '{{SHIPPING_RULE}}<p>Bạn sẽ thấy phí giao hàng trước khi đặt đơn.</p>' },
+      { h2: 'Hàng bị hỏng hoặc vỡ khi giao', html: '<p>Phương Lâm đổi sản phẩm mới theo <a href="/chinh-sach-doi-tra/">chính sách đổi trả</a>.</p>' },
     ],
   },
   {
@@ -2123,28 +2130,28 @@ const INFO_PAGES = [
     breadcrumb: 'Chính sách bảo mật',
     description: 'Phương Lâm thu thập tên, số điện thoại, địa chỉ khi bạn đặt hàng để giao hàng. Cách chúng tôi dùng, bảo vệ thông tin và cách yêu cầu xem, sửa, xóa dữ liệu.',
     h1: 'Chính sách bảo mật',
-    lead: 'Phương Lâm chỉ dùng thông tin của bạn để giao hàng và hỗ trợ đơn hàng. Trang này giải thích chúng tôi thu thập gì, dùng vào việc gì và bạn có những quyền nào.',
+    lead: 'Phương Lâm dùng thông tin bạn cung cấp để xử lý đơn hàng và hỗ trợ bạn. Website cũng ghi nhận bạn đến từ đâu và trang đầu tiên bạn xem. Nếu bạn đặt hàng trong vòng 30 ngày, hai thông tin này được gửi kèm đơn.',
     sections: [
       { h2: 'Thông tin chúng tôi thu thập', html: '<p>Khi bạn đặt hàng trên website, chúng tôi thu thập thông tin bạn tự nhập vào mẫu đặt hàng:</p><ul><li>Họ tên.</li><li>Số điện thoại.</li><li>Tỉnh/thành phố và địa chỉ nhận hàng.</li><li>Ghi chú đơn hàng (nếu bạn nhập).</li></ul><p>Website cũng ghi nhớ trên trình duyệt của bạn nơi đã dẫn bạn tới (ví dụ Facebook hay Google) và trang bạn mở đầu tiên. Khi bạn đặt hàng trong vòng 30 ngày, thông tin này được gửi kèm đơn để chúng tôi biết khách tìm thấy shop từ đâu.</p><p>Khi bạn nhắn tin cho Phương Lâm qua Zalo, Facebook hoặc Instagram, chúng tôi nhìn thấy nội dung tin nhắn và tên hiển thị bạn dùng trên nền tảng đó.</p>' },
       { h2: 'Chúng tôi dùng thông tin để làm gì', html: '<ul><li>Xác nhận và giao đơn hàng của bạn.</li><li>Liên hệ khi cần xác nhận địa chỉ, giờ giao hoặc tình trạng đơn.</li><li>Hỗ trợ đổi trả, bảo hành theo <a href="/chinh-sach-doi-tra/">chính sách đổi trả</a>.</li><li>Trả lời tin nhắn và câu hỏi của bạn.</li></ul><p>Chúng tôi không bán thông tin của bạn cho bên khác.</p>' },
       { h2: 'Chia sẻ thông tin', html: '<p>Chúng tôi chỉ chia sẻ thông tin cần thiết để giao hàng (họ tên, số điện thoại, địa chỉ) cho đơn vị vận chuyển thực hiện đơn của bạn. Ngoài trường hợp này, chúng tôi chỉ cung cấp thông tin khi có yêu cầu hợp pháp từ cơ quan có thẩm quyền.</p>' },
       { h2: 'Fanpage Facebook và ứng dụng đăng bài', html: '<p>Phương Lâm dùng một ứng dụng Facebook của riêng shop chỉ để đăng bài lên fanpage <a href="https://www.facebook.com/nenphuonglam" rel="noopener">Nến Phương Lâm</a>. Ứng dụng này không thu thập, không lưu và không xử lý dữ liệu cá nhân của người dùng Facebook.</p>' },
       { h2: 'Lưu trữ và bảo vệ', html: '<p>Thông tin đơn hàng được lưu trong thời gian cần thiết để giao hàng, đổi trả và đối soát đơn hàng. Chúng tôi chỉ cho phép người phụ trách đơn hàng của Phương Lâm truy cập thông tin này.</p>' },
-      { id: 'xoa-du-lieu', h2: 'Quyền của bạn và yêu cầu xóa dữ liệu', html: `<p>Bạn có thể yêu cầu xem, sửa hoặc xóa thông tin cá nhân mà Phương Lâm đang giữ. Cách làm:</p><ol><li>Nhắn Zalo <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a> hoặc gọi số này.</li><li>Cho biết họ tên và số điện thoại đã dùng khi đặt hàng, và nói rõ bạn muốn xem, sửa hay xóa thông tin.</li><li>Phương Lâm xử lý yêu cầu và phản hồi cho bạn. Thông tin đơn hàng cần giữ lại theo quy định pháp luật sẽ được giữ lại, các thông tin còn lại được xóa.</li></ol>` },
-      { h2: 'Liên hệ', html: `<p>Mọi câu hỏi về chính sách này, vui lòng liên hệ Zalo CSKH <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a> hoặc xem trang <a href="/lien-he/">Liên hệ</a>.</p>` },
+      { id: 'xoa-du-lieu', h2: 'Quyền của bạn và yêu cầu xóa dữ liệu', html: `<p>Muốn xem, sửa hoặc xóa thông tin?</p><ol><li>Gọi hoặc nhắn Zalo <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a>.</li><li>Cho Phương Lâm biết yêu cầu, họ tên và số điện thoại bạn đã dùng khi đặt hàng.</li><li>Phương Lâm xử lý yêu cầu và phản hồi cho bạn. Thông tin đơn hàng cần giữ lại theo quy định pháp luật sẽ được giữ lại, các thông tin còn lại được xóa.</li></ol>` },
+      { h2: 'Liên hệ', html: `<p>Mọi câu hỏi về chính sách này, nhắn Zalo <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a> hoặc xem trang <a href="/lien-he/">Liên hệ</a>.</p>` },
     ],
   },
   {
     path: 'lien-he',
-    title: 'Liên hệ Phương Lâm | Zalo CSKH 077 3829 593',
+    title: 'Liên hệ Phương Lâm | Zalo 077 3829 593',
     breadcrumb: 'Liên hệ',
-    description: 'Liên hệ Phương Lâm qua Zalo CSKH 077 3829 593 để được tư vấn và tiếp nhận thông tin nhanh chóng. Cửa hàng tại phường Tân Phú, TP.HCM.',
+    description: 'Nhắn Zalo hoặc gọi 077 3829 593 khi cần tư vấn hay hỗ trợ đơn hàng, từ 8 giờ đến 20 giờ mỗi ngày. Cửa hàng tại phường Tân Phú, TP.HCM.',
     h1: 'Liên hệ Phương Lâm',
-    lead: 'Cần tư vấn chọn sản phẩm hoặc hỗ trợ đơn hàng? Nhắn Zalo để được trả lời nhanh.',
+    lead: 'Bạn cần tư vấn hay hỗ trợ đơn hàng?',
     schemaType: 'ContactPage',
     sections: [
-      { h2: 'Chăm sóc khách hàng', html: `<div class="info-box"><p><strong>Zalo CSKH:</strong> <a href="${ZALO_URL}" rel="noopener">${ZALO_PHONE}</a><br><strong>Điện thoại:</strong> <a href="tel:+84773829593">${ZALO_PHONE}</a></p><p>Zalo CSKH trả lời và tiếp nhận thông tin nhanh chóng.</p></div>` },
-      { h2: 'Cửa hàng', html: '<p>Phường Tân Phú, TP. Hồ Chí Minh<br>Giờ làm việc: 8:00 – 20:00 mỗi ngày</p>' },
+      { h2: 'Nhắn Zalo hoặc gọi', html: `<div class="info-box"><p>Số ${ZALO_PHONE}. Phương Lâm làm việc từ 8 giờ đến 20 giờ mỗi ngày.</p><p><a href="${ZALO_URL}" rel="noopener">Nhắn Zalo</a> · <a href="tel:+84773829593">Gọi ngay</a></p></div>` },
+      { h2: 'Cửa hàng', html: '<p>Phường Tân Phú, TP. Hồ Chí Minh</p>' },
       { h2: 'Mạng xã hội', html: '<ul><li><a href="https://www.facebook.com/nenphuonglam" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/nen.phuonglam/" rel="noopener">Instagram</a></li></ul>' },
       { h2: 'Xem thêm', html: '<p><a href="/chinh-sach-doi-tra/">Chính sách đổi trả</a> · <a href="/chinh-sach-van-chuyen/">Chính sách vận chuyển</a> · <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a></p>' },
     ],
@@ -2159,10 +2166,9 @@ const formatDong = formatVnd;
 const shippingRuleHtml = (shipping) => {
   const s = normalizeShippingSettings(shipping);
   const kg = (grams) => `${(grams / 1000).toLocaleString('vi-VN')} kg`;
-  return `<strong>Miễn phí giao thường</strong> cho đơn có tiền hàng từ <strong>${formatDong(s.smallOrderThreshold)}</strong>; `
-    + `đơn dưới mức này phí giao là <strong>${formatDong(s.smallOrderFee)}</strong>. `
-    + `Đơn nặng trên ${kg(s.hcmFreeWeight)} (TP.HCM) hoặc ${kg(s.otherFreeWeight)} (tỉnh khác) tính thêm ${formatDong(s.firstKgFee)} cho kg đầu vượt mức và ${formatDong(s.extraKgFee)} mỗi kg tiếp theo. `
-    + `Giao hỏa tốc nội thành TP.HCM cộng thêm ${formatDong(s.expressFee)}.`;
+  return `<p>Đơn dưới ${formatDong(s.smallOrderThreshold)} có phí giao hàng <strong>${formatDong(s.smallOrderFee)}</strong>. Từ ${formatDong(s.smallOrderThreshold)}, bạn được <strong>miễn phí giao thường</strong> trong giới hạn cân nặng.</p>`
+    + `<p><strong>Phí vượt cân</strong> áp dụng khi đơn nặng hơn ${kg(s.hcmFreeWeight)} tại TP.HCM hoặc ${kg(s.otherFreeWeight)} ở nơi khác: ${formatDong(s.firstKgFee)} cho kg vượt đầu tiên, ${formatDong(s.extraKgFee)} cho mỗi kg tiếp theo.</p>`
+    + `<p><strong>Hỏa tốc nội thành TP.HCM</strong> trong 1 giờ, thêm ${formatDong(s.expressFee)}.</p>`;
 };
 
 const renderInfoPage = (page, shipping = {}) => {
@@ -2344,7 +2350,7 @@ const writeHomeContent = ({ products, categories, blogPosts, settings }) => {
     DANH_MUC: tiles.join(''),
     BAN_CHAY: bestsellers.map((product, index) => renderProductCard({ product, index, photos: photos.productPhotos[product.slug] })).join(''),
     NUT_BEP: burner
-      ? `<a class="nut" href="/san-pham/${HOME_BURNER_SLUG}/">Bộ bếp đầy đủ, từ ${formatVnd(priceOf(burner))}</a>`
+      ? `<a class="nut" href="/san-pham/${HOME_BURNER_SLUG}/">Xem bộ đầy đủ từ ${formatVnd(priceOf(burner))}</a>`
       : '<a class="nut" href="/danh-muc/combo/">Xem bộ xông nhà</a>',
     BLOG: posts.join(''),
     FREESHIP: formatVnd(settings.shipping.smallOrderThreshold),

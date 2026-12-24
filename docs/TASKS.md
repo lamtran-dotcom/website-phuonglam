@@ -1,6 +1,10 @@
 # Tasks
 
 ## Now
+- [ ] Limit express in the cart to inner TP.HCM districts (owner to give the list).
+- [ ] Align delivery times: checkout (3–5 days for miền Trung, miền Bắc) and policy page (1–3 days).
+- [ ] Admin v2: add a field for `cardName`.
+
 - [x] Checkout street suggestions (TP.HCM, street → old district) + full-address paste parsing, no API key (2026-11-12).
 - [ ] Optional: ward from house number needs a paid VN address API (Goong / VietMap) via a Worker.
 - [x] Order Worker deployed with Anh/Chị in Telegram (2026-11-12, version 4fccc33b).

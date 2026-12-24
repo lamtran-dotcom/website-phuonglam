@@ -1,7 +1,9 @@
 {
   "combo": {
     "title": "Bộ xông nhà thảo mộc: bếp niêu, nến, thảo mộc | Phương Lâm",
-    "heading": "Bộ xông nhà thảo mộc dùng bếp niêu đất nung và nến tealight",
+    "heading": "Bếp và bộ xông thảo mộc",
+    "intro": "Mua bếp lẻ nếu bạn đã có nến và thảo mộc. Mới dùng, bạn có thể chọn bộ trải nghiệm.",
+    "more": "Mỗi bộ gồm những gì?",
     "description": "Bộ xông nhà thảo mộc Phương Lâm: bộ trải nghiệm, bộ đầy đủ, bộ cao cấp 5 món, bộ mini 10 cm và bếp niêu lẻ 10, 13 hoặc 16 cm. So sánh món đi kèm.",
     "sections": [
       [
@@ -46,7 +48,9 @@
   },
   "thao-moc-xong": {
     "title": "Thảo mộc xông nhà khô: bán lẻ và phối sẵn | Phương Lâm",
-    "heading": "Thảo mộc xông nhà khô: bồ kết, quế, hoa hồi, khuynh diệp, lá dứa",
+    "heading": "Thảo mộc khô xông nhà",
+    "intro": "Chọn gói phối sẵn hoặc mua từng loại để tự phối.",
+    "more": "Nên mua lẻ hay chọn gói phối sẵn?",
     "description": "Thảo mộc khô xông nhà Phương Lâm: bán lẻ từng loại để tự phối hoặc combo phối sẵn. Bồ kết, quế, hoa đại hồi, lá khuynh diệp, lá dứa, nguyệt quế, cam lát.",
     "sections": [
       [
@@ -91,7 +95,9 @@
   },
   "nen-ly": {
     "title": "Nến ly thờ cúng cháy 3–5 ngày, ít khói | Phương Lâm",
-    "heading": "Nến ly thờ cúng cháy lâu cho bàn thờ gia đình",
+    "heading": "Nến ly thờ cúng",
+    "intro": "Chọn mẫu nơ lớn, nơ đại hoặc Thánh Giá. Mỗi hộp có 6 ly.",
+    "more": "Mỗi loại cháy bao lâu?",
     "description": "Nến ly thờ cúng Phương Lâm: nến ly nơ lớn cháy khoảng 3–4 ngày và nến ly nơ đại khoảng 120 giờ. Không mùi, hộp 6 ly, màu vàng, đỏ, trắng.",
     "sections": [
       [
@@ -132,7 +138,9 @@
   },
   "nen-thom": {
     "title": "Nến xông tealight 2h, 4h, 8h: chọn đúng loại | Phương Lâm",
-    "heading": "Nến xông tealight cho bếp xông thảo mộc, đèn tinh dầu và trang trí",
+    "heading": "Nến tealight 2, 4 và 8 giờ",
+    "intro": "Chọn nến không mùi để xông thảo mộc, hoặc nến hương lài nếu bạn thích hương hoa.",
+    "more": "Nên chọn nến mấy giờ?",
     "description": "Nến xông tealight 2h, 4h, 8h tại Phương Lâm: loại không mùi hoặc hương lài, nhiều quy cách đóng gói. Xem giá từng loại và cách chọn nến cho bếp xông.",
     "sections": [
       [
@@ -177,7 +185,9 @@
   },
   "bep-xong": {
     "title": "Bếp xông, đèn xông tinh dầu dùng nến | Phương Lâm",
-    "heading": "Bếp xông và đèn xông tinh dầu dùng nến",
+    "heading": "Đèn xông và tinh dầu",
+    "intro": "Chọn mẫu đèn gốm và mùi tinh dầu bạn thích. Nếu dùng thảo mộc khô, xem bếp xông.",
+    "more": "Đèn tinh dầu và bếp thảo mộc khác nhau thế nào?",
     "description": "Tìm bếp xông, đèn xông tinh dầu dùng nến tại Phương Lâm. Xem mẫu, giá và hướng dẫn chọn dụng cụ phù hợp với tinh dầu hoặc thảo mộc xông nhà.",
     "sections": [
       [
@@ -212,7 +222,7 @@
       ],
       [
         "/danh-muc/combo/",
-        "Xem bộ và combo xông nhà"
+        "Xem bếp xông thảo mộc"
       ],
       [
         "/danh-muc/nen-thom/",
@@ -225,8 +235,10 @@
     ]
   },
   "nen-tru": {
-    "title": "Nến trụ trắng không khói, 3 cỡ S M L | Phương Lâm",
-    "heading": "Nến trụ trắng không khói cho bàn tiệc và phòng khách",
+    "title": "Nến trụ trắng 3 cỡ S, M, L | Phương Lâm",
+    "heading": "Nến trụ trắng",
+    "intro": "Có 3 cỡ S, M và L. Nến cháy khoảng 48–90 giờ tùy cỡ.",
+    "more": "Mỗi cỡ cháy bao lâu?",
     "description": "Nến trụ trắng Phương Lâm 3 cỡ S, M, L, cháy khoảng 48 đến 90 giờ, ít khói. Trang trí bàn tiệc, tiệc cưới, nhà hàng, phòng khách.",
     "sections": [
       [
@@ -251,7 +263,9 @@
   },
   "nu-tram": {
     "title": "Nụ trầm hương dùng với thác khói, lư xông | Phương Lâm",
-    "heading": "Nụ trầm hương cho thác khói và lư xông",
+    "heading": "Nụ trầm cho lư xông và thác khói",
+    "intro": "Mỗi nụ cháy khoảng 20–30 phút. Có hũ 40 và 65 nụ.",
+    "more": "Nên chọn hũ nào?",
     "description": "Nụ trầm hương Phương Lâm hũ 40 nụ và 65 nụ, mỗi nụ cháy khoảng 20 đến 30 phút. Dùng với thác khói hoặc lư xông cho phòng khách, góc thiền.",
     "sections": [
       [
@@ -280,7 +294,9 @@
   },
   "tui-thom": {
     "title": "Túi thơm treo xe, tủ quần áo, tủ giày | Phương Lâm",
-    "heading": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày",
+    "heading": "Túi thơm treo xe và tủ quần áo",
+    "intro": "Chọn mùi cà phê rang, xá xị đỏ hoặc ngọc am.",
+    "more": "Túi vải và túi lưới khác gì nhau?",
     "description": "Túi thơm Phương Lâm làm từ gỗ và thảo mộc, mùi ngọc am, xá xị đỏ, cà phê rang. Treo xe, tủ quần áo, tủ giày, tạo hương nhẹ, không đốt.",
     "sections": [
       [
@@ -309,7 +325,9 @@
   },
   "go-thom": {
     "title": "Gỗ thơm xông nhà: xá xị đỏ, ngọc am, Palo Santo | Phương Lâm",
-    "heading": "Gỗ thơm xông nhà: gỗ xá xị đỏ, gỗ ngọc am, thanh Palo Santo",
+    "heading": "Gỗ thơm xông nhà",
+    "intro": "Có dăm gỗ xá xị đỏ, ngọc am và thanh Palo Santo. Khay gốm bán riêng.",
+    "more": "Dăm gỗ và thanh gỗ dùng thế nào?",
     "description": "Gỗ thơm Phương Lâm: dăm gỗ xá xị đỏ, ngọc am (hoàng đàn), thanh Palo Santo 10 cm và khay gốm. Dùng với bếp xông hoặc treo phòng, hương ấm dịu.",
     "sections": [
       [
@@ -342,7 +360,9 @@
   },
   "phu-kien": {
     "title": "Phụ kiện bếp xông: nắp, rế lót, đế nến gốm nhôm | Phương Lâm",
-    "heading": "Phụ kiện cho bếp xông thảo mộc và đèn xông: nắp, rế, đế nến",
+    "heading": "Phụ kiện bếp xông",
+    "intro": "Nắp bếp, rế lót và đế nến đều bán lẻ.",
+    "more": "Cách chọn nắp vừa bếp",
     "description": "Phụ kiện bếp xông Phương Lâm bán lẻ: nắp đất nung 13 và 15 cm, rế lót đan thủ công, đế nến gốm hoặc nhôm có tay cầm, khay đốt gỗ.",
     "sections": [
       [

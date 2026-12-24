@@ -1,14 +1,14 @@
 const CATEGORIES = [
-  { id: 'nen-thom', name: 'Nến Xông', icon: '🕯️' },
-  { id: 'combo', name: 'Combo Xông Nhà', icon: '🎁' },
-  { id: 'thao-moc-xong', name: 'Thảo Mộc Xông', icon: '🌿' },
+  { id: 'nen-thom', name: 'Nến tealight', icon: '🕯️' },
+  { id: 'combo', name: 'Bếp và bộ xông', icon: '🎁' },
+  { id: 'thao-moc-xong', name: 'Thảo mộc', icon: '🌿' },
   { id: 'go-thom', name: 'Gỗ thơm', icon: '🪵' },
   { id: 'tui-thom', name: 'Túi thơm', icon: '🪴' },
-  { id: 'bep-xong', name: 'Đèn Xông Tinh Dầu', icon: '🔥' },
-  { id: 'nu-tram', name: 'Nụ Trầm', icon: '🌸' },
-  { id: 'nen-tru', name: 'Nến Trụ', icon: '🕯' },
-  { id: 'nen-ly', name: 'Nến Ly', icon: '🫙' },
-  { id: 'phu-kien', name: 'Phụ Kiện Xông', icon: '✨' },
+  { id: 'bep-xong', name: 'Đèn và tinh dầu', icon: '🔥' },
+  { id: 'nu-tram', name: 'Nụ trầm', icon: '🌸' },
+  { id: 'nen-tru', name: 'Nến trụ', icon: '🕯' },
+  { id: 'nen-ly', name: 'Nến ly', icon: '🫙' },
+  { id: 'phu-kien', name: 'Phụ kiện', icon: '✨' },
 ];
 
 const PRODUCTS = [
@@ -19,7 +19,7 @@ const PRODUCTS = [
     "name": "Bộ bếp xông nhà thảo mộc đầy đủ Phương Lâm",
     "price": 133000,
     "originalPrice": 0,
-    "shortDesc": "Bếp niêu đất nung, đế nến có tay cầm, 10 nến tealight 4 giờ và gói thảo mộc tự chọn. Chọn bộ có rế lót (5 món) hoặc không rế (4 món), bếp 10, 13 hoặc 16 cm.",
+    "shortDesc": "Bộ 4 món có bếp, đế nến, 10 viên nến và một gói thảo mộc tự chọn. Bộ 5 món có thêm rế lót.",
     "tag": "",
     "weight": 2000,
     "hidden": false,
@@ -806,7 +806,19 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2026-07-21"
       }
-    ]
+    ],
+    "cardName": "Bộ xông thảo mộc 4 hoặc 5 món",
+    "labels": {
+      "Kích Thước": "Cỡ bếp",
+      "Thảo mộc kèm": "Gói thảo mộc",
+      "Nhà mới - Khai trương": "Nhà mới, khai trương",
+      "10cm - có rế": "10 cm · Có rế",
+      "10cm - không rế": "10 cm · Không rế",
+      "13cm - có rế": "13 cm · Có rế",
+      "13cm - không rế": "13 cm · Không rế",
+      "16cm - có rế": "16 cm · Có rế",
+      "16cm - không rế": "16 cm · Không rế"
+    }
   },
   {
     "id": "shopee_57722987446",
@@ -815,7 +827,7 @@ const PRODUCTS = [
     "name": "Bộ bếp xông thảo mộc đất nung màu socola",
     "price": 161000,
     "originalPrice": 0,
-    "shortDesc": "Bếp niêu đất nung màu socola 13 cm, đế nến có tay cầm, gói thảo mộc tự chọn và 10 nến tealight. Chọn bộ 4 món không rế hoặc 5 món có rế mây.",
+    "shortDesc": "Gồm bếp, đế nến, 10 viên nến và thảo mộc. Bạn có thể chọn thêm rế lót.",
     "tag": "",
     "weight": 2000,
     "hidden": false,
@@ -1116,7 +1128,15 @@ const PRODUCTS = [
         "use": "Ngày se lạnh, thích mùi ấm"
       }
     ],
-    "reviews": []
+    "reviews": [],
+    "cardName": "Bộ xông màu sô cô la 13 cm",
+    "labels": {
+      "Bộ sản phẩm": "Số món",
+      "Thảo mộc kèm": "Gói thảo mộc",
+      "Nhà mới - Khai trương": "Nhà mới, khai trương",
+      "13cm - 4 món không rế": "4 món · Không rế",
+      "13cm - 5 món có rế": "5 món · Có rế"
+    }
   },
   {
     "id": "p_1777474804043_1b5kn",
@@ -1125,7 +1145,7 @@ const PRODUCTS = [
     "name": "Bộ xông nhà trải nghiệm Phương Lâm",
     "price": 88000,
     "originalPrice": 125000,
-    "shortDesc": "Bộ trải nghiệm gồm 1 bếp niêu đất nung, 30 g thảo mộc và 1 viên nến tealight 4 giờ. Chọn bếp 13 cm hoặc 16 cm. Bộ không kèm đế nến, vẫn dùng được; muốn tiện hơn thì mua thêm đế ở trang Phụ kiện xông nhà Phương Lâm.",
+    "shortDesc": "Gồm bếp 13 hoặc 16 cm, 30 g thảo mộc và 1 viên nến 4 giờ. Đế nến bán riêng ở trang Phụ kiện xông nhà Phương Lâm.",
     "tag": "Nổi bật",
     "weight": 1300,
     "hidden": false,
@@ -1201,7 +1221,13 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2026-06-10"
       }
-    ]
+    ],
+    "cardName": "Bộ xông dùng thử",
+    "labels": {
+      "Phân loại": "Cỡ bếp",
+      "13cm - trải nghiệm": "Bếp 13 cm",
+      "16cm - trải nghiệm": "Bếp 16 cm"
+    }
   },
   {
     "id": "shopee_17395821074",
@@ -1210,7 +1236,7 @@ const PRODUCTS = [
     "name": "Bếp xông thảo mộc đất nung bán lẻ",
     "price": 74000,
     "originalPrice": 105000,
-    "shortDesc": "Bếp xông đất nung bán lẻ, gồm bếp và nắp; không kèm đế nến, nến và thảo mộc. Chọn cỡ 10, 13 hoặc 16 cm.",
+    "shortDesc": "Gồm bếp và nắp, có cỡ 10, 13 và 16 cm. Đế nến, nến và thảo mộc bán riêng.",
     "tag": "Nổi bật",
     "weight": 1300,
     "hidden": false,
@@ -1351,7 +1377,14 @@ const PRODUCTS = [
           "/assets/reviews/17395821074-8-0.webp"
         ]
       }
-    ]
+    ],
+    "cardName": "Bếp xông đất nung bán lẻ",
+    "labels": {
+      "Phân loại": "Cỡ bếp",
+      "10cm - bếp lẻ": "Bếp 10 cm",
+      "13cm - bếp lẻ": "Bếp 13 cm",
+      "16cm - bếp lẻ": "Bếp 16 cm"
+    }
   },
   {
     "id": 1,
@@ -1360,7 +1393,7 @@ const PRODUCTS = [
     "name": "Nến tealight 4 giờ loại Mai Phương Lâm",
     "price": 38000,
     "originalPrice": 60000,
-    "shortDesc": "Nến tealight loại Mai, vỏ nhôm, cháy khoảng 4 giờ mỗi viên, không khói, không mùi. Chọn màu và quy cách 20, 50 hoặc 100 viên.",
+    "shortDesc": "Nến không mùi, vỏ nhôm. Chọn màu và số lượng 20, 50 hoặc 100 viên.",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
@@ -1598,7 +1631,14 @@ const PRODUCTS = [
     ],
     "slug": "nen-tealight-4-gio-phuong-lam-xong-thao-moc-thu-gian-khong-khoi-khong-mui-loai-mai",
     "seoTitle": "Nến tealight 4 giờ loại Mai không khói | Phương Lâm",
-    "seoDescription": "Nến tealight loại Mai cháy khoảng 4 giờ/viên, không khói, không mùi, vỏ nhôm. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc. Chọn 20, 50 hoặc 100 viên."
+    "seoDescription": "Nến tealight loại Mai cháy khoảng 4 giờ/viên, không khói, không mùi, vỏ nhôm. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc. Chọn 20, 50 hoặc 100 viên.",
+    "cardName": "Nến tealight Mai 4 giờ",
+    "labels": {
+      "Số lượng": "Số viên",
+      "2 Vỉ 4h = 20 viên": "20 viên (2 vỉ)",
+      "50 Viên 4h": "50 viên",
+      "Hộp 100 Viên 4h": "100 viên (1 hộp)"
+    }
   },
   {
     "id": "p_1777468148980_4ztop",
@@ -1607,7 +1647,7 @@ const PRODUCTS = [
     "name": "Nến tealight 2 giờ loại Mai Phương Lâm",
     "price": 49000,
     "originalPrice": 70000,
-    "shortDesc": "Nến tealight loại Mai, vỏ nhôm, cháy thực tế khoảng 1 giờ 35–50 phút mỗi viên. Chọn màu và quy cách 20, 50 hoặc 100 viên.",
+    "shortDesc": "Thời gian cháy thực tế khoảng 1 giờ 35 phút đến 1 giờ 50 phút mỗi viên. Chọn 20, 50 hoặc 100 viên.",
     "tag": "Nổi bật",
     "weight": 200,
     "hidden": false,
@@ -1832,7 +1872,14 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2024-07-29"
       }
-    ]
+    ],
+    "cardName": "Nến tealight Mai 2 giờ",
+    "labels": {
+      "Số lượng": "Số viên",
+      "2 Vỉ 2h = 20 viên": "20 viên (2 vỉ)",
+      "50 Viên 2h": "50 viên",
+      "Hộp 100 Viên 2h": "100 viên (1 hộp)"
+    }
   },
   {
     "id": "p_1777435996053_fbofd",
@@ -1841,7 +1888,7 @@ const PRODUCTS = [
     "name": "Nến tealight 4 giờ loại Trơn Phương Lâm",
     "price": 53000,
     "originalPrice": 75000,
-    "shortDesc": "Nến tealight loại Trơn, vỏ nhôm, cháy khoảng 4 giờ mỗi viên, không khói, không mùi. Dùng cho bếp xông, đèn xông, hâm trà hoặc trang trí.",
+    "shortDesc": "Nến không mùi, vỏ nhôm, dùng cho bếp xông, đèn tinh dầu hoặc để hâm trà.",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
@@ -1976,7 +2023,14 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2025-06-10"
       }
-    ]
+    ],
+    "cardName": "Nến tealight trơn 4 giờ",
+    "labels": {
+      "Số lượng": "Số viên",
+      "2 Vỉ 4h = 20 viên": "20 viên (2 vỉ)",
+      "50 Viên 4h": "50 viên",
+      "Hộp 100 Viên 4h": "100 viên (1 hộp)"
+    }
   },
   {
     "id": "shopee_22353875434",
@@ -1985,7 +2039,7 @@ const PRODUCTS = [
     "name": "Combo thảo mộc khô xông nhà Phương Lâm",
     "price": 46000,
     "originalPrice": 65000,
-    "shortDesc": "Combo thảo mộc khô phối sẵn theo gói, dùng với bếp xông. Thành phần ghi trên bao bì từng gói.",
+    "shortDesc": "Chọn một trong 8 gói. Bạn có thể xem thành phần trên bao bì từng gói.",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
@@ -2171,7 +2225,19 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2026-08-14"
       }
-    ]
+    ],
+    "cardName": "Thảo mộc xông nhà phối sẵn",
+    "labels": {
+      "Phân loại": "Gói thảo mộc",
+      "GÓI THANH LỌC KO KHÍ": "Thanh lọc không khí",
+      "GÓI XÔNG XUA MUỖI": "Xua muỗi",
+      "GÓI XÔNG NHÀ MỚI": "Xông nhà mới",
+      "GÓI XÔNG THƯ GIÃN": "Thư giãn",
+      "GÓI COMBO 12 LOẠI": "Gói 12 loại",
+      "GÓI XÔNG KHỬ MÙI": "Khử mùi",
+      "GÓI XÔNG GIẢI CẢM": "Giải cảm",
+      "GÓI XÔNG TẨY UẾ": "Tẩy uế"
+    }
   },
   {
     "id": "shopee_57058955812",
@@ -2180,7 +2246,7 @@ const PRODUCTS = [
     "name": "Nến tealight 8 giờ vỏ mica",
     "price": 500000,
     "originalPrice": null,
-    "shortDesc": "Nến tealight vỏ mica trong suốt, cháy khoảng 8 giờ mỗi viên, hợp trang trí. Chọn 5, 10, 20 hoặc 50 viên.",
+    "shortDesc": "Vỏ trong suốt, hợp để trang trí. Chọn 5, 10, 20 hoặc 50 viên.",
     "tag": "Mới",
     "weight": 2000,
     "hidden": false,
@@ -2266,7 +2332,15 @@ const PRODUCTS = [
     "seoTitle": "Nến tealight vỏ mica trong suốt 8 giờ | Phương Lâm",
     "seoDescription": "Nến tealight vỏ mica trong suốt, cháy khoảng 8 giờ/viên, ánh sáng đẹp cho trang trí bàn tiệc, phòng ngủ, spa. Chọn 5, 10, 20 hoặc 50 viên.",
     "code": "S58",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Nến tealight 8 giờ vỏ mica",
+    "labels": {
+      "Phân loại": "Số viên",
+      "5 Viên": "5 viên",
+      "10 Viên": "10 viên",
+      "20 Viên": "20 viên",
+      "50 Viên": "50 viên"
+    }
   },
   {
     "id": "shopee_54450013830",
@@ -2275,7 +2349,7 @@ const PRODUCTS = [
     "name": "Nến trụ trắng nhiều kích thước",
     "price": 120000,
     "originalPrice": null,
-    "shortDesc": "Nến trụ trắng không khói, 3 cỡ S, M, L cháy khoảng 48–90 giờ. Dùng trang trí bàn tiệc, tiệc cưới, nhà hàng.",
+    "shortDesc": "Chọn cỡ S, M hoặc L. Thời gian cháy khoảng 48–90 giờ tùy cỡ.",
     "tag": "",
     "weight": 800,
     "hidden": false,
@@ -2325,7 +2399,14 @@ const PRODUCTS = [
     "seoTitle": "Nến trụ trắng không khói 3 cỡ S, M, L | Phương Lâm",
     "seoDescription": "Nến trụ trắng không khói, cỡ S 7x10 cm (48 giờ), M 7x15 cm (68 giờ), L 7x20 cm (90 giờ). Trang trí bàn tiệc, tiệc cưới, nhà hàng, phòng khách.",
     "code": "S07",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Nến trụ trắng",
+    "labels": {
+      "Phân loại": "Cỡ nến",
+      "Size S 7x10": "S · 7 × 10 cm",
+      "Size M 7x15": "M · 7 × 15 cm",
+      "Size L 7x20": "L · 7 × 20 cm"
+    }
   },
   {
     "id": "shopee_41330081336",
@@ -2334,7 +2415,7 @@ const PRODUCTS = [
     "name": "Phụ kiện xông nhà Phương Lâm – đủ món",
     "price": 18000,
     "originalPrice": 25000,
-    "shortDesc": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
+    "shortDesc": "Chọn từng món bạn cần, từ nắp bếp, rế lót, đế nến đến khay đốt gỗ.",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
@@ -2518,7 +2599,15 @@ const PRODUCTS = [
     "seoTitle": "Phụ kiện xông nhà: nắp, rế, đế nến, khay | Phương Lâm",
     "seoDescription": "Tất cả phụ kiện bếp xông trong một link: nắp, rế lót, đế nến đất nung, gốm, nhôm và khay đốt gỗ. Bán lẻ từng món.",
     "code": "S38",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Phụ kiện bếp xông bán lẻ",
+    "labels": {
+      "Phân loại": "Món phụ kiện",
+      "Nắp bếp 13cm": "Nắp bếp 13 cm",
+      "Nắp bếp 15cm": "Nắp bếp 15 cm",
+      "Rế lót 10-13cm": "Rế lót 10–13 cm",
+      "Rế lót 16cm": "Rế lót 16 cm"
+    }
   },
   {
     "id": "shopee_40170692234",
@@ -2527,7 +2616,7 @@ const PRODUCTS = [
     "name": "Nụ trầm hương dùng với lư xông hoặc thác khói",
     "price": 400000,
     "originalPrice": null,
-    "shortDesc": "Nụ trầm hương dùng với thác khói hoặc lư xông, mỗi nụ cháy khoảng 20–30 phút. Hũ 40 nụ hoặc 65 nụ.",
+    "shortDesc": "Dùng với lư xông hoặc thác khói. Mỗi nụ cháy khoảng 20–30 phút. Có hũ 40 và 65 nụ.",
     "tag": "",
     "weight": 300,
     "hidden": false,
@@ -2570,7 +2659,13 @@ const PRODUCTS = [
     "seoTitle": "Nụ trầm hương cho thác khói, lư xông | Phương Lâm",
     "seoDescription": "Nụ trầm hương dùng với thác khói hoặc lư xông, mỗi nụ cháy khoảng 20–30 phút. Chọn hũ 40 nụ hoặc 65 nụ. Đậy kín, bảo quản nơi khô ráo.",
     "code": "S41",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Nụ trầm hương",
+    "labels": {
+      "Phân loại": "Cỡ hũ",
+      "HŨ 65 NỤ": "Hũ 65 nụ",
+      "HŨ 40 NỤ": "Hũ 40 nụ"
+    }
   },
   {
     "id": "shopee_29011454025",
@@ -2579,7 +2674,7 @@ const PRODUCTS = [
     "name": "Nến tealight 4 giờ hương lài",
     "price": 62000,
     "originalPrice": 89000,
-    "shortDesc": "Nến tealight hương lài, vỏ nhôm, sáp cọ, cháy khoảng 4 giờ mỗi viên, không khói. Chọn 20, 50 hoặc 100 viên.",
+    "shortDesc": "Nến sáp cọ, vỏ nhôm. Có gói 20, 50 hoặc 100 viên.",
     "tag": "Sale",
     "weight": 200,
     "hidden": false,
@@ -2724,7 +2819,14 @@ const PRODUCTS = [
           "/assets/reviews/29011454025-8-1.webp"
         ]
       }
-    ]
+    ],
+    "cardName": "Nến tealight 4 giờ hương lài",
+    "labels": {
+      "Số lượng": "Số viên",
+      "2 Vỉ 4h = 20 viên": "20 viên (2 vỉ)",
+      "50 Viên 4h": "50 viên",
+      "Hộp 100 Viên 4h": "100 viên (1 hộp)"
+    }
   },
   {
     "id": "shopee_28422178672",
@@ -2733,7 +2835,7 @@ const PRODUCTS = [
     "name": "Nắp đất nung cho bếp niêu xông thảo mộc",
     "price": 18000,
     "originalPrice": 25000,
-    "shortDesc": "Nắp đất nung thay thế cho bếp niêu xông thảo mộc, đường kính 13 cm hoặc 15 cm.",
+    "shortDesc": "Đo đường kính nắp cũ trước khi chọn cỡ 13 hoặc 15 cm.",
     "tag": "Sale",
     "weight": 300,
     "hidden": false,
@@ -2844,7 +2946,13 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2026-06-01"
       }
-    ]
+    ],
+    "cardName": "Nắp đất nung cho bếp xông",
+    "labels": {
+      "Kích cỡ": "Cỡ nắp",
+      "Nắp Size 13cm": "Nắp 13 cm",
+      "Nắp Size 15cm": "Nắp 15 cm"
+    }
   },
   {
     "id": "shopee_28251842874",
@@ -2853,7 +2961,7 @@ const PRODUCTS = [
     "name": "Nến tealight 8 giờ vỏ nhôm",
     "price": 11000,
     "originalPrice": null,
-    "shortDesc": "Nến tealight vỏ nhôm cháy khoảng 8 giờ mỗi viên, không khói, không mùi. Chọn 5, 10, 20 hoặc 50 viên.",
+    "shortDesc": "Nến không mùi. Chọn 5, 10, 20 hoặc 50 viên.",
     "tag": "Sale",
     "weight": 23,
     "hidden": false,
@@ -3002,7 +3110,15 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2025-12-26"
       }
-    ]
+    ],
+    "cardName": "Nến tealight 8 giờ vỏ nhôm",
+    "labels": {
+      "Phân loại": "Số viên",
+      "5 Viên": "5 viên",
+      "10 Viên": "10 viên",
+      "20 Viên": "20 viên",
+      "50 Viên": "50 viên"
+    }
   },
   {
     "id": "p_nen_50_vien_8h",
@@ -3012,7 +3128,7 @@ const PRODUCTS = [
     "slug": "goi-50-nen-tealight-8-gio-vo-trong-suot-vo-nhom",
     "price": 315000,
     "originalPrice": null,
-    "shortDesc": "Gói 50 viên nến tealight cháy khoảng 8 giờ mỗi viên. Chọn vỏ trong suốt để trang trí hoặc vỏ nhôm để xông.",
+    "shortDesc": "Chọn vỏ trong suốt hoặc vỏ nhôm. Mỗi viên cháy khoảng 8 giờ.",
     "seoTitle": "Gói 50 nến tealight 8 giờ, 2 loại vỏ | Phương Lâm",
     "seoDescription": "Gói 50 viên nến tealight cháy khoảng 8 giờ/viên. Vỏ trong suốt hợp trang trí bàn tiệc, spa; vỏ nhôm hợp đèn xông tinh dầu, bếp xông thảo mộc.",
     "tag": "Mới",
@@ -3068,7 +3184,8 @@ const PRODUCTS = [
       }
     ],
     "code": "S67",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Nến tealight 8 giờ · Gói 50 viên"
   },
   {
     "id": "p_vi10_8h_vo_nhom",
@@ -3077,7 +3194,7 @@ const PRODUCTS = [
     "name": "Vỉ 10 nến tealight 8 giờ vỏ nhôm",
     "price": 60000,
     "originalPrice": 85000,
-    "shortDesc": "Vỉ 10 viên nến tealight vỏ nhôm, cháy khoảng 8 tiếng mỗi viên, không khói, không mùi. Chọn 1 đến 5 vỉ.",
+    "shortDesc": "Mỗi vỉ có 10 viên nến không mùi. Chọn từ 1 đến 5 vỉ.",
     "tag": "",
     "weight": 250,
     "hidden": false,
@@ -3221,7 +3338,11 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2021-11-05"
       }
-    ]
+    ],
+    "cardName": "Nến tealight 8 giờ vỏ nhôm · Vỉ 10 viên",
+    "labels": {
+      "Quy cách": "Số vỉ"
+    }
   },
   {
     "id": "shopee_26007254880",
@@ -3230,7 +3351,7 @@ const PRODUCTS = [
     "name": "Thảo mộc khô xông nhà nhiều loại tự chọn",
     "price": 15000,
     "originalPrice": 21000,
-    "shortDesc": "Thảo mộc khô xông nhà bán lẻ từng loại để tự phối: 15 loại, gói 50g hoặc 100g.",
+    "shortDesc": "Có 15 loại để bạn tự phối. Mỗi loại có gói 50 g và 100 g.",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
@@ -3756,7 +3877,13 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2026-09-16"
       }
-    ]
+    ],
+    "cardName": "Thảo mộc khô bán lẻ",
+    "labels": {
+      "Quy cách": "Khối lượng",
+      "50g": "50 g",
+      "100g": "100 g"
+    }
   },
   {
     "id": "shopee_23752423694",
@@ -3765,7 +3892,7 @@ const PRODUCTS = [
     "name": "Đế gốm đựng nến tealight",
     "price": 20000,
     "originalPrice": 28000,
-    "shortDesc": "Đế gốm có tay cầm đựng nến tealight cho đèn xông tinh dầu, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "shortDesc": "Đế có tay cầm, dùng cho nến tealight trong đèn hoặc bếp xông. Có màu trắng và đen.",
     "tag": "Sale",
     "weight": 50,
     "hidden": false,
@@ -3916,7 +4043,8 @@ const PRODUCTS = [
           "/assets/reviews/23752423694-8-0.webp"
         ]
       }
-    ]
+    ],
+    "cardName": "Đế nến bằng gốm"
   },
   {
     "id": "shopee_22361508205",
@@ -3925,7 +4053,7 @@ const PRODUCTS = [
     "name": "Bồ kết khô gội đầu và xông nhà",
     "price": 29000,
     "originalPrice": null,
-    "shortDesc": "Bồ kết khô dùng nấu nước gội đầu hoặc xông với bếp xông. Túi 100 g, 200 g, 500 g.",
+    "shortDesc": "Dùng để xông nhà hoặc nấu nước gội đầu. Có túi 100 g, 200 g và 500 g.",
     "tag": "Bán chạy",
     "weight": 200,
     "hidden": false,
@@ -3996,7 +4124,14 @@ const PRODUCTS = [
     "seoTitle": "Bồ kết khô gội đầu, xông nhà | Phương Lâm",
     "seoDescription": "Bồ kết khô dùng nấu nước gội đầu hoặc xông với bếp xông thảo mộc. Túi 100 g, 200 g, 500 g. Hướng dẫn nấu nước gội và bảo quản.",
     "code": "S43",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Bồ kết khô",
+    "labels": {
+      "Quy cách": "Khối lượng",
+      "100g Bồ Kết": "Túi 100 g",
+      "200g Bồ Kết": "Túi 200 g",
+      "500g Bồ Kết": "Túi 500 g"
+    }
   },
   {
     "id": "shopee_25314272283",
@@ -4005,7 +4140,7 @@ const PRODUCTS = [
     "name": "Hoa đại hồi khô xông nhà, nấu ăn – Phương Lâm",
     "price": 17000,
     "originalPrice": null,
-    "shortDesc": "Hoa hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, cũng có thể dùng làm gia vị nấu ăn như nước dùng phở, món kho.",
+    "shortDesc": "Dùng để xông nhà hoặc làm gia vị cho nước dùng.",
     "seoTitle": "Hoa đại hồi khô xông nhà, nấu ăn | Phương Lâm",
     "seoDescription": "Hoa đại hồi khô dùng với bếp xông thảo mộc để làm thơm nhà, hoặc làm gia vị nấu phở, món kho. Có túi 10g, 50g, 100g và túi treo hoa hồi.",
     "tag": "Bán chạy",
@@ -4090,7 +4225,15 @@ const PRODUCTS = [
     ],
     "slug": "hoa-dai-hoi-kho-xong-nha-nau-an-phuong-lam",
     "code": "S27",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Hoa đại hồi khô",
+    "labels": {
+      "Quy cách": "Loại túi",
+      "Túi 10g": "Túi 10 g",
+      "Túi 50g": "Túi 50 g",
+      "Túi 100g": "Túi 100 g",
+      "Túi Treo Hoa Hồi": "Túi treo hoa hồi"
+    }
   },
   {
     "id": "shopee_57653126590",
@@ -4099,7 +4242,7 @@ const PRODUCTS = [
     "name": "Quế thanh Yên Bái dùng nấu ăn và pha trà",
     "price": 31000,
     "originalPrice": null,
-    "shortDesc": "Quế thanh Yên Bái khô, đã cạo vỏ, thơm ấm. Dùng làm gia vị, pha trà hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
+    "shortDesc": "Quế khô đã cạo vỏ, dùng để pha trà hoặc nấu ăn. Có túi 50 g, 100 g và 200 g.",
     "tag": "",
     "weight": 50,
     "hidden": false,
@@ -4167,7 +4310,14 @@ const PRODUCTS = [
     "seoTitle": "Quế thanh Yên Bái khô, đã cạo vỏ | Phương Lâm",
     "seoDescription": "Quế thanh Yên Bái khô nguyên thanh, đã cạo vỏ, thơm ấm. Dùng nấu phở, bò kho, pha trà quế hoặc tạo hương. Túi 50 g, 100 g, 200 g.",
     "code": "S51",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Quế thanh Yên Bái",
+    "labels": {
+      "Quy cách": "Khối lượng",
+      "50g": "Túi 50 g",
+      "100g": "Túi 100 g",
+      "200g": "Túi 200 g"
+    }
   },
   {
     "id": "shopee_22080262041",
@@ -4176,7 +4326,7 @@ const PRODUCTS = [
     "name": "Đèn xông tinh dầu bằng gốm dùng nến tealight",
     "price": 62000,
     "originalPrice": 89000,
-    "shortDesc": "Đèn xông tinh dầu gốm sứ dùng nến tealight, nhiều mẫu hoa trắng, búp sen, đài sen; có lựa chọn kèm đế trắng.",
+    "shortDesc": "Đèn dùng nến tealight. Chọn đèn kèm đế nến hoặc mua đèn lẻ.",
     "tag": "Nổi bật",
     "weight": 333,
     "hidden": false,
@@ -4411,7 +4561,13 @@ const PRODUCTS = [
           "/assets/reviews/22080262041-8-0.webp"
         ]
       }
-    ]
+    ],
+    "cardName": "Đèn xông tinh dầu bằng gốm",
+    "labels": {
+      "Phân loại": "Loại đèn",
+      "Đèn + Đế nến": "Đèn kèm đế nến",
+      "Đèn Lẻ": "Đèn lẻ"
+    }
   },
   {
     "id": "shopee_19636361517",
@@ -4420,7 +4576,7 @@ const PRODUCTS = [
     "name": "Vỉ 10 nến tealight loại 2, 4 hoặc 8 giờ",
     "price": 22000,
     "originalPrice": 32000,
-    "shortDesc": "Hộp 10 viên nến tealight vỏ nhôm, chọn loại 2, 4 hoặc 8 giờ, trắng, trơn hoặc hương lài.",
+    "shortDesc": "Chọn thời gian cháy và số lượng 10 hoặc 20 viên. Loại 4 giờ có thêm lựa chọn hương lài.",
     "tag": "Sale",
     "weight": 100,
     "hidden": false,
@@ -4661,7 +4817,19 @@ const PRODUCTS = [
           "/assets/reviews/19636361517-8-1.webp"
         ]
       }
-    ]
+    ],
+    "cardName": "Nến tealight 2, 4 hoặc 8 giờ",
+    "labels": {
+      "Loại": "Loại nến",
+      "Số lượng": "Số viên",
+      "4 Giờ Mai": "4 giờ Mai",
+      "4 Giờ Trơn": "4 giờ Trơn",
+      "4 Giờ Lài": "4 giờ hương lài",
+      "2h Giờ": "2 giờ",
+      "8 Giờ": "8 giờ",
+      "Hộp 10V": "10 viên",
+      "2 hộp / 20V": "20 viên"
+    }
   },
   {
     "id": "shopee_6203380691",
@@ -4670,7 +4838,7 @@ const PRODUCTS = [
     "name": "Nến ly nơ lớn dùng thờ cúng",
     "price": 203000,
     "originalPrice": 290000,
-    "shortDesc": "Nến ly nơ lớn thờ cúng, mỗi ly cháy liên tục khoảng 3–4 ngày, không mùi, ít khói. Hộp 6 ly.",
+    "shortDesc": "Mỗi ly cháy khoảng 3–4 ngày. Có màu đỏ, vàng và trắng.",
     "tag": "Mới",
     "weight": 1000,
     "hidden": false,
@@ -4777,7 +4945,11 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2023-09-13"
       }
-    ]
+    ],
+    "cardName": "Nến ly nơ lớn · Hộp 6 ly",
+    "labels": {
+      "Màu Sắc": "Màu"
+    }
   },
   {
     "id": "shopee_4903385000",
@@ -4786,7 +4958,7 @@ const PRODUCTS = [
     "name": "Nến ly nơ đại 120 giờ dùng thờ cúng",
     "price": 273000,
     "originalPrice": 390000,
-    "shortDesc": "Nến ly nơ đại thờ cúng cao 22 cm, mỗi ly cháy liên tục khoảng 120 giờ (5 ngày), không mùi, không khói. Hộp 6 ly.",
+    "shortDesc": "Mỗi ly cao 22 cm, cháy khoảng 120 giờ (5 ngày).",
     "tag": "",
     "weight": 1000,
     "hidden": false,
@@ -4922,7 +5094,12 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2020-04-21"
       }
-    ]
+    ],
+    "cardName": "Nến ly nơ đại · Hộp 6 ly",
+    "labels": {
+      "Hộp Nơ Đại (Vàng)": "Vàng",
+      "Hộp Nơ Đại (Đỏ)": "Đỏ"
+    }
   },
   {
     "id": "shopee_54367578815",
@@ -4932,7 +5109,7 @@ const PRODUCTS = [
     "slug": "tui-thom-treo-xe-treo-phong-tu-quan-ao-phuonglam-ngoc-am-xa-xi-do-hoa-dai-hoi-ca-phe-rang",
     "price": 17000,
     "originalPrice": 24000,
-    "shortDesc": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày; mùi ngọc am, xá xị đỏ, cà phê rang. Có ruột thay thế.",
+    "shortDesc": "Chọn mùi ngọc am, xá xị đỏ hoặc cà phê rang. Nếu đã có túi, bạn có thể mua riêng phần ruột.",
     "seoTitle": "Túi thơm vải treo xe, tủ quần áo | Phương Lâm",
     "seoDescription": "Túi thơm gỗ và thảo mộc treo xe ô tô, tủ quần áo, tủ giày: mùi ngọc am, xá xị đỏ, cà phê rang. Khoảng 70 g, có ruột thay thế.",
     "tag": "Bán chạy",
@@ -5060,7 +5237,18 @@ const PRODUCTS = [
       }
     ],
     "code": "S30",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Túi thơm vải và ruột thay thế",
+    "labels": {
+      "PHÂN LOẠI": "Loại túi",
+      "Túi thơm xá xị🔥": "Túi xá xị",
+      "Túi thơm ngọc am🔥": "Túi ngọc am",
+      "Túi thơm hạt cà phê🔥": "Túi hạt cà phê",
+      "Xá xị thay thế": "Ruột túi xá xị",
+      "Ngọc am thay thế": "Ruột túi ngọc am",
+      "Hạt cà phê thay thế": "Ruột túi hạt cà phê",
+      "2 Thanh Gỗ Treo🔥": "2 thanh gỗ treo"
+    }
   },
   {
     "id": "p_tui_thom_hat_ca_phe",
@@ -5070,7 +5258,7 @@ const PRODUCTS = [
     "slug": "tui-thom-hat-ca-phe-tui-vai-tui-luoi",
     "price": 20000,
     "originalPrice": null,
-    "shortDesc": "Túi thơm hạt cà phê rang mộc treo xe, tủ quần áo, tủ giày. Chọn túi vải treo hoặc túi lưới 7×9 cm, 9×12 cm.",
+    "shortDesc": "Chọn túi vải treo hoặc túi lưới đựng hạt cà phê rang. Túi lưới có hai cỡ 7 × 9 cm và 9 × 12 cm.",
     "seoTitle": "Túi thơm hạt cà phê treo xe, tủ quần áo | Phương Lâm",
     "seoDescription": "Túi thơm hạt cà phê rang mộc treo xe ô tô, tủ quần áo, tủ giày, hỗ trợ giảm mùi ẩm mốc. Có túi vải treo và túi lưới 7×9 cm, 9×12 cm.",
     "tag": "Mới",
@@ -5139,7 +5327,8 @@ const PRODUCTS = [
       }
     ],
     "code": "S68",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Túi thơm hạt cà phê"
   },
   {
     "id": "shopee_56102764086",
@@ -5148,7 +5337,7 @@ const PRODUCTS = [
     "name": "Rế lót bếp xông thảo mộc đan thủ công – Phương Lâm",
     "price": 20000,
     "originalPrice": 28000,
-    "shortDesc": "Rế lót đan thủ công từ sợi tự nhiên, đặt dưới bếp xông thảo mộc hoặc bếp xông tinh dầu để bếp đứng chắc và gọn gàng.",
+    "shortDesc": "Rế đan thủ công từ sợi tự nhiên, dùng để kê bếp và hứng vụn thảo mộc.",
     "seoTitle": "Rế lót bếp xông thảo mộc đan thủ công | Phương Lâm",
     "seoDescription": "Rế lót bếp xông Phương Lâm đan thủ công từ sợi tự nhiên, đặt dưới bếp xông thảo mộc, bếp xông tinh dầu. Có 2 kích thước: 10-13cm và 16cm.",
     "tag": "Nổi bật",
@@ -5200,7 +5389,13 @@ const PRODUCTS = [
     ],
     "slug": "re-lot-bep-xong-thao-moc-dan-thu-cong-phuong-lam",
     "code": "S25",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Rế lót bếp xông",
+    "labels": {
+      "SIZE": "Cỡ rế",
+      "Rế 10-13cm": "Rế 10–13 cm",
+      "Rế 16cm": "Rế 16 cm"
+    }
   },
   {
     "id": "shopee_50267690045",
@@ -5209,7 +5404,7 @@ const PRODUCTS = [
     "name": "Gỗ xá xị đỏ xông nhà – Phương Lâm",
     "price": 17000,
     "originalPrice": 24000,
-    "shortDesc": "Gỗ xá xị đỏ tự nhiên dạng dăm bào, hương gỗ ấm ngọt dịu; dùng với bếp xông để làm thơm và giảm cảm giác mùi ẩm, mùi bí trong phòng.",
+    "shortDesc": "Gỗ xá xị đỏ bào mỏng, có hương ấm và hơi ngọt khi xông.",
     "seoTitle": "Gỗ xá xị đỏ dăm bào xông nhà | Phương Lâm",
     "seoDescription": "Gỗ xá xị đỏ tự nhiên dạng dăm bào, hương gỗ ấm ngọt dịu. Dùng với bếp xông để làm thơm, giảm cảm giác mùi ẩm bí. Có gói 50g, 100g và túi treo.",
     "tag": "Mới",
@@ -5310,7 +5505,15 @@ const PRODUCTS = [
     ],
     "slug": "go-xa-xi-do-dam-bao-xong-nha-phuong-lam",
     "code": "S29",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Dăm gỗ xá xị đỏ",
+    "labels": {
+      "PHÂN LOẠI": "Loại",
+      "Gỗ Xá Xị 50g": "Dăm gỗ 50 g",
+      "Gỗ Xá Xị 100g": "Dăm gỗ 100 g",
+      "Túi Treo Thơm🔥": "Túi treo thơm",
+      "2 Thanh Gỗ Treo🔥": "2 thanh gỗ treo"
+    }
   },
   {
     "id": "shopee_48864137960",
@@ -5319,7 +5522,7 @@ const PRODUCTS = [
     "name": "Thanh gỗ Palo Santo tự nhiên 10cm – Phương Lâm",
     "price": 20000,
     "originalPrice": 28000,
-    "shortDesc": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương gỗ dịu nhẹ. Chọn loại 3–4,5 g hoặc 6–10 g.",
+    "shortDesc": "Mỗi thanh dài 10 cm. Chọn loại nhẹ 3–4,5 g hoặc loại nặng 6–10 g.",
     "seoTitle": "Thanh gỗ Palo Santo tự nhiên 10cm | Phương Lâm",
     "seoDescription": "Thanh gỗ Palo Santo tự nhiên dài 10 cm, đốt đầu thanh để gỗ âm ỉ tỏa hương dịu nhẹ, không tẩm hương liệu. Loại 3–4,5 g hoặc 6–10 g.",
     "tag": "Nổi bật",
@@ -5403,7 +5606,13 @@ const PRODUCTS = [
         "source": "Shopee",
         "date": "2026-10-07"
       }
-    ]
+    ],
+    "cardName": "Thanh gỗ Palo Santo 10 cm",
+    "labels": {
+      "Phân loại": "Khối lượng",
+      "6 - 10gram / 10cm": "6–10 g mỗi thanh",
+      "3 - 4,5gram / 10cm": "3–4,5 g mỗi thanh"
+    }
   },
   {
     "id": "shopee_47417886680",
@@ -5439,7 +5648,7 @@ const PRODUCTS = [
     "name": "Gỗ ngọc am (hoàng đàn) dăm gỗ xông nhà – Phương Lâm",
     "price": 18000,
     "originalPrice": 25600,
-    "shortDesc": "Gỗ ngọc am (hoàng đàn) dạng dăm, miếng nhỏ dùng với bếp xông; hương gỗ ấm dịu, thanh nhẹ, làm thơm không gian.",
+    "shortDesc": "Dăm gỗ dùng với bếp xông, cho hương gỗ nhẹ và ấm.",
     "seoTitle": "Gỗ ngọc am (hoàng đàn) xông nhà dùng bếp xông | Phương Lâm",
     "seoDescription": "Gỗ ngọc am (hoàng đàn) dạng dăm nhỏ dùng với bếp xông, hương gỗ ấm dịu, thanh nhẹ. Làm thơm phòng khách, phòng ngủ. Có gói 50g, 100g và túi treo.",
     "tag": "Nổi bật",
@@ -5524,7 +5733,14 @@ const PRODUCTS = [
     ],
     "slug": "go-ngoc-am-hoang-dan-dam-go-xong-nha-phuong-lam",
     "code": "S36",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Dăm gỗ ngọc am",
+    "labels": {
+      "PHÂN LOẠI": "Loại",
+      "Gỗ Ngọc am 50g🔥": "Dăm gỗ 50 g",
+      "Gỗ Ngọc am 100g🔥": "Dăm gỗ 100 g",
+      "Túi Treo Thơm": "Túi treo thơm"
+    }
   },
   {
     "id": "shopee_24604156053",
@@ -5534,7 +5750,7 @@ const PRODUCTS = [
     "name": "Tinh dầu thơm phòng hương khách sạn 10ml, 8 mùi – Phương Lâm",
     "price": 21000,
     "originalPrice": 30000,
-    "shortDesc": "Tinh dầu thơm phòng chai 10ml với 8 mùi hương theo phong cách khách sạn và resort; nhỏ vào đèn xông hoặc máy khuếch tán.",
+    "shortDesc": "Có 8 mùi để chọn. Mỗi chai chứa 10 ml tinh dầu.",
     "seoTitle": "Tinh dầu thơm phòng khách sạn 10ml, 8 mùi | Phương Lâm",
     "seoDescription": "Tinh dầu thơm phòng 10ml hương khách sạn, 8 mùi: Hilton, Holiday, Coco, trà trắng, sả, oải hương… Nhỏ vào đèn xông hoặc máy khuếch tán. Xem giá.",
     "tag": "Bán chạy",
@@ -5757,7 +5973,8 @@ const PRODUCTS = [
           "/assets/reviews/24604156053-8-0.webp"
         ]
       }
-    ]
+    ],
+    "cardName": "Tinh dầu hương khách sạn 10 ml"
   },
   {
     "id": "p_de_nen_nhom",
@@ -5766,7 +5983,7 @@ const PRODUCTS = [
     "name": "Đế đựng nến nhôm có tay cầm",
     "price": 22000,
     "originalPrice": 32000,
-    "shortDesc": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
+    "shortDesc": "Đế có tay cầm, dùng cho nến tealight trong đèn hoặc bếp xông. Có màu trắng và đen.",
     "tag": "Mới",
     "weight": 200,
     "hidden": false,
@@ -5820,7 +6037,8 @@ const PRODUCTS = [
     "seoTitle": "Đế đựng nến tealight bằng nhôm | Phương Lâm",
     "seoDescription": "Đế nhôm có tay cầm đựng nến tealight cho đèn xông, bếp xông thảo mộc. Màu trắng hoặc đen.",
     "code": "S60",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Đế nến bằng nhôm"
   },
   {
     "id": "p_khay_dot_go",
@@ -5829,7 +6047,7 @@ const PRODUCTS = [
     "name": "Khay đốt gỗ Palo Santo bằng gốm",
     "price": 62000,
     "originalPrice": 89000,
-    "shortDesc": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
+    "shortDesc": "Khay giữ thanh gỗ đứng và hứng tro. Có màu trắng và trắng đốm.",
     "tag": "Mới",
     "weight": 200,
     "hidden": false,
@@ -5883,7 +6101,8 @@ const PRODUCTS = [
     "seoTitle": "Khay đốt gỗ Palo Santo bằng gốm | Phương Lâm",
     "seoDescription": "Khay gốm giữ thanh gỗ Palo Santo đứng và hứng tro khi đốt. Màu trắng hoặc trắng đốm.",
     "code": "S61",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Khay gốm đốt gỗ Palo Santo"
   },
   {
     "id": "p_nen_ly_thanh_gia",
@@ -5892,7 +6111,7 @@ const PRODUCTS = [
     "name": "Nến ly Thánh Giá thờ cúng 72 giờ – hộp 6 ly",
     "price": 203000,
     "originalPrice": 290000,
-    "shortDesc": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
+    "shortDesc": "Nến sáp trắng, không mùi. Mỗi ly cháy khoảng 72 giờ (3 ngày).",
     "tag": "Mới",
     "weight": 1000,
     "hidden": false,
@@ -5909,7 +6128,8 @@ const PRODUCTS = [
     "seoTitle": "Nến ly Thánh Giá cháy 72 giờ, hộp 6 ly | Phương Lâm",
     "seoDescription": "Nến ly in Thánh Giá, sáp trắng, mỗi ly cháy liên tục khoảng 72 giờ, không khói, không mùi. Hộp 6 ly.",
     "code": "S63",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Nến ly Thánh Giá · Hộp 6 ly"
   },
   {
     "id": "p_tui_luoi_ca_phe",
@@ -5919,7 +6139,7 @@ const PRODUCTS = [
     "slug": "tui-luoi-ca-phe-treo-xe-tu-quan-ao",
     "price": 20000,
     "originalPrice": null,
-    "shortDesc": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
+    "shortDesc": "Treo trong xe hoặc tủ quần áo. Có hai cỡ 7 × 9 cm và 9 × 12 cm.",
     "seoTitle": "Túi lưới cà phê treo xe, tủ quần áo",
     "seoDescription": "Túi lưới hạt cà phê rang giúp khử mùi, thơm nhẹ cho xe và tủ. Hai cỡ 7×9 cm và 9×12 cm.",
     "tag": "Mới",
@@ -5971,7 +6191,8 @@ const PRODUCTS = [
       }
     ],
     "code": "S64",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Túi lưới cà phê rang"
   },
   {
     "id": "p_tui_luoi_xa_xi",
@@ -5981,7 +6202,7 @@ const PRODUCTS = [
     "slug": "tui-luoi-xa-xi-treo-xe-tu-quan-ao",
     "price": 38000,
     "originalPrice": null,
-    "shortDesc": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
+    "shortDesc": "Túi 9 × 12 cm, hương gỗ nhẹ, dùng cho xe hoặc tủ quần áo.",
     "seoTitle": "Túi lưới xá xị treo xe, tủ quần áo",
     "seoDescription": "Túi lưới gỗ xá xị tạo hương gỗ ấm nhẹ cho xe và tủ. Cỡ 9×12 cm.",
     "tag": "Mới",
@@ -6018,7 +6239,8 @@ const PRODUCTS = [
       }
     ],
     "code": "S65",
-    "reviews": []
+    "reviews": [],
+    "cardName": "Túi lưới gỗ xá xị"
   }
 ];
 

@@ -67,10 +67,6 @@
       0%, 58% { transform: translateX(-160%) skewX(-18deg); }
       76%, 100% { transform: translateX(330%) skewX(-18deg); }
     }
-    @keyframes shippingPromoSavingPulse {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.035); }
-    }
     @keyframes shippingPromoCtaAttention {
       0%, 68%, 100% { transform: translateY(0); filter: brightness(1); }
       74% { transform: translateY(-2px); filter: brightness(1.06); }
@@ -122,7 +118,6 @@
     .shipping-promo-eyebrow,
     .shipping-promo-title,
     .shipping-promo-highlight,
-    .shipping-promo-price-compare,
     .shipping-promo-cta,
     .shipping-promo-note {
       animation: shippingPromoReveal .42s cubic-bezier(.2,.8,.2,1) both;
@@ -130,7 +125,6 @@
     }
     .shipping-promo-title { animation-delay: .06s; }
     .shipping-promo-highlight { animation-delay: .12s; position: relative; overflow: hidden; }
-    .shipping-promo-price-compare { animation-delay: .18s; }
     .shipping-promo-cta { animation-delay: .24s; }
     .shipping-promo-note { animation-delay: .3s; }
     .shipping-promo-highlight::after {
@@ -143,12 +137,7 @@
       pointer-events: none;
       animation: shippingPromoSheen 4.8s ease-in-out .8s infinite;
     }
-    .shipping-promo-highlight > *,
-    .shipping-promo-saving { position: relative; z-index: 1; }
-    .shipping-promo-saving {
-      animation: shippingPromoSavingPulse 2.6s ease-in-out 1s infinite;
-      transform-origin: left center;
-    }
+    .shipping-promo-highlight > * { position: relative; z-index: 1; }
     .shipping-promo-cta {
       position: relative;
       overflow: hidden;
@@ -187,11 +176,9 @@
       .shipping-promo-eyebrow,
       .shipping-promo-title,
       .shipping-promo-highlight,
-      .shipping-promo-price-compare,
-      .shipping-promo-cta,
+        .shipping-promo-cta,
       .shipping-promo-note,
       .shipping-promo-close,
-      .shipping-promo-saving,
       .shipping-promo-cta-arrow,
       .shipping-promo-cta::after,
       .pl-enter { animation: none !important; }

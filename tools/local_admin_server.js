@@ -1051,10 +1051,10 @@ const articleHeaderHtml = `<header class="seo-header">
     <input class="seo-menu-toggle" type="checkbox" id="seo-menu-toggle" aria-label="Mở menu" />
     <nav class="seo-nav" aria-label="Điều hướng chính">
       <a href="/danh-muc/nen-thom/">Nến Tealight Xông</a>
-      <a href="/danh-muc/combo/">Combo Xông Nhà</a>
-      <a href="/danh-muc/thao-moc-xong/">Thảo Mộc Xông</a>
-      <a href="/danh-muc/bep-xong/">Đèn Xông Tinh Dầu</a>
-      <a href="/danh-muc/phu-kien/">Phụ Kiện Xông</a>
+      <a href="/danh-muc/combo/">Bếp và bộ xông</a>
+      <a href="/danh-muc/thao-moc-xong/">Thảo mộc</a>
+      <a href="/danh-muc/bep-xong/">Đèn và tinh dầu</a>
+      <a href="/danh-muc/phu-kien/">Phụ kiện</a>
       <a href="/blog/">Hướng Dẫn</a>
     </nav>
     <div class="seo-actions">
@@ -1358,9 +1358,9 @@ const getRelatedBlogPosts = ({ title, category, slug, limit = 4 }) => {
 
 const articleRelatedBlock = ({ title, category, slug }) => {
   const categoryCards = [
-    { href: '/danh-muc/combo/', title: 'Combo Xông Nhà', desc: 'Bộ đầy đủ cho người mới' },
-    { href: '/danh-muc/thao-moc-xong/', title: 'Thảo Mộc Xông', desc: 'Bồ kết, vỏ bưởi, quế, sả' },
-    { href: '/danh-muc/bep-xong/', title: 'Đèn Xông Tinh Dầu', desc: 'Bếp xông và đèn xông nến' },
+    { href: '/danh-muc/combo/', title: 'Bếp và bộ xông', desc: 'Bộ đầy đủ cho người mới' },
+    { href: '/danh-muc/thao-moc-xong/', title: 'Thảo mộc', desc: 'Bồ kết, vỏ bưởi, quế, sả' },
+    { href: '/danh-muc/bep-xong/', title: 'Đèn và tinh dầu', desc: 'Bếp xông và đèn xông nến' },
   ];
   const related = getRelatedBlogPosts({ title, category, slug });
   return `<section class="article-link-panel" aria-label="Đi tiếp trong website Phương Lâm">

@@ -93,23 +93,11 @@ const ShippingPromotion = () => {
             <span className="shipping-promo-smoke shipping-promo-smoke-two" aria-hidden="true"></span>
             <span className="shipping-promo-candle-glow" aria-hidden="true"></span>
             <div className="shipping-promo-content" style={{ ...shippingPromoStyles.content, maxWidth: isMobile ? '100%' : '62%', ...(isMobile ? shippingPromoStyles.contentMobile : {}) }}>
-              <span className="shipping-promo-eyebrow" style={shippingPromoStyles.eyebrow}>ƯU ĐÃI TOÀN QUỐC</span>
-              <h2 className="shipping-promo-title" id="shipping-promo-title" style={{ ...shippingPromoStyles.title, fontSize: isMobile ? 27 : 38 }}>Ưu đãi giao thường,<br />giá web tốt hơn sàn</h2>
-              <div className="shipping-promo-highlight" style={shippingPromoStyles.highlight}>
-                <span style={shippingPromoStyles.highlightLabel}>VẬN CHUYỂN</span>
-                <strong>Freeship toàn quốc đơn từ {vnd(SHIPPING_RULES.smallOrderThreshold)}</strong>
-                <strong>Giao hỏa tốc trong vòng 1 giờ tại nội thành TP.HCM</strong>
-              </div>
-              <div className="shipping-promo-price-compare" style={{ ...shippingPromoStyles.priceCompare, ...(isMobile ? shippingPromoStyles.priceCompareMobile : {}) }}>
-                <div style={shippingPromoStyles.priceRow}>
-                  <span>Giá sàn sau mã</span>
-                  <strong style={shippingPromoStyles.marketPrice}>250.000 đ</strong>
-                </div>
-                <div style={shippingPromoStyles.priceRow}>
-                  <span>Giá website chỉ còn</span>
-                  <strong style={shippingPromoStyles.websitePrice}>200.000 đ</strong>
-                </div>
-                <div className="shipping-promo-saving" style={shippingPromoStyles.saving}>Tiết kiệm 50.000 đ</div>
+              <span className="shipping-promo-eyebrow" style={shippingPromoStyles.eyebrow}>GIAO HÀNG TOÀN QUỐC</span>
+              <h2 className="shipping-promo-title" id="shipping-promo-title" style={{ ...shippingPromoStyles.title, fontSize: isMobile ? 27 : 38 }}>Miễn phí giao thường<br />từ {vnd(SHIPPING_RULES.smallOrderThreshold)}</h2>
+              <div className="shipping-promo-highlight" style={{ ...shippingPromoStyles.highlight, marginBottom: 17 }}>
+                <span>Áp dụng đến {kgText(SHIPPING_RULES.hcmFreeWeight)} tại TP.HCM và {kgText(SHIPPING_RULES.otherFreeWeight)} ở các tỉnh, thành khác. Đơn nặng hơn có thêm phí.</span>
+                <span>Cần nhận trong 1 giờ? Nội thành TP.HCM có giao hỏa tốc, thêm {vnd(SHIPPING_RULES.expressFee)}.</span>
               </div>
               <button
                 className="shipping-promo-cta"
@@ -120,8 +108,8 @@ const ShippingPromotion = () => {
                 onMouseLeave={() => setCtaHovered(false)}
                 onFocus={() => setCtaHovered(true)}
                 onBlur={() => setCtaHovered(false)}
-              ><span className="shipping-promo-cta-label">Mua ngay – nhận ưu đãi</span> <span className="shipping-promo-cta-arrow" aria-hidden="true">→</span></button>
-              <p className="shipping-promo-note" style={{ ...shippingPromoStyles.note, ...(isMobile ? shippingPromoStyles.noteMobile : {}) }}>Mức giá thực tế áp dụng theo từng sản phẩm và phân loại.</p>
+              ><span className="shipping-promo-cta-label">Xem sản phẩm bán chạy</span> <span className="shipping-promo-cta-arrow" aria-hidden="true">→</span></button>
+              <p className="shipping-promo-note" style={{ ...shippingPromoStyles.note, ...(isMobile ? shippingPromoStyles.noteMobile : {}) }}><a href="/chinh-sach-van-chuyen/" style={{ color: 'inherit' }}>Xem phí giao hàng</a></p>
             </div>
             <button className="shipping-promo-close" type="button" aria-label="Đóng thông báo ưu đãi giao hàng" style={shippingPromoStyles.close} onClick={close}>×</button>
           </section>
@@ -141,18 +129,11 @@ const shippingPromoStyles = {
   eyebrow: { display: 'inline-block', background: 'var(--color-primary-tint)', color: 'var(--color-primary-strong)', borderRadius: 999, padding: '6px 11px', fontSize: 12, lineHeight: 1, fontWeight: 900, letterSpacing: '.08em' },
   title: { margin: '13px 0 14px', color: '#194713', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-.045em' },
   highlight: { display: 'flex', flexDirection: 'column', gap: 3, padding: '10px 13px', borderRadius: 12, background: 'var(--color-primary-strong)', color: '#fff', boxShadow: '0 10px 22px rgba(40, 93, 32, .18)' },
-  highlightLabel: { fontSize: 10, fontWeight: 900, letterSpacing: '.06em', color: '#d7f0cb' },
-  priceCompare: { width: '100%', maxWidth: 330, margin: '13px 0 17px', padding: '10px 13px', borderRadius: 12, background: 'rgba(255,255,255,.72)', border: '1px solid #e7d9c2', boxSizing: 'border-box' },
-  priceCompareMobile: { margin: '12px 0 15px', padding: '9px 11px' },
-  priceRow: { display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, color: '#5a564e', fontSize: 13, lineHeight: 1.55 },
-  marketPrice: { color: '#77736b', textDecoration: 'line-through', fontWeight: 700, whiteSpace: 'nowrap' },
-  websitePrice: { color: 'var(--color-primary-strong)', fontSize: 18, fontWeight: 900, whiteSpace: 'nowrap' },
-  saving: { marginTop: 6, color: 'var(--color-sale)', fontSize: 14, fontWeight: 900 },
   cta: { border: 'none', borderRadius: 11, padding: '13px 17px', background: 'var(--color-sale)', color: '#fff', fontSize: 14, fontWeight: 900, cursor: 'pointer', boxShadow: '0 5px 0 #a9441d, 0 12px 22px rgba(217, 104, 44, .22)', textTransform: 'uppercase', transition: 'transform .18s ease, background .18s ease, box-shadow .18s ease' },
   ctaMobile: { width: '100%', padding: '13px 12px', fontSize: 14, textAlign: 'center' },
   ctaHover: { transform: 'translateY(-3px)', background: 'var(--color-sale)', boxShadow: '0 8px 0 #a9441d, 0 17px 26px rgba(217, 104, 44, .34)' },
-  note: { margin: '12px 0 0', color: '#77736b', fontSize: 10.5, lineHeight: 1.4 },
-  noteMobile: { marginTop: 11, fontSize: 10 },
+  note: { margin: '12px 0 0', color: '#5a564e', fontSize: 14, lineHeight: 1.4 },
+  noteMobile: { marginTop: 11 },
   close: { position: 'absolute', zIndex: 2, top: 12, right: 12, width: 34, height: 34, border: '1px solid rgba(25, 71, 19, .12)', borderRadius: '50%', background: 'rgba(255,255,255,.85)', color: 'var(--color-primary-strong)', fontSize: 26, lineHeight: 1, cursor: 'pointer' },
 };
 
@@ -262,6 +243,13 @@ const normalizeProductVariants = (product) => {
     .filter(variant => variant.name && variant.price > 0);
 };
 
+// Display text only; ids and raw names stay as they are for prices, orders and receipts.
+const variantLabel = (product, variant) => {
+  const labels = product.labels || {};
+  const values = (product.optionGroups || []).map((group) => variant.options?.[group.name]).filter(Boolean);
+  return (values.length ? values : [variant.name]).map((value) => labels[value] || value).join(' · ');
+};
+
 const isProductHidden = (product) => product?.hidden === true || product?.hidden === 'true';
 const getVisibleProducts = (products = []) => products.filter(product => !isProductHidden(product));
 
@@ -306,7 +294,13 @@ const repriceCartItem = (item) => {
   if (item.selectedVariant?.id) {
     const variant = normalizeProductVariants(product).find(entry => entry.id === item.selectedVariant.id);
     if (!variant) return item;
-    return { ...item, price: variant.price, originalPrice: variant.originalPrice, weight: variant.weight || product.weight };
+    return {
+      ...item,
+      price: variant.price,
+      originalPrice: variant.originalPrice,
+      weight: variant.weight || product.weight,
+      selectedVariant: { ...item.selectedVariant, label: variantLabel(product, variant) },
+    };
   }
   const price = Number(product.price) || 0;
   if (!price) return item;
@@ -366,7 +360,7 @@ const SearchBox = () => {
             type="search"
             aria-label="Tìm sản phẩm"
             style={searchStyles.input}
-            placeholder="Tìm sản phẩm... ví dụ: nến, combo, thảo mộc"
+            placeholder="Tìm nến, bếp xông, thảo mộc…"
             value={search}
             onFocus={() => setSearchOpen(true)}
             onChange={(e) => {
@@ -406,7 +400,7 @@ const SearchBox = () => {
         )}
         {searchOpen && normalizedQuery && searchSuggestions.length === 0 && (
           <div style={{ ...searchStyles.suggestBox, padding: 16 }} role="status">
-            <p style={{ margin: '0 0 10px', fontSize: 14, color: 'var(--color-text)' }}>Không tìm thấy sản phẩm cho “{search.trim()}”. Thử từ khoá khác:</p>
+            <p style={{ margin: '0 0 10px', fontSize: 14, color: 'var(--color-text)' }}>Chưa tìm thấy “{search.trim()}”. Bạn thử các từ này nhé.</p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
               {['nến tealight', 'thảo mộc', 'bếp xông', 'combo'].map(word => (
                 <button key={word} type="button" className="pl-btn-secondary" style={{ ...ui.badge, ...ui.badgeBrand, minHeight: 44, padding: '0 14px', border: 'none', cursor: 'pointer', fontSize: 13 }}
@@ -637,7 +631,7 @@ const phoneError = (value) => {
   const phone = normalizePhone(value);
   if (!phone) return '';
   if (isValidPhone(phone)) return '';
-  if (/^0[35789]\d{0,7}$/.test(phone) || /^02\d{0,7}$/.test(phone)) return 'Số điện thoại chưa đủ số';
+  if (/^0[35789]\d{0,7}$/.test(phone) || /^02\d{0,7}$/.test(phone)) return 'Bạn nhập thiếu số. Kiểm tra lại nhé.';
   return 'Số điện thoại không hợp lệ';
 };
 
@@ -715,6 +709,7 @@ const getCartSavings = (cart) => {
   return { saved, percent: saved > 0 ? Math.round((saved / (subtotal + saved)) * 100) : 0 };
 };
 const vnd = (value) => `${Number(value).toLocaleString('vi-VN')}\u00a0đ`;
+const kgText = (grams) => `${(grams / 1000).toLocaleString('vi-VN')} kg`;
 const shortVnd = (value) => (value >= 1000 ? `${Math.round(value / 1000).toLocaleString('vi-VN')}k` : vnd(value));
 
 // Item total still needed for free shipping (0 when the cart already qualifies).
@@ -755,6 +750,22 @@ const calculateShipping = (cart, { city = '', deliveryMethod = 'standard' } = {}
     baseShippingFee,
     urgentShippingFee,
   };
+};
+
+// Cart line about shipping. It says "miễn phí" only when the standard fee is really 0.
+// Without a city the lower limit applies: a cart under it ships free everywhere.
+const getShippingPerk = (cart, city = '') => {
+  const { smallOrderFee, overweight, baseShippingFee, freeWeightLimit } = calculateShipping(cart, { city });
+  if (overweight > 0) {
+    return city.trim()
+      ? `Phí giao thường ${vnd(baseShippingFee)}, vì đơn nặng hơn ${kgText(freeWeightLimit)}`
+      : 'Chọn tỉnh, thành để xem phí giao hàng';
+  }
+  if (smallOrderFee > 0) {
+    const subtotal = cart.reduce((sum, item) => sum + (Number(item.price) || 0) * (Number(item.qty) || 1), 0);
+    return `Mua thêm ${vnd(getFreeshipGap(subtotal))} để được miễn phí giao thường`;
+  }
+  return 'Đơn của bạn được miễn phí giao thường';
 };
 
 const CHECKOUT_AUTOCOMPLETE = { name: 'name', phone: 'tel', address: 'street-address', note: 'off' };
@@ -1071,7 +1082,6 @@ const CheckoutPage = ({ cart, setCart }) => {
   const total = subtotal - voucher + shipping;
   const totalSaved = savings.saved + voucher;
   const savedPercent = Math.round((totalSaved / ((subtotal + savings.saved) || 1)) * 100);
-  const freeshipGap = getFreeshipGap(subtotal);
 
   React.useEffect(() => {
     if (!canUseExpress && deliveryMethod === 'express') setDeliveryMethod('standard');
@@ -1085,7 +1095,7 @@ const CheckoutPage = ({ cart, setCart }) => {
     if (!isValidPhone(phone)) e.phone = phoneError(phone) || 'Vui lòng nhập số điện thoại';
     if (!form.address.trim()) e.address = 'Vui lòng nhập số nhà, tên đường';
     if (!form.city.trim()) e.city = 'Chọn tỉnh/thành phố';
-    else if (!city) e.city = 'Chọn trong danh sách gợi ý';
+    else if (!city) e.city = 'Chọn tỉnh hoặc thành phố trong danh sách.';
     if (!form.ward.trim()) e.ward = 'Chọn phường/xã';
     setForm(f => ({ ...f, phone: isValidPhone(phone) ? phone : f.phone, city: city || f.city }));
     setErrors(e);
@@ -1173,7 +1183,7 @@ const CheckoutPage = ({ cart, setCart }) => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (error) {
       console.error('Order webhook failed', error);
-      setOrderError('Chưa gửi được đơn. Vui lòng thử lại hoặc gọi/Zalo 0773829593.');
+      setOrderError('Chưa gửi được đơn. Bạn thử lại hoặc nhắn Zalo 077 3829 593 nhé.');
     } finally {
       setOrderSending(false);
     }
@@ -1183,12 +1193,12 @@ const CheckoutPage = ({ cart, setCart }) => {
   if (placed) return (
     <div className="pl-enter" style={coStyles.message}>
       <div style={coStyles.successIcon}><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
-      <h1 style={coStyles.messageTitle}>Đặt hàng thành công!</h1>
+      <h1 style={coStyles.messageTitle}>Phương Lâm đã nhận đơn.</h1>
       <p style={{ color: 'var(--color-text-muted)', lineHeight: 1.7, marginBottom: 8 }}>
-        Cảm ơn <strong>{[form.salutation, form.name].filter(Boolean).join(' ')}</strong>! Đơn hàng của bạn đã được tiếp nhận.
+        Cảm ơn <strong>{[form.salutation, form.name].filter(Boolean).join(' ')}</strong>!
       </p>
       <p style={{ color: 'var(--color-text-muted)', fontSize: 15 }}>
-        Chúng tôi sẽ liên hệ xác nhận qua số <strong>{form.phone}</strong> trong vòng 30 phút.
+        Phương Lâm sẽ liên hệ qua số <strong>{form.phone}</strong> để xác nhận trong 30 phút.
       </p>
       {orderReceipt && (
         <div style={coStyles.receipt}>
@@ -1201,14 +1211,14 @@ const CheckoutPage = ({ cart, setCart }) => {
               </div>
               <div style={{ flex: 1, minWidth: 0, fontSize: 14.5, lineHeight: 1.45 }}>
                 <div style={{ ...coStyles.clip, fontWeight: 500 }}>{item.name}</div>
-                {item.selectedVariant?.name && <div style={{ ...coStyles.clip, color: 'var(--color-text-muted)', fontSize: 13 }}>{item.selectedVariant.name}</div>}
+                {item.selectedVariant?.name && <div style={{ ...coStyles.clip, color: 'var(--color-text-muted)', fontSize: 13 }}>{item.selectedVariant.label || item.selectedVariant.name}</div>}
               </div>
               <strong style={{ fontSize: 14.5, fontWeight: 600, flexShrink: 0 }}>{vnd(item.price * item.qty)}</strong>
             </div>
           ))}
           <div style={{ borderTop: '1px solid var(--color-border)', marginTop: 12, paddingTop: 14, fontSize: 15 }}>
             <div style={coStyles.receiptRow}><span>Tạm tính</span><span>{vnd(orderReceipt.subtotal)}</span></div>
-            {orderReceipt.voucher > 0 && <div style={coStyles.receiptRow}><span>Voucher</span><span>−{vnd(orderReceipt.voucher)}</span></div>}
+            {orderReceipt.voucher > 0 && <div style={coStyles.receiptRow}><span>Giảm giá</span><span>−{vnd(orderReceipt.voucher)}</span></div>}
             <div style={coStyles.receiptRow}><span>Vận chuyển</span><span>{orderReceipt.shipping === 0 ? 'Miễn phí' : vnd(orderReceipt.shipping)}</span></div>
             <div style={{ ...coStyles.receiptRow, marginBottom: 0, color: 'var(--color-primary)', fontWeight: 600 }}><span>Tổng cộng</span><span>{vnd(orderReceipt.total)}</span></div>
           </div>
@@ -1221,15 +1231,14 @@ const CheckoutPage = ({ cart, setCart }) => {
   if (!cart.length) return (
     <div className="pl-enter" style={coStyles.message}>
       <div style={{ marginBottom: 16, color: 'var(--color-primary)', display: 'flex', justifyContent: 'center' }}><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
-      <h1 style={coStyles.messageTitle}>Giỏ hàng trống</h1>
-      <p style={{ color: 'var(--color-text-muted)', marginBottom: 28 }}>Hãy thêm sản phẩm yêu thích vào giỏ nhé!</p>
-      <a href="/" className="pl-btn-primary" style={cartStyles.ctaBtn}>Tiếp tục mua sắm</a>
+      <h1 style={{ ...coStyles.messageTitle, marginBottom: 28 }}>Giỏ hàng trống</h1>
+      <a href="/#san-pham-ban-chay" className="pl-btn-primary" style={cartStyles.ctaBtn}>Xem sản phẩm</a>
     </div>
   );
 
   const infoCard = (
     <section style={coStyles.formCard} aria-labelledby="checkout-info-title">
-      <h2 id="checkout-info-title" style={coStyles.bigTitle}>Thông tin của bạn</h2>
+      <h2 id="checkout-info-title" style={coStyles.bigTitle}>Thông tin nhận hàng</h2>
       <div style={isMobile ? undefined : coStyles.fieldPair}>
         <CheckoutField
           id="name" label="Họ tên *" placeholder="Nhập họ tên của bạn" form={form} setForm={setForm} errors={errors} setErrors={setErrors}
@@ -1259,22 +1268,22 @@ const CheckoutPage = ({ cart, setCart }) => {
           </button>
           {canUseExpress && (
             <button type="button" style={{ ...coStyles.shippingOption, ...(selectedDeliveryMethod === 'express' ? coStyles.shippingOptionActive : {}) }} aria-pressed={selectedDeliveryMethod === 'express'} onClick={() => setDeliveryMethod('express')}>
-              <span style={coStyles.shippingTitle}>Hỏa tốc</span>
+              <span style={coStyles.shippingTitle}>Hỏa tốc nội thành</span>
               <span style={coStyles.shippingDesc}>Nhận trong 1 giờ · +{vnd(SHIPPING_RULES.expressFee)}</span>
             </button>
           )}
         </div>
-        {!canUseExpress && <div style={coStyles.fieldHint}>Hỏa tốc trong 1 giờ chỉ áp dụng cho địa chỉ TP.HCM.</div>}
+        {!canUseExpress && <div style={coStyles.fieldHint}>Hỏa tốc nội thành TP.HCM · 1 giờ · thêm {vnd(SHIPPING_RULES.expressFee)}.</div>}
       </div>
 
       <label style={coStyles.rememberRow}>
         <input type="checkbox" checked={showNote} onChange={e => setShowNote(e.target.checked)} style={{ accentColor: 'var(--color-primary)' }} />
-        <span>Ghi chú khác</span>
+        <span>Thêm ghi chú</span>
       </label>
       {showNote && <CheckoutField id="note" label="Ghi chú" placeholder="Ví dụ: giao giờ hành chính, gọi trước khi giao…" multiline form={form} setForm={setForm} errors={errors} setErrors={setErrors} />}
       <label style={coStyles.rememberRow}>
         <input type="checkbox" checked={rememberProfile} onChange={e => setRememberProfile(e.target.checked)} style={{ accentColor: 'var(--color-primary)' }} />
-        <span>Lưu thông tin trên máy này cho lần đặt sau</span>
+        <span>Lưu thông tin trên thiết bị này cho lần sau</span>
       </label>
     </section>
   );
@@ -1285,7 +1294,7 @@ const CheckoutPage = ({ cart, setCart }) => {
       <label style={coStyles.payChoice}>
         <input type="radio" name="pay" checked readOnly style={{ accentColor: 'var(--color-primary)', width: 18, height: 18 }} />
         <span style={coStyles.payIcon}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span>
-        <span><strong style={{ fontWeight: 600 }}>Thanh toán khi nhận hàng (COD)</strong><br /><span style={{ fontSize: 14, color: 'var(--color-text-muted)' }}>Kiểm tra hàng rồi mới trả tiền</span></span>
+        <span><strong style={{ fontWeight: 600 }}>Thanh toán khi nhận hàng</strong><br /><span style={{ fontSize: 14, color: 'var(--color-text-muted)' }}>Kiểm tra hàng rồi mới trả tiền</span></span>
       </label>
     </section>
   );
@@ -1297,7 +1306,7 @@ const CheckoutPage = ({ cart, setCart }) => {
         <div style={cartStyles.perkBanner} role="note">
           <span style={cartStyles.perkIcon} aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
           <span style={{ flex: 1 }}>
-            {freeshipGap > 0 ? `Mua thêm ${vnd(freeshipGap)} để được freeship` : `Đơn của bạn được freeship`} · Đổi trả trong 7 ngày
+            {getShippingPerk(cart, form.city)} · Đổi trả trong 7 ngày
           </span>
           <button type="button" style={cartStyles.perkClose} aria-label="Ẩn thông báo" onClick={() => {
             setShowPerkBanner(false);
@@ -1306,12 +1315,12 @@ const CheckoutPage = ({ cart, setCart }) => {
         </div>
       )}
       {VOUCHERS.length > 0 && (
-        <div className="pl-voucher" role="note" aria-label="Voucher giảm giá">
+        <div className="pl-voucher" role="note" aria-label="Giảm giá">
           <div className="pl-voucher-text">
             {voucher > 0 && <strong>Đã giảm {vnd(voucher)}</strong>}
             {nextVoucher
-              ? <span>Mua thêm <b>{vnd(nextVoucher.min - subtotal)}</b> để được giảm <b>{vnd(nextVoucher.off)}</b></span>
-              : <span>Đơn đã được mức voucher cao nhất</span>}
+              ? <span>Mua thêm <b>{vnd(nextVoucher.min - subtotal)}</b> để được giảm tổng cộng <b>{vnd(nextVoucher.off)}</b></span>
+              : <span>Bạn đã được giảm ở mức cao nhất.</span>}
           </div>
           <div className="pl-voucher-bar" aria-hidden="true"><i style={{ width: `${nextVoucher ? Math.round((subtotal / nextVoucher.min) * 100) : 100}%` }} /></div>
         </div>
@@ -1332,7 +1341,7 @@ const CheckoutPage = ({ cart, setCart }) => {
                   {original > item.price && <div style={cartStyles.oldPrice}>{vnd(original * item.qty)}</div>}
                 </div>
               </div>
-              {item.selectedVariant && <span style={coStyles.variantChip}>{item.selectedVariant.name}</span>}
+              {item.selectedVariant && <span style={coStyles.variantChip}>{item.selectedVariant.label || item.selectedVariant.name}</span>}
               <div style={coStyles.cartItemActions}>
                 <div style={cartStyles.qtyControl}>
                   <button type="button" style={cartStyles.qtyBtn} onClick={() => updateQty(itemKey, -1)} aria-label="Giảm số lượng">−</button>
@@ -1358,7 +1367,7 @@ const CheckoutPage = ({ cart, setCart }) => {
       </div>
       {voucher > 0 && (
         <div style={{ ...coStyles.summaryRow, color: 'var(--color-primary)', fontSize: 18, fontWeight: 700 }}>
-          <span>Voucher giảm giá</span>
+          <span>Giảm giá</span>
           <span style={{ whiteSpace: 'nowrap' }}>−{vnd(voucher)}</span>
         </div>
       )}

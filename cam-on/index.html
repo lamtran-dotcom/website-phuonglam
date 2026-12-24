@@ -54,7 +54,7 @@
   .perks { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; margin: 12px 0 0; padding: 0; list-style: none; }
   .perks li { color: var(--green-dark); font-size: 14px; font-weight: 500; }
 
-  /* Promo poster with countdown */
+  /* Promo poster */
   .promo { position: relative; overflow: hidden; margin-top: 12px; border-radius: 6px; padding: 18px 16px 18px; color: #fff; text-align: center;
     background: linear-gradient(135deg, #c0392b 0%, #8e1c14 100%); }
   .promo::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .55;
@@ -69,25 +69,16 @@
     background: radial-gradient(circle at 35% 30%, #ffe08a, #e0a412 70%); color: #7d1410; font-weight: 800; font-size: 19px; transform: rotate(12deg);
     box-shadow: 0 4px 12px rgba(176,109,8,.32); animation: wiggle 2.4s ease-in-out infinite; }
   .promo-kicker { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #ffe08a; }
-  .promo h2 { margin: 0 64px 4px; font-size: 21px; line-height: 1.25; }
+  .promo h2 { margin: 0 64px 14px; font-size: 21px; line-height: 1.25; }
   .promo h2 em { font-style: normal; color: #ffe08a; font-size: 1.25em; }
-  .promo-sub { margin: 0 0 10px; font-size: 13px; font-weight: 600; }
-  .countdown { display: flex; justify-content: center; align-items: center; gap: 8px; margin-bottom: 16px; }
-  .cd-unit { min-width: 92px; background: linear-gradient(180deg, #3a9a2c, #1f5f17); color: #fff; border-radius: 6px; padding: 8px 6px 6px; box-shadow: 0 6px 14px rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.25); }
-  .cd-num { display: block; font-size: 48px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
-  .cd-num.tick { animation: tick .35s ease-out; }
-  .cd-label { display: block; font-size: 12px; font-weight: 600; margin-top: 4px; opacity: .9; }
-  .cd-sep { font-size: 40px; font-weight: 800; color: #ffe08a; padding-bottom: 18px; animation: blink 1s steps(1) infinite; }
   .promo-cta { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 34px; border-radius: 6px;
     background: #fff; color: #8e1c14; font-weight: 800; font-size: 17px; text-decoration: none; animation: pulse 1.6s ease-in-out infinite; }
   @keyframes snow { to { background-position: 30px 90px, -20px 260px; } }
   @keyframes shine { 0% { left: -60%; } 60%, 100% { left: 130%; } }
   @keyframes wiggle { 0%, 100% { transform: rotate(12deg) scale(1); } 50% { transform: rotate(-6deg) scale(1.08); } }
-  @keyframes tick { 0% { transform: translateY(-8px) scale(1.15); opacity: .4; } 100% { transform: none; opacity: 1; } }
-  @keyframes blink { 50% { opacity: .3; } }
   @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,.6); transform: scale(1); } 50% { box-shadow: 0 0 0 10px rgba(255,255,255,0); transform: scale(1.04); } }
   @media (prefers-reduced-motion: reduce) {
-    .promo::before, .promo::after, .promo-badge, .cd-num.tick, .cd-sep, .promo-cta { animation: none; }
+    .promo::before, .promo::after, .promo-badge, .promo-cta { animation: none; }
   }
 
   .section-title { font-size: 26px; font-weight: 600; letter-spacing: -.025em; margin: 36px 0 16px; }
@@ -162,35 +153,29 @@
   <nav class="cats" id="cats" aria-label="Danh mục sản phẩm"></nav>
 
   <section class="hero">
-    <h1>Cảm ơn bạn đã chọn Phương Lâm</h1>
-    <p>Muốn mua lại? Chọn món bên dưới, bấm <strong>Đặt hàng</strong> là xong.</p>
+    <h1>Cảm ơn bạn đã chọn Phương Lâm!</h1>
+    <p>Muốn mua lại? Chọn sản phẩm bên dưới rồi nhấn <strong>Mua ngay</strong> để điền thông tin nhận hàng.</p>
     <ul class="perks">
       <li>Thanh toán khi nhận hàng</li>
       <li>Giao toàn quốc</li>
     </ul>
   </section>
 
-  <section class="promo" id="promo" hidden aria-label="Ưu đãi">
+  <section class="promo" id="promo" aria-label="Ưu đãi">
     <div class="promo-badge" aria-hidden="true">-30%</div>
     <p class="promo-kicker">🎄 Ưu đãi Giáng sinh</p>
     <h2>Giá web đã giảm sẵn <em>30%</em> so với sàn</h2>
-    <p class="promo-sub">Ưu đãi kết thúc sau</p>
-    <div class="countdown" role="timer" aria-live="off">
-      <div class="cd-unit"><span class="cd-num" data-cd="m">00</span><span class="cd-label">Phút</span></div>
-      <span class="cd-sep">:</span>
-      <div class="cd-unit"><span class="cd-num" data-cd="s">00</span><span class="cd-label">Giây</span></div>
-    </div>
     <a class="promo-cta" href="#grid">Đặt ngay</a>
   </section>
 
-  <h2 class="section-title">Khách hay mua lại</h2>
+  <h2 class="section-title">Các món khách thường mua lại</h2>
   <div class="grid" id="grid"><p class="loading">Đang tải sản phẩm…</p></div>
 
   <section class="help">
-    <p>Ngại điền thông tin? Nhắn hoặc gọi, shop lên đơn giúp bạn.</p>
+    <p>Cần đặt giúp? Nhắn Zalo hoặc gọi 077 3829 593.</p>
     <div class="help-row">
       <a class="btn btn-solid" href="https://zalo.me/0773829593" target="_blank" rel="noopener">Nhắn Zalo</a>
-      <a class="btn btn-ghost" href="tel:+84773829593">Gọi 0773 829 593</a>
+      <a class="btn btn-ghost" href="tel:+84773829593">Gọi ngay</a>
     </div>
   </section>
 
@@ -251,11 +236,6 @@
     'shopee_48864137960', // Thanh gỗ Palo Santo tự nhiên 10cm
     'shopee_55553449576', // Bộ bếp xông thảo mộc cao cấp
   ];
-  // Offer window per visitor: starts on the first visit and does not restart on reload.
-  // After it ends the poster hides; a new window opens only after PROMO_RENEW_DAYS.
-  const PROMO_MINUTES = 5;
-  const PROMO_RENEW_DAYS = 7;
-  const PROMO_KEY = 'phuonglam-camon-promo-start';
   const CART_KEY = 'phuonglam-cart';
   const CHECKOUT_URL = '/?checkout=open';
 
@@ -288,6 +268,12 @@
 
   const variantsOf = (p) => (Array.isArray(p.variants) ? p.variants : []);
   const groupsOf = (p) => (Array.isArray(p.optionGroups) ? p.optionGroups : []);
+  // Display text only; the cart keeps the raw names for orders.
+  const labelOf = (p, value) => p.labels?.[value] || value;
+  const variantLabel = (p, v) => {
+    const values = groupsOf(p).map((g) => v.options?.[g.name]).filter(Boolean);
+    return (values.length ? values : [v.name]).map((value) => labelOf(p, value)).join(' · ');
+  };
   const minPrice = (p) => {
     const prices = variantsOf(p).map((v) => Number(v.price)).filter((n) => n > 0);
     return prices.length ? Math.min(...prices) : Number(p.price) || 0;
@@ -317,51 +303,12 @@
       price: Number(v.price) || Number(p.price) || 0,
       originalPrice: v.originalPrice || p.originalPrice || null,
       weight: v.weight || p.weight || null,
-      selectedVariant: { id: v.id, name: v.name, image: v.image || '' },
+      selectedVariant: { id: v.id, name: v.name, label: variantLabel(p, v), image: v.image || '' },
       cartKey: p.id + '__' + v.id,
     };
   };
 
-  // ---- Promo countdown ----
-  const promo = $('promo');
-  const promoStart = (() => {
-    const now = Date.now();
-    let start = 0;
-    try { start = Number(localStorage.getItem(PROMO_KEY)) || 0; } catch {}
-    if (!start || now - start > PROMO_RENEW_DAYS * 86400000) {
-      start = now;
-      try { localStorage.setItem(PROMO_KEY, String(start)); } catch {}
-    }
-    return start;
-  })();
-  const promoEnd = promoStart + PROMO_MINUTES * 60000;
-  const cdNodes = {};
-  promo.querySelectorAll('[data-cd]').forEach((n) => { cdNodes[n.dataset.cd] = n; });
-  const pad = (n) => String(n).padStart(2, '0');
-  let promoTimer;
-  const renderCountdown = () => {
-    const left = promoEnd - Date.now();
-    if (!(left > 0)) {
-      promo.hidden = true;
-      clearInterval(promoTimer);
-      return;
-    }
-    promo.hidden = false;
-    const total = Math.floor(left / 1000);
-    const parts = { m: Math.floor(total / 60), s: total % 60 };
-    Object.entries(parts).forEach(([k, v]) => {
-      const node = cdNodes[k];
-      const text = pad(v);
-      if (!node || node.textContent === text) return;
-      node.textContent = text;
-      node.classList.remove('tick');
-      void node.offsetWidth; // restart the tick animation
-      node.classList.add('tick');
-    });
-  };
-  renderCountdown();
-  promoTimer = setInterval(renderCountdown, 1000);
-  promo.querySelector('.promo-cta').addEventListener('click', (e) => {
+  $('promo').querySelector('.promo-cta').addEventListener('click', (e) => {
     e.preventDefault();
     $('grid').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
@@ -392,7 +339,7 @@
     img.decoding = 'async';
     setImage(img, p.images?.[0], '(max-width: 560px) 50vw, 180px');
     const body = el('div', 'card-body');
-    body.append(el('div', 'card-name', p.name));
+    body.append(el('div', 'card-name', p.cardName || p.name));
     const price = el('div', 'price');
     if (variantsOf(p).length > 1) price.append(el('small', '', 'Từ '));
     price.append(document.createTextNode(money(minPrice(p))));
@@ -430,14 +377,14 @@
       groups.forEach((g, gi) => {
         // Like the product page: show a group only after the earlier ones are chosen.
         if (!groups.slice(0, gi).every((pg) => selected[pg.name])) return;
-        box.append(el('div', 'group-name', g.name));
+        box.append(el('div', 'group-name', labelOf(current, g.name)));
         const pills = el('div', 'pills');
         (g.values || []).forEach((value) => {
           // Hide values with no variant matching the earlier choices.
           const possible = variants.some((v) => v.options?.[g.name] === value &&
             groups.slice(0, gi).every((pg) => !selected[pg.name] || v.options?.[pg.name] === selected[pg.name]));
           if (!possible) return;
-          const pill = el('button', 'pill' + (selected[g.name] === value ? ' is-active' : ''), value);
+          const pill = el('button', 'pill' + (selected[g.name] === value ? ' is-active' : ''), labelOf(current, value));
           pill.type = 'button';
           pill.addEventListener('click', () => {
             selected[g.name] = value;
@@ -450,10 +397,10 @@
         box.append(pills);
       });
     } else if (variants.length) {
-      box.append(el('div', 'group-name', 'Phân loại'));
+      box.append(el('div', 'group-name', labelOf(current, 'Phân loại')));
       const pills = el('div', 'pills');
       variants.forEach((v) => {
-        const pill = el('button', 'pill' + (selectedVariantId === v.id ? ' is-active' : ''), v.name);
+        const pill = el('button', 'pill' + (selectedVariantId === v.id ? ' is-active' : ''), labelOf(current, v.name));
         pill.type = 'button';
         pill.addEventListener('click', () => {
           selectedVariantId = v.id;
@@ -518,7 +465,7 @@
   const addToCart = () => {
     const v = getVariant();
     if (needsChoice() && !v) {
-      $('sheet-status').textContent = 'Bạn chọn phân loại trước nhé.';
+      $('sheet-status').textContent = 'Bạn chọn loại trước nhé.';
       return false;
     }
     const item = buildItem(current, v);
