@@ -3020,7 +3020,7 @@ const PRODUCTS = [
     ],
     "slug": "nen-tealight-8-gio-vo-nhom-xong-thao-moc-tinh-dau-l-phuong-lam",
     "seoTitle": "Nến tealight 8 giờ vỏ nhôm không khói | Phương Lâm",
-    "seoDescription": "Nến tealight vỏ nhôm cháy khoảng 8 giờ/viên, không khói, không mùi, cao 2,5 cm. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc, trang trí. Chọn 5–50 viên.",
+    "seoDescription": "Nến tealight vỏ nhôm cháy khoảng 8 giờ/viên, không khói, không mùi, cao 2,3 cm. Dùng cho đèn xông tinh dầu, bếp xông thảo mộc, trang trí. Chọn 5–50 viên.",
     "code": "S40",
     "reviews": [
       {

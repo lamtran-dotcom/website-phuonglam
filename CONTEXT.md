@@ -47,6 +47,8 @@ The site is a static GitHub Pages-style website. Public pages are generated from
 - `sitemap.xml`, `robots.txt`: search engine discovery files.
 
 ## Latest Completed Task
+Nến 8h vỏ nhôm size — 2026-12-24: owner confirmed 2,3 cm high, 3,8 cm wide (was 2,5 × 3,5). Changed on the product page `nen-tealight-8-gio-vo-nhom-…` (description, specs, meta) and in the scheduled article `nen-tealight-la-gi`.
+
 Storefront wording applied — 2026-12-24 (owner approved all of `docs/RA-SOAT-CAU-CHU.md`): home, 10 categories (short sentence-case names), popup, cart, checkout, support pages, `/cam-on/` (countdown removed, 30% poster kept). Raw names stay for prices, orders, receipts and SEO; only the display changes:
 - `cardName` on a product = short name on cards. The product page keeps `name` as H1 and title. Admin v2 has no field for it yet: after renaming a product there, change `cardName` too. Duplicating a product copies it.
 - `labels` on a product = `{ raw option or group name: text shown }`. Renaming an option in the admin drops its label, so the raw name shows. Cart items carry `selectedVariant.label`; orders still send the raw name.
