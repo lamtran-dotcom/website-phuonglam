@@ -6246,6 +6246,18 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 42,
+    "title": "Xông nhà có tác dụng gì? Hiểu đúng để xông vừa đủ",
+    "excerpt": "Xông nhà có tác dụng gì, nên dùng thảo mộc ra sao và cần tránh kỳ vọng nào? Đọc hướng dẫn để chọn mùi và xông vừa đủ, an toàn hơn.",
+    "date": "25 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "xong-nha-co-tac-dung-gi",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/xong-nha-co-tac-dung-gi/",
+    "image": "/assets/blog/xong-nha-co-tac-dung-gi-1796960458249-1-bep-xong-nha-va-thao-moc-kho-dat-tren-ban-phong-khach.webp",
+    "coverImage": "/assets/blog/xong-nha-co-tac-dung-gi-1796960458249-1-bep-xong-nha-va-thao-moc-kho-dat-tren-ban-phong-khach.webp"
+  },
+  {
     "id": 41,
     "title": "Xông tinh dầu có hại không? Cách xông an toàn cho cả nhà",
     "excerpt": "Xông tinh dầu có hại không? Dấu hiệu cần dừng, ai cần thận trọng (trẻ nhỏ, bà bầu, thú cưng) và checklist 8 điểm để xông an toàn.",
