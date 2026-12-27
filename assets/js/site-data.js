@@ -6254,8 +6254,8 @@ const BLOG_POSTS = [
     "slug": "xong-nha-co-tac-dung-gi",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/xong-nha-co-tac-dung-gi/",
-    "image": "/assets/blog/xong-nha-co-tac-dung-gi-1796960458249-1-bep-xong-nha-va-thao-moc-kho-dat-tren-ban-phong-khach.webp",
-    "coverImage": "/assets/blog/xong-nha-co-tac-dung-gi-1796960458249-1-bep-xong-nha-va-thao-moc-kho-dat-tren-ban-phong-khach.webp"
+    "image": "https://phuonglam.com/assets/blog/xong-nha-co-tac-dung-gi-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-co-tac-dung-gi-2612-1.webp"
   },
   {
     "id": 41,
@@ -6266,8 +6266,8 @@ const BLOG_POSTS = [
     "slug": "xong-tinh-dau-co-hai-khong",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/xong-tinh-dau-co-hai-khong/",
-    "image": "/assets/blog/xong-tinh-dau-co-hai-khong-1796955308964-1-den-xong-tinh-dau-chua-thap-canh-chai-tinh-dau-tra-trang-tre.webp",
-    "coverImage": "/assets/blog/xong-tinh-dau-co-hai-khong-1796955308964-1-den-xong-tinh-dau-chua-thap-canh-chai-tinh-dau-tra-trang-tre.webp"
+    "image": "https://phuonglam.com/assets/blog/xong-tinh-dau-co-hai-khong-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-tinh-dau-co-hai-khong-2612-1.webp"
   },
   {
     "id": 40,
@@ -6278,8 +6278,8 @@ const BLOG_POSTS = [
     "slug": "khu-mui-nha-bep",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/khu-mui-nha-bep/",
-    "image": "/assets/blog/khu-mui-nha-bep-1797730680135-1-image-1.webp",
-    "coverImage": "/assets/blog/khu-mui-nha-bep-1797730680135-1-image-1.webp"
+    "image": "https://phuonglam.com/assets/blog/khu-mui-nha-bep-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/khu-mui-nha-bep-2612-1.webp"
   },
   {
     "id": 39,
@@ -6290,8 +6290,8 @@ const BLOG_POSTS = [
     "slug": "la-xong-nha",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/la-xong-nha/",
-    "image": "/assets/blog/la-xong-nha-1796955297488-1-la-xong-nha-va-thao-moc-kho-gom-sa-khuynh-diep-vo-buoi-que-v.webp",
-    "coverImage": "/assets/blog/la-xong-nha-1796955297488-1-la-xong-nha-va-thao-moc-kho-gom-sa-khuynh-diep-vo-buoi-que-v.webp"
+    "image": "https://phuonglam.com/assets/blog/la-xong-nha-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/la-xong-nha-2612-1.webp"
   },
   {
     "id": 20,
@@ -6302,8 +6302,8 @@ const BLOG_POSTS = [
     "slug": "nen-tealight-vo-nhom-hay-vo-mica",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/nen-tealight-vo-nhom-hay-vo-mica/",
-    "image": "https://phuonglam.com/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-1784276908830-1-chatgpt-image-15-26-23-17-thg-7-2026.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-1784276908830-1-chatgpt-image-15-26-23-17-thg-7-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-vo-nhom-hay-vo-mica-2612-1.webp"
   },
   {
     "id": 27,
@@ -6314,8 +6314,8 @@ const BLOG_POSTS = [
     "slug": "trang-tri-ban-tiec-bang-nen-tealight",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/trang-tri-ban-tiec-bang-nen-tealight/",
-    "image": "https://phuonglam.com/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-1784299350220-1-chatgpt-image-21-38-21-17-thg-7-2026.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-1784299350220-1-chatgpt-image-21-38-21-17-thg-7-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/trang-tri-ban-tiec-bang-nen-tealight-2612-1.webp"
   },
   {
     "id": 19,
@@ -6326,8 +6326,8 @@ const BLOG_POSTS = [
     "slug": "nen-tealight-khong-mui-dung-cho-khong-gian-nao",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/nen-tealight-khong-mui-dung-cho-khong-gian-nao/",
-    "image": "https://phuonglam.com/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-1784208721785-1-chatgpt-image-11-00-19-18-thg-5-2026.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-1784208721785-1-chatgpt-image-11-00-19-18-thg-5-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-khong-mui-dung-cho-khong-gian-nao-2612-1.webp"
   },
   {
     "id": 38,
@@ -6338,8 +6338,8 @@ const BLOG_POSTS = [
     "slug": "phan-biet-nen-tealight-2h-4h-8h",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/",
-    "image": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp"
+    "image": "https://phuonglam.com/assets/blog/phan-biet-nen-tealight-2h-4h-8h-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/phan-biet-nen-tealight-2h-4h-8h-2612-1.webp"
   },
   {
     "id": 12,
@@ -6350,8 +6350,8 @@ const BLOG_POSTS = [
     "slug": "den-xong-tinh-dau-bang-nen-cach-dung-dung",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/den-xong-tinh-dau-bang-nen-cach-dung-dung/",
-    "image": "https://phuonglam.com/assets/blog/featured-den-xong-tinh-dau-phuong-lam.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/featured-den-xong-tinh-dau-phuong-lam.webp"
+    "image": "https://phuonglam.com/assets/blog/den-xong-tinh-dau-bang-nen-cach-dung-dung-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/den-xong-tinh-dau-bang-nen-cach-dung-dung-2612-1.webp"
   },
   {
     "id": 37,
@@ -6362,8 +6362,8 @@ const BLOG_POSTS = [
     "slug": "bep-xong-dien-hay-dot-nen",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/bep-xong-dien-hay-dot-nen/",
-    "image": "/assets/blog/bep-xong-dien-hay-dot-nen-1796955284653-1-bep-xong-thao-moc-dat-nung-va-vi-nen-chua-dot-dat-tren-ban-p.webp",
-    "coverImage": "/assets/blog/bep-xong-dien-hay-dot-nen-1796955284653-1-bep-xong-thao-moc-dat-nung-va-vi-nen-chua-dot-dat-tren-ban-p.webp"
+    "image": "https://phuonglam.com/assets/blog/bep-xong-dien-hay-dot-nen-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/bep-xong-dien-hay-dot-nen-2612-1.webp"
   },
   {
     "id": 14,
@@ -6374,8 +6374,8 @@ const BLOG_POSTS = [
     "slug": "nen-tealight-khong-khoi-xong-tinh-dau-202604280600",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/nen-tealight-khong-khoi-xong-tinh-dau-202604280600/",
-    "image": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-chon-nen-tealight-4-gio-khong-khoi-1791540190592-1-nen-tealight-4-gio-khong-khoi-chua-chay-dat-canh-bep-xong-th.webp"
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-khong-khoi-xong-tinh-dau-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-khong-khoi-xong-tinh-dau-2612-1.webp"
   },
   {
     "id": 13,
@@ -6386,8 +6386,8 @@ const BLOG_POSTS = [
     "slug": "bo-ket-xong-nha-phuong-lam-202604280416",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/bo-ket-xong-nha-phuong-lam-202604280416/",
-    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp"
+    "image": "https://phuonglam.com/assets/blog/bo-ket-xong-nha-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/bo-ket-xong-nha-2612-1.webp"
   },
   {
     "id": 18,
@@ -6398,8 +6398,8 @@ const BLOG_POSTS = [
     "slug": "cach-xong-nha-bang-thao-moc",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/cach-xong-nha-bang-thao-moc/",
-    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp"
+    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-2612-1.webp"
   },
   {
     "id": 21,
@@ -6410,8 +6410,8 @@ const BLOG_POSTS = [
     "slug": "cach-dung-nen-tealight-an-toan",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/cach-dung-nen-tealight-an-toan/",
-    "image": "https://phuonglam.com/assets/blog/cach-dung-nen-tealight-an-toan-1784287708404-1-chatgpt-image-18-21-45-17-thg-7-2026.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-dung-nen-tealight-an-toan-1784287708404-1-chatgpt-image-18-21-45-17-thg-7-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/cach-dung-nen-tealight-an-toan-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-dung-nen-tealight-an-toan-2612-1.webp"
   },
   {
     "id": 32,
@@ -6422,8 +6422,8 @@ const BLOG_POSTS = [
     "slug": "xong-nha-tay-ue",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/xong-nha-tay-ue/",
-    "image": "https://phuonglam.com/assets/blog/xong-nha-tay-ue-1794454072141-1-bep-dat-nung-xong-nha-tay-ue-voi-thao-moc-kho-trong-khong-gi.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-tay-ue-1794454072141-1-bep-dat-nung-xong-nha-tay-ue-voi-thao-moc-kho-trong-khong-gi.webp"
+    "image": "https://phuonglam.com/assets/blog/xong-nha-tay-ue-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-tay-ue-2612-1.webp"
   },
   {
     "id": 30,
@@ -6434,8 +6434,8 @@ const BLOG_POSTS = [
     "slug": "xong-nha-dau-nam",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/xong-nha-dau-nam/",
-    "image": "https://phuonglam.com/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-dau-nam-1794280516592-1-cach-tu-xong-nha-dau-nam-bang-thao-moc-tren-bep-nieu.webp"
+    "image": "https://phuonglam.com/assets/blog/xong-nha-dau-nam-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-dau-nam-2612-1.webp"
   },
   {
     "id": 29,
@@ -6446,8 +6446,8 @@ const BLOG_POSTS = [
     "slug": "xong-nha-cuoi-nam",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/xong-nha-cuoi-nam/",
-    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373883-1-xong-nha-cuoi-nam-voi-bep-nieu-dat-nung-nen-tealight-va-thao.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373883-1-xong-nha-cuoi-nam-voi-bep-nieu-dat-nung-nen-tealight-va-thao.webp"
+    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-2612-1.webp"
   },
   {
     "id": 11,
@@ -6458,8 +6458,8 @@ const BLOG_POSTS = [
     "slug": "huong-dan-dung-bep-xong-thao-moc",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/huong-dan-dung-bep-xong-thao-moc/",
-    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-bang-thao-moc-1784102021237-1-bep-xong-thao-moc-website.webp"
+    "image": "https://phuonglam.com/assets/blog/huong-dan-dung-bep-xong-thao-moc-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/huong-dan-dung-bep-xong-thao-moc-2612-1.webp"
   },
   {
     "id": 36,
@@ -6470,8 +6470,8 @@ const BLOG_POSTS = [
     "slug": "go-xa-xi-la-go-gi",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/go-xa-xi-la-go-gi/",
-    "image": "/assets/blog/go-xa-xi-la-go-gi-1796877005256-1-thanh-go-xa-xi-va-dam-bao-chua-dot-dat-tren-ban-phong-khach.webp",
-    "coverImage": "/assets/blog/go-xa-xi-la-go-gi-1796877005256-1-thanh-go-xa-xi-va-dam-bao-chua-dot-dat-tren-ban-phong-khach.webp"
+    "image": "https://phuonglam.com/assets/blog/go-xa-xi-la-go-gi-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/go-xa-xi-la-go-gi-2612-1.webp"
   },
   {
     "id": 35,
@@ -6482,8 +6482,8 @@ const BLOG_POSTS = [
     "slug": "go-ngoc-am-la-go-gi",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/go-ngoc-am-la-go-gi/",
-    "image": "/assets/blog/go-ngoc-am-la-go-gi-1795493797282-1-go-ngoc-am-chua-dot-dat-trong-phong-khach-canh-dia-gom.webp",
-    "coverImage": "/assets/blog/go-ngoc-am-la-go-gi-1795493797282-1-go-ngoc-am-chua-dot-dat-trong-phong-khach-canh-dia-gom.webp"
+    "image": "https://phuonglam.com/assets/blog/go-ngoc-am-la-go-gi-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/go-ngoc-am-la-go-gi-2612-1.webp"
   },
   {
     "id": 34,
@@ -6494,8 +6494,8 @@ const BLOG_POSTS = [
     "slug": "go-thom-xong-nha",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/go-thom-xong-nha/",
-    "image": "/assets/blog/go-thom-xong-nha-1795440569531-1-go-thom-xong-nha-gom-ngoc-am-xa-xi-do-va-thanh-palo-santo-ch.webp",
-    "coverImage": "/assets/blog/go-thom-xong-nha-1795440569531-1-go-thom-xong-nha-gom-ngoc-am-xa-xi-do-va-thanh-palo-santo-ch.webp"
+    "image": "https://phuonglam.com/assets/blog/go-thom-xong-nha-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/go-thom-xong-nha-2612-1.webp"
   },
   {
     "id": 33,
@@ -6506,8 +6506,8 @@ const BLOG_POSTS = [
     "slug": "nen-ban-tho-boc-chay",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/nen-ban-tho-boc-chay/",
-    "image": "/assets/blog/nen-ban-tho-boc-chay-1795439205841-1-nen-tho-dang-chay-tren-ban-tho-gon-gang-xa-do-trang-tri.webp",
-    "coverImage": "/assets/blog/nen-ban-tho-boc-chay-1795439205841-1-nen-tho-dang-chay-tren-ban-tho-gon-gang-xa-do-trang-tri.webp"
+    "image": "https://phuonglam.com/assets/blog/nen-ban-tho-boc-chay-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-ban-tho-boc-chay-2612-1.webp"
   },
   {
     "id": 31,
@@ -6518,8 +6518,8 @@ const BLOG_POSTS = [
     "slug": "cach-xong-nha-moi",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/cach-xong-nha-moi/",
-    "image": "/assets/blog/cach-xong-nha-moi-1794369032175-1-cach-xong-nha-moi-bang-bep-nieu-dat-nung-va-thao-moc-kho.webp",
-    "coverImage": "/assets/blog/cach-xong-nha-moi-1794369032175-1-cach-xong-nha-moi-bang-bep-nieu-dat-nung-va-thao-moc-kho.webp"
+    "image": "https://phuonglam.com/assets/blog/cach-xong-nha-moi-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-xong-nha-moi-2612-1.webp"
   },
   {
     "id": 28,
@@ -6530,8 +6530,8 @@ const BLOG_POSTS = [
     "slug": "nen-tealight-mua-o-dau",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/nen-tealight-mua-o-dau/",
-    "image": "/assets/blog/nen-tealight-mua-o-dau-1794217823542-1-nen-tealight-mua-o-dau-de-dung-cung-bep-xong-dat-nung.webp",
-    "coverImage": "/assets/blog/nen-tealight-mua-o-dau-1794217823542-1-nen-tealight-mua-o-dau-de-dung-cung-bep-xong-dat-nung.webp"
+    "image": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-2612-1.webp"
   },
   {
     "id": 23,
@@ -6542,8 +6542,8 @@ const BLOG_POSTS = [
     "slug": "cho-bao-nhieu-thao-moc-vao-bep-nieu",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/cho-bao-nhieu-thao-moc-vao-bep-nieu/",
-    "image": "https://phuonglam.com/assets/blog/cho-bao-nhieu-thao-moc-vao-bep-nieu-1786331158307-1-chatgpt-image-10-02-57-10-thg-8-2026.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/cho-bao-nhieu-thao-moc-vao-bep-nieu-1786331158307-1-chatgpt-image-10-02-57-10-thg-8-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/cho-bao-nhieu-thao-moc-vao-bep-nieu-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cho-bao-nhieu-thao-moc-vao-bep-nieu-2612-1.webp"
   },
   {
     "id": 17,
@@ -6554,8 +6554,8 @@ const BLOG_POSTS = [
     "slug": "bo-xong-thao-moc-bao-gom-nhung-gi",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/bo-xong-thao-moc-bao-gom-nhung-gi/",
-    "image": "https://phuonglam.com/assets/blog/bo-xong-thao-moc-bao-gom-nhung-gi-1779856667249-1-sdad.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/bo-xong-thao-moc-bao-gom-nhung-gi-1779856667249-1-sdad.webp"
+    "image": "https://phuonglam.com/assets/blog/bo-xong-thao-moc-bao-gom-nhung-gi-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/bo-xong-thao-moc-bao-gom-nhung-gi-2612-1.webp"
   },
   {
     "id": 24,
@@ -6578,8 +6578,8 @@ const BLOG_POSTS = [
     "slug": "dung-bep-xong-phong-nho",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/dung-bep-xong-phong-nho/",
-    "image": "/assets/blog/dung-bep-xong-phong-nho-1791620417739-1-bep-xong-thao-moc-dat-nung-va-nen-chua-chay-trong-phong-nho.webp",
-    "coverImage": "/assets/blog/dung-bep-xong-phong-nho-1791620417739-1-bep-xong-thao-moc-dat-nung-va-nen-chua-chay-trong-phong-nho.webp"
+    "image": "https://phuonglam.com/assets/blog/dung-bep-xong-phong-nho-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/dung-bep-xong-phong-nho-2612-1.webp"
   },
   {
     "id": 25,
@@ -6602,8 +6602,8 @@ const BLOG_POSTS = [
     "slug": "cach-bao-quan-nen-tealight",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/cach-bao-quan-nen-tealight/",
-    "image": "/assets/blog/cach-bao-quan-nen-tealight-1785121248772-1-chatgpt-image-09-57-34-27-thg-7-2026.webp",
-    "coverImage": "/assets/blog/cach-bao-quan-nen-tealight-1785121248772-1-chatgpt-image-09-57-34-27-thg-7-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/cach-bao-quan-nen-tealight-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/cach-bao-quan-nen-tealight-2612-1.webp"
   },
   {
     "id": 16,
@@ -6614,8 +6614,8 @@ const BLOG_POSTS = [
     "slug": "vo-buoi-kho-xong-nha-phuong-lam-202605031028",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/vo-buoi-kho-xong-nha-phuong-lam-202605031028/",
-    "image": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/xong-nha-cuoi-nam-1794218373533-2-thao-moc-dung-de-xong-nha-cuoi-nam-gom-vo-buoi-bo-ket-sa-va.webp"
+    "image": "https://phuonglam.com/assets/blog/vo-buoi-kho-xong-nha-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/vo-buoi-kho-xong-nha-2612-1.webp"
   },
   {
     "id": 15,
@@ -6626,7 +6626,7 @@ const BLOG_POSTS = [
     "slug": "phu-kien-thap-nen-quet-gas-202604291546",
     "tag": "Hướng dẫn",
     "url": "/blog/huong-dan-xong/phu-kien-thap-nen-quet-gas-202604291546/",
-    "image": "/assets/blog/phu-kien-thap-nen-quet-gas-202604291546-1777479141258-b1cszjhhnbl-chatgpt-image-23-11-47-29-thg-4-2026.webp"
+    "image": "https://phuonglam.com/assets/blog/phu-kien-thap-nen-quet-gas-2612-1.webp"
   },
   {
     "id": 10,
@@ -6637,8 +6637,8 @@ const BLOG_POSTS = [
     "slug": "phan-biet-nen-tealight-nen-2h-4h-8h",
     "tag": "Kiến thức",
     "url": "/blog/kien-thuc/phan-biet-nen-tealight-2h-4h-8h/",
-    "image": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp",
-    "coverImage": "https://phuonglam.com/assets/blog/nen-tealight-mua-o-dau-1794217823287-2-so-sanh-nen-tealight-theo-thoi-gian-chay-truoc-khi-mua.webp"
+    "image": "https://phuonglam.com/assets/blog/phan-biet-nen-tealight-2h-4h-8h-2612-1.webp",
+    "coverImage": "https://phuonglam.com/assets/blog/phan-biet-nen-tealight-2h-4h-8h-2612-1.webp"
   }
 ];
 
