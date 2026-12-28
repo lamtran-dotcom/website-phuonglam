@@ -96,7 +96,6 @@ const ShippingPromotion = () => {
               <span className="shipping-promo-eyebrow" style={shippingPromoStyles.eyebrow}>GIAO HÀNG TOÀN QUỐC</span>
               <h2 className="shipping-promo-title" id="shipping-promo-title" style={{ ...shippingPromoStyles.title, fontSize: isMobile ? 27 : 38 }}>Miễn phí giao thường<br />từ {vnd(SHIPPING_RULES.smallOrderThreshold)}</h2>
               <div className="shipping-promo-highlight" style={{ ...shippingPromoStyles.highlight, marginBottom: 17 }}>
-                <span>Áp dụng đến {kgText(SHIPPING_RULES.hcmFreeWeight)} tại TP.HCM và {kgText(SHIPPING_RULES.otherFreeWeight)} ở các tỉnh, thành khác. Đơn nặng hơn có thêm phí.</span>
                 <span>Cần nhận trong 1 giờ? Nội thành TP.HCM có giao hỏa tốc, thêm {vnd(SHIPPING_RULES.expressFee)}.</span>
               </div>
               <button
