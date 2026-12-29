@@ -6246,6 +6246,18 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 43,
+    "title": "Xông nhà khi nào là tốt nhất? Chọn ngày, giờ và tần suất",
+    "excerpt": "Xông nhà khi nào là tốt nhất? Chọn ngày, giờ và tần suất phù hợp; tham khảo lịch Tết 2027 và các lưu ý an toàn trước khi xông.",
+    "date": "29 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "xong-nha-khi-nao-tot-nhat",
+    "tag": "Hướng dẫn",
+    "url": "/blog/huong-dan-xong/xong-nha-khi-nao-tot-nhat/",
+    "image": "/assets/blog/xong-nha-khi-nao-tot-nhat-2612-1.webp",
+    "coverImage": "/assets/blog/xong-nha-khi-nao-tot-nhat-2612-1.webp"
+  },
+  {
     "id": 42,
     "title": "Xông nhà có tác dụng gì? Hiểu đúng để xông vừa đủ",
     "excerpt": "Xông nhà có tác dụng gì, nên dùng thảo mộc ra sao và cần tránh kỳ vọng nào? Đọc hướng dẫn để chọn mùi và xông vừa đủ, an toàn hơn.",
