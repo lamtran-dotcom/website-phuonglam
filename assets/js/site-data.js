@@ -6246,6 +6246,18 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 44,
+    "title": "Khử mùi phòng tự nhiên: 9 cách cho phòng ngủ, phòng kín",
+    "excerpt": "Khử mùi phòng từ nguồn gây mùi đến thông gió và tạo hương nhẹ. Xem 9 cách dễ làm, bảng so sánh và lưu ý cho phòng ngủ kín, phòng trọ.",
+    "date": "31 tháng 12, 2026",
+    "readTime": "3 phút đọc",
+    "slug": "khu-mui-phong-tu-nhien",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/khu-mui-phong-tu-nhien/",
+    "image": "/assets/blog/khu-mui-phong-tu-nhien-2612-1.webp",
+    "coverImage": "/assets/blog/khu-mui-phong-tu-nhien-2612-1.webp"
+  },
+  {
     "id": 43,
     "title": "Xông nhà khi nào là tốt nhất? Chọn ngày, giờ và tần suất",
     "excerpt": "Xông nhà khi nào là tốt nhất? Chọn ngày, giờ và tần suất phù hợp; tham khảo lịch Tết 2027 và các lưu ý an toàn trước khi xông.",
