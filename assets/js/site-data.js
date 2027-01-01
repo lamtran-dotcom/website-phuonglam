@@ -6246,6 +6246,18 @@ const PRODUCTS = [
 
 const BLOG_POSTS = [
   {
+    "id": 45,
+    "title": "Tinh dầu thơm cho khách sạn dùng ở nhà: chọn Trà Trắng hay Hilton?",
+    "excerpt": "Tinh dầu thơm cho khách sạn dùng ở nhà được không? Cách thử Trà Trắng và Hilton từng mùi một với đèn xông, nhỏ 3 giọt trước cho phòng nhỏ vừa mùi.",
+    "date": "1 tháng 1, 2027",
+    "readTime": "3 phút đọc",
+    "slug": "tinh-dau-khach-san-tra-trang-hay-hilton",
+    "tag": "Kiến thức",
+    "url": "/blog/kien-thuc/tinh-dau-khach-san-tra-trang-hay-hilton/",
+    "image": "/assets/blog/tinh-dau-khach-san-tra-trang-hay-hilton-1798767819791-1-image-1.webp",
+    "coverImage": "/assets/blog/tinh-dau-khach-san-tra-trang-hay-hilton-1798767819791-1-image-1.webp"
+  },
+  {
     "id": 44,
     "title": "Khử mùi phòng tự nhiên: 9 cách cho phòng ngủ, phòng kín",
     "excerpt": "Khử mùi phòng từ nguồn gây mùi đến thông gió và tạo hương nhẹ. Xem 9 cách dễ làm, bảng so sánh và lưu ý cho phòng ngủ kín, phòng trọ.",
